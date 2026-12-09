@@ -1,7 +1,7 @@
 ---
 id: d9ca9b64eefb
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 10
@@ -12,4 +12,4 @@ Memiliki dokumen jenis dan volume kebutuhan bahan baku serta kebutuhan besaran d
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rencana kebutuhan bahan baku dan energi** untuk usaha jasa: jenis dan volume bahan baku, serta besar daya energi yang dibutuhkan.

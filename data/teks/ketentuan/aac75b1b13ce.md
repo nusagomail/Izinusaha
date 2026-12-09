@@ -1,7 +1,7 @@
 ---
 id: aac75b1b13ce
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 31
@@ -12,4 +12,9 @@ KBLI 63122 (Portal Web Dan/Atau Platform Digital Dengan Tujuan Komersial) ruang 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Social-commerce tertutup untuk penanaman modal.** Untuk KBLI 63122, PPMSE (penyelenggara perdagangan melalui sistem elektronik) dengan model bisnis social-commerce tertutup untuk penanaman modal. Ketentuannya:
 
+- sistem elektronik untuk PMSE tidak boleh terhubung (interkoneksi) dengan sistem elektronik di luar sarana PMSE;
+- dilarang memfasilitasi transaksi pembayaran di sistem elektroniknya.
+
+Dasar yang disebut OSS: Permendag 31/2023 Pasal 13 ayat (3) huruf a dan Pasal 21 ayat 3.

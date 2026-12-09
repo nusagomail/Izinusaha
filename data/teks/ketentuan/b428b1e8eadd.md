@@ -1,7 +1,7 @@
 ---
 id: b428b1e8eadd
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 9
@@ -12,4 +12,6 @@ Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, terbuka untuk penana
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Modal asing paling banyak 49%** untuk semua bidang usaha di KBLI ini.
 
+Dasar yang disebut OSS: UU 17/2008 tentang Pelayaran (diubah terakhir dengan UU 11/2020 tentang Cipta Kerja) Pasal 8 ayat (1), PP 31/2021 Pasal 93 ayat (2), dan Permenhub PM 39/2017 Pasal 5 ayat (3).

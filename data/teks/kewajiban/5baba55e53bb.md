@@ -1,7 +1,7 @@
 ---
 id: 5baba55e53bb
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 8
@@ -12,4 +12,4 @@ Menerapkan standar mutu benih
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Terapkan standar mutu benih.**

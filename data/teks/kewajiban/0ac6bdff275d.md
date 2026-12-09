@@ -1,7 +1,7 @@
 ---
 id: 0ac6bdff275d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 8
@@ -12,4 +12,4 @@ Mematuhi ketentuan peraturan perundangundangan dibidang pelayaran dan ketentuan 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Patuhi peraturan pelayaran** dan peraturan lain yang berlaku.

@@ -1,7 +1,7 @@
 ---
 id: 42acad3bbe24
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 9
@@ -12,4 +12,4 @@ Memiliki sertifikat standar usaha pariwisata dari LSPr
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat standar usaha pariwisata** dari LSPr (Lembaga Sertifikasi Usaha Pariwisata).
