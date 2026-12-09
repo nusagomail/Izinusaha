@@ -1,0 +1,376 @@
+{
+ "id": "739e4538-17c8-41d3-811c-9131c629a417",
+ "kode": "019000000103",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Tanda Pendaftaran Tipe Kendaraan Bermotor"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "08299c0f-c2e7-43dd-9ec1-67a453147d18",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0e5e5a70-ade2-5c8b-8cb6-1a2e6aa2bd90",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana impor selama 1 (satu) tahun ke depan sejak pengajuan permohonan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan harga FOB dengan dibubuhi materai yang dibuat oleh importir yang bersangkutan sesuai dengan tipe dari kendaraan bermotor yang diimpor; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pernyataan tahun pembuatan yang diterbitkan oleh pabrik/prinsipal atau pemasok luar negeri, apabila dalam penjelasan NIK tidak mencantumkan tahun pembuatan pada karakter kesepuluh"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen persyaratan untuk keperluan Impor:<br>Formulir isian pendaftaran tipe dan varian kendaraan bermotor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Penjelasan NIK atau tanda bukti penerapan VIN minimal 9 karakter pertama secara berurutan beserta penjelasannya serta dilengkapi dengan keterangan tahun pembuatan pada karakter kesepuluh, yang dibuat oleh pabrik atau pemasok kendaraan bermotor dari negara asal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana impor selama 1 (satu) tahun ke depan sejak pengajuan permohonan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Gambar/brosur yang diterbitkan oleh pabrik atau penyedia yang berisi spesifikasi teknis dari tipe yang didaftarkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan jaminan mutu dan layanan purna jual yang dibuat oleh importir dan disahkan oleh notaris sesuai tipe dan varian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan harga FOB dengan dibubuhi materai yang dibuat oleh importir yang bersangkutan sesuai dengan tipe dari kendaraan bermotor yang diimpor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tanda lulus uji tipe"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tanda Pendaftaran Tipe untuk keperluan uji tipe yang telah diperoleh atau Tanda Pendaftaran Tipe untuk impor terakhir atas tipe dan varian yang sama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat bengkel dari surveyor independen atau perjanjian antara principal dengan perusahaan pemohon mengenai komitmen penyediaan layanan purna jual"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pernyataan tahun pembuatan yang diterbitkan oleh pabrik/prinsipal atau pemasok luar negeri, apabila dalam penjelasan NIK tidak mencantumkan tahun pembuatan pada karakter kesepuluh"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen persyaratan untuk keperluan uji tipe:<br>Formulir isian pendaftaran tipe dan varian kendaraan bermotor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Penjelasan NIK atau tanda bukti penerapan VIN minimal 9 karakter pertama secara berurutan beserta penjelasannya serta dilengkapi dengan keterangan tahun pembuatan pada karakter kesepuluh, yang dibuat oleh pabrik atau pemasok kendaraan bermotor dari negara asal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen realisasi impor, apabila pelaku usaha mengajukan Tanda Pendaftaran Tipe untuk impor terakhir atas tipe dan varian yang sama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan jaminan mutu dan layanan purna jual yang dibuat oleh importir dan disahkan oleh notaris sesuai tipe dan varian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Gambar/brosur yang diterbitkan oleh pabrik atau penyedia yang berisi spesifikasi teknis dari tipe yang didaftarkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat bengkel dari surveyor independen atau perjanjian antara principal dengan perusahaan pemohon mengenai komitmen penyediaan layanan purna jual"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan harga FOB dengan dibubuhi materai yang dibuat oleh importir yang bersangkutan sesuai dengan tipe dari kendaraan bermotor yang diimpor; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tanda lulus uji tipe"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen persyaratan untuk keperluan Impor:\nFormulir isian pendaftaran tipe dan varian kendaraan bermotor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Penjelasan NIK atau tanda bukti penerapan VIN minimal 9 karakter pertama secara berurutan beserta penjelasannya serta dilengkapi dengan keterangan tahun pembuatan pada karakter kesepuluh, yang dibuat oleh pabrik atau pemasok kendaraan bermotor dari negara asal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana impor selama 1 (satu) tahun ke depan sejak pengajuan permohonan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana impor selama 1 (satu) tahun ke depan sejak pengajuan permohonan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Penjelasan NIK atau tanda bukti penerapan VIN minimal 9 karakter pertama secara berurutan beserta penjelasannya serta dilengkapi dengan keterangan tahun pembuatan pada karakter kesepuluh, yang dibuat oleh pabrik atau pemasok kendaraan bermotor dari negara asal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Gambar/brosur yang diterbitkan oleh pabrik atau penyedia yang berisi spesifikasi teknis dari tipe yang didaftarkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen realisasi impor, apabila pelaku usaha mengajukan Tanda Pendaftaran Tipe untuk impor terakhir atas tipe dan varian yang sama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pernyataan tahun pembuatan yang diterbitkan oleh pabrik/prinsipal atau pemasok luar negeri, apabila dalam penjelasan NIK tidak mencantumkan tahun pembuatan pada karakter kesepuluh"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan harga FOB dengan dibubuhi materai yang dibuat oleh importir yang bersangkutan sesuai dengan tipe dari kendaraan bermotor yang diimpor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pernyataan tahun pembuatan yang diterbitkan oleh pabrik/prinsipal atau pemasok luar negeri, apabila dalam penjelasan NIK tidak mencantumkan tahun pembuatan pada karakter kesepuluh"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Gambar/brosur yang diterbitkan oleh pabrik atau penyedia yang berisi spesifikasi teknis dari tipe yang didaftarkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen persyaratan untuk keperluan uji tipe:\nFormulir isian pendaftaran tipe dan varian kendaraan bermotor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tanda Pendaftaran Tipe untuk keperluan uji tipe yang telah diperoleh atau Tanda Pendaftaran Tipe untuk impor terakhir atas tipe dan varian yang sama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan jaminan mutu dan layanan purna jual yang dibuat oleh importir dan disahkan oleh notaris sesuai tipe dan varian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan jaminan mutu dan layanan purna jual yang dibuat oleh importir dan disahkan oleh notaris sesuai tipe dan varian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan realisasi impor"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan realisasi impor"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan realisasi impor"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan realisasi impor"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

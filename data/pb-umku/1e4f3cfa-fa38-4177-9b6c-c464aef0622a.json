@@ -1,0 +1,88 @@
+{
+ "id": "1e4f3cfa-fa38-4177-9b6c-c464aef0622a",
+ "kode": "019000000110",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Penetapan Perusahaan Yang Mengimpor Kendaraan Bermotor IKD"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "03ecc7e7-d532-5db8-8feb-374189df2ccc",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "67a853c7-6c88-4e80-bcff-a0334b4c18bd",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Penetapan Kode Perusahaan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pendaftaran Merek dari kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia atau perjanjian untuk memproduksi Kendaraan Bermotor dengan merek prinsipal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Penetapan Kode Perusahaan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pendaftaran Merek dari kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia atau perjanjian untuk memproduksi Kendaraan Bermotor dengan merek prinsipal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

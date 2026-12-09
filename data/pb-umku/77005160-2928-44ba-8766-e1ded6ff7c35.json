@@ -1,0 +1,143 @@
+{
+ "id": "77005160-2928-44ba-8766-e1ded6ff7c35",
+ "kode": "022000000122",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Organisasi /Perorangan yang Melakukan Kegiatan Rancang Bangun Pesawat Udara, Mesin Pesawat Udara, dan Baling-baling Pesawat Terbang (DOA)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "6bef1401-f9ec-4c69-9551-0ed58eac31c3",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil internal audit pada fase sertifikasi DOA"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rancang bangun produk sertifikasi pesawat udara"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil internal training pada fase sertifikasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "SMS Manual yang telah disahkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "DGCA Form 21-108, 21-101, 21-107, dan 21-109"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Design Organization Manual (DOM), Prosedur tier-2, Form dan Flowchart terkait rancang bangun"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "DGCA Form 21-04 dan/atau Form 21- 09 sesuai dengan kelas DOA yang diajukan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan dan mengajukan aplikasi yang baru jika terdapat perubahan yang signifikan terhadap Design Assurance System (DAS)"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan dan mengajukan aplikasi yang baru jika terdapat perubahan yang signifikan terhadap Design Assurance System (DAS)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjaga Design Assurance Selama menjalankan System (DAS) sesuai kegiatan usaha dengan CASR Part 21, DOM dan prosedur tier-2</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan Internal Audit tahunan sesuai dengan Audit Program</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjaga Design Assurance Selama menjalankan System (DAS) sesuai kegiatan usaha dengan CASR Part 21, DOM dan prosedur tier-2</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan Internal Audit tahunan sesuai dengan Audit Program</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjaga Design Assurance Selama menjalankan System (DAS) sesuai kegiatan usaha dengan CASR Part 21, DOM dan prosedur tier-2"
+    },
+    "id": {
+     "syarat_perizinan": "Menjaga Design Assurance Selama menjalankan System (DAS) sesuai kegiatan usaha dengan CASR Part 21, DOM dan prosedur tier-2"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Internal Audit tahunan sesuai dengan Audit Program"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Internal Audit tahunan sesuai dengan Audit Program"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+  "kode": "022",
+  "localization": {
+   "id": {
+    "uraian": "Perhubungan",
+    "deskripsi": "Kementerian Perhubungan"
+   }
+  }
+ },
+ "version": "2025"
+}

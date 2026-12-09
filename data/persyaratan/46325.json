@@ -1,0 +1,640 @@
+{
+ "kode": "46325",
+ "judul": "Perdagangan Besar Telur dan Hasil Olahan Telur",
+ "sumber": "https://oss.go.id/id/kbli/detail/ac7815d8-3240-5247-9359-dc0ff0ff7000",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "74318f2c-99fb-5fce-a128-6d779b385d7a",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "ac7815d8-3240-5247-9359-dc0ff0ff7000",
+    "localization": {
+     "id": {
+      "judul": "Perdagangan Besar Telur dan Hasil Olahan Telur",
+      "uraian": "Kelompok ini mencakup perdagangan besar telur dan hasil olahan telur."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "b3f90987-bf44-4e27-8f23-9334d89f87ff",
+      "localization": {
+       "id": {
+        "uraian": "Merupakan Bidang Usaha Perdagangan Besar, sehingga tidak dapat dijalankan secara bersamaan dengan Bidang Usaha Perdagangan Eceran, sebagaimana diatur di dalam Peraturan Pemerintah No. 29 Tahun 2021 tentang Penyelenggaraan Bidang Perdagangan."
+       }
+      }
+     },
+     {
+      "id": "e103b514-9680-4e96-bb43-be6f072a9d14",
+      "localization": {
+       "id": {
+        "uraian": "<p>Berdasarkan Peraturan BKPM Nomor 4 Tahun 2021 pada Pasal 12, pengecualian dari ketentuan minimum nilai investasi bagi PMA yaitu total investasi lebih besar dari Rp10.000.000.000,00 (sepuluh miliar rupiah), di luar tanah dan bangunan per bidang usaha KBLI 5 (lima) digit per lokasi proyek, berlaku diantaranya untuk:</p>\r\n<ul>\r\n<li>Kegiatan usaha perdagangan besar, dengan ketentuan:\r\n<ul>\r\n<li>Total investasi lebih besar dari Rp10.000.000.000,00 (sepuluh miliar rupiah) di luar tanah dan bangunan, adalah per 4 (empat) digit awal KBLI.</li>\r\n</ul>\r\n</li>\r\n</ul>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "82e15dff-dd29-573b-86bb-c942c4454c0b",
+     "kode": "46325-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "58c38fb4-3e73-52f9-a136-bca906fd27f3",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "bb72635e-6866-5572-981e-1873d8c594e2",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0c575366-b75a-55fc-8e19-55f3a01b2509",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "9608c917-af54-5c18-a730-f2c3cf98f649",
+       "localization": {
+        "id": {
+         "uraian": "Distributor Barang Kebutuhan Pokok wajib menyampaikan laporan distribusi kepada Menteri Perdagangan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "083e6d6f-249e-5dea-93d8-bf7b93b2043b",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki atau menguasai gudang yang sudah terdaftar dengan alamat yang benar, tetap, dan jelas",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": []
+    },
+    {
+     "id": "60b094f0-efcd-58fc-ad8e-4e6c08fd65d4",
+     "kode": "46325-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "351a6242-fe2f-59dc-a1df-d1c7cfd84f4c",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "69070906-f599-5504-9451-4d321bfd0c78",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f82809e8-82c7-5d73-95ed-9068219cac4d",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "d4f9b183-529c-5d87-b04d-12cd0ea6fda3",
+       "localization": {
+        "id": {
+         "uraian": "Distributor Barang Kebutuhan Pokok wajib menyampaikan laporan distribusi kepada Menteri Perdagangan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e0a999dd-08e9-53c1-bf04-6e9ac2683cde",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki atau menguasai gudang yang sudah terdaftar dengan alamat yang benar, tetap, dan jelas",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": []
+    },
+    {
+     "id": "9f0f3d3c-e90f-5d2a-b4b8-f8d24c5c7921",
+     "kode": "46325-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "99ca5fb3-ce5c-5b7c-9cac-f3bd11bd9836",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "dd14cab7-c627-5f12-8da5-09ff307b2c05",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1cddb644-aba9-5971-ba5a-fa0b13da4193",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "da15bcf6-d4ce-5e87-b6da-ee4bc4a0fbbe",
+       "localization": {
+        "id": {
+         "uraian": "Distributor Barang Kebutuhan Pokok wajib menyampaikan laporan distribusi kepada Menteri Perdagangan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "244a9561-1cb4-5846-9924-f50f54ee92dc",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki atau menguasai gudang yang sudah terdaftar dengan alamat yang benar, tetap, dan jelas",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": []
+    },
+    {
+     "id": "44dbdc6a-7a0f-5905-96f8-10dfa85ac2fd",
+     "kode": "46325-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d827504e-7027-5b34-bd95-9be6bdcd0443",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "be021685-b601-5883-9aea-29c47fd789e9",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ab79adc8-959a-57f8-9ab5-8caa29ffd1fb",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "54000cb3-ad2e-5d7f-b1e1-62ba8dc2e0d1",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "c22df971-57fc-5d27-81a7-aeb5a297574e",
+       "localization": {
+        "id": {
+         "uraian": "Distributor Barang Kebutuhan Pokok wajib menyampaikan laporan distribusi kepada Menteri Perdagangan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f99abea6-9b20-5bc9-8ee1-df81175e30c6",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki atau menguasai gudang yang sudah terdaftar dengan alamat yang benar, tetap, dan jelas",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": []
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+    "kode": "090",
+    "localization": {
+     "id": {
+      "uraian": "Perdagangan",
+      "deskripsi": "Kementerian Perdagangan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "71884297-71f9-4c5d-a475-b0a37b7fbfe6",
+   "kode": "018000000204",
+   "nama": "Sertifikasi nomor kontrol veteriner"
+  },
+  {
+   "id": "6d36baa9-1609-4469-83db-1b71ca55a47b",
+   "kode": "018000000207",
+   "nama": "Registrasi produk hewan"
+  },
+  {
+   "id": "aa9da3e9-3826-4b85-935e-a833859580db",
+   "kode": "063000000001",
+   "nama": "Izin Edar Pangan Olahan"
+  },
+  {
+   "id": "12e73ffa-e216-4964-ba08-cad1e098c62a",
+   "kode": "063000000033",
+   "nama": "Sertifikat Pemenuhan Komitmen Pangan Olahan"
+  },
+  {
+   "id": "9833c6ac-5424-4e57-af92-8fc8cdd06019",
+   "kode": "063000000034",
+   "nama": "Sertifikat Persetujuan Pangan Olahan Wajib SNI"
+  },
+  {
+   "id": "8a0d10a7-be6f-4130-a81a-e36b151b3f50",
+   "kode": "063000000036",
+   "nama": "Sertifikat Pemenuhan Komitmen Variasi Minor Pangan Olahan"
+  },
+  {
+   "id": "8dbccfb2-ad01-43bc-8923-4b296b6b31ce",
+   "kode": "063000000037",
+   "nama": "Sertifikat Pemenuhan Komitmen Variasi Mayor Pangan Olahan"
+  },
+  {
+   "id": "b9b0291d-4d16-42c2-b18f-b8eb6669a78f",
+   "kode": "063000000038",
+   "nama": "Sertifikat Persetujuan Variasi Mayor Pangan Olahan Wajib SNI"
+  },
+  {
+   "id": "7a65876c-f91a-4dab-87e4-e8e9b6830df2",
+   "kode": "063000000039",
+   "nama": "Izin Variasi Nama Produsen Pangan Olahan"
+  },
+  {
+   "id": "04efcbca-2d5e-4088-a570-6720e267c992",
+   "kode": "063000000041",
+   "nama": "Izin Variasi Mayor Pangan Olahan"
+  },
+  {
+   "id": "4a4fa1ff-5a5f-4935-bc47-0f65d7e0d576",
+   "kode": "063000000045",
+   "nama": "Persetujuan Pelaksanaan Uji Klinik Pangan Olahan"
+  },
+  {
+   "id": "4b43beed-ed24-46bc-b4b5-0f7d0c0e8825",
+   "kode": "063000000051",
+   "nama": "Sertifikat Pemenuhan Standar Sistem Manajemen Keamanan Pangan Olahan di Sarana Peredaran"
+  },
+  {
+   "id": "3293eb9f-2c5e-4535-a2d2-e697b9c4f52c",
+   "kode": "063000000098",
+   "nama": "Sertifikat Persetujuan Variasi Minor Pangan Olahan"
+  },
+  {
+   "id": "ce0f2f0f-8a0f-4a38-81a5-9dec498cdf15",
+   "kode": "063000000110",
+   "nama": "Sertifikat Pemenuhan Komitmen Variasi Promosi Pangan Olahan"
+  },
+  {
+   "id": "13592a1d-2be2-4bee-996d-becc92f2b31a",
+   "kode": "090000000053",
+   "nama": "Surat Tanda Pendaftaran Distributor atau Agen Barang dan/atau Jasa"
+  }
+ ]
+}

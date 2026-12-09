@@ -28,6 +28,8 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 | `data/pb-umku/<id>.json` | Data mentah PB UMKU, dipakai bersama oleh banyak KBLI | `scripts/ambil_persyaratan.py` |
 | `data/olahan/kbli.json` | Model data situs (ruang lingkup → skala → risiko → persyaratan/kewajiban) | `scripts/olah_data.py` |
 | `data/teks/<jenis>/<id>.md` | Pustaka teks unik: teks asli OSS + versi sederhana | `scripts/olah_data.py` + manusia |
+| `data/peraturan-daftar.json` | Daftar kurasi peraturan (UU, PP, Perpres) dan kaitannya: dasar, alur, sektor | manusia |
+| `data/peraturan.json` | Data resmi peraturan dari JDIH Setneg: judul, tanggal, tautan, relasi dicabut/diubah | `scripts/ambil_peraturan.py` |
 
 - Data mentah OSS jangan diedit tangan. Ambil ulang dengan skripnya. Kode dengan data kosong di OSS (misalnya 64110)
   memang kosong di sumbernya.
@@ -44,6 +46,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Halaman KBLI `/kbli/<kode>/` | `src/pages/kbli/[kode].astro` |
 | Tabel ringkasan risiko | `src/components/Matriks.astro` |
 | Alur persyaratan dasar (semua KBLI) | `src/components/AlurDasar.astro` |
+| Daftar dan tampilan peraturan | `src/pages/peraturan.astro`, `src/components/PeraturanItem.astro`, `src/lib/peraturan.ts` |
 | Tampilan teks persyaratan/kewajiban | `src/components/TeksOss.astro` |
 | Pencarian | `src/components/Cari.astro`, `src/scripts/cari.ts`, indeks `src/pages/cari.json.ts` |
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
@@ -51,6 +54,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 
 ```bash
 npm run data     # olah data mentah OSS -> data/olahan dan data/teks
+npm run peraturan  # ambil ulang data peraturan dari JDIH Setneg
 npm run dev      # http://localhost:4321
 npm test         # tes unit
 npm run build    # astro check + tes unit + build
@@ -58,6 +62,19 @@ npm run build    # astro check + tes unit + build
 
 - HTML dari OSS selalu lewat `saringHtml()` sebelum ditampilkan.
 - Teks templat OSS yang nilainya kosong (mis. `{luas_minimum}`) tidak ditampilkan apa adanya.
+
+## Peraturan
+
+- Rujukan peraturan di OSS (`ReferensiPeraturans`) kosong, jadi daftar peraturan disusun sendiri di
+  `data/peraturan-daftar.json`. Data resminya diambil dari JDIH Setneg (`npm run peraturan`), bukan diketik tangan.
+- Tautan selalu ke halaman detail JDIH Setneg (`/detailperaturan?jns=&no=&thn=`); PDF tidak di-hosting.
+  JDIH BPK memblokir akses otomatis, jadi tidak dipakai sebagai sumber data.
+- Status ditampilkan dari relasi yang tercatat di JDIH (dicabut oleh, diubah oleh). Kolom `status_hukum` JDIH
+  ("sebagian", dst.) tidak ditafsirkan.
+- `catatan` hanya menyebut kaitan yang pasti (judul, relasi); jangan merangkum isi pasal tanpa membaca peraturannya.
+- Peraturan yang disebut teks OSS dikenali otomatis (`src/lib/peraturan.ts`, `disebut()`); bila sudah dicabut
+  (mis. PP 5/2021 oleh PP 28/2025) halaman KBLI menandainya.
+- Peraturan menteri/lembaga ada di JDIH masing-masing kementerian dan belum dimuat.
 
 ## Sinonim pencarian
 

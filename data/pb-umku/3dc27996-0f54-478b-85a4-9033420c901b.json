@@ -1,0 +1,106 @@
+{
+ "id": "3dc27996-0f54-478b-85a4-9033420c901b",
+ "kode": "019000000115",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Penetapan Perusahaan Kendaraan Bermotor Roda Empat Emisi Karbon Rendah (LCEV)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "1193341d-b423-522d-85c0-79654eb3f1e0",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "8ce8f577-d41b-4cd9-a3c6-1e623aa04417",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Salinan surat penetapan kode perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen rencana pengembangan industri yang paling sedikit memuat:</p><ol style=\"list-style-type: lower-alpha;\"><li>Rencana umum pengembangan perusahaan; dan</li><li>Rencana penambahan investasi</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Salinan surat pendaftaran merek dari kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia atau perjanjian untuk memproduksi kendaraan bermotor dengan merek prinsipal; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen rencana pengembangan industri yang paling sedikit memuat:</p><ol style=\"list-style-type: lower-alpha;\"><li>Rencana umum pengembangan perusahaan; dan</li><li>Rencana penambahan investasi</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Salinan surat pendaftaran merek dari kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia atau perjanjian untuk memproduksi kendaraan bermotor dengan merek prinsipal; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Salinan surat penetapan kode perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

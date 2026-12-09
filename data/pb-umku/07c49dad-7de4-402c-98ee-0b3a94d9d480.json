@@ -1,0 +1,262 @@
+{
+ "id": "07c49dad-7de4-402c-98ee-0b3a94d9d480",
+ "kode": "019000000109",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Penetapan Kode Perusahaan Dalam Rangka Penerapan Nomor Identifikasi Kendaraan (NIK)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "05a66108-312a-4382-8308-0d4579df73ce",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0aee1c0f-c1a5-5c83-8789-7fc0b8a97cbc",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kode penjelasan kendaraan bermotor yaitu 6 (enam) karakter untuk NIK atau 1 (satu) karakter untuk NIK tambahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Merek dari kendaraan bermotor yang terdaftar pada instansi yang berwenang (tanda pendaftaran merek dilampirkan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Gambar atau brosur kendaraan bermotor yang akan diproduksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "layout pabrik dan lokasi kantor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar peralatan utama dan peralatan pendukung"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perjanjian kerja sama/kontrak bagi pekerjaan-pekerjaan yang disubkontrakkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana penggunaan komponen lokal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Foto dokumentasi kantor, pabrik dan fasilitas serta peralatannya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Foto dokumentasi kantor, pabrik dan fasilitas serta peralatannya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kode penjelasan kendaraan bermotor yaitu 6 (enam) karakter untuk NIK atau 1 (satu) karakter untuk NIK tambahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Merek dari kendaraan bermotor yang terdaftar pada instansi yang berwenang (tanda pendaftaran merek dilampirkan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana penggunaan komponen lokal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perjanjian kerja sama/kontrak bagi pekerjaan-pekerjaan yang disubkontrakkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "layout pabrik dan lokasi kantor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Gambar atau brosur kendaraan bermotor yang akan diproduksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar peralatan utama dan peralatan pendukung"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "11.Setiap akan memproduksi kendaraan dengan merk dan atau tipe baru, perusahaan berkewajiban untuk menyampaikan sistem penomoran NIK sekurang-kurangnya 9 karakter dan untuk NIK tambahan sekurang-kurangnya 5 karakter pertama disertai penjelasan dari masing-masing karakter"
+    },
+    "id": {
+     "syarat_perizinan": "11.Setiap akan memproduksi kendaraan dengan merk dan atau tipe baru, perusahaan berkewajiban untuk menyampaikan sistem penomoran NIK sekurang-kurangnya 9 karakter dan untuk NIK tambahan sekurang-kurangnya 5 karakter pertama disertai penjelasan dari masing-masing karakter"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "10.Apabila tempat dan atau tanah yang dijadikan sebagai tempat usaha atas dasar kontrak, sewa atau kerjasama, harus dituangkan dalam perjanjian tertulis untuk masa sekurang-kurangnya 3 (tiga) tahun"
+    },
+    "id": {
+     "syarat_perizinan": "10.Apabila tempat dan atau tanah yang dijadikan sebagai tempat usaha atas dasar kontrak, sewa atau kerjasama, harus dituangkan dalam perjanjian tertulis untuk masa sekurang-kurangnya 3 (tiga) tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "12.Perusahaan yang telah menerapkan NIK atau NIK tambahan diwajibkan menyampaikan laporan penerapan NIK atau NIK tambahan serta laporan realisasi produksi setiap bulan Januari, April, Juli, dan Oktober tahun berjalan"
+    },
+    "id": {
+     "syarat_perizinan": "12.Perusahaan yang telah menerapkan NIK atau NIK tambahan diwajibkan menyampaikan laporan penerapan NIK atau NIK tambahan serta laporan realisasi produksi setiap bulan Januari, April, Juli, dan Oktober tahun berjalan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "10.Apabila tempat dan atau tanah yang dijadikan sebagai tempat usaha atas dasar kontrak, sewa atau kerjasama, harus dituangkan dalam perjanjian tertulis untuk masa sekurang-kurangnya 3 (tiga) tahun"
+    },
+    "id": {
+     "syarat_perizinan": "10.Apabila tempat dan atau tanah yang dijadikan sebagai tempat usaha atas dasar kontrak, sewa atau kerjasama, harus dituangkan dalam perjanjian tertulis untuk masa sekurang-kurangnya 3 (tiga) tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "12.Perusahaan yang telah menerapkan NIK atau NIK tambahan diwajibkan menyampaikan laporan penerapan NIK atau NIK tambahan serta laporan realisasi produksi setiap bulan Januari, April, Juli, dan Oktober tahun berjalan"
+    },
+    "id": {
+     "syarat_perizinan": "12.Perusahaan yang telah menerapkan NIK atau NIK tambahan diwajibkan menyampaikan laporan penerapan NIK atau NIK tambahan serta laporan realisasi produksi setiap bulan Januari, April, Juli, dan Oktober tahun berjalan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "11.Setiap akan memproduksi kendaraan dengan merk dan atau tipe baru, perusahaan berkewajiban untuk menyampaikan sistem penomoran NIK sekurang-kurangnya 9 karakter dan untuk NIK tambahan sekurang-kurangnya 5 karakter pertama disertai penjelasan dari masing-masing karakter"
+    },
+    "id": {
+     "syarat_perizinan": "11.Setiap akan memproduksi kendaraan dengan merk dan atau tipe baru, perusahaan berkewajiban untuk menyampaikan sistem penomoran NIK sekurang-kurangnya 9 karakter dan untuk NIK tambahan sekurang-kurangnya 5 karakter pertama disertai penjelasan dari masing-masing karakter"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

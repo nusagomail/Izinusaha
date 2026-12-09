@@ -6,6 +6,8 @@ import RisikoChip from '../../components/RisikoChip.astro';
 import TeksOss from '../../components/TeksOss.astro';
 import Uraian from '../../components/Uraian.astro';
 import AlurDasar from '../../components/AlurDasar.astro';
+import PeraturanItem from '../../components/PeraturanItem.astro';
+import { disebut, perPeran, tanggalCek, untukSektor, type Peraturan } from '../../lib/peraturan';
 import { semuaKbli, kbli as cari, anak, leluhur, semuaTeks, semuaUmku, grupkan, anchor, type Kbli } from '../../lib/data';
 import { LABEL_SKALA, URUT_RISIKO } from '../../lib/risiko';
 
@@ -23,6 +25,16 @@ const rl = k.ruangLingkup ?? [];
 const adaData = k.dataOss === 'ada';
 const ketentuan = (k.ketentuanPenanamanModal ?? []).map((id) => teks.get(id)!).filter((t) => t && !t.templatKosong);
 const daftarUmku = (k.pbUmku ?? []).map((id) => umku.get(id)).filter((u) => u !== undefined);
+// Dasar hukum: peraturan yang disebut teks OSS halaman ini, peraturan sektor, lalu yang berlaku umum.
+const idTeks = new Set<string>([...(k.ketentuanPenanamanModal ?? [])]);
+for (const r of rl) for (const b of r.baris) for (const i of [...b.persyaratan, ...b.kewajiban]) idTeks.add(i.teks);
+const sudah = new Set<string>();
+const ambilBaru = (d: Peraturan[]) => d.filter((p) => !sudah.has(p.id) && sudah.add(p.id));
+const hukumDisebut = ambilBaru([...new Map([...idTeks].flatMap((id) => disebut(teks.get(id)?.asli ?? '')).map((p) => [p.id, p])).values()]);
+const hukumSektor = ambilBaru(untukSektor(k.sektor ?? []));
+const hukumPm = ambilBaru(ketentuan.length ? perPeran('penanaman-modal') : []);
+const hukumUmum = ambilBaru(perPeran('dasar'));
+const hukumAlur = ambilBaru(perPeran('alur'));
 const risikoAda = URUT_RISIKO.filter((r) => rl.some((x) => x.baris.some((b) => b.risiko === r)));
 
 const daftarSkala = (s: string[]) => {
@@ -44,6 +56,7 @@ const bagian = [
   adaData && { id: 'persyaratan', label: 'Persyaratan dan kewajiban' },
   ketentuan.length > 0 && { id: 'penanaman-modal', label: 'Ketentuan penanaman modal' },
   daftarUmku.length > 0 && { id: 'pb-umku', label: 'PB UMKU terkait' },
+  { id: 'dasar-hukum', label: 'Dasar hukum' },
   turunan.length > 0 && { id: 'turunan', label: 'Kode di bawahnya' },
   serumpun.length > 0 && { id: 'serumpun', label: 'KBLI serumpun' },
 ].filter((x): x is { id: string; label: string } => !!x);
@@ -177,6 +190,42 @@ const bagian = [
           </ul>
         </section>
       )}
+
+      <section id="dasar-hukum" aria-labelledby="h-hukum">
+        <h2 id="h-hukum" class="text-xl font-bold">Dasar hukum</h2>
+        <p class="mt-1 text-tinta-2">
+          Baca dan unduh peraturannya langsung dari sumber resmi, JDIH Kementerian Sekretariat Negara. Status peraturan
+          dicek pada {tanggal(tanggalCek())}.
+        </p>
+        {hukumDisebut.length > 0 && (
+          <>
+            <h3 class="mt-6 font-semibold">Disebut dalam teks OSS di halaman ini</h3>
+            <ul class="divide-y divide-garis">{hukumDisebut.map((p) => <PeraturanItem p={p} />)}</ul>
+          </>
+        )}
+        {hukumSektor.length > 0 && (
+          <>
+            <h3 class="mt-6 font-semibold">Peraturan sektor: {k.sektor!.join(', ')}</h3>
+            <ul class="divide-y divide-garis">{hukumSektor.map((p) => <PeraturanItem p={p} />)}</ul>
+          </>
+        )}
+        {hukumPm.length > 0 && (
+          <>
+            <h3 class="mt-6 font-semibold">Ketentuan penanaman modal</h3>
+            <ul class="divide-y divide-garis">{hukumPm.map((p) => <PeraturanItem p={p} />)}</ul>
+          </>
+        )}
+        <h3 class="mt-6 font-semibold">Berlaku untuk semua KBLI</h3>
+        <ul class="divide-y divide-garis">{hukumUmum.map((p) => <PeraturanItem p={p} />)}</ul>
+        <details class="group mt-2">
+          <summary class="cursor-pointer text-sm font-medium text-tinta-2">Peraturan untuk langkah alur perizinan (PKKPR, lingkungan, PPKH, PBG/SLF)</summary>
+          <ul class="divide-y divide-garis">{hukumAlur.map((p) => <PeraturanItem p={p} />)}</ul>
+        </details>
+        <p class="mt-4 text-sm text-tinta-3">
+          Ketentuan teknis tiap sektor juga diatur peraturan menteri atau kepala lembaga, yang tersedia di JDIH
+          kementerian/lembaga masing-masing. Daftar lengkap ada di <a class="tautan" href="/peraturan/">halaman peraturan</a>.
+        </p>
+      </section>
 
       {turunan.length > 0 && (
         <section id="turunan" aria-labelledby="h-turunan">

@@ -1,0 +1,1269 @@
+{
+ "kode": "39002",
+ "judul": "Aktivitas Penyimpanan Karbon",
+ "sumber": "https://oss.go.id/id/kbli/detail/e17e487e-48f3-598e-8af4-419a1620fe7a",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "e4410af0-f242-5aca-84ba-5a3f260af231",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan Usaha Operasi Penyimpanan Karbon di Formasi Geologi (Wilayah Izin Penyimpanan Karbon)",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "e17e487e-48f3-598e-8af4-419a1620fe7a",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Penyimpanan Karbon",
+      "uraian": "Kelompok ini mencakup jasa eksplorasi, penginjeksian dan penyimpanan secara aman dan permanen emisi karbon pada formasi geologis di bekas lapangan minyak dan gas bumi, akuifer air asin, lapisan batu bara, batuan beku (basal), on-shore dan bawah laut. Kelompok ini juga mencakup jasa penunjang penyimpanan karbon atas dasar balas jasa (fee) atau kontrak.\nKelompok ini tidak mencakup\n- ekstraksi minyak bumi menggunakan karbon untuk meningkatkan perolehan minyak, lihat kelompok 06100."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "3d59fb57-0468-5250-a10c-10caa6705d8c",
+      "localization": {
+       "id": {
+        "uraian": "<p>KBLI 39000 (Aktivitas Remediasi dan Pengelolaan Limbah dan Sampah Lainnya) tidak memerlukan perizinan berusaha, karena dilakukan secara mandiri oleh pelaku usaha yang menyebabkan pencemaran lingkungan atau dengan bantuan pihak lain yang memiliki Perizinan Berusaha atas KBLI 38220 (Treatment dan Pembuangan Limbah Berbahaya) dengan ruang lingkup \"Pengolahan limbah B3\".</p>\r\n\r\n<p>Remediasi dalam hal ini Pemulihan Fungsi Lingkungan Hidup adalah serangkaian kegiatan penanganan lahan terkontaminasi yang meliputi kegiatan perencanaan, pelaksanaan, evaluasi dan pemantauan untuk memulihkan fungsi lingkungan hidup yang disebabkan oleh pencemaran lingkungan hidup dan/atau perusakan lingkungan hidup.</p>\r\n\r\n<p>Pengaturan lebih lanjut dalam: <ol type ='a' >\r\n<li>Permen LHK No. P.101/MENLHK/SETJEN/KUM.1/11/2018 tentang Pedoman Pemulihan Lahan Terkontaminasi Limbah B3;</li>\r\n<li>Permen LHK No. P.74/MENLHK/SETJEN/KUM.1/10/2019 tentang Program Kedaruratan Pengelolaan B3 dan/atau Limbah B3;</li>\r\n<li>Permen LHK No. 6 Tahun 2021 tentang Tata Cara dan Persyaratan Pengelolaan Limbah Bahan Berbahaya dan Beracun; dan </li>\r\n<li>Permen LHK No. 19 Tahun 2021 tentang Tata Cara Pengelolaan Limbah Nonbahan Berbahaya dan Beracun.</li>\r\n</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "ce0e6753-9a97-5db6-ab8e-87830b75893b",
+     "kode": "39002-04-01",
+     "luas_lahan": null,
+     "jangka_waktu": "20",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "c0e70579-82d1-5254-9ea4-ec9af6ea59ba",
+       "localization": {
+        "id": {
+         "uraian": "Salinan jaminan pelaksanaan operasi penyimpanan karbon",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "120286fb-8cce-5ad9-a2fe-475817ba395c",
+       "localization": {
+        "id": {
+         "uraian": "Pemilik manfaat (beneficial ownership)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "df1b58de-092a-5a88-88cb-ead3e2c84cd9",
+       "localization": {
+        "id": {
+         "uraian": "Peta usulan wilayah izin penyimpanan karbon yang dilengkapi dengan daftar koordinat berupa garis lintang dan garis bujur sesuai sistem informasi geografis yang berlaku secara nasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9553e67f-4e29-5188-bab7-bffb2e9dfa28",
+       "localization": {
+        "id": {
+         "uraian": "Persetujuan rencana pengembangan dan operasi (plan for development and operation)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "36e5f6ff-6afb-5d56-ab22-aa710fe9dd79",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan kesediaan membayar komitmen sumur injeksi yang tidak dilaksanakan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b5576c16-c05d-58fa-aeb7-fb18803175c4",
+       "localization": {
+        "id": {
+         "uraian": "Surat keterangan fiskal sesuai dengan ketentuan perundang undangan di bidang perpajakan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "d6971080-fb9d-5a2c-8337-f332b5df1f81",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan rencana kerja dan anggaran pelaksanaan operasi Penyimpanan Karbon yang paling sedikit meliputi kegiatan pengadaan, konstruksi, commissioning, injeksi, pemeliharaan, monitoring, MRV dan penutupan serta menyusun analisis manajemen risikonya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "39081a6e-d578-5ee7-b556-b751eb6431d5",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan Kegiatan Operasi penyimpanan karbon sesuai Rencana Pengembangan dan Operasi ZTI dan rencana kerja yang telah disetujui",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "21f3f4fd-e584-5a5e-926e-02b222b818dc",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kegiatan pengadaan, konstruksi, commissioning, injeksi, pemeliharaan, monitoring, MRV dan penutupan sesuai standar kaidah keteknikan yang baik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ac468c42-e239-5b83-b966-74bfcb5e8156",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tertulis atas pelaksanaan Rencana Kerja Izin Operasi sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c4c9845e-7027-55b7-a812-f2cce0c6af1a",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kewajiban pembayaran penerimaan negara bukan pajak (royalti) dan penerimaan negara bukan pajak lainnya kepada Pemerintah dan kewajiban perpajakan sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "05ef4659-ace1-5b7b-9819-84a428997be3",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan jaminan pelaksanaan operasi Penyimpanan Karbon",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8a630313-64b8-5b93-84fc-e7c846e73295",
+       "localization": {
+        "id": {
+         "uraian": "Menyerahkan data hasil kegiatan Izin Operasi Penyimpanan Karbon yang diperoleh sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "672c3fb6-df7c-5a87-aa67-8e9a77dd4e30",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin dan bertanggung jawab atas penggunaan instalasi dan peralatan serta keakuratan sistem alat ukur yang digunakan yang memenuhi standar sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8c9a244a-2f98-56d1-87ce-d0b5f674a7aa",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu produk atau komoditas sesuai dengan standar yang ditetapkan oleh Pemerintah",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9fb4f960-8779-5f22-ac22-0f9c5dda6c15",
+       "localization": {
+        "id": {
+         "uraian": "Mengutamak-an pemanfaatan barang dan jasa yang diproduksi di Indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a9125208-da08-572f-bf54-551396a53749",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan dan kesehatan kerja, serta pengelolaan lingkungan hidup",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "04c6e9d1-f86a-5af7-bd87-be1fdd238afc",
+       "localization": {
+        "id": {
+         "uraian": "Menangani kebocoran pada saat operasi penyimpanan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "053e58fb-e136-57ff-be9c-945de797a859",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan sistem tanggap darurat untuk menghadapi kondisi berbahaya yang berpotensi mengancam keselamatan pekerja, keselamatan instalasi dan peralatan, keselamatan lingkungan, dan/atau keselamatan umum sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ee6d1734-8272-5f29-850a-0b1dec7e977b",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan asuransi yang minimal meliputi perlindungan atas kerusakan fasilitas, pekerja, kerusakan lingkungan, pembongkaran akibat kecelakaan dengan coverage yang wajar berdasarkan paparan risiko dan biaya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a21ce24e-ae9b-5d83-9775-21c15105d427",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan bahwa sub kontraktor yang terlibat dalam aktivitas juga menyediakan asuransi untuk pekerjanya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b2880734-46ec-5fff-8539-f350b60f71d8",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan jaminan pasca operasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "51be7449-c29a-57b7-a02b-9067e423b516",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pengembalian Wilayah Izin Penyimpanan Karbon dan kegiatan pasca operasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0f741809-7dab-528d-a05b-622dea273d8f",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan dan/atau menyampaikan permohonan penyesuaian izin apabila terdapat perubahan data administratif dan teknis",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5c589446-50e2-53f8-9a64-cf35f1df0828",
+       "localization": {
+        "id": {
+         "uraian": "Mematuhi ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "bf2fe982-4399-5a3d-b470-c6f4b8a80d95",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "749f43bb-8e57-44ce-8ea6-3563d11e645e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Operasi Penyimpanan Karbon"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "43e29736-f6da-5aee-9990-9399f3c19d9d",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9201d398-8506-57cf-bdf2-9dd6519dae2b",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "b6536c46-091b-520e-816e-5c68c4e7134a",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan Usaha Eksplorasi zona target injeksi Karbon di Formasi Geologi (Wilayah Izin Penyimpanan Karbon)",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "e17e487e-48f3-598e-8af4-419a1620fe7a",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Penyimpanan Karbon",
+      "uraian": "Kelompok ini mencakup jasa eksplorasi, penginjeksian dan penyimpanan secara aman dan permanen emisi karbon pada formasi geologis di bekas lapangan minyak dan gas bumi, akuifer air asin, lapisan batu bara, batuan beku (basal), on-shore dan bawah laut. Kelompok ini juga mencakup jasa penunjang penyimpanan karbon atas dasar balas jasa (fee) atau kontrak.\nKelompok ini tidak mencakup\n- ekstraksi minyak bumi menggunakan karbon untuk meningkatkan perolehan minyak, lihat kelompok 06100."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "3d59fb57-0468-5250-a10c-10caa6705d8c",
+      "localization": {
+       "id": {
+        "uraian": "<p>KBLI 39000 (Aktivitas Remediasi dan Pengelolaan Limbah dan Sampah Lainnya) tidak memerlukan perizinan berusaha, karena dilakukan secara mandiri oleh pelaku usaha yang menyebabkan pencemaran lingkungan atau dengan bantuan pihak lain yang memiliki Perizinan Berusaha atas KBLI 38220 (Treatment dan Pembuangan Limbah Berbahaya) dengan ruang lingkup \"Pengolahan limbah B3\".</p>\r\n\r\n<p>Remediasi dalam hal ini Pemulihan Fungsi Lingkungan Hidup adalah serangkaian kegiatan penanganan lahan terkontaminasi yang meliputi kegiatan perencanaan, pelaksanaan, evaluasi dan pemantauan untuk memulihkan fungsi lingkungan hidup yang disebabkan oleh pencemaran lingkungan hidup dan/atau perusakan lingkungan hidup.</p>\r\n\r\n<p>Pengaturan lebih lanjut dalam: <ol type ='a' >\r\n<li>Permen LHK No. P.101/MENLHK/SETJEN/KUM.1/11/2018 tentang Pedoman Pemulihan Lahan Terkontaminasi Limbah B3;</li>\r\n<li>Permen LHK No. P.74/MENLHK/SETJEN/KUM.1/10/2019 tentang Program Kedaruratan Pengelolaan B3 dan/atau Limbah B3;</li>\r\n<li>Permen LHK No. 6 Tahun 2021 tentang Tata Cara dan Persyaratan Pengelolaan Limbah Bahan Berbahaya dan Beracun; dan </li>\r\n<li>Permen LHK No. 19 Tahun 2021 tentang Tata Cara Pengelolaan Limbah Nonbahan Berbahaya dan Beracun.</li>\r\n</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "d0b3c3c4-572d-5b49-9b85-e0eec6c4d8dc",
+     "kode": "39002-04-02",
+     "luas_lahan": null,
+     "jangka_waktu": "20",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "bae8b81f-2305-548f-81bb-ee22860b2db5",
+       "localization": {
+        "id": {
+         "uraian": "Pemilik Manfaat (Beneficial Ownership)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3f5d39fd-16c8-544d-a6f1-f403dcb63e90",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri mengenai Pemenang Lelang atau Seleksi Terbatas",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "caf238ca-e7ce-5a35-8f0f-10d6d4e76182",
+       "localization": {
+        "id": {
+         "uraian": "Salinan jaminan pelaksanaan komitmen pasti Eksplorasi Zona Target Injeksi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4f63739e-2847-5db5-9f5e-6ea78d98e2ce",
+       "localization": {
+        "id": {
+         "uraian": "Surat keterangan fiskal untuk Badan Usaha yang memiliki Nomor Pokok Wajib Pajak (NPWP) sesuai dengan ketentuan peraturan perundang undangan di bidang perpajakan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "d284691b-8061-5691-ac49-1b302e2d8e8e",
+       "localization": {
+        "id": {
+         "uraian": "Mematuhi ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ce5d58e1-4585-55fa-a281-b08006fc0162",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kewajiban pasca operasi Kegiatan Eksplorasi ZTI",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7ce9ff5a-09d3-5d91-ab2f-d7335961bd03",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan dan kesehatan kerja, serta pengelolaan lingkungan hidup",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5189a8ee-b952-5512-9af0-06fd943176c3",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan dan/atau menyampaikan permohonan penyesuaian izin apabila terdapat perubahan data administratif dan teknis",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2ffcb318-980f-512a-a7de-4acb3e0f4937",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan rencana kerja dan anggaran pelaksanaan komitmen pasti Eksplorasi ZTI serta menyusun analisis manajemen risikonya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d70c61c0-fc2b-505a-ab68-92c1b1f9afe9",
+       "localization": {
+        "id": {
+         "uraian": "Membuat perjanjian dengan Kontraktor yang memuat prinsip prinsip kesepakatan (mutually agreed principles), dalam hal Wilayah Izin Penyimpanan Karbon bertampalan (overlay) dengan Wilayah Kerja",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "45a7b476-c787-51d7-9d3f-e5301bedb9ab",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan komitmen pasti Eksplorasi ZTI",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "953f904b-d679-5eca-9999-93dd1e9de867",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kegiatan Eksplorasi ZTI sesuai rencana kerja yang telah disetujui",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3ea8a631-e973-51c2-ab02-26d09d40fafc",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tertulis atas pelaksanaan kegiatan Eksplorasi ZTI sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2fb6623f-d609-57eb-bcb5-d16ca73a4313",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan jaminan pelaksanaan komitmen pasti Eksplorasi ZTI",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a945c450-7599-54d5-937d-cf640ffca66e",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kewajiban penyerahan data Eksplorasi ZTI yang diperoleh sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ab3c8ffa-eb05-599b-b473-c6dcdc65c070",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu data yang dihasilkan dari Kegiatan Eksplorasi ZTI",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2ed65e17-a0d3-53d7-8555-e90af6372b43",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kewajiban pembayaran penerimaan negara bukan pajak kepada Pemerintah dan kewajiban perpajakan sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b912c2c4-f92d-5fc6-affd-8837a8e23da1",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan permohonan persetujuan Rencana Pengembangan dan Operasi ZTI dalam hal akan melanjutkan ke tahap kegiatan operasi penyimpanan Karbon",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a7d637e4-7e7e-5af0-80a7-86fd83868e0a",
+       "localization": {
+        "id": {
+         "uraian": "Menyertakan sertifikasi kapasitas penyimpanan Karbon dalam permohonan persetujuan Rencana Pengembangan dan Operasi ZTI",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b80127ee-4ed0-50cb-a901-fb1677bbdec4",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin dan bertanggung jawab atas penggunaan instalasi dan peralatan serta keakuratan sistem alat ukur yang digunakan yang memenuhi standar sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fc540d2d-73b5-59e6-8540-1530dc2989d1",
+       "localization": {
+        "id": {
+         "uraian": "Mengutamakan pemanfaatan barang dan jasa yang diproduksi di Indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c9e30323-5183-582d-9751-2e4ffafff979",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan sistem tanggap darurat untuk menghadapi kondisi berbahaya yang berpotensi mengancam keselamatan pekerja, keselamatan instalasi dan peralatan, keselamatan lingkungan, dan/atau keselamatan umum sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f320d43f-1e68-59f9-84cf-33f8fc80d6c5",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan asuransi yang minimal meliputi perlindungan atas kerusakan fasilitas, pekerja, kerusakan lingkungan, pembongkaran akibat kecelakaan dengan coverage yang wajar berdasarkan paparan risiko dan biaya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "15fe6f69-5cf4-573f-a44b-2772c2eb7451",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan bahwa sub kontraktor yang terlibat dalam aktivitas juga menyediakan asuransi untuk pekerjanya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 20,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "83ced8c0-3b96-5500-a696-39ecfa296fc4",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a7cf8891-bb4e-4df2-a3aa-4368d0425c2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Eksplorasi Zona Target Injeksi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "13bcd109-818a-5dae-b17d-e19d0d39f8b0",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e45f9804-db04-5a6e-970c-daf5896a497a",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "407aa19f-e84e-44ad-83ca-9c9ee81e8dbf",
+   "kode": "020000000056",
+   "nama": "Izin gudang bahan peledak"
+  },
+  {
+   "id": "9bfbdb9f-4636-4d4b-a9a0-f35bba416511",
+   "kode": "020000000050",
+   "nama": "Persetujuan Layak Operasi"
+  },
+  {
+   "id": "9bfbdb9f-4636-4d4b-a9a0-f35bba416511",
+   "kode": "020000000050",
+   "nama": "Persetujuan Layak Operasi"
+  },
+  {
+   "id": "407aa19f-e84e-44ad-83ca-9c9ee81e8dbf",
+   "kode": "020000000056",
+   "nama": "Izin gudang bahan peledak"
+  }
+ ]
+}

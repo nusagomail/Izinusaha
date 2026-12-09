@@ -1,0 +1,146 @@
+{
+ "id": "04c1451c-b2f9-44f3-afde-8c48d673e92f",
+ "kode": "085000000116",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Pernyataan Pembebasan Pengelolaan Limbah Radioaktif"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "22dcea76-2b08-5044-af58-b9df5bf64cee",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan penanganan akhir Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pengukuran paparan radiasi dan kontaminasi zat radioaktif; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan dekomisioning."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan dekomisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan penanganan akhir Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan dekomisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pengukuran paparan radiasi dan kontaminasi zat radioaktif; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan dekomisioning."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "50ca7482-d92f-4450-8719-bb4629a2b33f",
+  "kode": "085",
+  "localization": {
+   "id": {
+    "uraian": "Badan Pengawas Tenaga Nuklir",
+    "deskripsi": "Ketenaganukliran"
+   }
+  }
+ },
+ "version": "2025"
+}

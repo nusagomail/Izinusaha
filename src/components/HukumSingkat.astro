@@ -1,0 +1,11 @@
+---
+// Baris "Dasar hukum: PP 21/2021" dengan tautan ke JDIH Setneg.
+interface Props { daftar: { nama: string; url: string; judul: string }[] }
+const { daftar } = Astro.props;
+---
+{daftar.length > 0 && (
+  <p class="mt-1 text-sm text-tinta-3">
+    Dasar hukum:{' '}
+    {daftar.map((h, i) => <>{i > 0 && ', '}<a class="tautan" href={h.url} rel="noopener" title={h.judul}>{h.nama}</a></>)}
+  </p>
+)}

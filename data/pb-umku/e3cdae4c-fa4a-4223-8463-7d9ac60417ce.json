@@ -1,0 +1,151 @@
+{
+ "id": "e3cdae4c-fa4a-4223-8463-7d9ac60417ce",
+ "kode": "012000020024",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Persetujuan Kelaikan Fasilitas Pemeliharaan Pertahanan (Certificate of Approval Facility Worthiness of Defence Maintenance): Moda Darat, Moda Laut dan/atau Moda Udara"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "01ab15d7-f970-4a92-a204-b37a64828a46",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0424e0a4-32a4-5ddf-823a-6a928b479c4f",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Penetapan Industri Pertahanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Quality Manual"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Kesehatan dan Keselamatan Kerja Serta Lingkungan Hidup atau Dokumen Safety Management System Manual khusus untuk Fasilitas pemeliharaan Pesawat Terbang Militer"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Daftar Kemampuan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Daftar Personel kunci"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen List buku manual pemeliharan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar sarana dan prasarana sesuai kemampuan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar Tools/ Special Tools/ Peralatan Kerja Lainnya Sesuai Kemampuan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen daftar Approved Vendor List"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "ADARS Manual (*hanya dipersyaratkan untuk Fasilitas pemeliharaan Pesawat Terbang Militer)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Training Manual (* hanya dipersyaratkan bagi fasilitas yang melaksanakan In House Training)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

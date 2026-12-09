@@ -1,0 +1,70 @@
+{
+ "id": "0e5c3037-62ba-4cc0-a678-04abeb1c0053",
+ "kode": "019000000112",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Penetapan Perusahaan Industri Pemanfaat Skema Khusus Industri Galangan Kapal"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "023e0422-a930-4db7-ae86-788bf95b9a93",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "17815ef2-cf1c-5c59-a366-044d447d69d8",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumentasi berupa foto dan gambar lay-out fasilitas galangan kapal paling sedikit berupa dok tempat pembangunan kapal dan bengkel produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumentasi berupa foto dan gambar lay-out fasilitas galangan kapal paling sedikit berupa dok tempat pembangunan kapal dan bengkel produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan pemanfaatan skema khusus industri galangan kapal"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan pemanfaatan skema khusus industri galangan kapal"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan pemanfaatan skema khusus industri galangan kapal"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan pemanfaatan skema khusus industri galangan kapal"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

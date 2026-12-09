@@ -1,0 +1,1140 @@
+{
+ "kode": "35120",
+ "judul": "Pembangkitan Tenaga Listrik dari Sumber Energi Terbarukan",
+ "sumber": "https://oss.go.id/id/kbli/detail/9900f606-de41-5694-9a15-661b813c9595",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "9a68ecdb-0514-5186-9972-da9f14ad4f72",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "9900f606-de41-5694-9a15-661b813c9595",
+    "localization": {
+     "id": {
+      "judul": "Pembangkitan Tenaga Listrik dari Sumber Energi Terbarukan",
+      "uraian": "Kelompok ini mencakup\n- pengoperasian fasilitas pembangkit yang memproduksi listrik dari sumber energi terbarukan, seperti gas bahan bakar hayati (biofuel), tenaga air, tenaga angin di darat dan lepas pantai, tenaga surya fotovoltaik, serta energi termal, panas bumi dan pasang surut, gelombang, dan laut.\nKelompok ini juga mencakup\n- aktivitas penjualan unit karbon (carbon credit) yang dilakukan oleh perusahaan pembangkit tenaga listrik.\nKelompok ini tidak mencakup\n- produksi listrik dari sumber energi tidak terbarukan, lihat subgolongan 3511;\n- produksi listrik melalui pembakaran limbah, lihat subgolongan 3821."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "2cd3c3b9-3432-48d4-a73b-86313dfdd481",
+      "localization": {
+       "id": {
+        "uraian": "Bidang Usaha Penyediaan Tenaga Listrik untuk Pembangkit Listrik < 1 MW, dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal."
+       }
+      }
+     },
+     {
+      "id": "361488c2-2d4a-4635-9b50-7946df1494b3",
+      "localization": {
+       "id": {
+        "uraian": "\r\n<p>Investasi baru dalam rangka pembangunan Pembangkit Listrik hanya diperbolehkan pada wilayah di luar Jawa-Bali, kecuali:</p>\r\n<ul>\r\n<li>Dilaksanakan oleh PLN, atau</li>\r\n<li>Pembangunan Pembangkit Listrik berbasis Energi Baru dan Terbarukan.</li>\r\n</ul>\r\n<p>Hal ini berdasarkan kesepakatan antara BKPM dan PLN tanggal 5 Februari 2020, dengan didukung Nota Kesepahaman antara Kementerian BUMN dan BKPM tanggal 30 Maret 2020, serta Perjanjian Kerja Sama antara Kementerian BUMN dan BKPM tanggal 18 Agustus 2021.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "786c96da-0c6a-579f-b738-c9f70240e6a6",
+     "kode": "35120-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "52e8e88c-5e22-5e5c-b272-ae5667b3c7aa",
+       "localization": {
+        "id": {
+         "uraian": "Studi Kelayakan usaha penyediaan tenaga listrik, dengan ketentuan dokumen (berbahasa Indonesia) berisi: a. Kajian kelayakan finansial b. Kajian kelayakan operasional c. Studi interkoneksi jaringan d. Lokasi instalasi e. Diagram satu garis f. Jenis dan kapasitas usaha yang akan dilakukan g. Jadwal pembangunan dan h. Jadwal pengoperasian yang disusun oleh Badan Usaha yang tersertifikasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "38b69893-c933-5fc5-9688-53b299332b6c",
+       "localization": {
+        "id": {
+         "uraian": "Kesepakatan jual beli tenaga listrik antara pemohon dengan calon pembeli tenaga listrik (PJBL beserta amandemennya), dengan harga jual tenaga listrik dalam PJBL yang: a. Sesuai dengan ketentuan harga jual tenaga listrik atau",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ac3e588a-83a6-5f7f-be39-bbb425eb54ec",
+       "localization": {
+        "id": {
+         "uraian": "Harga jual tenaga listrik dalam PJBL telah mendapatkan persetujuan harga jual tenaga listrik dari Menteri/ Gubernur sesuai dengan kewenangannya dalam menetapkan perizinan berusaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "8bc6dd39-e53b-5780-a2e0-6b3db135ccf2",
+       "localization": {
+        "id": {
+         "uraian": "Instalasi yang akan dioperasikan wajib memiliki Sertifikat Laik Operasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "811be11f-660a-592e-8ee9-cb5a38572333",
+       "localization": {
+        "id": {
+         "uraian": "Pengoperasian dilakukan oleh Tenaga Teknik yang memiliki Sertifikat Kompetensi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "257cd13f-4b8b-59ef-876e-d34b0d11f647",
+       "localization": {
+        "id": {
+         "uraian": "Peralatan yang digunakan memenuhi Standar Nasional Indonesia yang diberlakukan Wajib",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2f357970-79ea-5f39-8baa-1e3985d3d718",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usaha secara berkala kepada Direktur Jenderal.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2cef0c94-f423-5cf3-91a3-af49948131e2",
+       "localization": {
+        "id": {
+         "uraian": "Rekomendasi Persetujuan dan penandasahan Rencana Impor Barang dalam hal Badan Usaha melakukan impor barang modal untuk mendapatkan fasilitas pembebasan bea masuk.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "102aefd5-a955-531a-a76d-a5afd9f6437c",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "76fa44bc-d669-4e91-ac77-9e4792361103",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Usaha Penyediaan Tenaga Listrik Kepentingan Umum"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "131ba7f0-15a4-5ca5-ba14-0a624f60359f",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "c69d0918-a34e-5e44-ad50-5a5ba12cdb0a",
+        "local": {
+         "id": {
+          "uraian": "1. Memiliki wilayah usaha namun tidak termasuk usaha pembangkitan tenaga listrik 2. Memiliki fasilitas instalasi dalam provinsi 3. Menjual tenaga listrik dan/atau menyewakan jaringan tenaga listrik kepada pemegang perizinan berusaha penyediaan tenaga listrik untuk kepentingan umum yang ditetapkan oleh Pemerintah Daerah Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f1150342-ad77-5f18-ad7a-9eca81c8bbf2",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "805ff7e9-9a8e-573a-b97b-a9d6d388b5cf",
+        "local": {
+         "id": {
+          "uraian": "1. Dilakukan oleh BUMN 2. Usaha penyediaan tenaga Listrik terintegrasi yang memiliki wilayah usaha 3. Fasilitas instalasi- nya lintas provinsi 4. Usaha jual beli listrik lintas negara dan/atau 5. Menjual tenaga listrik dan/atau menyewa- kan jaringan tenaga listrik kepada pemegang perizinan berusaha penyediaan tenaga listrik untuk umum yang ditetapkan oleh Pemerintah Pusat",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "236ce41d-8cb5-52f8-8307-14bfe691d618",
+     "kode": "35120-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "fb002a77-5e14-50eb-91cc-77aeddb67988",
+       "localization": {
+        "id": {
+         "uraian": "Studi Kelayakan usaha penyediaan tenaga listrik, dengan ketentuan dokumen (berbahasa Indonesia) berisi: a. Kajian kelayakan finansial b. Kajian kelayakan operasional c. Studi interkoneksi jaringan d. Lokasi instalasi e. Diagram satu garis f. Jenis dan kapasitas usaha yang akan dilakukan g. Jadwal pembangunan dan h. Jadwal pengoperasian yang disusun oleh Badan Usaha yang tersertifikasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d230dada-cb51-5637-bc73-d03ffcd15371",
+       "localization": {
+        "id": {
+         "uraian": "Kesepakatan jual beli tenaga listrik antara pemohon dengan calon pembeli tenaga listrik (PJBL beserta amandemennya), dengan harga jual tenaga listrik dalam PJBL yang: a. Sesuai dengan ketentuan harga jual tenaga listrik atau",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1c09fc6e-0685-578f-873c-bfb924a4be89",
+       "localization": {
+        "id": {
+         "uraian": "Harga jual tenaga listrik dalam PJBL telah mendapatkan persetujuan harga jual tenaga listrik dari Menteri/ Gubernur sesuai dengan kewenangannya dalam menetapkan perizinan berusaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "2daee686-0cbd-5796-a264-00fa3e759793",
+       "localization": {
+        "id": {
+         "uraian": "Instalasi yang akan dioperasikan wajib memiliki Sertifikat Laik Operasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "093a3025-2ace-56ed-b334-a64c6c775325",
+       "localization": {
+        "id": {
+         "uraian": "Pengoperasian dilakukan oleh Tenaga Teknik yang memiliki Sertifikat Kompetensi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3281b85a-9c32-5092-b6a6-68e311cec5ad",
+       "localization": {
+        "id": {
+         "uraian": "Peralatan yang digunakan memenuhi Standar Nasional Indonesia yang diberlakukan Wajib",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f5e7cc40-8780-51ad-953d-6671425a4043",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usaha secara berkala kepada Direktur Jenderal.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "37812a88-95eb-5d73-a87c-f6bda0e02ba2",
+       "localization": {
+        "id": {
+         "uraian": "Rekomendasi Persetujuan dan penandasahan Rencana Impor Barang dalam hal Badan Usaha melakukan impor barang modal untuk mendapatkan fasilitas pembebasan bea masuk.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "bc7f4855-9778-593f-8949-473356e4dddf",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "76fa44bc-d669-4e91-ac77-9e4792361103",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Usaha Penyediaan Tenaga Listrik Kepentingan Umum"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "938dac99-0dca-5d9a-a6e7-396fdae85bc5",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "c69d0918-a34e-5e44-ad50-5a5ba12cdb0a",
+        "local": {
+         "id": {
+          "uraian": "1. Memiliki wilayah usaha namun tidak termasuk usaha pembangkitan tenaga listrik 2. Memiliki fasilitas instalasi dalam provinsi 3. Menjual tenaga listrik dan/atau menyewakan jaringan tenaga listrik kepada pemegang perizinan berusaha penyediaan tenaga listrik untuk kepentingan umum yang ditetapkan oleh Pemerintah Daerah Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1f144887-9c15-50ce-ae49-074804ebb046",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "805ff7e9-9a8e-573a-b97b-a9d6d388b5cf",
+        "local": {
+         "id": {
+          "uraian": "1. Dilakukan oleh BUMN 2. Usaha penyediaan tenaga Listrik terintegrasi yang memiliki wilayah usaha 3. Fasilitas instalasi- nya lintas provinsi 4. Usaha jual beli listrik lintas negara dan/atau 5. Menjual tenaga listrik dan/atau menyewa- kan jaringan tenaga listrik kepada pemegang perizinan berusaha penyediaan tenaga listrik untuk umum yang ditetapkan oleh Pemerintah Pusat",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "3c4a4abd-28b7-5a15-9fd8-3f22abbdd31a",
+     "kode": "35120-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "f26c53eb-ca54-5a85-9b04-8379f898a894",
+       "localization": {
+        "id": {
+         "uraian": "Studi Kelayakan usaha penyediaan tenaga listrik, dengan ketentuan dokumen (berbahasa Indonesia) berisi: a. Kajian kelayakan finansial b. Kajian kelayakan operasional c. Studi interkoneksi jaringan d. Lokasi instalasi e. Diagram satu garis f. Jenis dan kapasitas usaha yang akan dilakukan g. Jadwal pembangunan dan h. Jadwal pengoperasian yang disusun oleh Badan Usaha yang tersertifikasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "70a88185-7077-5a3f-b108-77a203ad0029",
+       "localization": {
+        "id": {
+         "uraian": "Kesepakatan jual beli tenaga listrik antara pemohon dengan calon pembeli tenaga listrik (PJBL beserta amandemennya), dengan harga jual tenaga listrik dalam PJBL yang: a. Sesuai dengan ketentuan harga jual tenaga listrik atau",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b31a7790-8262-506a-baab-f28ec58d89dc",
+       "localization": {
+        "id": {
+         "uraian": "Harga jual tenaga listrik dalam PJBL telah mendapatkan persetujuan harga jual tenaga listrik dari Menteri/ Gubernur sesuai dengan kewenangannya dalam menetapkan perizinan berusaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "dc471a5e-ab6c-5878-80fa-fc1a16d09636",
+       "localization": {
+        "id": {
+         "uraian": "Instalasi yang akan dioperasikan wajib memiliki Sertifikat Laik Operasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "37e46eca-7121-5fc0-9f51-4afaa38d5bb8",
+       "localization": {
+        "id": {
+         "uraian": "Pengoperasian dilakukan oleh Tenaga Teknik yang memiliki Sertifikat Kompetensi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2d7cc1c2-016d-597a-839b-e1cd6a92a567",
+       "localization": {
+        "id": {
+         "uraian": "Peralatan yang digunakan memenuhi Standar Nasional Indonesia yang diberlakukan Wajib",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "72dbd7c5-a5f5-55e9-8e3f-999d37d5b49d",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usaha secara berkala kepada Direktur Jenderal.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a2a43876-a2a9-58f5-bbda-933e4cfb70a0",
+       "localization": {
+        "id": {
+         "uraian": "Rekomendasi Persetujuan dan penandasahan Rencana Impor Barang dalam hal Badan Usaha melakukan impor barang modal untuk mendapatkan fasilitas pembebasan bea masuk.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "9252c962-d9a7-5c2d-9972-12029a6acf94",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "76fa44bc-d669-4e91-ac77-9e4792361103",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Usaha Penyediaan Tenaga Listrik Kepentingan Umum"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "7ddea4c5-567c-5a00-ad68-01522ce88370",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "c69d0918-a34e-5e44-ad50-5a5ba12cdb0a",
+        "local": {
+         "id": {
+          "uraian": "1. Memiliki wilayah usaha namun tidak termasuk usaha pembangkitan tenaga listrik 2. Memiliki fasilitas instalasi dalam provinsi 3. Menjual tenaga listrik dan/atau menyewakan jaringan tenaga listrik kepada pemegang perizinan berusaha penyediaan tenaga listrik untuk kepentingan umum yang ditetapkan oleh Pemerintah Daerah Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0a5cb332-ba33-59d1-b349-b2aef48bc1b8",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "805ff7e9-9a8e-573a-b97b-a9d6d388b5cf",
+        "local": {
+         "id": {
+          "uraian": "1. Dilakukan oleh BUMN 2. Usaha penyediaan tenaga Listrik terintegrasi yang memiliki wilayah usaha 3. Fasilitas instalasi- nya lintas provinsi 4. Usaha jual beli listrik lintas negara dan/atau 5. Menjual tenaga listrik dan/atau menyewa- kan jaringan tenaga listrik kepada pemegang perizinan berusaha penyediaan tenaga listrik untuk umum yang ditetapkan oleh Pemerintah Pusat",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "b5a0a712-bcaf-57aa-8ea1-0acbd501955b",
+     "kode": "35120-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "453f6ca8-ac66-58f6-bf6b-0581738ae8af",
+       "localization": {
+        "id": {
+         "uraian": "Studi Kelayakan usaha penyediaan tenaga listrik, dengan ketentuan dokumen (berbahasa Indonesia) berisi: a. Kajian kelayakan finansial b. Kajian kelayakan operasional c. Studi interkoneksi jaringan d. Lokasi instalasi e. Diagram satu garis f. Jenis dan kapasitas usaha yang akan dilakukan g. Jadwal pembangunan dan h. Jadwal pengoperasian yang disusun oleh Badan Usaha yang tersertifikasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7f29f140-c7cb-59fd-b570-8d1e78e23fcb",
+       "localization": {
+        "id": {
+         "uraian": "Kesepakatan jual beli tenaga listrik antara pemohon dengan calon pembeli tenaga listrik (PJBL beserta amandemennya), dengan harga jual tenaga listrik dalam PJBL yang: a. Sesuai dengan ketentuan harga jual tenaga listrik atau",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "313e11e9-d609-5ed9-84f7-b69c8bb0b561",
+       "localization": {
+        "id": {
+         "uraian": "Harga jual tenaga listrik dalam PJBL telah mendapatkan persetujuan harga jual tenaga listrik dari Menteri/ Gubernur sesuai dengan kewenangannya dalam menetapkan perizinan berusaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "44ed4ded-0b62-5649-b16e-7f9dfd1a67ae",
+       "localization": {
+        "id": {
+         "uraian": "Instalasi yang akan dioperasikan wajib memiliki Sertifikat Laik Operasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0e984332-6ed1-5882-b643-0fd07522aa10",
+       "localization": {
+        "id": {
+         "uraian": "Pengoperasian dilakukan oleh Tenaga Teknik yang memiliki Sertifikat Kompetensi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "601cfcf7-8a39-5c6b-ae9c-e3af8175e8b2",
+       "localization": {
+        "id": {
+         "uraian": "Peralatan yang digunakan memenuhi Standar Nasional Indonesia yang diberlakukan Wajib",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "46fd4c2b-9cf7-5800-b426-06516d6b02c4",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usaha secara berkala kepada Direktur Jenderal.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6c6d0f03-4f48-5de4-8e1b-6209184dfd4d",
+       "localization": {
+        "id": {
+         "uraian": "Rekomendasi Persetujuan dan penandasahan Rencana Impor Barang dalam hal Badan Usaha melakukan impor barang modal untuk mendapatkan fasilitas pembebasan bea masuk.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "fabc9208-0627-535e-89ec-ffa5d5177fe8",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "76fa44bc-d669-4e91-ac77-9e4792361103",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Usaha Penyediaan Tenaga Listrik Kepentingan Umum"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "7996dc9b-0068-5511-b106-7bc6e3a0a7ec",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "93f533de-f2e1-5e63-bb0b-a1fe5cb33afd",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "805ff7e9-9a8e-573a-b97b-a9d6d388b5cf",
+        "local": {
+         "id": {
+          "uraian": "1. Dilakukan oleh BUMN 2. Usaha penyediaan tenaga Listrik terintegrasi yang memiliki wilayah usaha 3. Fasilitas instalasi- nya lintas provinsi 4. Usaha jual beli listrik lintas negara dan/atau 5. Menjual tenaga listrik dan/atau menyewa- kan jaringan tenaga listrik kepada pemegang perizinan berusaha penyediaan tenaga listrik untuk umum yang ditetapkan oleh Pemerintah Pusat",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0a41f8cb-fac2-544d-b639-2b827f60986d",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "c69d0918-a34e-5e44-ad50-5a5ba12cdb0a",
+        "local": {
+         "id": {
+          "uraian": "1. Memiliki wilayah usaha namun tidak termasuk usaha pembangkitan tenaga listrik 2. Memiliki fasilitas instalasi dalam provinsi 3. Menjual tenaga listrik dan/atau menyewakan jaringan tenaga listrik kepada pemegang perizinan berusaha penyediaan tenaga listrik untuk kepentingan umum yang ditetapkan oleh Pemerintah Daerah Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "cbd93b4f-4f3c-4f4f-a808-c4532e364ef2",
+   "kode": "020000000018",
+   "nama": "Persetujuan harga pembelian tenaga listrik lintas negara"
+  },
+  {
+   "id": "3c8b71bc-2182-4d8e-84c4-805999b39282",
+   "kode": "020000000059",
+   "nama": "Persetujuan studi kelayakan/feasibility study (FS) proyek PLTP"
+  },
+  {
+   "id": "b5286299-ceee-48d3-a15c-9c7b0530056c",
+   "kode": "085000000219",
+   "nama": "Penyimpanan Mineral Ikutan Radioaktif"
+  }
+ ]
+}

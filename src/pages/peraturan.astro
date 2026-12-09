@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import PeraturanItem from '../components/PeraturanItem.astro';
+import { perPeran, semuaPeraturan, tanggalCek } from '../lib/peraturan';
+
+const tgl = new Intl.DateTimeFormat('id-ID', { dateStyle: 'long' }).format(new Date(tanggalCek()));
+const sektor = [...new Set(perPeran('sektor').flatMap((p) => p.sektor))].sort();
+const kelompok = [
+  { judul: 'Berlaku untuk semua KBLI', isi: perPeran('dasar') },
+  { judul: 'Alur perizinan: PKKPR, lingkungan, PPKH, PBG/SLF', isi: perPeran('alur') },
+  { judul: 'Penanaman modal', isi: perPeran('penanaman-modal') },
+  ...sektor.map((s) => ({ judul: `Sektor ${s}`, isi: semuaPeraturan().filter((p) => p.peran === 'sektor' && p.sektor.includes(s)) })),
+  { judul: 'Masih disebut di teks OSS', isi: perPeran('disebut-oss') },
+];
+---
+<Base title="Peraturan perizinan berusaha dan sumber resminya" description="Daftar undang-undang, peraturan pemerintah, dan peraturan presiden tentang perizinan berusaha berbasis risiko, dengan tautan ke sumber resminya di JDIH Setneg.">
+  <div class="wadah max-w-4xl py-14 sm:py-20">
+    <h1 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Peraturan perizinan berusaha</h1>
+    <p class="mt-6 max-w-3xl text-lg text-tinta-2">
+      Undang-undang, peraturan pemerintah, dan peraturan presiden yang menjadi dasar perizinan berusaha. izinusaha tidak
+      menyimpan salinan peraturan: setiap tautan menuju JDIH Kementerian Sekretariat Negara, tempat Anda bisa membaca dan
+      mengunduh dokumen resminya. Judul, tanggal, dan status perubahan diambil dari JDIH Setneg pada {tgl}.
+    </p>
+    {kelompok.filter((k) => k.isi.length).map((k) => (
+      <section class="mt-12">
+        <h2 class="text-xl font-bold">{k.judul}</h2>
+        <ul class="mt-2 divide-y divide-garis">{k.isi.map((p) => <PeraturanItem p={p} />)}</ul>
+      </section>
+    ))}
+    <p class="mt-12 text-sm text-tinta-3">
+      Ketentuan teknis tiap sektor juga diatur peraturan menteri atau kepala lembaga. Dokumen itu tersedia di JDIH
+      kementerian/lembaga masing-masing dan belum dimuat di halaman ini.
+    </p>
+  </div>
+</Base>

@@ -1,0 +1,170 @@
+{
+ "id": "72780451-b1ac-4324-b3f4-14ff772cd4c6",
+ "kode": "022000000147",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Organisasi Pemegang Sertifikat Produksi (Production Approval Holder) Pesawat Udara dan/atau Komponen Pesawat Udara"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "08a991c3-4057-553c-b304-91f2c642b267",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Formulir data teknis Sertifikat Organisasi Pemegang Sertifikat Produksi (Production Approval Holder) Pesawat Udara dan/atau Komponen Pesawat Udara"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "SMS manual yang telah disahkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki fasilitas produksi dan peralatan pendukung"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Formulir data teknis Sertifikat Organisasi Pemegang Sertifikat Produksi (Production Approval Holder) Pesawat Udara dan/atau Komponen Pesawat Udara"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Quality System yang telah disahkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar produksi yang telah disahkan (Production Limitation Record/PLR)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "DGCA form 21-04"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Quality Manual yang telah disahkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan segala ketentuan sesuai dengan sertifikat PAH"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan segala ketentuan sesuai dengan sertifikat PAH"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Melaksanakan segala ketentuan sesuai dengan sertifikat PAH</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan kegiatan produksi sesuai batasan kemampuan yang disahkan</li><li>Melaksanakan kegiatan operasional sesuai dengan prosedur manual operasional yang telah disahkan (Quality System Manual, Quality Manual, dan SMS Manual)</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Melaksanakan segala ketentuan sesuai dengan sertifikat PAH</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan kegiatan produksi sesuai batasan kemampuan yang disahkan</li><li>Melaksanakan kegiatan operasional sesuai dengan prosedur manual operasional yang telah disahkan (Quality System Manual, Quality Manual, dan SMS Manual)</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan produksi sesuai batasan kemampuan yang disahkan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan produksi sesuai batasan kemampuan yang disahkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan operasional sesuai dengan prosedur manual operasional yang telah disahkan (Quality System Manual, Quality Manual, dan SMS Manual)"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan operasional sesuai dengan prosedur manual operasional yang telah disahkan (Quality System Manual, Quality Manual, dan SMS Manual)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+  "kode": "022",
+  "localization": {
+   "id": {
+    "uraian": "Perhubungan",
+    "deskripsi": "Kementerian Perhubungan"
+   }
+  }
+ },
+ "version": "2025"
+}

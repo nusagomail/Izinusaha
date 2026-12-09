@@ -1,0 +1,243 @@
+{
+  "_catatan": "Daftar kurasi peraturan yang ditautkan situs. Data resminya (judul, tanggal, status, relasi) diambil dari JDIH Setneg oleh scripts/ambil_peraturan.py ke data/peraturan.json. 'peran': dasar = berlaku untuk semua KBLI; alur = langkah alur perizinan; penanaman-modal = ketentuan penanaman modal; sektor = dipetakan ke nama sektor OSS; disebut-oss = hanya ditampilkan di halaman yang teks OSS-nya menyebut peraturan ini. 'catatan' ditulis manusia: hanya kaitan yang pasti, tanpa menafsirkan isi.",
+  "peraturan": [
+    {
+      "jns": "UU",
+      "no": "6",
+      "thn": "2023",
+      "peran": "dasar",
+      "catatan": "Dasar hukum perizinan berusaha berbasis risiko."
+    },
+    {
+      "jns": "PP",
+      "no": "28",
+      "thn": "2025",
+      "peran": "dasar",
+      "catatan": "Aturan utama perizinan berusaha berbasis risiko. Mencabut PP 5/2021.",
+      "alur": [
+        "risiko"
+      ]
+    },
+    {
+      "jns": "PP",
+      "no": "6",
+      "thn": "2021",
+      "peran": "dasar",
+      "catatan": "Perizinan berusaha yang diurus di pemerintah daerah."
+    },
+    {
+      "jns": "PP",
+      "no": "5",
+      "thn": "2021",
+      "peran": "disebut-oss",
+      "catatan": "Peraturan lama tentang perizinan berusaha berbasis risiko. Masih disebut di sebagian teks OSS."
+    },
+    {
+      "jns": "PP",
+      "no": "21",
+      "thn": "2021",
+      "peran": "alur",
+      "alur": [
+        "pkkpr",
+        "kkprl"
+      ],
+      "catatan": "Penataan ruang, termasuk Kesesuaian Kegiatan Pemanfaatan Ruang (KKPR/PKKPR) di darat dan di laut (KKPRL)."
+    },
+    {
+      "jns": "PP",
+      "no": "22",
+      "thn": "2021",
+      "peran": "alur",
+      "alur": [
+        "lingkungan"
+      ],
+      "catatan": "Persetujuan lingkungan: AMDAL, UKL-UPL, dan SPPL."
+    },
+    {
+      "jns": "PP",
+      "no": "23",
+      "thn": "2021",
+      "peran": "alur",
+      "alur": [
+        "ppkh"
+      ],
+      "sektor": [
+        "Kementerian Kehutanan",
+        "Lingkungan Hidup dan Kehutanan"
+      ],
+      "catatan": "Kehutanan, termasuk persetujuan penggunaan kawasan hutan (PPKH)."
+    },
+    {
+      "jns": "PP",
+      "no": "16",
+      "thn": "2021",
+      "peran": "alur",
+      "alur": [
+        "pbg-slf"
+      ],
+      "catatan": "Bangunan gedung: Persetujuan Bangunan Gedung (PBG) dan Sertifikat Laik Fungsi (SLF)."
+    },
+    {
+      "jns": "PERPRES",
+      "no": "10",
+      "thn": "2021",
+      "peran": "penanaman-modal",
+      "catatan": "Daftar bidang usaha penanaman modal dan persyaratannya."
+    },
+    {
+      "jns": "PERPRES",
+      "no": "49",
+      "thn": "2021",
+      "peran": "penanaman-modal",
+      "catatan": "Perubahan Perpres 10/2021 tentang bidang usaha penanaman modal."
+    },
+    {
+      "jns": "PP",
+      "no": "7",
+      "thn": "2021",
+      "peran": "dasar",
+      "catatan": "Kemudahan dan pelindungan koperasi serta usaha mikro, kecil, dan menengah."
+    },
+    {
+      "jns": "PP",
+      "no": "26",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Pertanian"
+      ],
+      "catatan": "Peraturan sektor pertanian."
+    },
+    {
+      "jns": "PP",
+      "no": "27",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Kelautan dan Perikanan"
+      ],
+      "catatan": "Peraturan sektor kelautan dan perikanan."
+    },
+    {
+      "jns": "PP",
+      "no": "28",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Perindustrian"
+      ],
+      "catatan": "Peraturan sektor perindustrian."
+    },
+    {
+      "jns": "PP",
+      "no": "29",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Perdagangan"
+      ],
+      "catatan": "Peraturan sektor perdagangan."
+    },
+    {
+      "jns": "PP",
+      "no": "25",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Energi dan Sumber Daya Mineral"
+      ],
+      "catatan": "Peraturan sektor energi dan sumber daya mineral."
+    },
+    {
+      "jns": "PP",
+      "no": "96",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Energi dan Sumber Daya Mineral"
+      ],
+      "catatan": "Kegiatan usaha pertambangan mineral dan batubara."
+    },
+    {
+      "jns": "PP",
+      "no": "14",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Pekerjaan Umum dan Perumahan Rakyat"
+      ],
+      "catatan": "Jasa konstruksi (perubahan PP 22/2020)."
+    },
+    {
+      "jns": "PP",
+      "no": "30",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Perhubungan"
+      ],
+      "catatan": "Lalu lintas dan angkutan jalan."
+    },
+    {
+      "jns": "PP",
+      "no": "31",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Perhubungan"
+      ],
+      "catatan": "Pelayaran."
+    },
+    {
+      "jns": "PP",
+      "no": "32",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Perhubungan"
+      ],
+      "catatan": "Penerbangan."
+    },
+    {
+      "jns": "PP",
+      "no": "33",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Perhubungan"
+      ],
+      "catatan": "Perkeretaapian."
+    },
+    {
+      "jns": "PP",
+      "no": "46",
+      "thn": "2021",
+      "peran": "sektor",
+      "sektor": [
+        "Komunikasi dan Informatika",
+        "Komunikasi dan Digital"
+      ],
+      "catatan": "Pos, telekomunikasi, dan penyiaran."
+    },
+    {
+      "jns": "PP",
+      "no": "28",
+      "thn": "2024",
+      "peran": "sektor",
+      "sektor": [
+        "Kesehatan"
+      ],
+      "catatan": "Peraturan pelaksanaan Undang-Undang Kesehatan."
+    },
+    {
+      "jns": "PP",
+      "no": "45",
+      "thn": "2023",
+      "peran": "sektor",
+      "sektor": [
+        "Badan Pengawas Tenaga Nuklir"
+      ],
+      "catatan": "Keselamatan radiasi pengion dan keamanan zat radioaktif."
+    }
+  ]
+}

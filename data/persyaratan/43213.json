@@ -1,0 +1,1036 @@
+{
+ "kode": "43213",
+ "judul": "Pemasangan Sistem Elektronika",
+ "sumber": "https://oss.go.id/id/kbli/detail/38c51dab-eaab-57b8-8266-aeab0291a1ad",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "bf6ce286-c3a4-5b34-9fd2-7d95a20817ac",
+   "localization": {
+    "id": {
+     "uraian": "Kode Subklasifikasi Instalasi Elektronika : IN006",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "38c51dab-eaab-57b8-8266-aeab0291a1ad",
+    "localization": {
+     "id": {
+      "judul": "Pemasangan Sistem Elektronika",
+      "uraian": "Kelompok ini mencakup kegiatan pemasangan sistem elektronika pada bangunan gedung baik untuk hunian maupun nonhunian, dan elektronika bandara serta teknologi informasi (termasuk telekomunikasi dan sistem teknologi informasi), seperti pemasangan sistem alarm, close circuit TV dan sound system, dan commercial management system (pre-paid electricity voucher), termasuk juga instalasi access control, papan skor/scoring board, timing system, perimeter pixel display, master clock, dan fasilitas elektronik lainnya. Kelompok ini tidak mencakup sistem elektronika navigasi laut, sungai, dan udara, lihat kelompok 43214."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "cd2fab9d-7cd0-4c5d-a9af-690a320c7fb6",
+      "localization": {
+       "id": {
+        "uraian": "<p>Bidang Usaha Instalasi yang Menggunakan Teknologi Sederhana dan Madya:</p>\r\n<ul>\r\n<li>Elektronika</li>\r\n</ul>\r\n<p>Dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal.</p>"
+       }
+      }
+     },
+     {
+      "id": "bcdc4575-9b05-40d9-abf6-c77a0ad91854",
+      "localization": {
+       "id": {
+        "uraian": "<p>Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, selain yang dialokasikan untuk Koperasi dan UMKM, dapat dilaksanakan oleh BUJK Penanaman Modal Asing dengan kewajiban memenuhi struktur permodalan:</p>\r\n<ul>\r\n<li>BUJK asing Non-ASEAN paling banyak 67%, atau</li>\r\n<li>BUJK asing ASEAN paling banyak 70%</li>\r\n</ul>\r\n<p>Sebagaimana diatur di dalam Peraturan Pemerintah Nomor 5 Tahun 2021 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko pada Lampiran Sektor PUPR.</p>"
+       }
+      }
+     },
+     {
+      "id": "b9003e90-0158-41a7-bed1-0b335d397964",
+      "localization": {
+       "id": {
+        "uraian": "<p>Berdasarkan Peraturan BKPM Nomor 4 Tahun 2021 pada Pasal 12, pengecualian dari ketentuan minimum nilai investasi bagi PMA yaitu total investasi lebih besar dari Rp10.000.000.000,00 (sepuluh miliar rupiah), di luar tanah dan bangunan per bidang usaha KBLI 5 (lima) digit per lokasi proyek, berlaku diantaranya untuk: kegiatan usaha jasa konstruksi, dengan ketentuan:</p>\r\n<ul>\r\n<li>Lebih besar dari Rp10.000.000.000,00 (sepuluh miliar rupiah) di luar tanah dan bangunan dalam satu kegiatan, adalah per 4 (empat) digit awal KBLI;</li>\r\n<li>Satu kegiatan merupakan satu jenis kegiatan usaha jasa konstruksi, meliputi:</li>\r\n</ul>\r\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;a. usaha jasa konsultasi konstruksi (KBLI 7xxxx);</p>\r\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;b. usaha pekerjaan konstruksi (KBLI 4xxxx, tergantung Subklasifikasi); atau</p>\r\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;c. usaha pekerjaan konstruksi terintegrasi (KBLI 4xxxx, tergantung Subklasifikasi);</p>\r\n<ul>\r\n<li>&nbsp;Usaha jasa konsultasi konstruksi huruf a tidak dapat digabung dengan huruf b dan/atau huruf c.</li>\r\n</ul>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "59271992-ea8f-5b56-8ac4-1bb3ba58843f",
+     "kode": "43213-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "a9938a8e-4573-54de-8538-9146f390535b",
+       "localization": {
+        "id": {
+         "uraian": "Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi /Sertifikat Badan Usaha (SBU) Subklasifikasi: IN006",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "050a31c9-3866-5314-a01d-9381a2b688d5",
+       "localization": {
+        "id": {
+         "uraian": "Merupakan BUJKN bukan usaha orang perseorangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1b5bf4a9-adb2-5627-93f2-c0306ff1f388",
+       "localization": {
+        "id": {
+         "uraian": "Nomor Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi (Nomor SBU PB-UMKU)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "26715c8a-a1e0-52b2-b784-ad86cf1e7335",
+       "localization": {
+        "id": {
+         "uraian": "Bukti bayar PNBP",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "b27745cc-d790-510c-aa22-f424b437d42d",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan Laporan Kegiatan Usaha Tahunan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9f6054d5-26cb-5e73-979a-207cfd788ec5",
+       "localization": {
+        "id": {
+         "uraian": "SBU masih berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a76c4bd4-77f1-5250-a75d-450a69884121",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan ketentuan dalam peraturan perundang undangan di bidang jasa konstruksi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "a6044e0e-c19d-5c1e-8104-421159b79c91",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ba121f95-5afa-46c6-9691-cf002d12c58b",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "c60586e8-daeb-5f28-8fb7-6f9cd3772a0e",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "4f2eedc2-c6f9-5946-a7c2-6981a4e9f2f3",
+        "local": {
+         "id": {
+          "uraian": "BUJKN dengan skala usaha Mikro, Kecil, Menengah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "1f120495-641e-5561-ac3e-45d3b33e13b9",
+     "kode": "43213-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "fa69bd50-4c66-51fe-9ff6-f43fdab3df67",
+       "localization": {
+        "id": {
+         "uraian": "Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi /Sertifikat Badan Usaha (SBU) Subklasifikasi: IN006",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6db24ba5-3ac9-5f7b-83f1-f1f453738d63",
+       "localization": {
+        "id": {
+         "uraian": "Merupakan BUJKN bukan usaha orang perseorangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "47285526-a742-56c7-a359-c01d8224cbd8",
+       "localization": {
+        "id": {
+         "uraian": "Nomor Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi (Nomor SBU PB-UMKU)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ed2e6b2a-7012-56ca-8508-6e1dcc918a77",
+       "localization": {
+        "id": {
+         "uraian": "Bukti bayar PNBP",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "f77ea6c4-e619-5f2d-a3a3-5ad0f2425b53",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan Laporan Kegiatan Usaha Tahunan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d0c320bb-a8df-544d-acf3-f4b773521d41",
+       "localization": {
+        "id": {
+         "uraian": "SBU masih berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9f71a5c2-7ea2-59c5-be40-4c3594b2bcf7",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan ketentuan dalam peraturan perundang undangan di bidang jasa konstruksi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "b8c556c3-e14f-5f7b-a77b-4ad3762bf700",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ba121f95-5afa-46c6-9691-cf002d12c58b",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "5740b838-57cf-52d6-99b1-ab5c5392b6c6",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "4f2eedc2-c6f9-5946-a7c2-6981a4e9f2f3",
+        "local": {
+         "id": {
+          "uraian": "BUJKN dengan skala usaha Mikro, Kecil, Menengah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "4887d789-49d8-57ca-97b3-f0a94b62b0c6",
+     "kode": "43213-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "ab0ec741-d253-5bdd-8bc5-e725e65ac68b",
+       "localization": {
+        "id": {
+         "uraian": "Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi /Sertifikat Badan Usaha (SBU) Subklasifikasi: IN006",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e97a1bfb-19db-5cc2-a4c9-5509d752bd29",
+       "localization": {
+        "id": {
+         "uraian": "Merupakan BUJKN bukan usaha orang perseorangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3b740044-a468-5480-a2cb-de70273178fc",
+       "localization": {
+        "id": {
+         "uraian": "Nomor Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi (Nomor SBU PB-UMKU)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "655d10af-c4de-5b70-b529-2959e6b98b52",
+       "localization": {
+        "id": {
+         "uraian": "Bukti bayar PNBP",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "aa3585c0-4185-5802-9451-7f61bd08bed0",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan Laporan Kegiatan Usaha Tahunan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "36f69f29-dcef-5013-9a74-6b9563dd8e2d",
+       "localization": {
+        "id": {
+         "uraian": "SBU masih berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f8196236-7077-56dd-858b-6d277857e177",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan ketentuan dalam peraturan perundang undangan di bidang jasa konstruksi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "cb080be4-3b5a-5056-9b7d-6272399ee46e",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ba121f95-5afa-46c6-9691-cf002d12c58b",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "548f0966-30f4-5e8b-bf93-76bf67518cb1",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "4f2eedc2-c6f9-5946-a7c2-6981a4e9f2f3",
+        "local": {
+         "id": {
+          "uraian": "BUJKN dengan skala usaha Mikro, Kecil, Menengah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "d49d0b43-781a-51b6-84ab-a7e3b87c9bc6",
+     "kode": "43213-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "2eaea1a2-145e-50f9-a722-eb67de58025f",
+       "localization": {
+        "id": {
+         "uraian": "Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi /Sertifikat Badan Usaha (SBU) Subklasifikasi: IN006",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "bf9be320-aa71-541a-82a0-26638e4d1aa2",
+       "localization": {
+        "id": {
+         "uraian": "Untuk Kantor Perwakilan BUJKA: a. Merupakan badan usaha jasa konstruksi berbadan hukum di negara asal b. Membayar biaya administrasi perizinan berusaha per jenis usaha sesuai peraturan perundang undangan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b3ca1b19-a34b-5f78-98b6-b541d091e1f6",
+       "localization": {
+        "id": {
+         "uraian": "Untuk BUJK PMA: a. Penanam modal asing/ pemegang saham asing merupakan badan usaha jasa konstruksi berbadan hukum di negara asal yang dibuktikan dengan: 1) Akta pendirian yang dilegalisasi 2) Sertifikat perizinan bidang usaha jasa konstruksi berkualifikasi Besar di negara asal atau yang sejenis yang dilegalisasi b. Penanam modal dalam negeri/ pemegang saham dalam negeri merupakan badan usaha jasa konstruksi nasional berkualifikasi Besar yang dibuktikan dengan: 1) Perizinan berusaha sub sektor jasa konstruksi 2) Sertifikat Badan Usaha sub sektor jasa konstruksi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "60215d6b-f069-5c69-88d0-d5c6e19c6fa3",
+       "localization": {
+        "id": {
+         "uraian": "Nomor Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi (Nomor SBU PB-UMKU)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d2c402a8-00ac-5ccd-83c6-a9459b55606f",
+       "localization": {
+        "id": {
+         "uraian": "Bukti bayar PNBP",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "88b6b93b-7a77-57ee-a27f-a8c130145091",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan Laporan Kegiatan Usaha Tahunan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c24c57e5-a5b1-56e2-8d63-460b6a4a637c",
+       "localization": {
+        "id": {
+         "uraian": "SBU masih berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "78730a04-970f-5303-aab0-d0e6beb25d81",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan ketentuan dalam peraturan perundang undangan di bidang jasa konstruksi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0682b89e-db04-5933-af06-e92b4e445c61",
+       "localization": {
+        "id": {
+         "uraian": "Untuk Kantor Perwakilan BUJKA: a. Melakukan perpanjangan Sertifikat Standar sesuai subklasifikasi setiap 3 tahun b. Melakukan Kerjasama Operasi (KSO) dengan BUJKN berkualifikasi Besar dan memiliki klasifikasi/ subklasifikasi sejenis yang tercatat di lembaga pengembangan jasa konstruksi sebelum mengikuti proses pemilihan c. KSO untuk pelaksanaan Pekerjaan Konstruksi atau Pekerjaan Konstruksi Terintegrasi dilaksanakan dengan ketentuan kriteria teknis KSO sebagai berikut: 1) Paling rendah 50% (lima puluh persen) dari nilai biaya pekerjaan konstruksi dikerjakan di dalam negeri 2) Paling rendah 30% (tiga puluh persen) dari nilai biaya pekerjaan pelaksanaan konstruksi dikerjakan oleh BUJKN mitra KSO",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "9824b6c2-aec3-5878-b36b-162ac31477fb",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ba121f95-5afa-46c6-9691-cf002d12c58b",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "0a4fc0fe-3cbf-5111-b022-f9e1d243dc04",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "86309180-3a48-5b3d-85bf-c8d2ee56c772",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "5686c3b2-45f8-519e-8af2-9dc86f02050a",
+        "local": {
+         "id": {
+          "uraian": "BUJK dan Kantor Perwakilan BUJKA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "94788894-3273-4cf4-8bbc-58a6382dfaf1",
+    "kode": "033",
+    "localization": {
+     "id": {
+      "uraian": "Pekerjaan Umum dan Perumahan Rakyat",
+      "deskripsi": "Kementerian Pekerjaan Umum dan Perumahan Rakyat"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "abff1c4a-6e6b-46f7-b0f7-e14cedf345df",
+   "kode": "012000000005",
+   "nama": "Izin Produksi Alat Peralatan Pertahanan dan Keamanan"
+  },
+  {
+   "id": "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+   "kode": "012000000006",
+   "nama": "Izin Pemasaran"
+  },
+  {
+   "id": "28af211b-022c-498e-8ac5-788de3e51286",
+   "kode": "012000000018",
+   "nama": "Izin Penetapan Industri Pertahanan"
+  },
+  {
+   "id": "e3cdae4c-fa4a-4223-8463-7d9ac60417ce",
+   "kode": "012000020024",
+   "nama": "Sertifikat Persetujuan Kelaikan Fasilitas Pemeliharaan Pertahanan (Certificate of Approval Facility Worthiness of Defence Maintenance): Moda Darat, Moda Laut dan/atau Moda Udara"
+  },
+  {
+   "id": "c217de09-1e4f-4e8f-a2ec-f20b4835064c",
+   "kode": "012000020025",
+   "nama": "Sertifikat Persetujuan Kelaikan Fasilitas Produksi Pertahanan (Certificate of Approval Facility Worthiness of Defence Production): Moda Darat, Moda Laut dan/atau Moda Udara"
+  }
+ ]
+}

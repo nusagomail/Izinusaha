@@ -8,6 +8,7 @@
   },
   "scripts": {
     "data": "python3 scripts/olah_data.py",
+    "peraturan": "python3 scripts/ambil_peraturan.py",
     "dev": "astro dev",
     "build": "astro check && vitest run tests/unit && astro build",
     "test": "vitest run tests/unit",

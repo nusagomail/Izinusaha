@@ -1,19 +1,25 @@
 ---
 // Alur yang berlaku untuk semua KBLI. Isinya mengikuti keputusan pemilik di CLAUDE.md.
+import { untukAlur } from '../lib/peraturan';
+import Hukum from './HukumSingkat.astro';
 interface Props { ringkas?: boolean }
 const { ringkas } = Astro.props;
+const hukum = (langkah: string) => untukAlur(langkah).map((p) => ({ nama: p.singkat, url: p.url, judul: `${p.jenis} Nomor ${p.no} Tahun ${p.thn} tentang ${p.tentang}` }));
 const langkah = [
   {
     judul: 'Kesesuaian kegiatan pemanfaatan ruang',
     isi: 'PKKPR atau KKPR untuk lokasi usaha. Ada beberapa jenis, tergantung lokasi dan kegiatan.',
+    hukum: hukum('pkkpr'),
   },
   {
     judul: 'Penapisan persetujuan lingkungan',
     isi: 'Menentukan dokumen lingkungan yang wajib dimiliki untuk kegiatan usaha di lokasi tersebut.',
+    hukum: hukum('lingkungan'),
   },
   {
     judul: 'Perizinan sesuai tingkat risiko KBLI',
     isi: 'Untuk risiko menengah tinggi dan tinggi, persyaratan KBLI harus dipenuhi sebelum perizinan terbit.',
+    hukum: hukum('risiko'),
   },
 ];
 ---
@@ -24,14 +30,15 @@ const langkah = [
         <span class="absolute -left-[2.45rem] flex h-7 w-7 items-center justify-center rounded-full border-2 border-garis bg-putih text-sm font-bold text-utama">{i + 1}</span>
         <h3 class="font-semibold">{l.judul}</h3>
         <p class="text-tinta-2">{l.isi}</p>
+        {!ringkas && l.hukum.length > 0 && <Hukum daftar={l.hukum} />}
       </li>
     ))}
   </ol>
   {!ringkas && (
     <div class="mt-6 grid gap-3 text-sm sm:grid-cols-2">
-      <p class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><strong class="font-semibold">Lokasi di kawasan hutan:</strong> perlu PPKH.</p>
-      <p class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><strong class="font-semibold">Lokasi di laut:</strong> memakai KKPRL.</p>
-      <p class="rounded-lg px-4 py-3 text-tinta-2 sm:col-span-2">PBG dan SLF untuk bangunan diurus terpisah dari alur ini.</p>
+      <div class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><p><strong class="font-semibold">Lokasi di kawasan hutan:</strong> perlu PPKH.</p><Hukum daftar={hukum('ppkh')} /></div>
+      <div class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><p><strong class="font-semibold">Lokasi di laut:</strong> memakai KKPRL.</p><Hukum daftar={hukum('kkprl')} /></div>
+      <div class="rounded-lg px-4 py-3 text-tinta-2 sm:col-span-2"><p>PBG dan SLF untuk bangunan diurus terpisah dari alur ini.</p><Hukum daftar={hukum('pbg-slf')} /></div>
     </div>
   )}
 </div>

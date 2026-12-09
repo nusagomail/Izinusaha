@@ -1,0 +1,15 @@
+---
+id: ecb44bcd2d5d
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Dalam hal PB Konstruksi Reaktor Daya Mikro telah berakhir, pemegang PB wajib bertanggung jawab atas pengelolaan reaktor nuklir, bahan nuklir, limbah radioaktif, dan pelaksanaan dekomisioning
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

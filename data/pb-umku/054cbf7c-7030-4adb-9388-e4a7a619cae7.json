@@ -1,0 +1,106 @@
+{
+ "id": "054cbf7c-7030-4adb-9388-e4a7a619cae7",
+ "kode": "019000000102",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Tanda Pendaftaran Produk (TPP) Produksi Telepon Seluler, Komputer Genggam (Handheld), Dan Komputer Tablet"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "3653f3b0-b53a-5e90-9ca1-5ada8ea98e93",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "785f33f4-31d6-4c15-bc98-3fb44581ea5b",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Persyaratan TPP Produksi:<br>Sertifikasi alat dan perangkat telekomunikasi yang diterbitkan oleh Kementerian Komunikasi dan Digital"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perjanjian kerja sama produksi (jika diproduksi di luar perusahaan pemohon)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Brosur produk; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Persyaratan TPP Produksi:\r\nSertifikasi alat dan perangkat telekomunikasi yang diterbitkan oleh Kementerian Komunikasi dan Digital"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perjanjian kerja sama produksi (jika diproduksi di luar perusahaan pemohon)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Brosur produk; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan realisasi produksi"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan realisasi produksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan realisasi produksi"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan realisasi produksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}
