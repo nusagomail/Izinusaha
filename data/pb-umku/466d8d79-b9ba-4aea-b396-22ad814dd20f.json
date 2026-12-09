@@ -1,0 +1,289 @@
+{
+ "id": "466d8d79-b9ba-4aea-b396-22ad814dd20f",
+ "kode": "063000000024",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penilaian Pemenuhan Persyaratan CPOB terhadap Fasilitas Pembuatan Obat Impor"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "067fc044-4494-5a6c-a34b-03a8885f9afc",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "72b2f51e-84eb-4a03-be2f-934fcaba7765",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Penilaian Pemenuhan Persyaratan CPOB terhadap Fasilitas Pembuatan Obat Impor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Penilaian Pemenuhan Persyaratan CPOB terhadap Fasilitas Pembuatan Obat Impor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan dokumen pra inspeksi jika hasil evaluasi dinyatakan desktop inspection;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan dokumen pra inspeksi jika hasil evaluasi dinyatakan desktop inspection;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen pra inspeksi jika dalam 80 (delapan puluh) hari tidak dapat menyampaikan dokumen untuk desktop inspection;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen pra inspeksi jika dalam 80 (delapan puluh) hari tidak dapat menyampaikan dokumen untuk desktop inspection;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen pra inspeksi jika hasil evaluasi dinyatakan diperlukan inspeksi setempat;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen pra inspeksi jika hasil evaluasi dinyatakan diperlukan inspeksi setempat;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melanjutkan proses registrasi obat impor jika hasil penilaian memenuhi persyaratan CPOB."
+    },
+    "id": {
+     "syarat_perizinan": "Melanjutkan proses registrasi obat impor jika hasil penilaian memenuhi persyaratan CPOB."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen, jika diperlukan inspeksi setempat; atau;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen, jika diperlukan inspeksi setempat; atau;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melanjutkan proses registrasi obat impor, jika hasil penilaian dokumen memenuhi persyaratan CPOB."
+    },
+    "id": {
+     "syarat_perizinan": "Melanjutkan proses registrasi obat impor, jika hasil penilaian dokumen memenuhi persyaratan CPOB."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan atas biaya transportasi dan akomodasi setelah pelaksanaan inspeksi;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan atas biaya transportasi dan akomodasi setelah pelaksanaan inspeksi;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan dokumen CAPA jika terdapat hasil temuan pada saat inspeksi setelah diterbitkan keputusan inspeksi berupa permintaan CAPA."
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan dokumen CAPA jika terdapat hasil temuan pada saat inspeksi setelah diterbitkan keputusan inspeksi berupa permintaan CAPA."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan perbaikan CAPA, maksimal 2 (dua) kali perbaikan CAPA."
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan perbaikan CAPA, maksimal 2 (dua) kali perbaikan CAPA."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen pra inspeksi jika dalam 80 (delapan puluh) hari tidak dapat menyampaikan dokumen untuk desktop inspection;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen pra inspeksi jika dalam 80 (delapan puluh) hari tidak dapat menyampaikan dokumen untuk desktop inspection;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan atas biaya transportasi dan akomodasi setelah pelaksanaan inspeksi;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan atas biaya transportasi dan akomodasi setelah pelaksanaan inspeksi;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen pra inspeksi jika hasil evaluasi dinyatakan diperlukan inspeksi setempat;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen pra inspeksi jika hasil evaluasi dinyatakan diperlukan inspeksi setempat;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melanjutkan proses registrasi obat impor jika hasil penilaian memenuhi persyaratan CPOB."
+    },
+    "id": {
+     "syarat_perizinan": "Melanjutkan proses registrasi obat impor jika hasil penilaian memenuhi persyaratan CPOB."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan dokumen CAPA jika terdapat hasil temuan pada saat inspeksi setelah diterbitkan keputusan inspeksi berupa permintaan CAPA."
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan dokumen CAPA jika terdapat hasil temuan pada saat inspeksi setelah diterbitkan keputusan inspeksi berupa permintaan CAPA."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan dokumen pra inspeksi jika hasil evaluasi dinyatakan desktop inspection;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan dokumen pra inspeksi jika hasil evaluasi dinyatakan desktop inspection;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan perbaikan CAPA, maksimal 2 (dua) kali perbaikan CAPA."
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan perbaikan CAPA, maksimal 2 (dua) kali perbaikan CAPA."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen, jika diperlukan inspeksi setempat; atau;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan permohonan inspeksi dan kelengkapan dokumen, jika diperlukan inspeksi setempat; atau;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melanjutkan proses registrasi obat impor, jika hasil penilaian dokumen memenuhi persyaratan CPOB."
+    },
+    "id": {
+     "syarat_perizinan": "Melanjutkan proses registrasi obat impor, jika hasil penilaian dokumen memenuhi persyaratan CPOB."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

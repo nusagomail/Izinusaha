@@ -1,0 +1,421 @@
+{
+ "id": "e3123fdf-cd15-426f-b08b-15fee8eb38a1",
+ "kode": "063000000004",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Edar Obat"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "1ab6b14d-589f-5958-829c-7fe54e823a89",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "75418a9b-28bd-41ef-977c-48399c5b699b",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pedoman uji boekivalensi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan kriteria dan tata laksana registrasi obat; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Farmakope Indonesia dan/atau metode analisis, standar dan/atau persyaratan lainnya."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan kriteria dan tata laksana registrasi obat; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Farmakope Indonesia dan/atau metode analisis, standar dan/atau persyaratan lainnya."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pedoman uji boekivalensi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat serta melakukan pemantauan farmakovigilans dan pelaporan efek samping Obat kepada kepala lembaga yang menyelenggara-kan urusan pemerintahan di bidang pengawasan obat dan makanan sesuai standar tata laksana penerapan farmakovigilans selama Izin Edar berlaku."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat serta melakukan pemantauan farmakovigilans dan pelaporan efek samping Obat kepada kepala lembaga yang menyelenggara-kan urusan pemerintahan di bidang pengawasan obat dan makanan sesuai standar tata laksana penerapan farmakovigilans selama Izin Edar berlaku."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memproduksi atau mengimpor Obat."
+    },
+    "id": {
+     "syarat_perizinan": "Memproduksi atau mengimpor Obat."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab terhadap mutu dan label Obat selama EUA Obat berlaku."
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab terhadap mutu dan label Obat selama EUA Obat berlaku."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan studi/uji klinik lanjutan terhadap Obat yang sedang dalam penelitian uji klinik di dunia untuk memastikan efektivitas dan keamanannya."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan studi/uji klinik lanjutan terhadap Obat yang sedang dalam penelitian uji klinik di dunia untuk memastikan efektivitas dan keamanannya."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pemantauan farmakovigilans dan pelaporan efek samping Obat kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pemantauan farmakovigilans dan pelaporan efek samping Obat kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan realisasi importasi, produksi, dan distribusi Obat selama persetujuan penggunaan darurat kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan realisasi importasi, produksi, dan distribusi Obat selama persetujuan penggunaan darurat kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Persetujuan Registrasi Variasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Persetujuan Registrasi Variasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan jumlah, nomor bets, dan tanggal kedaluwarsa bets terakhir yang diedarkan kepada Lembaga Pemerintah Non-Kementerian yang menyelenggar-kan urusan pemerintahan dibidang pengawasan obat dan makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan jumlah, nomor bets, dan tanggal kedaluwarsa bets terakhir yang diedarkan kepada Lembaga Pemerintah Non-Kementerian yang menyelenggar-kan urusan pemerintahan dibidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat selama Izin Edar berlaku."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat selama Izin Edar berlaku."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan implementasi perubahan melalui mekanisme pengendalian perubahan."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan implementasi perubahan melalui mekanisme pengendalian perubahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan implementasi variasi kepada Lembaga Pemerintah Non-Kementerian yang menyelenggarakan urusan pemerintahan dibidang pengawasan obat dan makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan implementasi variasi kepada Lembaga Pemerintah Non-Kementerian yang menyelenggarakan urusan pemerintahan dibidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan implementasi variasi kepada Lembaga Pemerintah Non-Kementerian yang menyelenggarakan urusan pemerintahan dibidang pengawasan obat dan makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan implementasi variasi kepada Lembaga Pemerintah Non-Kementerian yang menyelenggarakan urusan pemerintahan dibidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab terhadap mutu dan label Obat selama EUA Obat berlaku."
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab terhadap mutu dan label Obat selama EUA Obat berlaku."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan studi/uji klinik lanjutan terhadap Obat yang sedang dalam penelitian uji klinik di dunia untuk memastikan efektivitas dan keamanannya."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan studi/uji klinik lanjutan terhadap Obat yang sedang dalam penelitian uji klinik di dunia untuk memastikan efektivitas dan keamanannya."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat selama Izin Edar berlaku."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat selama Izin Edar berlaku."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan jumlah, nomor bets, dan tanggal kedaluwarsa bets terakhir yang diedarkan kepada Lembaga Pemerintah Non-Kementerian yang menyelenggar-kan urusan pemerintahan dibidang pengawasan obat dan makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan jumlah, nomor bets, dan tanggal kedaluwarsa bets terakhir yang diedarkan kepada Lembaga Pemerintah Non-Kementerian yang menyelenggar-kan urusan pemerintahan dibidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Persetujuan Registrasi Variasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Persetujuan Registrasi Variasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pemantauan farmakovigilans dan pelaporan efek samping Obat kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pemantauan farmakovigilans dan pelaporan efek samping Obat kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan implementasi perubahan melalui mekanisme pengendalian perubahan."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan implementasi perubahan melalui mekanisme pengendalian perubahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memproduksi atau mengimpor Obat."
+    },
+    "id": {
+     "syarat_perizinan": "Memproduksi atau mengimpor Obat."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan realisasi importasi, produksi, dan distribusi Obat selama persetujuan penggunaan darurat kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan realisasi importasi, produksi, dan distribusi Obat selama persetujuan penggunaan darurat kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat serta melakukan pemantauan farmakovigilans dan pelaporan efek samping Obat kepada kepala lembaga yang menyelenggara-kan urusan pemerintahan di bidang pengawasan obat dan makanan sesuai standar tata laksana penerapan farmakovigilans selama Izin Edar berlaku."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan label Obat serta melakukan pemantauan farmakovigilans dan pelaporan efek samping Obat kepada kepala lembaga yang menyelenggara-kan urusan pemerintahan di bidang pengawasan obat dan makanan sesuai standar tata laksana penerapan farmakovigilans selama Izin Edar berlaku."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

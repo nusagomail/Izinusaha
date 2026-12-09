@@ -1,0 +1,602 @@
+{
+ "id": "b64f2aa2-3d62-4ea7-8713-d59cdf65384b",
+ "kode": "085000000070",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Konstruksi Fasilitas Produksi Radiofarmaka"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0aa97fe9-674d-5cba-b7db-939c3e7da35f",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana teknis bangunan penahan radiasi;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana bangunan utilitas operasi Pemanfaatan Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kajian keselamatan radiasi dan keamanan zat radioaktif;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi dan dokumen program keamanan zat radioaktif; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program komisioning."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis fasilitas radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program keamanan zat radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program komisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program pengelolaan limbah radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis fasilitas radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program pengelolaan limbah radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana bangunan utilitas operasi Pemanfaatan Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program keamanan zat radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi dan dokumen program keamanan zat radioaktif; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kajian keselamatan radiasi dan keamanan zat radioaktif;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana teknis bangunan penahan radiasi;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program komisioning."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program komisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "45 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan konstruksi sesuai dengan desain dan program konstruksi;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan konstruksi sesuai dengan desain dan program konstruksi;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Telah disetujui oleh Badan Pengawas;"
+    },
+    "id": {
+     "syarat_perizinan": "Telah disetujui oleh Badan Pengawas;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan konstuksi paling lama 2 tahun terhitung sejak izin konstruksi diterbitkan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan konstuksi paling lama 2 tahun terhitung sejak izin konstruksi diterbitkan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi;"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati;"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan uji untuk masing-masing struktur, sistem dan komponen; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan uji untuk masing-masing struktur, sistem dan komponen; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan uji terintegrasi struktur, sistem dan komponen tanpa Sumber Radiasi Pengion."
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan uji terintegrasi struktur, sistem dan komponen tanpa Sumber Radiasi Pengion."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan konstruksi sesuai dengan dokumen teknis fasilitas radiasi yang telah disetujui oleh BAPETEN"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan konstruksi sesuai dengan dokumen teknis fasilitas radiasi yang telah disetujui oleh BAPETEN"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan konstruksi paling lambat 2 tahun terhitung sejak PB UMKU konstruksi diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan konstruksi paling lambat 2 tahun terhitung sejak PB UMKU konstruksi diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan proteksi dan keselamatan radiasi, dan ketentuan keamanan zat radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan proteksi dan keselamatan radiasi, dan ketentuan keamanan zat radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan uji untuk masing-masing struktur, sistem, dan komponen"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan uji untuk masing-masing struktur, sistem, dan komponen"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan uji terintegrasi struktur, sistem, dan komponen dengan sumber radiasi pengion"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan uji terintegrasi struktur, sistem, dan komponen dengan sumber radiasi pengion"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan proteksi dan keselamatan radiasi, dan ketentuan keamanan zat radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan proteksi dan keselamatan radiasi, dan ketentuan keamanan zat radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan konstruksi sesuai dengan dokumen teknis fasilitas radiasi yang telah disetujui oleh BAPETEN"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan konstruksi sesuai dengan dokumen teknis fasilitas radiasi yang telah disetujui oleh BAPETEN"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan konstruksi paling lambat 2 tahun terhitung sejak PB UMKU konstruksi diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan konstruksi paling lambat 2 tahun terhitung sejak PB UMKU konstruksi diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Melaksanakan konstruksi sesuai dengan dokumen teknis fasilitas radiasi yang telah disetujui oleh BAPETEN</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan konstruksi paling lambat 2 tahun terhitung sejak PB UMKU konstruksi diterbitkan</li><li>Melaksanakan ketentuan proteksi dan keselamatan radiasi, dan ketentuan keamanan zat radioaktif</li><li>Melaksanakan ketentuan yang tertuang dalam sistem manajemen</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Memastikan uji untuk masing-masing struktur, sistem, dan komponen</li><li>Memastikan uji terintegrasi struktur, sistem, dan komponen dengan sumber radiasi pengion</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Melaksanakan konstruksi sesuai dengan dokumen teknis fasilitas radiasi yang telah disetujui oleh BAPETEN</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan konstruksi paling lambat 2 tahun terhitung sejak PB UMKU konstruksi diterbitkan</li><li>Melaksanakan ketentuan proteksi dan keselamatan radiasi, dan ketentuan keamanan zat radioaktif</li><li>Melaksanakan ketentuan yang tertuang dalam sistem manajemen</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Memastikan uji untuk masing-masing struktur, sistem, dan komponen</li><li>Memastikan uji terintegrasi struktur, sistem, dan komponen dengan sumber radiasi pengion</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan konstruksi sesuai dengan desain dan program konstruksi;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan konstruksi sesuai dengan desain dan program konstruksi;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati;"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi;"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan uji untuk masing-masing struktur, sistem, dan komponen"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan uji untuk masing-masing struktur, sistem, dan komponen"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan uji terintegrasi struktur, sistem, dan komponen dengan sumber radiasi pengion"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan uji terintegrasi struktur, sistem, dan komponen dengan sumber radiasi pengion"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "45 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan uji terintegrasi struktur, sistem dan komponen tanpa Sumber Radiasi Pengion."
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan uji terintegrasi struktur, sistem dan komponen tanpa Sumber Radiasi Pengion."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan konstuksi paling lama 2 tahun terhitung sejak izin konstruksi diterbitkan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan konstuksi paling lama 2 tahun terhitung sejak izin konstruksi diterbitkan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Telah disetujui oleh Badan Pengawas;"
+    },
+    "id": {
+     "syarat_perizinan": "Telah disetujui oleh Badan Pengawas;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan uji untuk masing-masing struktur, sistem dan komponen; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan uji untuk masing-masing struktur, sistem dan komponen; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "50ca7482-d92f-4450-8719-bb4629a2b33f",
+  "kode": "085",
+  "localization": {
+   "id": {
+    "uraian": "Badan Pengawas Tenaga Nuklir",
+    "deskripsi": "Ketenaganukliran"
+   }
+  }
+ },
+ "version": "2025"
+}
