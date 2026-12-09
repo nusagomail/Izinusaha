@@ -1,0 +1,241 @@
+{
+ "id": "edc8da4c-81c2-4bd6-8051-04ee6949cec6",
+ "kode": "063000000022",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan Pelaksanaan Uji Klinik Obat"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "329f790a-6010-5de0-b841-30d13834a0cd",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "52f58bc2-c0dc-470f-b348-8ef68a261ea5",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Persetujuan Pelaksanaan Uji Klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Persetujuan Pelaksanaan Uji Klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Uji Klinik sesuai dengan metodologi dalam protokol yang disetujui dan standar Cara Uji Klinik yang Baik."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Uji Klinik sesuai dengan metodologi dalam protokol yang disetujui dan standar Cara Uji Klinik yang Baik."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan efek samping obat yang serius"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan efek samping obat yang serius"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan progres uji klinik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan progres uji klinik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan berakhirnya uji klinik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan berakhirnya uji klinik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan penghentian uji klinik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan penghentian uji klinik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan perubahan/ amandemen dokumen uji klinik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan perubahan/ amandemen dokumen uji klinik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan registry uji klinik ke Kementerian yang menyelenggara-kan urusan pemerintahan dibidang kesehatan."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan registry uji klinik ke Kementerian yang menyelenggara-kan urusan pemerintahan dibidang kesehatan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan progres uji klinik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan progres uji klinik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan berakhirnya uji klinik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan berakhirnya uji klinik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan efek samping obat yang serius"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan efek samping obat yang serius"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Uji Klinik sesuai dengan metodologi dalam protokol yang disetujui dan standar Cara Uji Klinik yang Baik."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Uji Klinik sesuai dengan metodologi dalam protokol yang disetujui dan standar Cara Uji Klinik yang Baik."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan penghentian uji klinik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan penghentian uji klinik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan registry uji klinik ke Kementerian yang menyelenggara-kan urusan pemerintahan dibidang kesehatan."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan registry uji klinik ke Kementerian yang menyelenggara-kan urusan pemerintahan dibidang kesehatan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan perubahan/ amandemen dokumen uji klinik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan perubahan/ amandemen dokumen uji klinik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

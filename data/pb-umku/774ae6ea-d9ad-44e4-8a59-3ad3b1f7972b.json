@@ -1,0 +1,256 @@
+{
+ "id": "774ae6ea-d9ad-44e4-8a59-3ad3b1f7972b",
+ "kode": "024000000159",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Keterangan Apoteker Penanggung Jawab Industri Obat Bahan Alam"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "354aa5bc-fd09-53d2-a3a5-9c485b9b4e32",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "f523dbde-98ba-4c80-b863-4f0c540c9388",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Tanda Registrasi Apoteker (STRA)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Izin Praktek Apoteker (SIPA)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "KTP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bekerja penuh waktu"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perjanjian kerja sama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti pembayaran Penerimaan Negara Bukan Pajak (PNBP)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "KTP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bekerja penuh waktu"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Tanda Registrasi Apoteker (STRA)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perjanjian kerja sama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Izin Praktek Apoteker (SIPA)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti pembayaran Penerimaan Negara Bukan Pajak (PNBP)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memproduksi obat bahan alam sesuai standar dan persyaratan Farmakope Herbal Indonesia dan/atau standar lainnya yang diakui"
+    },
+    "id": {
+     "syarat_perizinan": "Memproduksi obat bahan alam sesuai standar dan persyaratan Farmakope Herbal Indonesia dan/atau standar lainnya yang diakui"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan kegiatan produksi dan penyaluran obat bahan alam setiap 6 bulan"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan kegiatan produksi dan penyaluran obat bahan alam setiap 6 bulan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan investasi, rencana produksi dan kapasitas produksi obat bahan alam setiap tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan investasi, rencana produksi dan kapasitas produksi obat bahan alam setiap tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Surat Permohonan Pergantian Apoteker Penanggung Jawab apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab"
+    },
+    "id": {
+     "syarat_perizinan": "Surat Permohonan Pergantian Apoteker Penanggung Jawab apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan kegiatan produksi dan penyaluran obat bahan alam setiap 6 bulan"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan kegiatan produksi dan penyaluran obat bahan alam setiap 6 bulan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Surat Permohonan Pergantian Apoteker Penanggung Jawab apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab"
+    },
+    "id": {
+     "syarat_perizinan": "Surat Permohonan Pergantian Apoteker Penanggung Jawab apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan, meliputi:"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan, meliputi:"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memproduksi obat bahan alam sesuai standar dan persyaratan Farmakope Herbal Indonesia dan/atau standar lainnya yang diakui"
+    },
+    "id": {
+     "syarat_perizinan": "Memproduksi obat bahan alam sesuai standar dan persyaratan Farmakope Herbal Indonesia dan/atau standar lainnya yang diakui"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan investasi, rencana produksi dan kapasitas produksi obat bahan alam setiap tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan investasi, rencana produksi dan kapasitas produksi obat bahan alam setiap tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memproduksi obat bahan alam sesuai standar dan persyaratan Farmakope Herbal Indonesia dan/atau standar lainnya yang diakui</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan, meliputi:</li><li>Laporan kegiatan produksi dan penyaluran obat bahan alam setiap 6 bulan</li><li>Laporan investasi, rencana produksi dan kapasitas produksi obat bahan alam setiap tahun</li><li>Surat Permohonan Pergantian Apoteker Penanggung Jawab apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memproduksi obat bahan alam sesuai standar dan persyaratan Farmakope Herbal Indonesia dan/atau standar lainnya yang diakui</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan, meliputi:</li><li>Laporan kegiatan produksi dan penyaluran obat bahan alam setiap 6 bulan</li><li>Laporan investasi, rencana produksi dan kapasitas produksi obat bahan alam setiap tahun</li><li>Surat Permohonan Pergantian Apoteker Penanggung Jawab apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

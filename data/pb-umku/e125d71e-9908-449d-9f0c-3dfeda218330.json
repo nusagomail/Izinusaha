@@ -1,0 +1,157 @@
+{
+ "id": "e125d71e-9908-449d-9f0c-3dfeda218330",
+ "kode": "063000000014",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Cara Pembuatan Kosmetika yang Baik"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "144ca7b2-f05b-52f4-b2fc-cb0748af939e",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "1f8421da-39b4-41fc-96e0-96c2ec645951",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar denah bangunan industri kosmetika sesuai Cara Pembuatan Kosmetika yang Baik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Tata Cara Sertifikasi CPKB;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pedoman Cara Pembuatan Kosmetik yang Baik."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar denah bangunan industri kosmetika sesuai Cara Pembuatan Kosmetika yang Baik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pedoman Cara Pembuatan Kosmetik yang Baik."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Tata Cara Sertifikasi CPKB;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin tata letak bangunan sesuai dengan persetujuan denah."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin tata letak bangunan sesuai dengan persetujuan denah."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin kosistensi penerapan CPKB sesuai dengan peraturan."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin kosistensi penerapan CPKB sesuai dengan peraturan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin tata letak bangunan sesuai dengan persetujuan denah."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin tata letak bangunan sesuai dengan persetujuan denah."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin kosistensi penerapan CPKB sesuai dengan peraturan."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin kosistensi penerapan CPKB sesuai dengan peraturan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

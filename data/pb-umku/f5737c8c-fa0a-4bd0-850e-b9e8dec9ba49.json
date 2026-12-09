@@ -1,0 +1,88 @@
+{
+ "id": "f5737c8c-fa0a-4bd0-850e-b9e8dec9ba49",
+ "kode": "063000000104",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Hasil Uji Praklinik Obat Bahan Alam"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0695292c-312d-5dff-a50b-0687d824368a",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "4b31da12-09d1-4c21-a356-65e34a20bc66",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji praklinik obat bahan alam; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung lainnya, sesuai Standar dan/atau Persyaratan Evaluasi Hasil Uji Praklinik Obat Bahan Alam."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji praklinik obat bahan alam; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung lainnya, sesuai Standar dan/atau Persyaratan Evaluasi Hasil Uji Praklinik Obat Bahan Alam."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Obat Bahan Alam."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Obat Bahan Alam."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Obat Bahan Alam."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Obat Bahan Alam."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

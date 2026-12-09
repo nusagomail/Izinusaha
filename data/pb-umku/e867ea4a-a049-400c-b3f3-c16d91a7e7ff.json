@@ -1,0 +1,88 @@
+{
+ "id": "e867ea4a-a049-400c-b3f3-c16d91a7e7ff",
+ "kode": "063000000108",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Hasil Uji Klinik dan Penelitian Klinik Obat Kuasi"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "29ab9356-1b35-5e0e-b461-02527950fd41",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "57672a52-36c1-43b4-a053-82617b27d078",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji klinik dan penelitian klinik obat bahan alam; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung lainnya, sesuai Standar dan/atau Persyaratan Evaluasi Hasil Uji Klinik dan Penelitian Klinik Obat Kuasi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung lainnya, sesuai Standar dan/atau Persyaratan Evaluasi Hasil Uji Klinik dan Penelitian Klinik Obat Kuasi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji klinik dan penelitian klinik obat kuasi; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Hasil Uji Klinik dan Penelitian Klinik Obat Kuasi."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Hasil Uji Klinik dan Penelitian Klinik Obat Kuasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Hasil Uji Klinik dan Penelitian Klinik Obat Kuasi."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Hasil Uji Klinik dan Penelitian Klinik Obat Kuasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

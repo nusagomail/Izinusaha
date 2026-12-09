@@ -1,7 +1,7 @@
 ---
 id: cd79ebf255bc
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 28
@@ -16,4 +16,7 @@ Surat pernyataan yang menyatakan:<br>
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Surat pernyataan**, isinya tergantung bentuk usaha:
 
+- perseorangan: mematuhi peraturan di bidang lingkungan hidup dan keselamatan pertambangan;
+- koperasi: sanggup mengelola lingkungan dan keselamatan pertambangan.

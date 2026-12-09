@@ -48,7 +48,7 @@ export interface Teks {
   judul: string;
   /** Teks templat OSS yang nilainya tidak terisi, mis. `{luas_minimum}`: jangan ditampilkan */
   templatKosong: boolean;
-  /** HTML versi sederhana; hanya ada bila status `ditinjau` */
+  /** HTML versi sederhana (status `draf` atau `ditinjau`). Draf hanya tampil di situs pratinjau. */
   sederhana: string | null;
 }
 
@@ -111,7 +111,7 @@ export async function semuaTeks(): Promise<Map<string, Teks>> {
         polos: teksPolos(asli),
         judul: teksPolos(asli.split(/<br\s*\/?>|\n|<\/p>|<\/strong>/i).find((b) => teksPolos(b)) ?? ''),
         templatKosong: /\{[a-z_]+\}/.test(asli),
-        sederhana: status === 'ditinjau' && tulisan ? await marked.parse(tulisan) : null,
+        sederhana: status !== 'asli' && tulisan ? saringHtml(await marked.parse(tulisan)) : null,
       });
     }
   }

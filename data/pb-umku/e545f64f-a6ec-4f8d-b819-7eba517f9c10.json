@@ -1,0 +1,115 @@
+{
+ "id": "e545f64f-a6ec-4f8d-b819-7eba517f9c10",
+ "kode": "063000000030",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Cara Pembuatan Obat Tradisional yang Baik Secara Bertahap"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "646534aa-69e4-5605-a9a5-bcbe57c5935e",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "7b3e705a-35db-4897-bc93-88d6cde5cc2d",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Sertifikasi Cara Pembuatan Obat Tradisional yang Baik;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Cara Pembuatan Obat Tradisional yang Baik berdasarkan hasil pemeriksaan oleh lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Sertifikasi Cara Pembuatan Obat Tradisional yang Baik;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Cara Pembuatan Obat Tradisional yang Baik berdasarkan hasil pemeriksaan oleh lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional sesuai dengan Sertifikat Pemenuhan Aspek CPOTB Secara Bertahap"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional sesuai dengan Sertifikat Pemenuhan Aspek CPOTB Secara Bertahap"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional sesuai dengan Sertifikat Pemenuhan Aspek CPOTB Secara Bertahap"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional sesuai dengan Sertifikat Pemenuhan Aspek CPOTB Secara Bertahap"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,157 @@
+{
+ "id": "3d652e9c-19bf-49cf-8b2f-2348260e24ff",
+ "kode": "063000000065",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Persetujuan Perubahan Izin Edar Obat Tradisional"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "040060c5-035a-52dd-a9f5-5c479d64cc19",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "53c7bfb5-f642-46eb-a728-174be31147c3",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kriteria dan Tata Laksana Pendaftaran Obat Tradisional, Obat Herbal Terstandar dan Fitofarmaka"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Keamanan dan Mutu Obat Tradisional"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar kompendial yang dapat dijadikan sebagai acuan: Farmakope Herbal Indonesia, Kompendial/Standar Internasional dan/atau referensi metode analisis lainnya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kriteria dan Tata Laksana Pendaftaran Obat Tradisional, Obat Herbal Terstandar dan Fitofarmaka"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar kompendial yang dapat dijadikan sebagai acuan: Farmakope Herbal Indonesia, Kompendial/Standar Internasional dan/atau referensi metode analisis lainnya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Keamanan dan Mutu Obat Tradisional"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan penandaan obat tradisional"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan penandaan obat tradisional"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan penandaan obat tradisional"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan penandaan obat tradisional"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

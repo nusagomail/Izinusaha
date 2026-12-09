@@ -1,0 +1,92 @@
+{
+ "id": "4465bab1-7e94-4d4e-8480-e268f4b7bf1a",
+ "kode": "063000000026",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan Iklan Obat"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "2d6df25b-0e4e-4839-802d-7635e15079e2",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Persetujuan Iklan Obat"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Persetujuan Iklan Obat"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin iklan yang dipublikasikan memenuhi ketentuan periklanan selama iklan dipublikasikan."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin iklan yang dipublikasikan memenuhi ketentuan periklanan selama iklan dipublikasikan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin iklan yang dipublikasikan memenuhi ketentuan periklanan selama iklan dipublikasikan."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin iklan yang dipublikasikan memenuhi ketentuan periklanan selama iklan dipublikasikan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

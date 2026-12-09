@@ -1,0 +1,157 @@
+{
+ "id": "4d7b01cb-57cc-4dfe-9289-ea5c4d0c7a3d",
+ "kode": "063000000011",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Edar Obat Tradisional"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0837eade-4260-5bf9-a26c-2c3e9cbfac8e",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "26ba5da0-051e-40a3-beff-c87e951097ed",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kriteria dan Tata Laksana Pendaftaran Obat Tradisional, Obat Herbal Terstandar dan Fitofarmaka;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Keamanan dan Mutu Obat Tradisional; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar kompendial yang dapat dijadikan sebagai acuan: Farmakope Herbal Indonesia, Kompendial/Standar Internasional dan/atau referensi metode analisis lainnya."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kriteria dan Tata Laksana Pendaftaran Obat Tradisional, Obat Herbal Terstandar dan Fitofarmaka;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Keamanan dan Mutu Obat Tradisional; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar kompendial yang dapat dijadikan sebagai acuan: Farmakope Herbal Indonesia, Kompendial/Standar Internasional dan/atau referensi metode analisis lainnya."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan penandaan obat tradisional."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan penandaan obat tradisional."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan penandaan obat tradisional."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu, dan penandaan obat tradisional."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

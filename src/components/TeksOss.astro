@@ -1,15 +1,33 @@
 ---
-// Satu teks dari pustaka: versi sederhana bila sudah ditinjau, selain itu teks asli OSS.
+// Satu teks dari pustaka. Bila ada versi sederhana, teks asli OSS tetap tersedia di bawahnya:
+// teks asli adalah yang berlaku. Draf (belum ditinjau) hanya tampil di situs pratinjau.
 import type { Teks } from '../lib/data';
+import { getSiteUrl, isIndexable } from '../lib/site';
 interface Props { teks: Teks; jangkaWaktuHari?: number }
 const { teks, jangkaWaktuHari } = Astro.props;
+const tampilDraf = !isIndexable(getSiteUrl());
+const sederhana = teks.sederhana && (teks.status === 'ditinjau' || tampilDraf) ? teks.sederhana : null;
+const draf = sederhana && teks.status === 'draf';
 const pendek = teks.polos.length <= 160 && !/<(ol|ul|table|br)>/.test(teks.asli);
+const ringkasJudul = teks.judul.length > 110 ? `${teks.judul.slice(0, 110).replace(/\s\S*$/, '')}…` : teks.judul;
 ---
 <li class="py-3">
   {teks.templatKosong ? (
     <p class="text-tinta-2">Teks ini tidak lengkap di OSS (ada nilai yang kosong). Periksa langsung di halaman OSS.</p>
-  ) : teks.sederhana ? (
-    <div class="sederhana" set:html={teks.sederhana} />
+  ) : sederhana ? (
+    <>
+      {draf && <p class="mb-1 inline-block rounded border border-dashed border-tinta-3 px-2 py-0.5 text-xs font-semibold text-tinta-2">Draf penyederhanaan, belum ditinjau</p>}
+      <div class="sederhana" set:html={sederhana} />
+      <details class="group mt-2">
+        <summary class="cursor-pointer list-none text-sm text-tinta-2 marker:hidden">
+          <span class="inline-flex items-center gap-2">
+            <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" class="transition-transform group-open:rotate-90"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+            Lihat teks asli OSS (yang berlaku)
+          </span>
+        </summary>
+        <div class="teks-oss mt-2 ml-5 border-l-2 border-garis pl-4" set:html={teks.asli} />
+      </details>
+    </>
   ) : pendek ? (
     <p class="font-medium">{teks.polos}</p>
   ) : (
@@ -17,7 +35,7 @@ const pendek = teks.polos.length <= 160 && !/<(ol|ul|table|br)>/.test(teks.asli)
       <summary class="cursor-pointer list-none font-medium marker:hidden">
         <span class="inline-flex items-center gap-2">
           <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" class="transition-transform group-open:rotate-90"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
-          {teks.judul.length > 110 ? `${teks.judul.slice(0, 110).replace(/\s\S*$/, '')}…` : teks.judul}
+          {ringkasJudul}
         </span>
         <span class="ml-5 block text-sm font-normal text-tinta-3">Dokumen lengkap, buka untuk membaca teks OSS</span>
       </summary>
@@ -26,6 +44,7 @@ const pendek = teks.polos.length <= 160 && !/<(ol|ul|table|br)>/.test(teks.asli)
   )}
   <p class="mt-1 flex flex-wrap gap-x-3 text-xs text-tinta-3">
     {jangkaWaktuHari && <span>Dipenuhi dalam {jangkaWaktuHari} hari</span>}
-    {!teks.sederhana && <span>Teks asli OSS, belum disederhanakan</span>}
+    {sederhana && !draf && <span>Disederhanakan izinusaha; bila berbeda, teks asli OSS yang berlaku</span>}
+    {!sederhana && !teks.templatKosong && <span>Teks asli OSS, belum disederhanakan</span>}
   </p>
 </li>

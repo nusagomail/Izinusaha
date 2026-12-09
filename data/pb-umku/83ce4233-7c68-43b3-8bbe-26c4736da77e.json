@@ -1,0 +1,88 @@
+{
+ "id": "83ce4233-7c68-43b3-8bbe-26c4736da77e",
+ "kode": "063000000105",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Hasil Uji Praklinik Obat Kuasi"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "06e5baab-a7af-5d66-a9f8-47f5f8c0c46c",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0a06cc13-debd-4c87-8861-43e17bb6ebf8",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji praklinik obat kuasi; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung lainnya, sesuai Standar dan/atau Persyaratan Evaluasi Hasil Uji Praklinik Obat Kuasi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji praklinik obat kuasi; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung lainnya, sesuai Standar dan/atau Persyaratan Evaluasi Hasil Uji Praklinik Obat Kuasi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Obat Kuasi."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Obat Kuasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Obat Kuasi."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Obat Kuasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

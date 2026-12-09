@@ -1,0 +1,295 @@
+{
+ "id": "bd82a085-f34a-48d1-8ca8-819867bc5624",
+ "kode": "063000000056",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan Penggunaan Fasilitas Produksi dan/atau Pengujian Obat Tradisional Bersama dengan Obat Kuasi, Kosmetika dan Pangan Olahan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "41c533c5-7ccf-5167-b782-72c84c3bc414",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "7a36088e-f50c-49ec-8917-c09e73eedec8",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat CPOTB fasilitas yang akan digunakan bersama. (Khusus untuk fasilitas produksi IOT)                                            \r\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat CPOTB atau Sertifikat Pemenuhan Aspek CPOTB Bertahap minimal Tahap 2 untuk dari fasilitas yang akan digunakan bersama. (Khusus untuk Fasilitas produksi bagi UKOT/UMOT, Fasilitas Pengujian bagi UKOT/UMOT)\r\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Permohonan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Formula produk yang akan diproduksi pada fasilitas bersama."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan Penanggung Jawab bahwa:  \n1) masih memiliki kapasitas berlebih untuk memproduksi non obat tradisional. (Khusus fasilitas produksi)\n2) bahan baku aktif dan bahan penolong yang digunakan harus mempunyai kualitas (sekurang kurangnya) pharmaceutical grade / food grade.\n3) produksi non obat tradisional tidak mempengaruhi pelaksanaan pengujian untuk memastikan mutu produk dan tidak mempengaruhi penyimpanan obat tradisional. (Khusus fasilitas produksi)\n4) memiliki kapasitas berlebih untuk menguji nonobat tradisional\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perencanaan produksi obat tradisional dan non obat tradisional yang dapat mencegah kemungkinan terjadinya kontaminasi silang. (Khusus untuk fasilitas produksi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Matriks data peralatan produksi yang digunakan bersama, mencakup: nama dan ID peralatan untuk tiap tahapan proses, nomor dokumen prosedur pembersihan, dan marker produk (jika ada). (Khusus untuk fasilitas produksi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Protap pembersihan peralatan dan ruangan yang akan digunakan untuk produksi bersama. (Khusus untuk fasilitas produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Protokol validasi pembersihan peralatan termasuk metode analisa yang digunakan dalam validasi pembersihan. (Khusus untuk fasilitas produksi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Protap dan layout penyimpanan bahan baku dan bahan kemas serta produk jadi untuk produk obat tradisional dan non obat tradisional yang akan diproduksi bersama. (Khusus untuk fasilitas produksi) "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perencanaan pengujian obat tradisional dan non obat tradisional yang dapat mencegah kemungkinan terjadinya kontaminasi silang. (Khusus untuk fasilitas pengujian)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Protokol dan laporan validasi pembersihan peralatan yang digunakan bersama serta protokol dan laporan validasi metode analisa yang digunakan. (Khusus untuk perpanjangan)\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Protokol dan laporan validasi pembersihan peralatan yang digunakan bersama serta protokol dan laporan validasi metode analisa yang digunakan. (Khusus untuk perpanjangan)\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perencanaan pengujian obat tradisional dan non obat tradisional yang dapat mencegah kemungkinan terjadinya kontaminasi silang. (Khusus untuk fasilitas pengujian)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Matriks data peralatan produksi yang digunakan bersama, mencakup: nama dan ID peralatan untuk tiap tahapan proses, nomor dokumen prosedur pembersihan, dan marker produk (jika ada). (Khusus untuk fasilitas produksi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Permohonan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Protokol validasi pembersihan peralatan termasuk metode analisa yang digunakan dalam validasi pembersihan. (Khusus untuk fasilitas produksi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Protap pembersihan peralatan dan ruangan yang akan digunakan untuk produksi bersama. (Khusus untuk fasilitas produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat CPOTB atau Sertifikat Pemenuhan Aspek CPOTB Bertahap minimal Tahap 2 untuk dari fasilitas yang akan digunakan bersama. (Khusus untuk Fasilitas produksi bagi UKOT/UMOT, Fasilitas Pengujian bagi UKOT/UMOT)\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perencanaan produksi obat tradisional dan non obat tradisional yang dapat mencegah kemungkinan terjadinya kontaminasi silang. (Khusus untuk fasilitas produksi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Formula produk yang akan diproduksi pada fasilitas bersama."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat CPOTB fasilitas yang akan digunakan bersama. (Khusus untuk fasilitas produksi IOT)                                            \r\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan Penanggung Jawab bahwa:  \n1) masih memiliki kapasitas berlebih untuk memproduksi non obat tradisional. (Khusus fasilitas produksi)\n2) bahan baku aktif dan bahan penolong yang digunakan harus mempunyai kualitas (sekurang kurangnya) pharmaceutical grade / food grade.\n3) produksi non obat tradisional tidak mempengaruhi pelaksanaan pengujian untuk memastikan mutu produk dan tidak mempengaruhi penyimpanan obat tradisional. (Khusus fasilitas produksi)\n4) memiliki kapasitas berlebih untuk menguji nonobat tradisional\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Protap dan layout penyimpanan bahan baku dan bahan kemas serta produk jadi untuk produk obat tradisional dan non obat tradisional yang akan diproduksi bersama. (Khusus untuk fasilitas produksi) "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional tidal terkontaminasi dengan Non Obat Tradisional."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional tidal terkontaminasi dengan Non Obat Tradisional."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional tidal terkontaminasi dengan Non Obat Tradisional."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional tidal terkontaminasi dengan Non Obat Tradisional."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

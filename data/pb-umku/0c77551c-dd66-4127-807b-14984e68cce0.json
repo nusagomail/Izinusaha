@@ -1,0 +1,92 @@
+{
+ "id": "0c77551c-dd66-4127-807b-14984e68cce0",
+ "kode": "063000000021",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penilaian Obat Pengembangan Baru"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "1353c83b-6398-585f-8728-e1eb0eb23f54",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Penilaian Obat Pengembangan Baru;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Persetujuan Pelaksanaan Uji Klinik."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Persetujuan Pelaksanaan Uji Klinik."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Penilaian Obat Pengembangan Baru;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan progres pengembangan obat yang dilakukan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan progres pengembangan obat yang dilakukan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan progres pengembangan obat yang dilakukan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan progres pengembangan obat yang dilakukan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "be1b2abd-79f7-4e73-b0b1-210a20590778",
+ "kode": "063000000076",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Perubahan Fasilitas Produksi Obat Tradisional"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "04274284-6000-5cd2-8250-e9c6bb92ab65",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung terkait perubahan administratif; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat CPOBAB terkait sebelumnya yang masih berlaku."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar perubahan fasilitas;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pengendalian perubahan dan dokumen pendukung terkait perubahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Sertifikasi Cara Pembuatan Obat Tradisional yang Baik."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Cara Pembuatan Obat Tradisional yang Baik berdasarkan hasil pemeriksaan oleh lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Cara Pembuatan Obat Bahan Alam yang Baik yang diatur oleh Kepala Badan Pengawas Obat dan Makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Cara Pembuatan Obat Bahan Alam yang Baik yang diatur oleh Kepala Badan Pengawas Obat dan Makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Cara Pembuatan Obat Bahan Alam yang Baik."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Cara Pembuatan Obat Bahan Alam yang Baik."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional sesuai dengan Sertifikat Pemenuhan Aspek CPOTB Secara Bertahap."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin produksi Obat Tradisional sesuai dengan Sertifikat Pemenuhan Aspek CPOTB Secara Bertahap."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

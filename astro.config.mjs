@@ -10,6 +10,6 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'never' },
   prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
-  integrations: [sitemap({ filter: (page) => !/\/404\/?$/.test(page) }), izinusahaHeaders()],
+  integrations: [sitemap({ filter: (page) => !/\/(404|tinjauan)\/?$/.test(page) }), izinusahaHeaders()],
   vite: { plugins: [tailwindcss()] },
 });

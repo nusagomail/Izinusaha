@@ -1,0 +1,326 @@
+{
+ "id": "dc1ec59d-35fe-494e-9ef5-a991e05006fa",
+ "kode": "063000000061",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan Penggunaan Fasilitas Pembuatan Obat "
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "01279e0e-23d7-5462-8b0f-ce74ecc3eb8e",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar perubahan fasilitas;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pengendalian perubahan dan dokumen pendukung terkait perubahan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kualifikasi/validasi terkait perubahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Sertifikasi Cara Pembuatan Obat yang Baik; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Cara Pembuatan Obat yang Baik berdasarkan hasil pemeriksaan oleh lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Sertifikasi Cara Pembuatan Obat yang Baik;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Cara Pembuatan Obat yang Baik."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kualifikasi/validasi terkait perubahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pengendalian perubahan dan dokumen pendukung terkait perubahan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar perubahan fasilitas;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikasi Cara Pembuatan Obat yang Baik."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikasi Cara Pembuatan Obat yang Baik."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Cara Pembuatan Obat yang Baik yang diatur oleh Kepala Badan Pengawas Obat dan Makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Cara Pembuatan Obat yang Baik yang diatur oleh Kepala Badan Pengawas Obat dan Makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan berusaha kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan berusaha kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan Dokumen Induk Industri Farmasi 6 (enam) bulan setelah terbit sertifikat dan 1 (satu) bulan sejak perubahan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan Dokumen Induk Industri Farmasi 6 (enam) bulan setelah terbit sertifikat dan 1 (satu) bulan sejak perubahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tercantum dalam Sertifikat CPOB."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tercantum dalam Sertifikat CPOB."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Wajib menotifikasi/mengajukan persetujuan perubahan fasilitas produksi yang telah tersertifikasi CPOB."
+    },
+    "id": {
+     "syarat_perizinan": "Wajib menotifikasi/mengajukan persetujuan perubahan fasilitas produksi yang telah tersertifikasi CPOB."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Perpanjangan Sertifikat CPOB wajib diajukan paling cepat 6 (enam) bulan dan paling lambat 4 (empat) bulan sebelum masa berlaku Sertifikat CPOB berakhir."
+    },
+    "id": {
+     "syarat_perizinan": "Perpanjangan Sertifikat CPOB wajib diajukan paling cepat 6 (enam) bulan dan paling lambat 4 (empat) bulan sebelum masa berlaku Sertifikat CPOB berakhir."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Cara Pembuatan Obat yang Baik Selama melakukan kegiatan produksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Cara Pembuatan Obat yang Baik Selama melakukan kegiatan produksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan produksi kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan meliputi:\na.Â Â Â  Laporan pemasukan dan penggunaan Bahan Aktif Obat, laporan produksi dan distribusi Obat, laporan produksi dan distribusi Bahan Aktif Obat, laporan realisasi ekspor dan impor Obat dan Bahan Aktif Obat;\nb.Â Â Â  Laporan pemasukan dan penggunaan Bahan Aktif Obat, laporan produksi dan distribusi Obat, laporan produksi dan distribusi Bahan Aktif Obat, untuk Narkotika, Psikotropika, Prekursor Farmasi, dan Obat-obat Tertentu;\nc.Â Â Â  Laporan realisasi ekspor dan impor Obat dan Bahan Aktif Obat untuk Narkotika;\nd.Â Â Â  Laporan realisasi ekspor dan impor Obat dan Bahan Aktif Obat untuk Psikotropika dan/atau Prekursor Farmasi; dan\ne.Â Â Â  Laporan data Industri Farmasi berisi informasi/ profil Industri Farmasi termasuk kegiatan produksi dan peralatan produksi yang digunakan.\n"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan produksi kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan meliputi:\na.Â Â Â  Laporan pemasukan dan penggunaan Bahan Aktif Obat, laporan produksi dan distribusi Obat, laporan produksi dan distribusi Bahan Aktif Obat, laporan realisasi ekspor dan impor Obat dan Bahan Aktif Obat;\nb.Â Â Â  Laporan pemasukan dan penggunaan Bahan Aktif Obat, laporan produksi dan distribusi Obat, laporan produksi dan distribusi Bahan Aktif Obat, untuk Narkotika, Psikotropika, Prekursor Farmasi, dan Obat-obat Tertentu;\nc.Â Â Â  Laporan realisasi ekspor dan impor Obat dan Bahan Aktif Obat untuk Narkotika;\nd.Â Â Â  Laporan realisasi ekspor dan impor Obat dan Bahan Aktif Obat untuk Psikotropika dan/atau Prekursor Farmasi; dan\ne.Â Â Â  Laporan data Industri Farmasi berisi informasi/ profil Industri Farmasi termasuk kegiatan produksi dan peralatan produksi yang digunakan.\n"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan dokumen induk industri farmasi"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan dokumen induk industri farmasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikasi Cara Pembuatan Obat yang Baik."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikasi Cara Pembuatan Obat yang Baik."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan berusaha kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan berusaha kepada kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan obat dan makanan sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Wajib menotifikasi/mengajukan persetujuan perubahan fasilitas produksi yang telah tersertifikasi CPOB."
+    },
+    "id": {
+     "syarat_perizinan": "Wajib menotifikasi/mengajukan persetujuan perubahan fasilitas produksi yang telah tersertifikasi CPOB."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Perpanjangan Sertifikat CPOB wajib diajukan paling cepat 6 (enam) bulan dan paling lambat 4 (empat) bulan sebelum masa berlaku Sertifikat CPOB berakhir."
+    },
+    "id": {
+     "syarat_perizinan": "Perpanjangan Sertifikat CPOB wajib diajukan paling cepat 6 (enam) bulan dan paling lambat 4 (empat) bulan sebelum masa berlaku Sertifikat CPOB berakhir."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tercantum dalam Sertifikat CPOB."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tercantum dalam Sertifikat CPOB."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Cara Pembuatan Obat yang Baik yang diatur oleh Kepala Badan Pengawas Obat dan Makanan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Cara Pembuatan Obat yang Baik yang diatur oleh Kepala Badan Pengawas Obat dan Makanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan Dokumen Induk Industri Farmasi 6 (enam) bulan setelah terbit sertifikat dan 1 (satu) bulan sejak perubahan."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan Dokumen Induk Industri Farmasi 6 (enam) bulan setelah terbit sertifikat dan 1 (satu) bulan sejak perubahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

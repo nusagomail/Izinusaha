@@ -1,10 +1,10 @@
 ---
 id: 8fdbb0b024ab
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
-dipakai: 6
+dipakai: 7
 ---
 
 <!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
@@ -12,4 +12,7 @@ Memiliki dokumen perencanaan tata letak Fasilitas pabrik/plant layout facilities
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Denah tata letak pabrik** (plant layout) yang menunjukkan tersedianya:
 
+- ruang produksi khusus;
+- ruang quality control.

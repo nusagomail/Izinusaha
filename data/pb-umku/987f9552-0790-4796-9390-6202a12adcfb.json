@@ -1,0 +1,1639 @@
+{
+ "id": "987f9552-0790-4796-9390-6202a12adcfb",
+ "kode": "018000000196",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin pendaftaran obat hewan (pendaftaran baru)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "100cc1ce-05c3-5159-8f1b-08d15da1b6da",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "18d21360-abe1-46fd-9852-01fc64a6855b",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki izin usaha importir dan/atau produsen obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil persetujuan penilai pendaftaran obat hewan (PPOH) dan/atau komisi obat hewan (KOH) terhadap dokumen teknis (dossier) obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat keamanan lingkungan dari Komisi Keamanan Hayati Produk Rekayasa Genetik, untuk obat hewan yang berasal dari produk rekayasa genetik/ genetically modified organism (GMO)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat hasil pengujian mutu dari Balai Besar Pengujian Mutu dan Sertifikasi Obat Hewan (BBPMSOH)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Khusus obat hewan produksi dalam negeri:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Sertifikat cara Pembuatan obat hewan yang baik (CPOHB) sesuai dengan ruang lingkup obat hewan yang didaftarkan</li>\n<li>Surat Pernyataan yang berisi kesanggupan menerapkan CPOHB dan memperoleh sertifikat CPOHB selambat lambatnya 1 tahun setelah nomor pendaftaran obat hewan pertama kali diterbitkan</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Khusus obat hewan impor:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Sertifikat keterangan asal (Certificate of Origin) yang dikeluarkan oleh lembaga berwenang di negara asal</li>\n<li>Sertifikat keterangan bebas jual (Certificate of Free Sale) yang dikeluarkan oleh lembaga berwenang di negara asal</li>\n<li>Sertifikat GMP (Certificate of Good Manufacturing Practices)/ sertifikat yang setara yang dikeluarkan oleh lembaga berwenang di negara asal</li>\n<li>Sertifikat GMO/Non-GMO (Certificate of GMO/nonGMO) untuk produk probiotik, enzim, asam amino dan biologik yang dikeluarkan oleh lembaga kompeten di negara asal</li>\n<li>Sertifikat registrasi (Certificate of Registration) yang dikeluarkan oleh otoritas berwenang di negara asal</li>\n<li>Dalam hal Sertifikat registrasi tidak diterbitkan oleh pemerintah negara asal, maka harus melampirkan (Veterinary health certificate/dokumen yg setara yang menyatakan bahwa berdasarkan peraturan di negara tersebut, produk tersebut tidak dipersyaratkan diregistrasi dan pemerintah negara asal melakukan pengawasan terkait mutu, khasiat dan keamanan produk tersebut, diterbitkan oleh pemerintah negara asal Butir 1. sampai dengan 6. disahkan oleh Perwakilan Republik Indonesia di negara tempat sertifikat dikeluarkan</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat penunjukan (Letter of Appointment) dari principal."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat hasil penilaian kesesuaian penerapan GMP (On-site review) untuk obat hewan yang didaftarkan untuk pertama kali merupakan obat hewan dengan ruang lingkup sediaan baru dan/atau berasal dari produsen/pabrik yang belum pernah melakukan pemasukan untuk sediaan yang akan didaftarkan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Khusus untuk obat hewan kontrak (toll manufacturing):\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Sertifikat CPOHB produsen obat hewan penerima kontrak  yang masih berlaku sesuai dengan bentuk sediaan Obat yang dikontrakkan</li>\n<li> Perjanjian kontrak toll manufacturing</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Khusus obat hewan lisensi\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Produsen obat hewan dalam negeri</li>\r\n<li>Perjanjian lisensi. antara pemberi lisensi dan penerima lisensi</li>\r\n<li>Sertifikat Good Manufacturing Practices (GMP) produsen obat hewan pemberi lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li>\r\n<li>Sertifikat CPOHB produsen obat hewan penerima lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li>\r\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "A. Pendaftaran Baru Sertifikat perizinan berusaha importir dan/atau produsen obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat hasil persetujuan Penilai Pendaftaran Obat Hewan (PPOH) dan/atau komisi obat hewan (KOH) terhadap dokumen teknis (dossier) obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat keamanan lingkungan dari Komisi Keamanan Hayati Produk Rekayasa Genetik, untuk obat hewan yang berasal dari produk rekayasa genetik/ genetically modified organism (GMO)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat hasil pengujian mutu dari Balai Besar Pengujian Mutu dan Sertifikasi Obat Hewan (BBPMSOH)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Khusus obat hewan produksi dalam negeri : Sertifikat Cara Pembuatan Obat Hewan yang Baik (CPOHB) sesuai dengan ruang lingkup obat hewan yang didaftarkan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus obat hewan impor:</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat keterangan asal (Certificate of Origin) yang dikeluarkan oleh lembaga berwenang di negara asal</li><li>Sertifikat keterangan bebas jual (Certificate of Free Sale) yang dikeluarkan oleh lembaga berwenang di negara asal atau Sertifikat keterangan bebas jual (Certificate of Free Sale) yang berasal dari minimal 2 (dua) negara maju, apabila pemerintah negara asal tidak menerbitkan Certificate of Free Sale</li><li>Sertifikat GMP (Certificate of Good Manufacturing Practices)/sertifikat setara yang dikeluarkan oleh lembaga berwenang di negara asal</li><li>Sertifikat GMO/Non GMO (Certificate of GMO/nonGMO)/ dokumen setara untuk produk probiotik, enzim, asam amino dan biologik yang dikeluarkan oleh lembaga kompeten di negara asal</li><li>Sertifikat registrasi (Certificate of Registration) yang dikeluarkan oleh otoritas berwenang di negara asal atau surat pernyataan dari pemerintah negara asal bahwa obat hewan tidak dipersyaratkan di registrasi di negara asal</li><li>Pengesahan untuk dokumen pada huruf a sampai dengan huruf e oleh Perwakilan Republik Indonesia di negara tempat sertifikat dikeluarkan</li><li>Surat penunjukan (Letter of Appointment) dari principal</li><li>Surat persetujuan kajian lapang obat hewan (Ondesk/Onsite review) untuk obat hewan yang didaftarkan untuk pertama kali merupakan obat hewan dengan ruang lingkup sediaan baru dan/atau berasal dari produsen/pabrik yang belum pernah melakukan pemasukan untuk sediaan yang akan didaftarkan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus untuk obat hewan kontrak (toll manufacturing):</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat CPOHB obat hewan penerima kontrak yang masih berlaku sesuai dengan bentuk sediaan Obat yang dikontrakkan</li><li>Perjanjian kontrak toll manufacturing dengan masa berlaku maksimal 5 tahun. Pemberi kontrak wajib memiliki pabrik bersertifikat CPOHB setelah masa berlaku perjanjian kontrak berakhir</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus obat hewan lisensi</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat perizinan berusaha produsen obat hewan</li><li>Perjanjian lisensi antara pemberi lisensi dan penerima lisensi</li><li>Sertifikat Good Manufacturing Practices (GMP) produsen obat hewan pemberi lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li><li>Sertifikat CPOHB produsen obat hewan penerima lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li><li>Dokumen induk obat hewan (Drug master file/DMF) dari pemberi lisensi</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "B. Pendaftaran Ulang Sertifikat nomor pendaftaran obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan dari pimpinan perusahaan bahwa tidak ada perubahan komposisi, lokasi pabrik, proses produksi, self life (umur simpan obat), rute pemberian, hewan target, dan/atau bahan kemasan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat hasil pengujian mutu dari Balai Besar Pengujian Mutu dan Sertifikasi Obat Hewan (BBPMSOH)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Khusus obat hewan produksi dalam negeri :"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Sertifikat CPOHB sesuai dengan ruang lingkup obat hewan yang didaftarkan Khusus obat hewan impor:</p><ol style=\"\"list-style-type: lower-alpha;\"\"><li>Sertifikat keterangan asal (Certificate of Origin) yang dikeluarkan oleh lembaga berwenang di negara asal</li><li>Sertifikat keterangan bebas jual (Certificate of Free Sale) yang dikeluarkan oleh lembaga berwenang di negara asal atau Sertifikat keterangan bebas jual (Certificate of Free Sale) yang berasal dari minimal 2 (dua) negara maju, apabila pemerintah negara asal tidak menerbitkan Certificate of Free Sale</li><li>Sertifikat GMP (Certificate of Good Manufacturing Practices)/sertifikat yang setara yang dikeluarkan oleh lembaga berwenang di negara asal</li><li>Sertifikat GMO/Non GMO (Certificate of GMO/nonGMO)/ dokumen setara untuk produk probiotik, enzim, asam amino dan biologik yang dikeluarkan oleh lembaga kompeten di negara asal</li><li>Sertifikat registrasi (Certificate of Registration) yang dikeluarkan oleh otoritas berwenang di negara asal atau surat pernyataan dari pemerintah negara asal bahwa obat hewan tidak dipersyaratkan di registrasi di negara asal</li><li>Pengesahan untuk dokumen pada huruf a sampai dengan huruf oleh Perwakilan Republik Indonesia di negara tempat sertifikat dikeluarkan</li><li>Surat penunjukan (letter of appointment) dari principal</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus obat hewan lisensi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Perjanjian lisensi antara pemberi lisensi dan penerima lisensi</li><li>Sertifikat GMP produsen obat hewan pemberi lisensi yang masih berlaku sesuai dengan bentuk hewan yang dilisensikan</li><li>Sertifikat CPOHB produsen obat hewan penerima lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>C. Persetujuan Perubahan Nomor Pendaftaran Obat Hewan Perubahan komposisi, lokasi pabrik, proses produksi, shelf life, rute pemberian, hewan target, dan/atau bahan kemasan</p><ol style=\"\"list-style-type: lower-alpha;\"\"><li>Sertifikat nomor pendaftaran obat hewan</li><li>Surat Hasil Persetujuan PPOH terhadap dokumen teknis (dossier) obat hewan</li><li>Sertifikat hasil pengujian mutu dari Balai Besar Pengujian Mutu dan Sertifikasi Obat Hewan (BBPMSOH)</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Perubahan indikasi, dan/atau waktu henti obat</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat Nomor Pendaftaran Obat Hewan</li><li>Surat Hasil Persetujuan PPOH terhadap dokumen teknis (dossier) obat hewan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Perubahan nama produk, nama pabrik, ukuran wadah/kemasan, dan/atau volume kemasan</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat Nomor Pendaftaran Obat Hewan</li><li>Surat Hasil Persetujuan terhadap dokumen teknis (dossier) obat hewan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Perubahan desain label/etiket</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat Nomor Pendaftaran Obat Hewan.</li><li>Dokumen justifikasi perubahan desain label/etik</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "D. Persetujuan Pengalihan Nomor Pendaftaran Obat Hewan Sertifikat Nomor Pendaftaran Obat Hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan dari pemohon sebagai pemilik nomor pendaftaran bahwa bersedia mengalihkan nomor pendaftaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan dari perusahaan penerima pengalihan nomor pendaftaran bahwa bersedia menerima pengalihan nomor pendaftaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Akta notaris tentang kesepakatan pengalihan nomor pendaftaran antara pemilik nomor pendaftaran dengan perusahaan penerima pengalihan nomor pendaftaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus pengalihan nomor pendaftaran produk dalam negeri:</p><ol style=\"list-style-type: lower-alpha;\"><li>Surat pernyataan dari penerima nomor pendaftaran bahwa obat hewan yang akan diproduksi tidak mengalami perubahan komposisi, lokasi pabrik, proses produksi, self life (umur simpan obat), indikasi, dan/atau rute pemberian</li><li>Sertifikat CPOHB produsen obat hewan penerima pengalihan nomor pendaftaran</li><li>Sertifikat hasil pengujian mutu dari BBPMSOH yang diterbitkan untuk obat hewan dari perusahaan penerima pengalihan nomor pendaftaran</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus pengalihan nomor pendaftaran produk impor:</p><ol style=\"list-style-type: lower-alpha;\"><li>Surat Pernyataan dari principal bahwa sudah tidak bekerja sama dengan perusahaan pemilik nomor pendaftaran, dan kerjasama dialihkan ke</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>perusahaan penerima pengalihan nomor pendaftaran: b. Letter of appointment dari principal ke perusahaan penerima pengalihan nomor pendaftaran\nKhusus pengalihan nomor pendaftaran produk impor ke produsen dalam negeri:</p><ol style=\"\"list-style-type: lower-alpha;\"\"><li>Dokumen induk obat hewan (Drug master file/DMF)</li><li>Surat pernyataan dari perusahaan penerima pengalihan nomor pendaftaran bahwa seluruh dokumen induk obat hewan beserta proses produksinya tidak ada perubahan dan masih sesuai formulasi yang didaftarkan. Apabila terjadi perubahan pada proses pembuatan formulasi, komposisi, dan hal pengawasan mutu maka harus didaftarkan sebagai produk baru</li><li>Surat pernyataan dari principal/produsen bahwa sudah tidak bekerjasama dengan perusahaan pemilik nomor pendaftaran dan proses produksi obat hewan dialihkan ke perusahaan penerima pengalihan nomor pendaftaran</li><li>Surat perjanjian pengalihan produksi obat hewan antara principal/produsen dengan penerima nomor pendaftaran</li><li>Sertifikat CPOHB produsen obat hewan penerima pengalihan nomor pendaftaran</li><li>Sertifikat hasil pengujian mutu dari BBPMSOH yang diterbitkan untuk obat hewan dari perusahaan penerima pengalihan nomor pendaftaran</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "E. Persetujuan Penggunaan Darurat Obat Hewan Sertifikat perizinan berusaha Produsen obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat pernyataan pendaftaran yang menyatakan antara lain:</p><ol style=\"list-style-type: lower-alpha;\"><li>Obat hewan yang didaftarkan dibutuhkan segera dalam rangka penanggulangan penyakit yang menyebabkan kematian hewan di beberapa wilayah dan belum ada alternatif pengobatan yang memadai</li><li>Bertanggungjawab terhadap mutu obat hewan</li><li>melakukan uji lapang untuk memastikan efektifitas dan keamanan</li><li>Melakukan monitoring efek samping obat hewan (MESOH)</li><li>Melaporkan realisasi produksi dan distribusi obat hewan selama persetujuan penggunaan darurat, serta laporan hasil MESOH kepada Direktur Jenderal Peternakan dan Kesehatan Hewan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Proposal uji lapang"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat hasil persetujuan PPOH dan/atau KOH terhadap dokumen teknis (dossier) obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikasi keamanan lingkungan dari Komisi Hayati Produk Rekayasa Genetik, untuk obat hewan yang berasal dari produk rekayasa genetic/genetically modified organism (GMO)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikasi CPOHB sesuai dengan ruang lingkup obat hewan yang didaftarkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat hasil pengujian mutu dari Balai Besar Pengujian Mutu dan Sertifikasi Obat Hewan (BBPMSOH)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Khusus obat hewan produksi dalam negeri :"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Perubahan desain label/etiket</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat Nomor Pendaftaran Obat Hewan.</li><li>Dokumen justifikasi perubahan desain label/etik</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat keamanan lingkungan dari Komisi Keamanan Hayati Produk Rekayasa Genetik, untuk obat hewan yang berasal dari produk rekayasa genetik/ genetically modified organism (GMO)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil persetujuan penilai pendaftaran obat hewan (PPOH) dan/atau komisi obat hewan (KOH) terhadap dokumen teknis (dossier) obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Perubahan nama produk, nama pabrik, ukuran wadah/kemasan, dan/atau volume kemasan</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat Nomor Pendaftaran Obat Hewan</li><li>Surat Hasil Persetujuan terhadap dokumen teknis (dossier) obat hewan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "E. Persetujuan Penggunaan Darurat Obat Hewan\nSertifikat perizinan berusaha Produsen obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Khusus obat hewan produksi dalam negeri : Sertifikat Cara Pembuatan Obat Hewan yang Baik (CPOHB) sesuai dengan ruang lingkup obat hewan yang didaftarkan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan dari perusahaan penerima pengalihan nomor pendaftaran bahwa bersedia menerima pengalihan nomor pendaftaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki izin usaha importir dan/atau produsen obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Khusus obat hewan lisensi\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Produsen obat hewan dalam negeri</li>\r\n<li>Perjanjian lisensi. antara pemberi lisensi dan penerima lisensi</li>\r\n<li>Sertifikat Good Manufacturing Practices (GMP) produsen obat hewan pemberi lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li>\r\n<li>Sertifikat CPOHB produsen obat hewan penerima lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li>\r\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus untuk obat hewan kontrak (toll manufacturing):</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat CPOHB obat hewan penerima kontrak yang masih berlaku sesuai dengan bentuk sediaan Obat yang dikontrakkan</li><li>Perjanjian kontrak toll manufacturing dengan masa berlaku maksimal 5 tahun. Pemberi kontrak wajib memiliki pabrik bersertifikat CPOHB setelah masa berlaku perjanjian kontrak berakhir</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Khusus obat hewan produksi dalam negeri:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Sertifikat cara Pembuatan obat hewan yang baik (CPOHB) sesuai dengan ruang lingkup obat hewan yang didaftarkan</li>\n<li>Surat Pernyataan yang berisi kesanggupan menerapkan CPOHB dan memperoleh sertifikat CPOHB selambat lambatnya 1 tahun setelah nomor pendaftaran obat hewan pertama kali diterbitkan</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>perusahaan penerima pengalihan nomor pendaftaran;\nb. Letter of appointment dari principal ke perusahaan penerima pengalihan nomor pendaftaran\nKhusus pengalihan nomor pendaftaran produk impor ke produsen dalam negeri:</p><ol style=\"list-style-type: lower-alpha;\"><li>Dokumen induk obat hewan (Drug master file/DMF)</li><li>Surat pernyataan dari perusahaan penerima pengalihan nomor pendaftaran bahwa seluruh dokumen induk obat hewan beserta proses produksinya tidak ada perubahan dan masih sesuai formulasi yang didaftarkan. Apabila terjadi perubahan pada proses pembuatan formulasi, komposisi, dan hal pengawasan mutu maka harus didaftarkan sebagai produk baru</li><li>Surat pernyataan dari principal/produsen bahwa sudah tidak bekerjasama dengan perusahaan pemilik nomor pendaftaran dan proses produksi obat hewan dialihkan ke perusahaan penerima pengalihan nomor pendaftaran</li><li>Surat perjanjian pengalihan produksi obat hewan antara principal/produsen dengan penerima nomor pendaftaran</li><li>Sertifikat CPOHB produsen obat hewan penerima pengalihan nomor pendaftaran</li><li>Sertifikat hasil pengujian mutu dari BBPMSOH yang diterbitkan untuk obat hewan dari perusahaan penerima pengalihan nomor pendaftaran</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat hasil penilaian kesesuaian penerapan GMP (On-site review) untuk obat hewan yang didaftarkan untuk pertama kali merupakan obat hewan dengan ruang lingkup sediaan baru dan/atau berasal dari produsen/pabrik yang belum pernah melakukan pemasukan untuk sediaan yang akan didaftarkan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan dari pimpinan perusahaan bahwa tidak ada perubahan komposisi, lokasi pabrik, proses produksi, self life (umur simpan obat), rute pemberian, hewan target, dan/atau bahan kemasan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikasi keamanan lingkungan dari Komisi Hayati Produk Rekayasa Genetik, untuk obat hewan yang berasal dari produk rekayasa genetic/genetically modified organism (GMO)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat keamanan lingkungan dari Komisi Keamanan Hayati Produk Rekayasa Genetik, untuk obat hewan yang berasal dari produk rekayasa genetik/ genetically modified organism (GMO)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat hasil persetujuan Penilai Pendaftaran Obat Hewan (PPOH) dan/atau komisi obat hewan (KOH) terhadap dokumen teknis (dossier) obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>C. Persetujuan Perubahan Nomor Pendaftaran Obat Hewan\nPerubahan komposisi, lokasi pabrik, proses produksi, shelf life, rute pemberian, hewan target, dan/atau bahan kemasan</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat nomor pendaftaran obat hewan</li><li>Surat Hasil Persetujuan PPOH terhadap dokumen teknis (dossier) obat hewan</li><li>Sertifikat hasil pengujian mutu dari Balai Besar Pengujian Mutu dan Sertifikasi Obat Hewan (BBPMSOH)</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Khusus untuk obat hewan kontrak (toll manufacturing):\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Sertifikat CPOHB produsen obat hewan penerima kontrak  yang masih berlaku sesuai dengan bentuk sediaan Obat yang dikontrakkan</li>\n<li> Perjanjian kontrak toll manufacturing</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus pengalihan nomor pendaftaran produk impor:</p><ol style=\"list-style-type: lower-alpha;\"><li>Surat Pernyataan dari principal bahwa sudah tidak bekerja sama dengan perusahaan pemilik nomor pendaftaran, dan kerjasama dialihkan ke</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan dari pemohon sebagai pemilik nomor pendaftaran bahwa bersedia mengalihkan nomor pendaftaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Akta notaris tentang kesepakatan pengalihan nomor pendaftaran antara pemilik nomor pendaftaran dengan perusahaan penerima pengalihan nomor pendaftaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat penunjukan (Letter of Appointment) dari principal."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "D. Persetujuan Pengalihan Nomor Pendaftaran Obat Hewan\nSertifikat Nomor Pendaftaran Obat Hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Perubahan indikasi, dan/atau waktu henti obat</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat Nomor Pendaftaran Obat Hewan</li><li>Surat Hasil Persetujuan PPOH terhadap dokumen teknis (dossier) obat hewan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Proposal uji lapang"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus obat hewan lisensi</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat perizinan berusaha produsen obat hewan</li><li>Perjanjian lisensi antara pemberi lisensi dan penerima lisensi</li><li>Sertifikat Good Manufacturing Practices (GMP) produsen obat hewan pemberi lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li><li>Sertifikat CPOHB produsen obat hewan penerima lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li><li>Dokumen induk obat hewan (Drug master file/DMF) dari pemberi lisensi</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "B. Pendaftaran Ulang\nSertifikat nomor pendaftaran obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat pernyataan pendaftaran yang menyatakan antara lain:</p><ol style=\"list-style-type: lower-alpha;\"><li>Obat hewan yang didaftarkan dibutuhkan segera dalam rangka penanggulangan penyakit yang menyebabkan kematian hewan di beberapa wilayah dan belum ada alternatif pengobatan yang memadai</li><li>Bertanggungjawab terhadap mutu obat hewan</li><li>melakukan uji lapang untuk memastikan efektifitas dan keamanan</li><li>Melakukan monitoring efek samping obat hewan (MESOH)</li><li>Melaporkan realisasi produksi dan distribusi obat hewan selama persetujuan penggunaan darurat, serta laporan hasil MESOH kepada Direktur Jenderal Peternakan dan Kesehatan Hewan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Sertifikat CPOHB sesuai dengan ruang lingkup obat hewan yang didaftarkan\nKhusus obat hewan impor:</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat keterangan asal (Certificate of Origin) yang dikeluarkan oleh lembaga berwenang di negara asal</li><li>Sertifikat keterangan bebas jual (Certificate of Free Sale) yang dikeluarkan oleh lembaga berwenang di negara asal atau Sertifikat keterangan bebas jual (Certificate of Free Sale) yang berasal dari minimal 2 (dua) negara maju, apabila pemerintah negara asal tidak menerbitkan Certificate of Free Sale</li><li>Sertifikat GMP (Certificate of Good Manufacturing Practices)/sertifikat yang setara yang dikeluarkan oleh lembaga berwenang di negara asal</li><li>Sertifikat GMO/Non GMO (Certificate of GMO/nonGMO)/ dokumen setara untuk produk probiotik, enzim, asam amino dan biologik yang dikeluarkan oleh lembaga kompeten di negara asal</li><li>Sertifikat registrasi (Certificate of Registration) yang dikeluarkan oleh otoritas berwenang di negara asal atau surat pernyataan dari pemerintah negara asal bahwa obat hewan tidak dipersyaratkan di registrasi di negara asal</li><li>Pengesahan untuk dokumen pada huruf a sampai dengan huruf oleh Perwakilan Republik Indonesia di negara tempat sertifikat dikeluarkan</li><li>Surat penunjukan (letter of appointment) dari principal</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikasi CPOHB sesuai dengan ruang lingkup obat hewan yang didaftarkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus pengalihan nomor pendaftaran produk dalam negeri:</p><ol style=\"list-style-type: lower-alpha;\"><li>Surat pernyataan dari penerima nomor pendaftaran bahwa obat hewan yang akan diproduksi tidak mengalami perubahan komposisi, lokasi pabrik, proses produksi, self life (umur simpan obat), indikasi, dan/atau rute pemberian</li><li>Sertifikat CPOHB produsen obat hewan penerima pengalihan nomor pendaftaran</li><li>Sertifikat hasil pengujian mutu dari BBPMSOH yang diterbitkan untuk obat hewan dari perusahaan penerima pengalihan nomor pendaftaran</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat hasil persetujuan PPOH dan/atau KOH terhadap dokumen teknis (dossier) obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus obat hewan impor:</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat keterangan asal (Certificate of Origin) yang dikeluarkan oleh lembaga berwenang di negara asal</li><li>Sertifikat keterangan bebas jual (Certificate of Free Sale) yang dikeluarkan oleh lembaga berwenang di negara asal atau Sertifikat keterangan bebas jual (Certificate of Free Sale) yang berasal dari minimal 2 (dua) negara maju, apabila pemerintah negara asal tidak menerbitkan Certificate of Free Sale</li><li>Sertifikat GMP (Certificate of Good Manufacturing Practices)/sertifikat setara yang dikeluarkan oleh lembaga berwenang di negara asal</li><li>Sertifikat GMO/Non GMO (Certificate of GMO/nonGMO)/ dokumen setara untuk produk probiotik, enzim, asam amino dan biologik yang dikeluarkan oleh lembaga kompeten di negara asal</li><li>Sertifikat registrasi (Certificate of Registration) yang dikeluarkan oleh otoritas berwenang di negara asal atau surat pernyataan dari pemerintah negara asal bahwa obat hewan tidak dipersyaratkan di registrasi di negara asal</li><li>Pengesahan untuk dokumen pada huruf a sampai dengan huruf e oleh Perwakilan Republik Indonesia di negara tempat sertifikat dikeluarkan</li><li>Surat penunjukan (Letter of Appointment) dari principal</li><li>Surat persetujuan kajian lapang obat hewan (Ondesk/Onsite review) untuk obat hewan yang didaftarkan untuk pertama kali merupakan obat hewan dengan ruang lingkup sediaan baru dan/atau berasal dari produsen/pabrik yang belum pernah melakukan pemasukan untuk sediaan yang akan didaftarkan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat hasil pengujian mutu dari Balai Besar Pengujian Mutu dan Sertifikasi Obat Hewan (BBPMSOH)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Khusus obat hewan lisensi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Perjanjian lisensi antara pemberi lisensi dan penerima lisensi</li><li>Sertifikat GMP produsen obat hewan pemberi lisensi yang masih berlaku sesuai dengan bentuk hewan yang dilisensikan</li><li>Sertifikat CPOHB produsen obat hewan penerima lisensi yang masih berlaku sesuai dengan bentuk sediaan obat hewan yang dilisensikan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "A. Pendaftaran Baru\nSertifikat perizinan berusaha importir dan/atau produsen obat hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat hasil pengujian mutu dari Balai Besar Pengujian Mutu dan Sertifikasi Obat Hewan (BBPMSOH)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Khusus obat hewan impor:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Sertifikat keterangan asal (Certificate of Origin) yang dikeluarkan oleh lembaga berwenang di negara asal</li>\n<li>Sertifikat keterangan bebas jual (Certificate of Free Sale) yang dikeluarkan oleh lembaga berwenang di negara asal</li>\n<li>Sertifikat GMP (Certificate of Good Manufacturing Practices)/ sertifikat yang setara yang dikeluarkan oleh lembaga berwenang di negara asal</li>\n<li>Sertifikat GMO/Non-GMO (Certificate of GMO/nonGMO) untuk produk probiotik, enzim, asam amino dan biologik yang dikeluarkan oleh lembaga kompeten di negara asal</li>\n<li>Sertifikat registrasi (Certificate of Registration) yang dikeluarkan oleh otoritas berwenang di negara asal</li>\n<li>Dalam hal Sertifikat registrasi tidak diterbitkan oleh pemerintah negara asal, maka harus melampirkan (Veterinary health certificate/dokumen yg setara yang menyatakan bahwa berdasarkan peraturan di negara tersebut, produk tersebut tidak dipersyaratkan diregistrasi dan pemerintah negara asal melakukan pengawasan terkait mutu, khasiat dan keamanan produk tersebut, diterbitkan oleh pemerintah negara asal Butir 1. sampai dengan 6. disahkan oleh Perwakilan Republik Indonesia di negara tempat sertifikat dikeluarkan</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang digunakan memenuhi standar keamanan, khasiat dan mutu obat hewan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan realisasi produksi, distribusi dan penggunaan obat hewan selama persetujuan penggunaan darurat</li><li>Melaporkan hasil monitoring efek samping obat hewan (MESOH) selama persetujuan penggunaan darurat</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang digunakan memenuhi standar keamanan, khasiat dan mutu obat hewan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan realisasi produksi, distribusi dan penggunaan obat hewan selama persetujuan penggunaan darurat</li><li>Melaporkan hasil monitoring efek samping obat hewan (MESOH) selama persetujuan penggunaan darurat</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang digunakan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang digunakan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan realisasi produksi, distribusi dan penggunaan obat hewan selama persetujuan penggunaan darurat"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan realisasi produksi, distribusi dan penggunaan obat hewan selama persetujuan penggunaan darurat"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan hasil monitoring efek samping obat hewan (MESOH) selama persetujuan penggunaan darurat"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan hasil monitoring efek samping obat hewan (MESOH) selama persetujuan penggunaan darurat"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang digunakan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang digunakan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang digunakan memenuhi standar keamanan, khasiat dan mutu obat hewan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan realisasi produksi, distribusi dan penggunaan obat hewan selama persetujuan penggunaan darurat</li><li>Melaporkan hasil monitoring efek samping obat hewan (MESOH) selama persetujuan penggunaan darurat</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang digunakan memenuhi standar keamanan, khasiat dan mutu obat hewan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan realisasi produksi, distribusi dan penggunaan obat hewan selama persetujuan penggunaan darurat</li><li>Melaporkan hasil monitoring efek samping obat hewan (MESOH) selama persetujuan penggunaan darurat</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan hasil monitoring efek samping obat hewan (MESOH) selama persetujuan penggunaan darurat"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan hasil monitoring efek samping obat hewan (MESOH) selama persetujuan penggunaan darurat"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan realisasi produksi, distribusi dan penggunaan obat hewan selama persetujuan penggunaan darurat"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan realisasi produksi, distribusi dan penggunaan obat hewan selama persetujuan penggunaan darurat"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin obat hewan yang diedarkan tidak melebihi waktu kadaluarsa nomor pendaftaran</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjamin obat hewan yang diedarkan memenuhi standar keamanan, khasiat dan mutu obat hewan</li><li>Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan</li><li>Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan</li><li>Melakukan tindak lanjut terhadap obat hewan produk kembalian (return) sesuai ketentuan</li><li>Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan</li><li>Menyampaikan laporan eksistensi nomor pendaftaran obat hewan per tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penarikan kembali (recall) obat hewan yang tidak sesuai ketentuan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat yang diedarkan mempunyai komposisi, isi atau kandungan yang sesuai dengan yang didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin obat hewan diedarkan memiliki penandaan/sticker, label dan tanda sesuai yang disetujui saat didaftarkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "3c0da883-1b8f-4753-8ece-147eb2de9647",
+  "kode": "018",
+  "localization": {
+   "id": {
+    "uraian": "Pertanian",
+    "deskripsi": "Kementerian Pertanian"
+   }
+  }
+ },
+ "version": "2025"
+}

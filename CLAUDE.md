@@ -77,6 +77,11 @@ npm run build    # astro check + tes unit + build
   statusnya `ditinjau`. Selain itu yang tampil teks asli OSS dengan label "belum disederhanakan".
 - Versi sederhana tidak boleh menambah syarat, angka, atau klaim yang tidak ada di teks asli.
 - `scripts/olah_data.py` aman dijalankan berulang: status, versi sederhana, dan data tinjauan tidak ditimpa.
+- Teks asli OSS selalu tetap tampil di bawah versi sederhana (bisa dibuka), dengan catatan bahwa teks asli yang berlaku.
+- Draf hanya tampil di situs pratinjau (localhost, `*.workers.dev`), dengan label "Draf". Halaman `/tinjauan/` di
+  pratinjau menjajarkan setiap draf dengan teks aslinya; halaman ini tidak dibuat di situs produksi.
+- Tes `tests/unit/teks.test.ts` menolak versi sederhana yang memuat angka yang tidak ada di teks asli, dan teks
+  `ditinjau` tanpa `ditinjau_oleh` dan `ditinjau_tanggal`.
 
 ## Git
 

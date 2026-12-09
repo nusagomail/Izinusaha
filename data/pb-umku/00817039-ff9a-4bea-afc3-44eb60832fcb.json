@@ -1,0 +1,185 @@
+{
+ "id": "00817039-ff9a-4bea-afc3-44eb60832fcb",
+ "kode": "024000000127",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat keterangan pendukung ekspor impor - surat keterangan research use only"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "d2e80efc-9201-41e2-8a0b-6f1740d09595",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rancangan penandaan RUO dan keterangan “hanya digunakan untuk tujuan non klinis” pada kemasan produk yang mudah terbaca"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Brosur/ katalog dan data pendukung lainnya mengenai produk"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat/ surat keterangan untuk produk RUO dari instansi yang berwenang di negara asal pabrikan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Ringkasan kegunaan dan cara penggunaan produk"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bermaterai cukup yang menyatakan kesediaan untuk memberikan laporan distribusi produk RUO"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Informasi produk meliputi nama produk, nomor katalog, nama pabrik dan jumlah produk yang akan diimpor dalam 2 (dua) tahun"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bermaterai cukup yang menyatakan produk hanya digunakan untuk penelitian pada manusia dan atau untuk tujuan non klinis"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan Pemanfaaatan Produk dalam waktu 1 (satu) bulan untuk Surat keterangan research use only"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan Pemanfaaatan Produk dalam waktu 1 (satu) bulan untuk Surat keterangan research use only"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan Pemanfaaatan Produk dalam waktu 1 (satu) bulan untuk Surat keterangan research use only"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan Pemanfaaatan Produk dalam waktu 1 (satu) bulan untuk Surat keterangan research use only"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan distribusi produk RUO"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan distribusi produk RUO"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

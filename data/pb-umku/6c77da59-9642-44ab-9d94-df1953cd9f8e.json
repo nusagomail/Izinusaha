@@ -1,0 +1,340 @@
+{
+ "id": "6c77da59-9642-44ab-9d94-df1953cd9f8e",
+ "kode": "024000000156",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Keterangan Apoteker Penanggung Jawab Industri Farmasi Bahan Obat"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "058322f7-4a6a-5b2d-89a8-527109604d38",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "62178250-d303-45f4-a366-8e8dc12c030b",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Tanda Registrasi Apoteker (STRA)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Ijazah apoteker"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Izin Praktek Apoteker (SIPA)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bekerja penuh"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat perjanjian kerja sama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti Penerimaan Negara Bukan Pajak (PNBP)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Izin Praktek Apoteker (SIPA)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat perjanjian kerja sama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti Penerimaan Negara Bukan Pajak (PNBP)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Ijazah apoteker"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bekerja penuh"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Tanda Registrasi Apoteker (STRA)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Surat Izin Praktik Apoteker yang diterbitkan oleh Pemerintah Daerah Kabupaten/Kota"
+    },
+    "id": {
+     "syarat_perizinan": "Surat Izin Praktik Apoteker yang diterbitkan oleh Pemerintah Daerah Kabupaten/Kota"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan farmakovigilans sesuai dengan ketentuan peraturan perundang-undangan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan farmakovigilans sesuai dengan ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memproduksi bahan obat sesuai standar dan persyaratan Farmakope Indonesia dan/atau standar lainnya yang diakui"
+    },
+    "id": {
+     "syarat_perizinan": "Memproduksi bahan obat sesuai standar dan persyaratan Farmakope Indonesia dan/atau standar lainnya yang diakui"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan kegiatan produksi dan penyaluran bahan obat setiap triwulan"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan kegiatan produksi dan penyaluran bahan obat setiap triwulan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan produksi dan penyaluran narkotika, psikotropika dan/atau prekursor farmasi setiap bulan (Jika ada produksi/penyaluran)"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan produksi dan penyaluran narkotika, psikotropika dan/atau prekursor farmasi setiap bulan (Jika ada produksi/penyaluran)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan investasi, rencana produksi dan kapasitas produksi setiap tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan investasi, rencana produksi dan kapasitas produksi setiap tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Surat permohonan pergantian apoteker penanggung jawab apabila terjadi perubahan atau pergantian apoteker penanggung jawab, produksi, pengawasan mutu, pemastian mutu, dan distribusi"
+    },
+    "id": {
+     "syarat_perizinan": "Surat permohonan pergantian apoteker penanggung jawab apabila terjadi perubahan atau pergantian apoteker penanggung jawab, produksi, pengawasan mutu, pemastian mutu, dan distribusi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan, meliputi:"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan, meliputi:"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan produksi dan penyaluran narkotika, psikotropika dan/atau prekursor farmasi setiap bulan (Jika ada produksi/penyaluran)"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan produksi dan penyaluran narkotika, psikotropika dan/atau prekursor farmasi setiap bulan (Jika ada produksi/penyaluran)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Surat Izin Praktik Apoteker yang diterbitkan oleh Pemerintah Daerah Kabupaten/Kota"
+    },
+    "id": {
+     "syarat_perizinan": "Surat Izin Praktik Apoteker yang diterbitkan oleh Pemerintah Daerah Kabupaten/Kota"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan investasi, rencana produksi dan kapasitas produksi setiap tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan investasi, rencana produksi dan kapasitas produksi setiap tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan kegiatan produksi dan penyaluran bahan obat setiap triwulan"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan kegiatan produksi dan penyaluran bahan obat setiap triwulan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan farmakovigilans sesuai dengan ketentuan peraturan perundang-undangan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan farmakovigilans sesuai dengan ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Surat Izin Praktik Apoteker yang diterbitkan oleh Pemerintah Daerah Kabupaten/Kota</p><ol style=\"list-style-type: lower-alpha;\"><li>Melakukan farmakovigilans sesuai dengan ketentuan peraturan perundang-undangan</li><li>Memproduksi bahan obat sesuai standar dan persyaratan Farmakope Indonesia dan/atau standar lainnya yang diakui</li><li>Menyampaikan laporan, meliputi:</li><li>Laporan kegiatan produksi dan penyaluran bahan obat setiap triwulan</li><li>Laporan produksi dan penyaluran narkotika, psikotropika dan/atau prekursor farmasi setiap bulan (Jika ada produksi/penyaluran)</li><li>Laporan investasi, rencana produksi dan kapasitas produksi setiap tahun</li><li>Surat Permohonan Pergantian Apoteker Penanggung Jawab</li><li>Apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab, Produksi, Pengawasan Mutu, Pemastian Mutu, dan Distribusi</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Surat Izin Praktik Apoteker yang diterbitkan oleh Pemerintah Daerah Kabupaten/Kota</p><ol style=\"list-style-type: lower-alpha;\"><li>Melakukan farmakovigilans sesuai dengan ketentuan peraturan perundang-undangan</li><li>Memproduksi bahan obat sesuai standar dan persyaratan Farmakope Indonesia dan/atau standar lainnya yang diakui</li><li>Menyampaikan laporan, meliputi:</li><li>Laporan kegiatan produksi dan penyaluran bahan obat setiap triwulan</li><li>Laporan produksi dan penyaluran narkotika, psikotropika dan/atau prekursor farmasi setiap bulan (Jika ada produksi/penyaluran)</li><li>Laporan investasi, rencana produksi dan kapasitas produksi setiap tahun</li><li>Surat Permohonan Pergantian Apoteker Penanggung Jawab</li><li>Apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab, Produksi, Pengawasan Mutu, Pemastian Mutu, dan Distribusi</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memproduksi bahan obat sesuai standar dan persyaratan Farmakope Indonesia dan/atau standar lainnya yang diakui"
+    },
+    "id": {
+     "syarat_perizinan": "Memproduksi bahan obat sesuai standar dan persyaratan Farmakope Indonesia dan/atau standar lainnya yang diakui"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab, Produksi, Pengawasan Mutu, Pemastian Mutu, dan Distribusi"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila terjadi Perubahan atau Pergantian Apoteker Penanggung Jawab, Produksi, Pengawasan Mutu, Pemastian Mutu, dan Distribusi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Surat permohonan pergantian apoteker penanggung jawab apabila terjadi perubahan atau pergantian apoteker penanggung jawab, produksi, pengawasan mutu, pemastian mutu, dan distribusi"
+    },
+    "id": {
+     "syarat_perizinan": "Surat permohonan pergantian apoteker penanggung jawab apabila terjadi perubahan atau pergantian apoteker penanggung jawab, produksi, pengawasan mutu, pemastian mutu, dan distribusi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

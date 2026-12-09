@@ -1,0 +1,338 @@
+{
+ "id": "c2fdcc08-b98f-4f90-9579-a30b1a534906",
+ "kode": "032000000007",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Pendaftaran Obat Ikan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "2b5f184d-6f20-578d-a276-29126e8f533c",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "NIB"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bahwa telah menerapkan prinsip CPOIB atau fotokopi sertifikat CPOIB"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Data teknis Obat Ikan yang meliputi:</p> <ol style=\"list-style-type: lower-alpha;\">\r\n<li>Formulir A (Komposisi Obat Ikan)</li>\r\n<li>Formulir B (Cara Pembuatan Obat Ikan)</li>\r\n<li>Formulir C (Pemeriksaan Obat Ikan)</li>\r\n<li>Formulir D (Pemeriksaaan Bahan Baku Obat Ikan)</li>\r\n<li>Formulir E (Pemeriksaan Stabilitas)</li>\r\n<li>Formulir F (Daya Farmakologi)</li>\r\n<li>Formulir G (Publikasi Ilmiah/Uji Lapang)</li>\r\n<li>Formulir H (Keterangan Tentang Wadah, Bungkus dan Tutup)</li>\r\n<li>Formulir I (Keterangan Tentang Penandaan)</li>\r\n<li>Formulir J (Keterangan lainnya untuk obat ikan yang berasal dari luar negeri) meliputi:\r\n<ol>\r\n<li>Surat keterangan asal (certificate of origin)</li>\r\n<li>Surat keterangan sudah diperjualbelikan (certificate of free sale)</li>\r\n<li>Certificate of Good Manufacturing Practice (GMP)</li>\r\n<li>Sertifikat bukan produk rekayasa genetika (Certificate Non Genetically Modified Organism), untuk obat ikan sediaan biologik yang bukan produk rekayasa genetika</li>\r\n<li>Surat penunjukan keagenan atau distributor (letter of appointment) dari produsen obat ikan di luar negeri kepada importir obat ikan di Indonesia.</li>\r\n</ol>\r\n</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pengujian mutu obat ikan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pengujian lapangan, untuk obat ikan yang memerlukan pengujian lapangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Fotokopi sertifikat keamanan hayati produk rekayasa genetik dari Komisi Keamanan Hayati, untuk obat ikan yang zat aktifnya atau salah satu zat aktifnya merupakan produk rekayasa genetika/Genetically Modified Organism (GMO)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat keterangan sudah diperjualbelikan (certificate of free sale)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat penunjukan keagenan atau distributor (letter of appointment) dari produsen obat ikan di luar negeri kepada importir obat ikan di indonesia"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sertifikat keamanan hayati produk rekayasa genetik dari komisi keamanan hayati, untuk obat ikan yang zat aktifnya atau salah satu zat aktifnya merupakan produk rekayasa genetika/genetically modified organism (GMO)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pengujian mutu obat ikan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sertifikat cara pembuatan obat ikan yang baik khusus bagi produsen obat ikan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "NIB"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Certificate of good manufacturing practice (gmp)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pengujian mutu obat ikan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen teknis obat ikan yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Formulir a (komposisi obat ikan)</li><li>Formulir b (cara pembuatan obat ikan)</li><li>Formulir c (pemeriksaan obat ikan)</li><li>Formulir d (pemeriksaaan bahan baku obat ikan)</li><li>Formulir e (pemeriksaan stabilitas)</li><li>Formulir f (daya farmakologi)</li><li>Formulir g (publikasi ilmiah/uji lapang)</li><li>Formulir h (keterangan tentang wadah, bungkus, dan tutup)</li><li>Formulir i (keterangan tentang penandaan) dan</li><li>Formulir j (keterangan lainnya untuk obat ikan yang berasal dari luar negeri) meliputi:</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bahwa telah menerapkan prinsip CPOIB atau fotokopi sertifikat CPOIB"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat keterangan asal (certificate of origin)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat bukan produk rekayasa genetika (certificate non genetically modified organism), untuk obat ikan sediaan biologik yang bukan produk rekayasa genetika dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pengujian lapangan, untuk obat ikan yang memerlukan pengujian lapangan dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Fotokopi sertifikat keamanan hayati produk rekayasa genetik dari Komisi Keamanan Hayati, untuk obat ikan yang zat aktifnya atau salah satu zat aktifnya merupakan produk rekayasa genetika/Genetically Modified Organism (GMO)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Data teknis Obat Ikan yang meliputi:</p> <ol style=\"list-style-type: lower-alpha;\">\r\n<li>Formulir A (Komposisi Obat Ikan)</li>\r\n<li>Formulir B (Cara Pembuatan Obat Ikan)</li>\r\n<li>Formulir C (Pemeriksaan Obat Ikan)</li>\r\n<li>Formulir D (Pemeriksaaan Bahan Baku Obat Ikan)</li>\r\n<li>Formulir E (Pemeriksaan Stabilitas)</li>\r\n<li>Formulir F (Daya Farmakologi)</li>\r\n<li>Formulir G (Publikasi Ilmiah/Uji Lapang)</li>\r\n<li>Formulir H (Keterangan Tentang Wadah, Bungkus dan Tutup)</li>\r\n<li>Formulir I (Keterangan Tentang Penandaan)</li>\r\n<li>Formulir J (Keterangan lainnya untuk obat ikan yang berasal dari luar negeri) meliputi:\r\n<ol>\r\n<li>Surat keterangan asal (certificate of origin)</li>\r\n<li>Surat keterangan sudah diperjualbelikan (certificate of free sale)</li>\r\n<li>Certificate of Good Manufacturing Practice (GMP)</li>\r\n<li>Sertifikat bukan produk rekayasa genetika (Certificate Non Genetically Modified Organism), untuk obat ikan sediaan biologik yang bukan produk rekayasa genetika</li>\r\n<li>Surat penunjukan keagenan atau distributor (letter of appointment) dari produsen obat ikan di luar negeri kepada importir obat ikan di Indonesia.</li>\r\n</ol>\r\n</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pengujian lapangan, untuk obat ikan yang memerlukan pengujian lapangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menyampaikan laporan secara tertulis yang meliputi:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>jumlah dan jenis obat ikan yang telah diproduksi dan diedarkan, untuk pembuatan obat ikan di dalam negeri;</li>\r\n<li>jumlah dan jenis obat ikan yang telah diedarkan, untuk pemasukan obat ikan dari luar negeri; dan</li>\r\n<li>jumlah dan jenis obat ikan yang ditarik dari peredaran atau dimusnahkan.</li>\r\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan laporan secara tertulis yang meliputi:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>jumlah dan jenis obat ikan yang telah diproduksi dan diedarkan, untuk pembuatan obat ikan di dalam negeri;</li>\r\n<li>jumlah dan jenis obat ikan yang telah diedarkan, untuk pemasukan obat ikan dari luar negeri; dan</li>\r\n<li>jumlah dan jenis obat ikan yang ditarik dari peredaran atau dimusnahkan.</li>\r\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan sertifikasi CPOIB khusus bagi produsen obat ikan."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan sertifikasi CPOIB khusus bagi produsen obat ikan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjaga konsistensi mutu obat ikan."
+    },
+    "id": {
+     "syarat_perizinan": "Menjaga konsistensi mutu obat ikan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan paling sedikit meliputi:\n- Jumlah dan jenis obat ikan yang telah diproduksi dan diedarkan, untuk pembuatan obat ikan di dalam negeri\n- Jumlah dan jenis obat ikan yang telah diedarkan, untuk pemasukan obat ikan dari luar negeri dan\n- Jumlah dan jenis obat ikan yang ditarik dari peredaran atau dimusnahkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan paling sedikit meliputi:\n- Jumlah dan jenis obat ikan yang telah diproduksi dan diedarkan, untuk pembuatan obat ikan di dalam negeri\n- Jumlah dan jenis obat ikan yang telah diedarkan, untuk pemasukan obat ikan dari luar negeri dan\n- Jumlah dan jenis obat ikan yang ditarik dari peredaran atau dimusnahkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjaga konsistensi mutu obat ikan."
+    },
+    "id": {
+     "syarat_perizinan": "Menjaga konsistensi mutu obat ikan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjaga konsistensi mutu obat ikan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjaga konsistensi mutu obat ikan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan sertifikasi CPOIB khusus bagi produsen obat ikan."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan sertifikasi CPOIB khusus bagi produsen obat ikan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menyampaikan laporan secara tertulis yang meliputi:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>jumlah dan jenis obat ikan yang telah diproduksi dan diedarkan, untuk pembuatan obat ikan di dalam negeri;</li>\r\n<li>jumlah dan jenis obat ikan yang telah diedarkan, untuk pemasukan obat ikan dari luar negeri; dan</li>\r\n<li>jumlah dan jenis obat ikan yang ditarik dari peredaran atau dimusnahkan.</li>\r\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan laporan secara tertulis yang meliputi:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>jumlah dan jenis obat ikan yang telah diproduksi dan diedarkan, untuk pembuatan obat ikan di dalam negeri;</li>\r\n<li>jumlah dan jenis obat ikan yang telah diedarkan, untuk pemasukan obat ikan dari luar negeri; dan</li>\r\n<li>jumlah dan jenis obat ikan yang ditarik dari peredaran atau dimusnahkan.</li>\r\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menyampaikan laporan paling sedikit meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Jumlah dan jenis obat ikan yang telah diproduksi dan diedarkan, untuk pembuatan obat ikan di dalam negeri</li><li>Jumlah dan jenis obat ikan yang telah diedarkan, untuk pemasukan obat ikan dari luar negeri dan</li><li>Jumlah dan jenis obat ikan yang ditarik dari peredaran atau dimusnahkan</li><li>Menjaga konsistensi mutu obat ikan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan laporan paling sedikit meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Jumlah dan jenis obat ikan yang telah diproduksi dan diedarkan, untuk pembuatan obat ikan di dalam negeri</li><li>Jumlah dan jenis obat ikan yang telah diedarkan, untuk pemasukan obat ikan dari luar negeri dan</li><li>Jumlah dan jenis obat ikan yang ditarik dari peredaran atau dimusnahkan</li><li>Menjaga konsistensi mutu obat ikan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "d63f36d7-15b1-4d8f-8f95-f0149e9f1e9a",
+  "kode": "032",
+  "localization": {
+   "id": {
+    "uraian": "Kelautan dan Perikanan",
+    "deskripsi": "Kementerian Kelautan dan Perikanan"
+   }
+  }
+ },
+ "version": "2025"
+}
