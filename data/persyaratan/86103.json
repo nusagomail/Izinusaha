@@ -1,0 +1,1219 @@
+{
+ "kode": "86103",
+ "judul": "Aktivitas Rumah Sakit Swasta",
+ "sumber": "https://oss.go.id/id/kbli/detail/027f44c2-b925-50fa-ae5f-9070de98c9cd",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "1498730b-7c61-51eb-9913-bc8ad2dba2a4",
+   "localization": {
+    "id": {
+     "uraian": "Rumah Sakit Swasta dengan jumlah tempat tidur lebih dari 250",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "027f44c2-b925-50fa-ae5f-9070de98c9cd",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Rumah Sakit Swasta",
+      "uraian": "Kelompok ini mencakup aktivitas perawatan kesehatan dan pengobatan fisik, baik untuk perawatan jalan maupun rawat inap (opname), yang dilakukan rumah sakit umum swasta, rumah bersalin swasta, serta rumah sakit khusus swasta."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "a2ac382d-f3c4-4af8-b10c-b1944e019751",
+      "localization": {
+       "id": {
+        "uraian": "Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, berlaku ketentuan Rumah Sakit yang didirikan oleh swasta harus berbentuk badan hukum yang kegiatan usahanya hanya bergerak di bidang perumahsakitan (<i>single purpose</i>), kecuali yang diselenggarakan oleh badan hukum yang bersifat nirlaba (Yayasan, Persyarikatan, Perkumpulan, dll), sebagaimana diatur dalam Peraturan Menteri Kesehatan Nomor 3 Tahun 2020 tentang Klasifikasi dan Perizinan Rumah Sakit pada Pasal 4 ayat (1) - (3)."
+       }
+      }
+     },
+     {
+      "id": "ee48cd21-526a-4809-a7a5-11deda910951",
+      "localization": {
+       "id": {
+        "uraian": "<p>Bidang Usaha Klinik Pratama:</p>\r\n<ul>\r\n<li>Rumah Bersalin Swasta,</li>\r\n<li><em>Clinic General Medical,</em></li>\r\n<li>Klinik Pengobatan Umum,</li>\r\n<li>Jasa Kesehatan Pemukiman <em>(Residential Health Services)</em>, dan</li>\r\n<li>Sarana Pelayanan Kesehatan Dasar</li>\r\n</ul>\r\n<p>Dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "83d28d4a-22d0-5510-ae9a-6856623996d9",
+     "kode": "86103-04-01",
+     "luas_lahan": null,
+     "jangka_waktu": "28",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "e7b9847b-fc65-5279-927d-2f0ae5ed0ea1",
+       "localization": {
+        "id": {
+         "uraian": "Mendapatkan akreditasi rumah sakit setelah beroperasi 2 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4770a116-c910-5d50-9e1b-a88033c2aebf",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan pelaporan melalui Sistem Informasi Rumah Sakit (SIMRS)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "594212bf-0f9d-53df-a8a2-8c2e8b8cc0b9",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki nomor register rumah sakit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c0d1fe6f-74d8-5fb4-9fb8-fbcae65d0c37",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan pengukuran indikator mutu (internal) 1 tahun sekali",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "c1561968-e03d-5b74-affa-21166a28a5d3",
+       "localization": {
+        "id": {
+         "uraian": "Administrasi umum, meliputi: dokumen badan hukum nirlaba atau profit, profil rumah sakit dan komitmen untuk melakukan akreditasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "abfd38ed-cea9-5cd2-b765-a2028b4921b5",
+       "localization": {
+        "id": {
+         "uraian": "Teknis, meliputi: dokumen studi kelayakan (feasibility study), dokumen detail engineering design dan master plan rumah sakit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a43b7992-cb17-5dcc-ba74-6a5f2b1481ea",
+       "localization": {
+        "id": {
+         "uraian": "Daftar bangunan, prasarana dan peralatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "91a54c1a-135a-5484-95b1-bedee2a3d93a",
+       "localization": {
+        "id": {
+         "uraian": "Rencana struktur organisasi sumber daya manusia dan daftar sumber daya manusia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "38c53fdd-6eda-5ada-9f65-d4101309ed09",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen pelayanan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "1a8c4576-10ee-526e-8203-6dbbd8b75c09",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "2bfc0d04-63b9-44e4-bda6-cdb93aab803e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "IZIN RUMAH SAKIT SWASTA"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "94fb6634-b56b-5f51-a134-f7f304fd1cbf",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9651064f-3f37-516b-8123-48092665235a",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+    "kode": "024",
+    "localization": {
+     "id": {
+      "uraian": "Kesehatan",
+      "deskripsi": "Kementerian Kesehatan"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "04cf1158-0b19-53a5-abdc-8a6c201716bd",
+   "localization": {
+    "id": {
+     "uraian": "Rumah Sakit Swasta dengan jumlah tempat tidur 201 sampai dengan 250",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "027f44c2-b925-50fa-ae5f-9070de98c9cd",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Rumah Sakit Swasta",
+      "uraian": "Kelompok ini mencakup aktivitas perawatan kesehatan dan pengobatan fisik, baik untuk perawatan jalan maupun rawat inap (opname), yang dilakukan rumah sakit umum swasta, rumah bersalin swasta, serta rumah sakit khusus swasta."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "a2ac382d-f3c4-4af8-b10c-b1944e019751",
+      "localization": {
+       "id": {
+        "uraian": "Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, berlaku ketentuan Rumah Sakit yang didirikan oleh swasta harus berbentuk badan hukum yang kegiatan usahanya hanya bergerak di bidang perumahsakitan (<i>single purpose</i>), kecuali yang diselenggarakan oleh badan hukum yang bersifat nirlaba (Yayasan, Persyarikatan, Perkumpulan, dll), sebagaimana diatur dalam Peraturan Menteri Kesehatan Nomor 3 Tahun 2020 tentang Klasifikasi dan Perizinan Rumah Sakit pada Pasal 4 ayat (1) - (3)."
+       }
+      }
+     },
+     {
+      "id": "ee48cd21-526a-4809-a7a5-11deda910951",
+      "localization": {
+       "id": {
+        "uraian": "<p>Bidang Usaha Klinik Pratama:</p>\r\n<ul>\r\n<li>Rumah Bersalin Swasta,</li>\r\n<li><em>Clinic General Medical,</em></li>\r\n<li>Klinik Pengobatan Umum,</li>\r\n<li>Jasa Kesehatan Pemukiman <em>(Residential Health Services)</em>, dan</li>\r\n<li>Sarana Pelayanan Kesehatan Dasar</li>\r\n</ul>\r\n<p>Dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "22ea3016-082b-5d90-88af-9c04e8d16a2f",
+     "kode": "86103-04-02",
+     "luas_lahan": null,
+     "jangka_waktu": "28",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "db7093f8-a5b6-5e8b-bb3b-1909c873a7a8",
+       "localization": {
+        "id": {
+         "uraian": "Mendapatkan akreditasi rumah sakit setelah beroperasi 2 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "92276c97-4941-50cf-8138-3a58f46451ef",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan pelaporan melalui Sistem Informasi Rumah Sakit (SIMRS)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0608729c-cf19-594e-b3d0-12fb6168f85f",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki nomor register rumah sakit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f3ef951e-4854-5400-a74d-f68857644161",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan pengukuran indikator mutu (internal) 1 tahun sekali",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "e785ba3c-7b91-5f37-b23f-71f59ddbf4dd",
+       "localization": {
+        "id": {
+         "uraian": "Administrasi umum, meliputi: dokumen badan hukum nirlaba atau profit, profil rumah sakit dan komitmen untuk melakukan akreditasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "46a59aef-9b2c-54ca-b5e2-b0e43220e47a",
+       "localization": {
+        "id": {
+         "uraian": "Teknis, meliputi: dokumen studi kelayakan (feasibility study), dokumen detail engineering design dan master plan rumah sakit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "936f4780-1530-5b71-a2a9-01a0ebc8805b",
+       "localization": {
+        "id": {
+         "uraian": "Daftar bangunan, prasarana dan peralatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9fe98b10-4604-52e1-9d9f-9abc6e5cabb9",
+       "localization": {
+        "id": {
+         "uraian": "Rencana struktur organisasi sumber daya manusia dan daftar sumber daya manusia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "983b44f8-f63b-55bc-9839-fada864c4acf",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen pelayanan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "936921db-7c16-5d98-afe8-f68684cd7bb0",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "2bfc0d04-63b9-44e4-bda6-cdb93aab803e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "IZIN RUMAH SAKIT SWASTA"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "b602742a-66e0-5db2-8695-bcc2dc177abd",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "00e93dc9-1368-5476-95be-e1117fe0e1a4",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+    "kode": "024",
+    "localization": {
+     "id": {
+      "uraian": "Kesehatan",
+      "deskripsi": "Kementerian Kesehatan"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "bfcaf6d2-cced-51ff-b54f-b882e94aa4ef",
+   "localization": {
+    "id": {
+     "uraian": "Rumah Sakit Swasta dengan jumlah tempat tidur 50 sampai dengan 200",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "027f44c2-b925-50fa-ae5f-9070de98c9cd",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Rumah Sakit Swasta",
+      "uraian": "Kelompok ini mencakup aktivitas perawatan kesehatan dan pengobatan fisik, baik untuk perawatan jalan maupun rawat inap (opname), yang dilakukan rumah sakit umum swasta, rumah bersalin swasta, serta rumah sakit khusus swasta."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "a2ac382d-f3c4-4af8-b10c-b1944e019751",
+      "localization": {
+       "id": {
+        "uraian": "Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, berlaku ketentuan Rumah Sakit yang didirikan oleh swasta harus berbentuk badan hukum yang kegiatan usahanya hanya bergerak di bidang perumahsakitan (<i>single purpose</i>), kecuali yang diselenggarakan oleh badan hukum yang bersifat nirlaba (Yayasan, Persyarikatan, Perkumpulan, dll), sebagaimana diatur dalam Peraturan Menteri Kesehatan Nomor 3 Tahun 2020 tentang Klasifikasi dan Perizinan Rumah Sakit pada Pasal 4 ayat (1) - (3)."
+       }
+      }
+     },
+     {
+      "id": "ee48cd21-526a-4809-a7a5-11deda910951",
+      "localization": {
+       "id": {
+        "uraian": "<p>Bidang Usaha Klinik Pratama:</p>\r\n<ul>\r\n<li>Rumah Bersalin Swasta,</li>\r\n<li><em>Clinic General Medical,</em></li>\r\n<li>Klinik Pengobatan Umum,</li>\r\n<li>Jasa Kesehatan Pemukiman <em>(Residential Health Services)</em>, dan</li>\r\n<li>Sarana Pelayanan Kesehatan Dasar</li>\r\n</ul>\r\n<p>Dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "2dc38aee-e8cc-5169-bbe4-f1c6f2d7a61f",
+     "kode": "86103-04-03",
+     "luas_lahan": null,
+     "jangka_waktu": "28",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "e869c2ef-afab-55aa-9e64-c564147c8187",
+       "localization": {
+        "id": {
+         "uraian": "Mendapatkan akreditasi rumah sakit setelah beroperasi 2 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f722bca5-d4fa-5092-a343-b50674516d25",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan pelaporan melalui Sistem Informasi Rumah Sakit (SIMRS)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f9e10604-38ba-54ca-83ef-1bc7b2e60198",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki nomor register rumah sakit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e852d28d-ccb1-5211-b946-f1cebe053e3c",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan pengukuran indikator mutu (internal) 1 tahun sekali",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "9371f965-aa60-578b-8c5c-0c8b7afe1d32",
+       "localization": {
+        "id": {
+         "uraian": "Administrasi umum, meliputi: dokumen badan hukum nirlaba atau profit, profil rumah sakit dan komitmen untuk melakukan akreditasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8cc89ed9-28d9-5650-a12d-e0ed4d7083ff",
+       "localization": {
+        "id": {
+         "uraian": "Teknis, meliputi: dokumen studi kelayakan (feasibility study), dokumen detail engineering design dan master plan rumah sakit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e5dc9a26-da48-5eeb-988a-c3597182f008",
+       "localization": {
+        "id": {
+         "uraian": "Daftar bangunan, prasarana dan peralatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d7733c4d-7035-55c9-b65b-c516dbe5e031",
+       "localization": {
+        "id": {
+         "uraian": "Rencana struktur organisasi sumber daya manusia dan daftar sumber daya manusia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "191dd58c-0f2a-5071-8d90-ca9bdc8bc518",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen pelayanan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 28,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "eb4a159a-0701-537a-bad8-8d51613c549e",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "2bfc0d04-63b9-44e4-bda6-cdb93aab803e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "IZIN RUMAH SAKIT SWASTA"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "fc10f9b2-f207-531b-b797-eab8389e24b5",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ba9c34c9-7117-5e34-b48d-dc9fe009f475",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+    "kode": "024",
+    "localization": {
+     "id": {
+      "uraian": "Kesehatan",
+      "deskripsi": "Kementerian Kesehatan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "7c1efbf2-ab0e-48e4-bae5-3fe547fb6804",
+   "kode": "024000000082",
+   "nama": "Izin penyelenggaraan bank penyimpanan sel, sel punca dan jaringan di RS"
+  },
+  {
+   "id": "e92de62c-9523-43e0-b899-8d7b8a1c7115",
+   "kode": "024000000083",
+   "nama": "Izin penyelenggaraan laboratorium pengolahan Sel dan sel punca untuk aplikasi klinis di RS"
+  },
+  {
+   "id": "7382cfdd-a2b0-44be-8536-f58661661707",
+   "kode": "024000000084",
+   "nama": "Izin penyelenggaraan penelitian berbasis pelayanan terapi sel punca"
+  },
+  {
+   "id": "0d539438-f1c5-4655-a634-b38aa767379e",
+   "kode": "024000000085",
+   "nama": "Izin penyelenggaraan transplantasi organ di rumah sakit"
+  },
+  {
+   "id": "47fa2c39-a095-467b-b77d-41b0396d376d",
+   "kode": "024000000087",
+   "nama": "Izin/penetapan pelayanan medis hiperbarik di RS"
+  },
+  {
+   "id": "4232525c-91e8-4888-9488-19c38df74c80",
+   "kode": "024000000088",
+   "nama": "Izin/penetapan penyelenggaraan pelayanan dialisis"
+  },
+  {
+   "id": "4e5742e3-f43b-49bd-b7b2-ee47718b02db",
+   "kode": "024000000095",
+   "nama": "Penetapan penyelenggaraan pemeriksaan kesehatan Calon Pekerja Migran Indonesia (CPMI) di klinik utama"
+  },
+  {
+   "id": "4d09fb3b-8e24-4973-b48f-a3c569ed6bb0",
+   "kode": "024000000101",
+   "nama": "Penyelenggaraan pelayanan kedokteran nuklir"
+  },
+  {
+   "id": "c62aaed3-49bf-4228-8aae-ecbe5bfc1d8f",
+   "kode": "024000000102",
+   "nama": "Penyelenggaraan pelayanan radioterapi level 1"
+  },
+  {
+   "id": "150d5e23-3252-4033-9e08-f82704638eb4",
+   "kode": "024000000103",
+   "nama": "Penyelenggaraan pelayanan reproduksi dengan bantuan atau kehamilan di luar cara alamiah"
+  },
+  {
+   "id": "cde0b8fd-9123-4875-9f87-00848e8474d1",
+   "kode": "024000000132",
+   "nama": "Surat persetujuan pelaksanaan uji klinik"
+  },
+  {
+   "id": "84cdf9ca-0e07-4d8a-808e-c7806de48d3c",
+   "kode": "024000000152",
+   "nama": "Unit Pengelola Darah (UPD) di Rumah Sakit"
+  },
+  {
+   "id": "c7530577-f356-4ea0-9c18-fdb496e88e34",
+   "kode": "024000000153",
+   "nama": "Penyelenggaraan Bank Plasma"
+  },
+  {
+   "id": "ef425158-bb05-44a2-aec8-4bcf5f348501",
+   "kode": "024000020151",
+   "nama": "Penyelenggaraan Bank Mata di Rumah Sakit"
+  },
+  {
+   "id": "52756bba-8abc-4d6a-99f2-61ca314667bf",
+   "kode": "026000000029",
+   "nama": "Jasa K3 Pemeriksaan/ Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja"
+  },
+  {
+   "id": "0c9c5ed5-e560-4fe4-8a23-db8df4943e9e",
+   "kode": "063000000002",
+   "nama": "Sertifikat Cara Pembuatan Obat yang Baik"
+  },
+  {
+   "id": "e3123fdf-cd15-426f-b08b-15fee8eb38a1",
+   "kode": "063000000004",
+   "nama": "Izin Edar Obat"
+  },
+  {
+   "id": "edc8da4c-81c2-4bd6-8051-04ee6949cec6",
+   "kode": "063000000022",
+   "nama": "Persetujuan Pelaksanaan Uji Klinik Obat"
+  },
+  {
+   "id": "dc1ec59d-35fe-494e-9ef5-a991e05006fa",
+   "kode": "063000000061",
+   "nama": "Persetujuan Penggunaan Fasilitas Pembuatan Obat "
+  },
+  {
+   "id": "f68d80d8-cd87-4336-a0cf-cffa2770bff9",
+   "kode": "085000000010",
+   "nama": "Izin Radiologi Diagnostik dan/atau Intervensional"
+  },
+  {
+   "id": "fda8e4e9-bebd-45a1-9af6-1249b3c24c99",
+   "kode": "085000000051",
+   "nama": "Izin Dekomisioning Fasilitas Kedokteran Nuklir Diagnostik In Vivo"
+  },
+  {
+   "id": "0179fb16-40bb-4ce2-aca1-a8c6a77bd8ca",
+   "kode": "085000000052",
+   "nama": "Izin Dekomisioning Fasilitas Kedokteran Nuklir Terapi"
+  },
+  {
+   "id": "521de435-d33e-46ec-b4ee-82470d98921c",
+   "kode": "085000000054",
+   "nama": "Izin Dekomisioning Fasilitas Produksi Radiofarmaka"
+  },
+  {
+   "id": "23b62d0f-d424-486c-ae87-a634f7446260",
+   "kode": "085000000055",
+   "nama": "Izin Dekomisioning Fasilitas Produksi Radioisotop dan Radiofarmaka"
+  },
+  {
+   "id": "9c834fe6-b92d-489e-8a7c-ac58d8db9ba6",
+   "kode": "085000000056",
+   "nama": "Izin Dekomisioning Fasilitas Radioterapi"
+  },
+  {
+   "id": "820cc5e0-6968-4757-bde9-93068a78d5f2",
+   "kode": "085000000067",
+   "nama": "Izin Konstruksi Fasilitas Kedokteran Nuklir Diagnostik In Vivo"
+  },
+  {
+   "id": "6b14367d-a1be-461a-97f6-0113e66097e1",
+   "kode": "085000000068",
+   "nama": "Izin Konstruksi Fasilitas Kedokteran Nuklir Terapi"
+  },
+  {
+   "id": "b64f2aa2-3d62-4ea7-8713-d59cdf65384b",
+   "kode": "085000000070",
+   "nama": "Izin Konstruksi Fasilitas Produksi Radiofarmaka"
+  },
+  {
+   "id": "09d97d8f-4baf-41e9-91bd-aab14e209a65",
+   "kode": "085000000071",
+   "nama": "Izin Konstruksi Fasilitas Produksi Radioisotop dan Radiofarmaka"
+  },
+  {
+   "id": "1c46a02a-9614-42df-a172-ee7b745cc0f6",
+   "kode": "085000000072",
+   "nama": "Izin Konstruksi Fasilitas Radioterapi"
+  },
+  {
+   "id": "35ee5971-120d-48b7-a40e-dece8434cb3e",
+   "kode": "085000000081",
+   "nama": "Izin Operasi Fasilitas Kedokteran Nuklir Diagnostik In Vivo"
+  },
+  {
+   "id": "fbb3e8ce-766d-4e7c-b349-f5885ccad167",
+   "kode": "085000000082",
+   "nama": "Izin Operasi Fasilitas Kedokteran Nuklir Terapi"
+  },
+  {
+   "id": "a5169072-72a4-4769-8f22-04cb166435fe",
+   "kode": "085000000084",
+   "nama": "Izin Operasi Fasilitas Produksi Radiofarmaka"
+  },
+  {
+   "id": "dabe6b7c-b6a1-4f89-a744-67dfc9572f58",
+   "kode": "085000000085",
+   "nama": "Izin Operasi Fasilitas Produksi Radioisotop dan Radiofarmaka"
+  },
+  {
+   "id": "e50371f8-b777-46e6-b905-5bdedf9c00b2",
+   "kode": "085000000086",
+   "nama": "Izin Operasi Fasilitas Radioterapi"
+  },
+  {
+   "id": "9a8b3a71-d1f9-4f49-a07b-456522196d7f",
+   "kode": "085000000103",
+   "nama": "Penggunaan untuk Kedokteran Nuklir Diagnostik In Vitro"
+  },
+  {
+   "id": "09a8e97c-eb08-4e06-bbd4-13469d53cb96",
+   "kode": "085000000104",
+   "nama": "Penggunaan yang Meliputi Radiologi Diagnostik untuk Pengukuran Densitas Tulang dan/atau Pesawat Gigi Intra Oral"
+  },
+  {
+   "id": "c7b6f5c0-77fb-4f6b-a767-c6aec1620e65",
+   "kode": "085000000110",
+   "nama": "Pernyataan Pembebasan Fasilitas Kedokteran Nuklir Diagnostik In Vivo"
+  },
+  {
+   "id": "bf6e8091-ea36-4ead-b633-94cce0992259",
+   "kode": "085000000111",
+   "nama": "Pernyataan Pembebasan Fasilitas Kedokteran Nuklir Terapi"
+  },
+  {
+   "id": "f021c16a-f61c-44d2-8d2a-c731444b38b8",
+   "kode": "085000000113",
+   "nama": "Pernyataan Pembebasan Fasilitas Produksi Radiofarmaka"
+  },
+  {
+   "id": "40c4680b-e245-4cf2-a960-85946c1e9390",
+   "kode": "085000000114",
+   "nama": "Pernyataan Pembebasan Fasilitas Produksi Radioisotop dan Radiofarmaka"
+  },
+  {
+   "id": "c94893ab-21a3-42e3-9bef-d999e9b23ad3",
+   "kode": "085000000115",
+   "nama": "Pernyataan Pembebasan Fasilitas Radioterapi"
+  }
+ ]
+}

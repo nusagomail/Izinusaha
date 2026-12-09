@@ -1,0 +1,480 @@
+{
+ "id": "4e5742e3-f43b-49bd-b7b2-ee47718b02db",
+ "kode": "024000000095",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penetapan penyelenggaraan pemeriksaan kesehatan Calon Pekerja Migran Indonesia (CPMI) di klinik utama"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "1ee29cb6-89a6-5dad-887f-5c6708464203",
+   "parameter": "Seluruh",
+   "kewenangan": "Gubernur"
+  },
+  {
+   "id": "32bbf44a-05d4-4e8c-ab64-ba090ad2356b",
+   "parameter": "seluruh",
+   "kewenangan": "Gubernur"
+  },
+  {
+   "id": "43f339f7-e554-5ed5-80a8-da3c6c3b67ae",
+   "parameter": "Pelayanan",
+   "kewenangan": "Gubernur"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perizinan Berusaha Rumah Sakit atau Klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen profil penyelenggaraan pemeriksaan kesehatan di rumah sakit atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar Alat yang Digunakan pada Pelayanan:\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Fisik dan Jiwa</li>\r\n<li>Laboratorium</li>\r\n<li>Radiologi</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "SDM:\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Surat Izin Praktik Dokter</li>\r\n<li>Surat Izin Praktik Dokter Spesialis Penyakit Dalam</li>\r\n<li>Surat Izin Praktik Dokter Spesialis Patologi Klinik</li>\r\n<li>Surat Izin Praktik Dokter Spesialis Radiologi</li>\r\n<li>Surat Izin Praktik Tenaga Kesehatan Lain</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Skema struktur organisasi yang dilengkapi dengan foto dan ditandatangani direktur rumah sakit atau klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen surat keterangan sudah beroperasional dalam pelayanan kesehatan sekurang-kurangnya 2 (dua) tahun dari kepala dinas kesehatan kabupaten/kota"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan khusus:\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Dokumen bukti kalibrasi alat</li>\r\n<li>Dokumen kerjasama untuk pengelolaan limbah</li>\r\n<li>Standar Prosedur Operasional untuk Pelayanan Fisik & Jiwa, Laboratorium, Radiologi, dan Pengelolaan Limbah</li>\r\n<li>Dokumen akreditasi rumah sakit atau pernyataan komitmen pelaku usaha klinik utama untuk melakukan akreditasi.</li>\r\n<li>Dokumen pernyataan untuk memasukan dan memperbaharui data sarana, prasarana dan peralatan kesehatan pada aplikasi sarana, prasarana dan alat kesehatan (ASPAK) milik Kementerian kesehatan</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "DOKUMEN SELF ASSESSMENT/PENGAWASAN SARANA PENYELENGGARA PEMERIKSAAN KESEHATAN CPMI"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha RS atau klinik utama yang masih berlaku"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Profil RS atau klinik utama untuk penyelenggaraan pemeriksaan kesehatan CPMI"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Self assesment penyelenggaraan pemeriksaan kesehatan CPMI di rumah sakit atau klinik utama."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen struktur organisasi RS atau klinik utama yang memasukkan paling sedikit penanggung jawab penyelenggaraan pemeriksaan kesehatan CPMI yang disahkan pimpinan RS atau klinik utama, termasuk dokumen uraian tugasnya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "SIP tenaga medis/ tenaga kesehatan yang bekerja untuk pemeriksaan kesehatan CPMI."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pengangkatan sebagai pegawai dan/atau perjanjian kerja sama antara pelaku usaha dengan pegawai RS atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen alur pemeriksaan kesehatan CPMI dan standar prosedur operasional kerja yang disahkan pimpinan RS atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti penyelenggaraan rekam medis elektronik milik RS atau klinik utama yang telah terintegrasi dengan sistem informasi kesehatan nasional"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti manifest pengelolaan limbah B3 cair dan padat di RS atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Data pendukung (jika diperlukan):"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen persyaratan perubahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Data pendukung (jika diperlukan):\nDokumen perjanjian kerja sama dengan fasilitas pelayanan kesehatan lain terkait pemeriksaan kesehatan CPMI di luar pelayanan yang dimiliki oleh RS atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha RS atau klinik utama yang masih berlaku"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "SDM:\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Surat Izin Praktik Dokter</li>\r\n<li>Surat Izin Praktik Dokter Spesialis Penyakit Dalam</li>\r\n<li>Surat Izin Praktik Dokter Spesialis Patologi Klinik</li>\r\n<li>Surat Izin Praktik Dokter Spesialis Radiologi</li>\r\n<li>Surat Izin Praktik Tenaga Kesehatan Lain</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Skema struktur organisasi yang dilengkapi dengan foto dan ditandatangani direktur rumah sakit atau klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti manifest pengelolaan limbah B3 cair dan padat di RS atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan khusus:\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Dokumen bukti kalibrasi alat</li>\r\n<li>Dokumen kerjasama untuk pengelolaan limbah</li>\r\n<li>Standar Prosedur Operasional untuk Pelayanan Fisik & Jiwa, Laboratorium, Radiologi, dan Pengelolaan Limbah</li>\r\n<li>Dokumen akreditasi rumah sakit atau pernyataan komitmen pelaku usaha klinik utama untuk melakukan akreditasi.</li>\r\n<li>Dokumen pernyataan untuk memasukan dan memperbaharui data sarana, prasarana dan peralatan kesehatan pada aplikasi sarana, prasarana dan alat kesehatan (ASPAK) milik Kementerian kesehatan</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pengangkatan sebagai pegawai dan/atau perjanjian kerja sama antara pelaku usaha dengan pegawai RS atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen surat keterangan sudah beroperasional dalam pelayanan kesehatan sekurang-kurangnya 2 (dua) tahun dari kepala dinas kesehatan kabupaten/kota"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perizinan Berusaha Rumah Sakit atau Klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen profil penyelenggaraan pemeriksaan kesehatan di rumah sakit atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "DOKUMEN SELF ASSESSMENT/PENGAWASAN SARANA PENYELENGGARA PEMERIKSAAN KESEHATAN CPMI"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen struktur organisasi RS atau klinik utama yang memasukkan paling sedikit penanggung jawab penyelenggaraan pemeriksaan kesehatan CPMI yang disahkan pimpinan RS atau klinik utama, termasuk dokumen uraian tugasnya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Self assesment penyelenggaraan pemeriksaan kesehatan CPMI di rumah sakit atau klinik utama."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "SIP tenaga medis/ tenaga kesehatan yang bekerja untuk pemeriksaan kesehatan CPMI."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar Alat yang Digunakan pada Pelayanan:\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Fisik dan Jiwa</li>\r\n<li>Laboratorium</li>\r\n<li>Radiologi</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen persyaratan perubahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Profil RS atau klinik utama untuk penyelenggaraan pemeriksaan kesehatan CPMI"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti penyelenggaraan rekam medis elektronik milik RS atau klinik utama yang telah terintegrasi dengan sistem informasi kesehatan nasional"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen alur pemeriksaan kesehatan CPMI dan standar prosedur operasional kerja yang disahkan pimpinan RS atau klinik utama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "28 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Standar pelayanan pemeriksaan kesehatan CPMI                                                        "
+    },
+    "id": {
+     "syarat_perizinan": "Standar pelayanan pemeriksaan kesehatan CPMI                                                        "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Nomor registrasi update/pembaharuan jika terjadi perubahan data.                                    "
+    },
+    "id": {
+     "syarat_perizinan": "Nomor registrasi update/pembaharuan jika terjadi perubahan data.                                    "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menginput data hasil pemeriksaan kesehatan CPMI pada rekam medis elektronik milik RS atau klinik utama yang telah terintegrasi dengan sistem informasi kesehatan nasional dan BP2MI sesuai ketentuan yang berlaku"
+    },
+    "id": {
+     "syarat_perizinan": "Menginput data hasil pemeriksaan kesehatan CPMI pada rekam medis elektronik milik RS atau klinik utama yang telah terintegrasi dengan sistem informasi kesehatan nasional dan BP2MI sesuai ketentuan yang berlaku"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pelaporan/ registrasi penyelenggaraan pemeriksaan kesehatan CPMI sesuai ketentuan yang berlaku"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pelaporan/ registrasi penyelenggaraan pemeriksaan kesehatan CPMI sesuai ketentuan yang berlaku"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Standar pelayanan pemeriksaan kesehatan CPMI                                                        "
+    },
+    "id": {
+     "syarat_perizinan": "Standar pelayanan pemeriksaan kesehatan CPMI                                                        "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pelaporan/ registrasi penyelenggaraan pemeriksaan kesehatan CPMI sesuai ketentuan yang berlaku"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pelaporan/ registrasi penyelenggaraan pemeriksaan kesehatan CPMI sesuai ketentuan yang berlaku"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "28 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Nomor registrasi update/pembaharuan jika terjadi perubahan data.                                    "
+    },
+    "id": {
+     "syarat_perizinan": "Nomor registrasi update/pembaharuan jika terjadi perubahan data.                                    "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menginput data hasil pemeriksaan kesehatan CPMI pada rekam medis elektronik milik RS atau klinik utama yang telah terintegrasi dengan sistem informasi kesehatan nasional dan BP2MI sesuai ketentuan yang berlaku"
+    },
+    "id": {
+     "syarat_perizinan": "Menginput data hasil pemeriksaan kesehatan CPMI pada rekam medis elektronik milik RS atau klinik utama yang telah terintegrasi dengan sistem informasi kesehatan nasional dan BP2MI sesuai ketentuan yang berlaku"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "28 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,160 @@
+{
+ "id": "ef425158-bb05-44a2-aec8-4bcf5f348501",
+ "kode": "024000020151",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penyelenggaraan Bank Mata di Rumah Sakit"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "13a71752-9b5e-4bb8-9ea9-6f95b0e78a2b",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "3d49cec3-8ef3-54e8-869c-e6d8b0d8825d",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha rumah sakit"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pembentukan bank mata di rumah sakit"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Profil Bank Mata di rumah sakit"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar sarana, prasarana, dan prosedur"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar peralatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar sumber daya manusia (SDM) dan struktur organisasi bank mata"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar sumber daya manusia (SDM) dan struktur organisasi bank mata"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar peralatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pembentukan bank mata di rumah sakit"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Profil Bank Mata di rumah sakit"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha rumah sakit"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar sarana, prasarana, dan prosedur"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "25 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pelaporan/ registrasi minimal 1 (satu) kali dalam setahun"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pelaporan/ registrasi minimal 1 (satu) kali dalam setahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "25 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pelaporan/ registrasi minimal 1 (satu) kali dalam setahun"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pelaporan/ registrasi minimal 1 (satu) kali dalam setahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "25 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

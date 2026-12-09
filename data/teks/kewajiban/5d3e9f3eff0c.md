@@ -1,0 +1,15 @@
+---
+id: 5d3e9f3eff0c
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Menyelenggarakan kegiatan pendidikan dan pelatihan keamanan penerbangan paling sedikit 2 (dua) kali dalam setahun
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

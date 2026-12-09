@@ -1,0 +1,1574 @@
+{
+ "kode": "86104",
+ "judul": "Aktivitas Klinik Pemerintah",
+ "sumber": "https://oss.go.id/id/kbli/detail/9f924df3-77aa-5c72-93f0-9fc323cdd46b",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "a9299f44-6f2b-5b3b-8d46-d036a80abe44",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh Klinik Pratama dan Klinik Utama Pemerintah",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "9f924df3-77aa-5c72-93f0-9fc323cdd46b",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Klinik Pemerintah",
+      "uraian": "Kelompok ini mencakup aktivitas perawatan kesehatan dan pengobatan fisik yang memberikan pelayanan kesehatan primer dan/atau pelayanan kesehatan lanjutan secara komprehensif, diselenggarakan oleh pemerintah pusat: kementerian/lembaga, kepolisian, angkatan bersenjata; atau oleh pemerintah daerah. Penggolongan kegiatan berdasarkan kemampuan pelayanan terdiri atas klinik pratama dan klinik utama, baik berupa rawat jalan atau rawat inap, termasuk klinik kesehatan swasta pemerintah khusus atlet."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "463783dc-6f9d-4795-9a95-d4def4bf69fc",
+      "localization": {
+       "id": {
+        "uraian": "Perizinan Berusaha dapat diproses melalui Sistem OSS Berbasis Risiko hanya bagi Pelaku Usaha “Pemerintah” yang berbadan hukum publik dengan bentuk Badan Layanan Umum (BLU) atau Badan Layanan Umum Daerah (BLUD)"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "65e4b4b6-6050-52ec-ab5e-6074b8c34be8",
+     "kode": "86104-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "25",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "0605f479-9a1a-55b0-916c-b78c63dd5522",
+       "localization": {
+        "id": {
+         "uraian": "Daftar SDM klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1c377697-227b-5f6b-9a37-02f116c34730",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen pendukung izin praktik tenaga medis/ tenaga kesehatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b69c4826-1e1a-5bd6-a7ab-8d8ca8aa8f82",
+       "localization": {
+        "id": {
+         "uraian": "Perjanjian kerja sama pengelolaan limbah B3",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7e28e5ff-b6ed-54d4-a9c3-a12ab65ba2aa",
+       "localization": {
+        "id": {
+         "uraian": "Profil klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a8b1a3dc-b92c-5e78-9c19-69dbb4495d5f",
+       "localization": {
+        "id": {
+         "uraian": "Self assesment klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c4d9557f-4e07-5cf2-a664-a1a53e3d2106",
+       "localization": {
+        "id": {
+         "uraian": "Daftar obat dan BMHP",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b4eb27eb-1595-550b-beaa-54e9f20dec47",
+       "localization": {
+        "id": {
+         "uraian": "Data pendukung (jika diperlukan): a. Dokumen mempekerjakan TKWNA b. Dokumen perpanjangan perizinan (perizinan sebelumnya, peraturan internal klinik/ kebijakan lain tentang penyelenggaraan klinik, bukti registrasi, kewajiban klinik lainnya) c. Dokumen perubahan perizinan (perizinan sebelumnya, surat keterangan alasan perubahan dari pemilik klinik, kewajiban klinik lainnya)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "f9337b56-867c-544d-b4e0-dee5d5d5a340",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan registrasi klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "87c87dd2-8018-52de-b53b-8e06181f9a8f",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan tata kelola klinik yang baik, termasuk pelayanan kesehatan diberikan sesuai standar pelayanan, standar prosedur operasional, dan standar profesi masing masing tenaga medis/ tenaga kesehatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4d316e14-44f1-517d-8a10-e666d659d06b",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan input/pembaharuan data di sistem informasi milik Kemenkes sesuai ketentuan yang berlaku (ASPAK, INM, DFO, dan lain sebagainya)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "08ded50f-a69b-584f-8b9f-1a54da6495ef",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan rekam medis elektronik di klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3c2277f3-05c9-58cb-8728-4c613607b2c6",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu dan keselamatan pasien serta melakukan akreditasi klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "05648054-7b69-547e-a893-e1e5611ff93d",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan hasil kegiatan klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2cad2f62-bbb8-5608-b55b-d150fda4a7e7",
+       "localization": {
+        "id": {
+         "uraian": "Mendukung pelaksanaan program nasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "5a8756c6-dfcc-5d15-914f-6ee710df5503",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ae3df875-8bb7-4a73-b653-f87455a3d96f",
+        "localization": {
+         "id": {
+          "nama_dokumen": "SERTIFIKAT STANDAR USAHA KLINIK"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "ee5e75b3-89ca-54b9-87ba-0f1cf500e0e6",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2f974a8f-fef7-5b12-8883-324d190f4067",
+        "local": {
+         "id": {
+          "uraian": "BLU/ BLUD",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "b0eb647b-607a-5948-a972-200891b679c6",
+     "kode": "86104-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "25",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "08083ff3-0c1e-5e87-832a-4e26d430d197",
+       "localization": {
+        "id": {
+         "uraian": "Profil klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e3a865ec-9505-5f81-ad97-31906858d98e",
+       "localization": {
+        "id": {
+         "uraian": "Self assesment klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "49fe2d61-af80-583f-a5d9-8029c3fe1f33",
+       "localization": {
+        "id": {
+         "uraian": "Daftar obat dan BMHP",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f2b433eb-17b7-5c05-8dbc-1e507b3c2532",
+       "localization": {
+        "id": {
+         "uraian": "Daftar SDM klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2fed4ad0-f068-5660-a1c7-97ca6bc720e5",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen pendukung izin praktik tenaga medis/ tenaga kesehatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1922d951-9453-5800-a9d0-fb631ece8545",
+       "localization": {
+        "id": {
+         "uraian": "Perjanjian kerja sama pengelolaan limbah B3",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "11dba62f-8b3f-5151-9b52-ec48bf71e0de",
+       "localization": {
+        "id": {
+         "uraian": "Data pendukung (jika diperlukan): a. Dokumen mempekerjakan TKWNA b. Dokumen perpanjangan perizinan (perizinan sebelumnya, peraturan internal klinik/ kebijakan lain tentang penyelenggaraan klinik, bukti registrasi, kewajiban klinik lainnya) c. Dokumen perubahan perizinan (perizinan sebelumnya, surat keterangan alasan perubahan dari pemilik klinik, kewajiban klinik lainnya)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "cbd74ac3-9fea-5a37-9b4d-3d97f4a098d2",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan registrasi klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0ebf429d-b32f-5789-8f47-02eb00ac1e4e",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan tata kelola klinik yang baik, termasuk pelayanan kesehatan diberikan sesuai standar pelayanan, standar prosedur operasional, dan standar profesi masing masing tenaga medis/ tenaga kesehatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c3f7a296-05ed-5fd1-a191-1192b5a760e4",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan input/pembaharuan data di sistem informasi milik Kemenkes sesuai ketentuan yang berlaku (ASPAK, INM, DFO, dan lain sebagainya)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "bf85a4e2-d5f5-5930-b562-368fa6520354",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan rekam medis elektronik di klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6fc57a8f-62cd-5e24-99d7-875c5515b72a",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu dan keselamatan pasien serta melakukan akreditasi klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "eb27f506-aa45-5a5a-9b75-df87e807e55c",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan hasil kegiatan klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4c259f42-40ca-5d57-a4da-b0acaf70c865",
+       "localization": {
+        "id": {
+         "uraian": "Mendukung pelaksanaan program nasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "3ac93d62-9c27-58a6-a9c0-876daa6601d3",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ae3df875-8bb7-4a73-b653-f87455a3d96f",
+        "localization": {
+         "id": {
+          "nama_dokumen": "SERTIFIKAT STANDAR USAHA KLINIK"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "1eb197f2-d01e-51d1-97a6-dc244735f055",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2f974a8f-fef7-5b12-8883-324d190f4067",
+        "local": {
+         "id": {
+          "uraian": "BLU/ BLUD",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "0f4c53df-380e-5294-a4e8-3b5b519662ee",
+     "kode": "86104-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "25",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "5de6173e-d757-50d2-b590-432ff0949b16",
+       "localization": {
+        "id": {
+         "uraian": "Profil klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "01e452f1-713d-5a79-bfd2-325b9dd294da",
+       "localization": {
+        "id": {
+         "uraian": "Self assesment klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "397dc1eb-a972-5673-93c9-6f6a88e107b5",
+       "localization": {
+        "id": {
+         "uraian": "Daftar obat dan BMHP",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "43dcb113-3988-532a-a357-e3d4e194b6c5",
+       "localization": {
+        "id": {
+         "uraian": "Daftar SDM klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e30d04de-173e-5178-b9c8-2f8274be95f8",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen pendukung izin praktik tenaga medis/ tenaga kesehatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7202bbdc-fde8-5575-b8f9-e169f490fcba",
+       "localization": {
+        "id": {
+         "uraian": "Perjanjian kerja sama pengelolaan limbah B3",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5a9954c3-5954-535c-b36c-b887e07169a8",
+       "localization": {
+        "id": {
+         "uraian": "Data pendukung (jika diperlukan): a. Dokumen mempekerjakan TKWNA b. Dokumen perpanjangan perizinan (perizinan sebelumnya, peraturan internal klinik/ kebijakan lain tentang penyelenggaraan klinik, bukti registrasi, kewajiban klinik lainnya) c. Dokumen perubahan perizinan (perizinan sebelumnya, surat keterangan alasan perubahan dari pemilik klinik, kewajiban klinik lainnya)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "03c9322b-cb83-51c9-b807-8d0ef786ceab",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan registrasi klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d0074881-5c6f-5b68-b23c-85e10640e5c9",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan tata kelola klinik yang baik, termasuk pelayanan kesehatan diberikan sesuai standar pelayanan, standar prosedur operasional, dan standar profesi masing masing tenaga medis/ tenaga kesehatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b3c4ce42-f1cd-5a3f-8376-08a113a5a2b0",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan input/pembaharuan data di sistem informasi milik Kemenkes sesuai ketentuan yang berlaku (ASPAK, INM, DFO, dan lain sebagainya)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b8391222-e346-5e45-b957-37ae8f9aeb68",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan rekam medis elektronik di klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c185ac83-a50c-5fe1-89d9-d0b6f549e0ec",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu dan keselamatan pasien serta melakukan akreditasi klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7db67a16-8830-5415-a062-d5c0fe73e0b8",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan hasil kegiatan klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9c91dd32-b1b6-592c-b136-0b9136792c8a",
+       "localization": {
+        "id": {
+         "uraian": "Mendukung pelaksanaan program nasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "ff719aaa-60ad-5363-a592-4cc52c40ba37",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ae3df875-8bb7-4a73-b653-f87455a3d96f",
+        "localization": {
+         "id": {
+          "nama_dokumen": "SERTIFIKAT STANDAR USAHA KLINIK"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "3b66db86-820e-5243-98bd-9d13635a9417",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2f974a8f-fef7-5b12-8883-324d190f4067",
+        "local": {
+         "id": {
+          "uraian": "BLU/ BLUD",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "ba23a18e-66bd-5c20-b67b-a93d645eb4f7",
+     "kode": "86104-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "25",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "1f4a0584-189a-590a-9cb1-ab76ed712dd4",
+       "localization": {
+        "id": {
+         "uraian": "Profil klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "851c559b-2acb-5476-8b93-39c107ffead1",
+       "localization": {
+        "id": {
+         "uraian": "Self assesment klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1f15ee5f-032f-5320-b950-c45b4de3b0df",
+       "localization": {
+        "id": {
+         "uraian": "Daftar obat dan BMHP",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a87252c6-6deb-536f-84b5-f87b7c06198f",
+       "localization": {
+        "id": {
+         "uraian": "Daftar SDM klinik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7df809e1-35fb-518d-a68f-83e9cf16e363",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen pendukung izin praktik tenaga medis/ tenaga kesehatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "618f688d-1609-5507-922b-1842c029a518",
+       "localization": {
+        "id": {
+         "uraian": "Perjanjian kerja sama pengelolaan limbah B3",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "945e3339-fca6-58c7-8a57-ffd969bd8940",
+       "localization": {
+        "id": {
+         "uraian": "Data pendukung (jika diperlukan): a. Dokumen mempekerjakan TKWNA b. Dokumen perpanjangan perizinan (perizinan sebelumnya, peraturan internal klinik/ kebijakan lain tentang penyelenggaraan klinik, bukti registrasi, kewajiban klinik lainnya) c. Dokumen perubahan perizinan (perizinan sebelumnya, surat keterangan alasan perubahan dari pemilik klinik, kewajiban klinik lainnya)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "5eb5221f-84c9-5590-9bcb-5c8dbba679cf",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan registrasi klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7e8e6183-8d63-599b-8d45-2254e4a068d5",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan tata kelola klinik yang baik, termasuk pelayanan kesehatan diberikan sesuai standar pelayanan, standar prosedur operasional, dan standar profesi masing masing tenaga medis/ tenaga kesehatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5d64f38d-d0be-57ea-94fd-731b611a0f99",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan input/pembaharuan data di sistem informasi milik Kemenkes sesuai ketentuan yang berlaku (ASPAK, INM, DFO, dan lain sebagainya)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fd1363a3-4b86-50dd-ad25-2840d9bbe025",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan rekam medis elektronik di klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "96bbfa19-1e64-5589-9b5b-32f985b46e63",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu dan keselamatan pasien serta melakukan akreditasi klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0e30c49c-e236-5a62-bb68-f558aebd0029",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan hasil kegiatan klinik sesuai ketentuan yang berlaku",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a2a1dc05-8e91-5dc3-8c68-124d3d314616",
+       "localization": {
+        "id": {
+         "uraian": "Mendukung pelaksanaan program nasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 25,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "1e6b1976-fde7-59b8-af3f-6f8c2240bb38",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ae3df875-8bb7-4a73-b653-f87455a3d96f",
+        "localization": {
+         "id": {
+          "nama_dokumen": "SERTIFIKAT STANDAR USAHA KLINIK"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "5ac82ffb-24d0-5d6e-b82c-36e46840340f",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8f37a0c3-aa04-561b-80ab-cdd192d8702d",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2f974a8f-fef7-5b12-8883-324d190f4067",
+        "local": {
+         "id": {
+          "uraian": "BLU/ BLUD",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+    "kode": "024",
+    "localization": {
+     "id": {
+      "uraian": "Kesehatan",
+      "deskripsi": "Kementerian Kesehatan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "47fa2c39-a095-467b-b77d-41b0396d376d",
+   "kode": "024000000087",
+   "nama": "Izin/penetapan pelayanan medis hiperbarik di RS"
+  },
+  {
+   "id": "4232525c-91e8-4888-9488-19c38df74c80",
+   "kode": "024000000088",
+   "nama": "Izin/penetapan penyelenggaraan pelayanan dialisis"
+  },
+  {
+   "id": "4e5742e3-f43b-49bd-b7b2-ee47718b02db",
+   "kode": "024000000095",
+   "nama": "Penetapan penyelenggaraan pemeriksaan kesehatan Calon Pekerja Migran Indonesia (CPMI) di klinik utama"
+  },
+  {
+   "id": "c7530577-f356-4ea0-9c18-fdb496e88e34",
+   "kode": "024000000153",
+   "nama": "Penyelenggaraan Bank Plasma"
+  },
+  {
+   "id": "52756bba-8abc-4d6a-99f2-61ca314667bf",
+   "kode": "026000000029",
+   "nama": "Jasa K3 Pemeriksaan/ Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja"
+  },
+  {
+   "id": "f68d80d8-cd87-4336-a0cf-cffa2770bff9",
+   "kode": "085000000010",
+   "nama": "Izin Radiologi Diagnostik dan/atau Intervensional"
+  },
+  {
+   "id": "fda8e4e9-bebd-45a1-9af6-1249b3c24c99",
+   "kode": "085000000051",
+   "nama": "Izin Dekomisioning Fasilitas Kedokteran Nuklir Diagnostik In Vivo"
+  },
+  {
+   "id": "0179fb16-40bb-4ce2-aca1-a8c6a77bd8ca",
+   "kode": "085000000052",
+   "nama": "Izin Dekomisioning Fasilitas Kedokteran Nuklir Terapi"
+  },
+  {
+   "id": "820cc5e0-6968-4757-bde9-93068a78d5f2",
+   "kode": "085000000067",
+   "nama": "Izin Konstruksi Fasilitas Kedokteran Nuklir Diagnostik In Vivo"
+  },
+  {
+   "id": "6b14367d-a1be-461a-97f6-0113e66097e1",
+   "kode": "085000000068",
+   "nama": "Izin Konstruksi Fasilitas Kedokteran Nuklir Terapi"
+  },
+  {
+   "id": "35ee5971-120d-48b7-a40e-dece8434cb3e",
+   "kode": "085000000081",
+   "nama": "Izin Operasi Fasilitas Kedokteran Nuklir Diagnostik In Vivo"
+  },
+  {
+   "id": "fbb3e8ce-766d-4e7c-b349-f5885ccad167",
+   "kode": "085000000082",
+   "nama": "Izin Operasi Fasilitas Kedokteran Nuklir Terapi"
+  },
+  {
+   "id": "9a8b3a71-d1f9-4f49-a07b-456522196d7f",
+   "kode": "085000000103",
+   "nama": "Penggunaan untuk Kedokteran Nuklir Diagnostik In Vitro"
+  },
+  {
+   "id": "09a8e97c-eb08-4e06-bbd4-13469d53cb96",
+   "kode": "085000000104",
+   "nama": "Penggunaan yang Meliputi Radiologi Diagnostik untuk Pengukuran Densitas Tulang dan/atau Pesawat Gigi Intra Oral"
+  },
+  {
+   "id": "c7b6f5c0-77fb-4f6b-a767-c6aec1620e65",
+   "kode": "085000000110",
+   "nama": "Pernyataan Pembebasan Fasilitas Kedokteran Nuklir Diagnostik In Vivo"
+  },
+  {
+   "id": "bf6e8091-ea36-4ead-b633-94cce0992259",
+   "kode": "085000000111",
+   "nama": "Pernyataan Pembebasan Fasilitas Kedokteran Nuklir Terapi"
+  },
+  {
+   "id": "150d5e23-3252-4033-9e08-f82704638eb4",
+   "kode": "024000000103",
+   "nama": "Penyelenggaraan pelayanan reproduksi dengan bantuan atau kehamilan di luar cara alamiah"
+  }
+ ]
+}

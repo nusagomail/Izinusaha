@@ -18,7 +18,7 @@ export interface Baris {
   kodeOss: string;
   skala: Skala;
   risiko: Risiko;
-  perizinan: 'NIB' | 'Sertifikat Standar' | 'Izin';
+  perizinan: 'NIB' | 'Sertifikat Standar' | 'Izin' | 'Izin dan Sertifikat Standar';
   kewenangan: { instansi: string; parameter: string }[];
   persyaratan: Item[];
   kewajiban: Item[];

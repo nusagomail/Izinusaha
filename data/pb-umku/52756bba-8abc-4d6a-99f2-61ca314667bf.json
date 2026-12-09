@@ -1,0 +1,490 @@
+{
+ "id": "52756bba-8abc-4d6a-99f2-61ca314667bf",
+ "kode": "026000000029",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Jasa K3 Pemeriksaan/ Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0372610c-05f6-4057-bd53-812bd38a38e0",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "095150c3-fff7-5396-9cb9-7b1e00bd6c2e",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Formulir data teknis Jasa K3 Pemeriksaan/ Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Foto Pengurus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Berita Acara Pemeriksaan Lapangan oleh Pengawas "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan Dokter Pemeriksa Kesehatan Tenaga Kerja Bekerja Penuh di Perusahaan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Salinan Surat Penunjukan Dokter Pemeriksa Kesehatan Tenaga Kerja Perusahaan dengan masa berlaku sekurang-kurangnya 6 bulan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat Kalibrasi Peralatan Pemeriksaan Kesehatan/Pelayanan Kesehatan Kerja"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat Kalibrasi Peralatan Laboratorium Klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat Kalibrasi Spirometer dan Audiometer"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti Kepemilikan atau Bukti Kerjasama Fasilitas Pemeriksaaan Kadar Bahan Kimia seperti logam berat/ pelarut dalam darah atau urine (Monitoring Biologi) "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Fasilitas Lain untuk Pemeriksaan Spesifik Lainnya (bila ada)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan Pelaku Usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Fasilitas Lain untuk Pemeriksaan Spesifik Lainnya (bila ada)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Salinan Surat Penunjukan Dokter Pemeriksa Kesehatan Tenaga Kerja Perusahaan dengan masa berlaku sekurang-kurangnya 6 (enam) bulan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat kalibrasi peralatan audiometri dan spirometri"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat Kalibrasi Peralatan Laboratorium Klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Salinan Surat Penunjukan Dokter Pemeriksa Kesehatan Tenaga Kerja Perusahaan dengan masa berlaku sekurang-kurangnya 6 bulan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat Kalibrasi Spirometer dan Audiometer"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti kepemilikan atau bukti kerjasama fasilitas pemeriksaan kadar bahan kimia seperti logam berat/pelarut dalam darah atau urin (monitoring biologi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Berita Acara Pemeriksaan Lapangan oleh Pengawas Ketenagakerjaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Formulir data teknis Jasa K3 Pemeriksaan/ Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat Kalibrasi Peralatan Pemeriksaan Kesehatan/Pelayanan Kesehatan Kerja"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan Dokter Pemeriksa Kesehatan Tenaga Kerja untuk Bekerja Penuh di Perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin operasional Fasilitas layanan kesehatan yang masih berlaku"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat kalibrasi peralatan rontgen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti Kepemilikan atau Bukti Kerjasama Fasilitas Pemeriksaaan Kadar Bahan Kimia seperti logam berat/ pelarut dalam darah atau urine (Monitoring Biologi) "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Foto Pengurus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan Dokter Pemeriksa Kesehatan Tenaga Kerja Bekerja Penuh di Perusahaan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Berita Acara Pemeriksaan Lapangan oleh Pengawas "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat peralatan laboratorium klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Kegiatan Pemeriksaan/ Pengujian dan/atau Pelayanan Kesehatan Kerja;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Kegiatan Pemeriksaan/ Pengujian dan/atau Pelayanan Kesehatan Kerja;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Membuat kontrak kerja dengan pemberi kerja yang isinya antara lain memuat secara jelas hak dan kewajiban;"
+    },
+    "id": {
+     "syarat_perizinan": "Membuat kontrak kerja dengan pemberi kerja yang isinya antara lain memuat secara jelas hak dan kewajiban;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memelihara dokumen kegiatan;"
+    },
+    "id": {
+     "syarat_perizinan": "Memelihara dokumen kegiatan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menggunakan sarana dan prasarana sesuai dengan bidang usaha; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Menggunakan sarana dan prasarana sesuai dengan bidang usaha; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kepada menteri"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kepada menteri"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memelihara dokumen kegiatan"
+    },
+    "id": {
+     "syarat_perizinan": "Memelihara dokumen kegiatan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menggunakan sarana dan prasarana sesuai dengan bidang usaha; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Menggunakan sarana dan prasarana sesuai dengan bidang usaha; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Membuat kontrak kerja dengan pemberi kerja yang isinya antara lain memuat secara jelas hak dan kewajiban;"
+    },
+    "id": {
+     "syarat_perizinan": "Membuat kontrak kerja dengan pemberi kerja yang isinya antara lain memuat secara jelas hak dan kewajiban;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kepada menteri"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kepada menteri"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Kegiatan Pemeriksaan/Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Kegiatan Pemeriksaan/Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Kegiatan Pemeriksaan/ Pengujian dan/atau Pelayanan Kesehatan Kerja;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Kegiatan Pemeriksaan/ Pengujian dan/atau Pelayanan Kesehatan Kerja;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menggunakan sarana dan prasarana sesuai dengan bidang usaha"
+    },
+    "id": {
+     "syarat_perizinan": "Menggunakan sarana dan prasarana sesuai dengan bidang usaha"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Membuat kontrak kerja dengan pemberi kerja yang isinya antara lain memuat secara jelas hak dan kewajiban"
+    },
+    "id": {
+     "syarat_perizinan": "Membuat kontrak kerja dengan pemberi kerja yang isinya antara lain memuat secara jelas hak dan kewajiban"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memelihara dokumen kegiatan;"
+    },
+    "id": {
+     "syarat_perizinan": "Memelihara dokumen kegiatan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kepada menteri"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kepada menteri"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Melaksanakan Kegiatan Pemeriksaan/Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja</p><ol style=\"list-style-type: lower-alpha;\"><li>Membuat kontrak kerja dengan pemberi kerja yang isinya antara lain memuat secara jelas hak dan kewajiban</li><li>Memelihara dokumen kegiatan</li><li>Menggunakan sarana dan prasarana sesuai dengan bidang usaha</li><li>Menyampaikan laporan kepada menteri</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Melaksanakan Kegiatan Pemeriksaan/Pengujian Kesehatan Tenaga Kerja dan/atau Pelayanan Kesehatan Kerja</p><ol style=\"list-style-type: lower-alpha;\"><li>Membuat kontrak kerja dengan pemberi kerja yang isinya antara lain memuat secara jelas hak dan kewajiban</li><li>Memelihara dokumen kegiatan</li><li>Menggunakan sarana dan prasarana sesuai dengan bidang usaha</li><li>Menyampaikan laporan kepada menteri</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "7213abba-4b78-429f-9317-817c21f3230b",
+  "kode": "026",
+  "localization": {
+   "id": {
+    "uraian": "Ketenagakerjaan",
+    "deskripsi": "Kementerian Ketenagakerjaan"
+   }
+  }
+ },
+ "version": "2025"
+}

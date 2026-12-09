@@ -1,0 +1,362 @@
+{
+ "id": "09a8e97c-eb08-4e06-bbd4-13469d53cb96",
+ "kode": "085000000104",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penggunaan yang Meliputi Radiologi Diagnostik untuk Pengukuran Densitas Tulang dan/atau Pesawat Gigi Intra Oral"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0ca39212-503b-5fde-913f-723b14316944",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Data lokasi pemanfaatan Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kesesuaian mutu sumber radiasi pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Data kompetensi dan kewenangan petugas yang menangani Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Prosedur penggunaan Sumber Radiasi Pengion; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen bukti kepemilikan dan/atau penguasaan Sumber Radiasi Pengion."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Data lokasi pemanfaatan Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kesesuaian mutu sumber radiasi pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Prosedur penggunaan Sumber Radiasi Pengion; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen bukti kepemilikan dan/atau penguasaan Sumber Radiasi Pengion."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Data kompetensi dan kewenangan petugas yang menangani Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan kegiatan layanan radiologi sesuai dengan izin yang diberikan oleh Badan Pengawas."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan kegiatan layanan radiologi sesuai dengan izin yang diberikan oleh Badan Pengawas."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan proteksi dan keselamatan radiasi sesuai dokumen persyaratan izin."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan proteksi dan keselamatan radiasi sesuai dokumen persyaratan izin."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam prosedur penggunaan sumber radiasi pengion"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam prosedur penggunaan sumber radiasi pengion"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dilakukan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dilakukan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dilakukan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dilakukan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan ketentuan yang tertuang dalam prosedur penggunaan sumber radiasi pengion</li><li>Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dilakukan</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Menyampaikan laporan verifikasi keselamatan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan ketentuan yang tertuang dalam prosedur penggunaan sumber radiasi pengion</li><li>Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dilakukan</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Menyampaikan laporan verifikasi keselamatan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan kegiatan layanan radiologi sesuai dengan izin yang diberikan oleh Badan Pengawas."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan kegiatan layanan radiologi sesuai dengan izin yang diberikan oleh Badan Pengawas."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan proteksi dan keselamatan radiasi sesuai dokumen persyaratan izin."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan proteksi dan keselamatan radiasi sesuai dokumen persyaratan izin."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam prosedur penggunaan sumber radiasi pengion"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam prosedur penggunaan sumber radiasi pengion"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "50ca7482-d92f-4450-8719-bb4629a2b33f",
+  "kode": "085",
+  "localization": {
+   "id": {
+    "uraian": "Badan Pengawas Tenaga Nuklir",
+    "deskripsi": "Ketenaganukliran"
+   }
+  }
+ },
+ "version": "2025"
+}

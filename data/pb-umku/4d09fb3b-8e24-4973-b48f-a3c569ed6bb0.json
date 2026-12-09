@@ -1,0 +1,296 @@
+{
+ "id": "4d09fb3b-8e24-4973-b48f-a3c569ed6bb0",
+ "kode": "024000000101",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penyelenggaraan pelayanan kedokteran nuklir"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "145ad575-a403-5ff2-8c73-1477c9ecf739",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perizinan Berusaha Rumah Sakit"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen daftar kelengkapan sarana, prasarana dan peralatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Sertifikat CPOB dari BPOM (bagi yang menyelenggaran siklotron dan mengedarkan radiofarmaka yang dihasilkan ke rumah sakit lain)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar SDM"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha pemanfaatan zat radioaktif dari BAPETEN"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Surat Izin Praktek dokter Spesialis Kedokteran Nuklir dan Teranostik Molekuler"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Surat Izin Praktek Tenaga Kesehatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Organisasi pelayanan kedokteran nuklir dan Teranostik Molekuler yang ditetapkan oleh Pimpinan Rumah Sakit dapat berupa Instalasi/Departemen/Bagian atau organisasi lain sesuai dengan kebutuhan dan beban kerja rumah sakit."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen Sistem administrasi pelayanan kedokteran Nuklir dan Teranostik Molekuler meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Alur pelayanan pasien;</li><li>Alur pencatatan dan pelaporan; dan</li><li>Alur keuangan.</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan administrasi yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Dokumen perizinan berusaha rumah sakit</li><li>Dokumen perizinan berusaha untuk menunjang kegiatan usaha (PB UMKU) pemanfaatan zat radioaktif dari BAPETEN</li><li>Dokumen PB UMKU sertifikat Cara Pembuatan Obat yang Baik (CPOB)</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Organisasi pelayanan kedokteran nuklir dan Teranostik Molekuler yang ditetapkan oleh Pimpinan Rumah Sakit dapat berupa Instalasi/Departemen/Bagian atau organisasi lain sesuai dengan kebutuhan dan beban kerja rumah sakit."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan teknis yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Dokumen surat izin praktek dokter Spesialis dengan kompetensi di bidang Kedokteran Nuklir dan Teranostik Molekuler</li><li>Dokumen surat izin praktek tenaga kesehatan</li><li>Dokumen organisasi pelayanan kedokteran nuklir dan teranostik molekuler yang ditetapkan oleh pimpinan rumah sakit dapat berupa instalasi/ departemen/ bagian atau organisasi lain sesuai dengan kebutuhan dan beban kerja rumah sakit</li><li>Dokumen sistem administrasi pelayanan kedokteran nuklir dan teranostik molekuler</li><li>Daftar SDM</li><li>Daftar sarana, prasarana, bangunan dan peralatan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha pemanfaatan zat radioaktif dari BAPETEN"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar SDM"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen Sistem administrasi pelayanan kedokteran Nuklir dan Teranostik Molekuler meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Alur pelayanan pasien;</li><li>Alur pencatatan dan pelaporan; dan</li><li>Alur keuangan.</li>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Surat Izin Praktek dokter Spesialis Kedokteran Nuklir dan Teranostik Molekuler"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Surat Izin Praktek Tenaga Kesehatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Sertifikat CPOB dari BPOM (bagi yang menyelenggaran siklotron dan mengedarkan radiofarmaka yang dihasilkan ke rumah sakit lain)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perizinan Berusaha Rumah Sakit"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen daftar kelengkapan sarana, prasarana dan peralatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Standar pelayanan kedokteran nuklir                                                                 "
+    },
+    "id": {
+     "syarat_perizinan": "Standar pelayanan kedokteran nuklir                                                                 "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Nomor registrasi                                                                                    "
+    },
+    "id": {
+     "syarat_perizinan": "Nomor registrasi                                                                                    "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Update/pembaharu-an jika terjadi perubahan data.                                                    "
+    },
+    "id": {
+     "syarat_perizinan": "Update/pembaharu-an jika terjadi perubahan data.                                                    "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Standar pelayanan kedokteran nuklir                                                                 "
+    },
+    "id": {
+     "syarat_perizinan": "Standar pelayanan kedokteran nuklir                                                                 "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Nomor registrasi                                                                                    "
+    },
+    "id": {
+     "syarat_perizinan": "Nomor registrasi                                                                                    "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Update/pembaharu-an jika terjadi perubahan data.                                                    "
+    },
+    "id": {
+     "syarat_perizinan": "Update/pembaharu-an jika terjadi perubahan data.                                                    "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pelaporan/registrasi pelayanan minimal 1 (satu) kali dalam setahun"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pelaporan/registrasi pelayanan minimal 1 (satu) kali dalam setahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "14 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

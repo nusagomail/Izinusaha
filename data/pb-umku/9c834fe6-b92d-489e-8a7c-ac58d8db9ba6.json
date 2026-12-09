@@ -1,0 +1,428 @@
+{
+ "id": "9c834fe6-b92d-489e-8a7c-ac58d8db9ba6",
+ "kode": "085000000056",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Dekomisioning Fasilitas Radioterapi"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0bdb9238-b96a-5f8b-b62c-e8ccfd46b60b",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program dekomisioning sesuai dengan kondisi terkini; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen sesuai dengan kondisi terkini."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program dekomisioning yang diperbarui sesuai dengan kondisi terkini"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen yang diperbarui sesuai dengan tahap dekomisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program dekomisioning yang diperbarui sesuai dengan kondisi terkini"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen sesuai dengan kondisi terkini."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program dekomisioning sesuai dengan kondisi terkini; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen yang diperbarui sesuai dengan tahap dekomisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pelaku Usaha menghen-tikan kegiatannya secara tetap;"
+    },
+    "id": {
+     "syarat_perizinan": "Pelaku Usaha menghen-tikan kegiatannya secara tetap;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan dekomisoning setelah izin diterbitkan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan dekomisoning setelah izin diterbitkan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakuan penangananan dilaksanakan setelah izin dekomisioning diterbitkan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melakuan penangananan dilaksanakan setelah izin dekomisioning diterbitkan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi pada saat proses dekomisioning; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi pada saat proses dekomisioning; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan hasil pelaksanaan dekomisioning kepada Badan Pengawas."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan hasil pelaksanaan dekomisioning kepada Badan Pengawas."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pelaku Usaha menghentikan kegiatannya secara tetap"
+    },
+    "id": {
+     "syarat_perizinan": "Pelaku Usaha menghentikan kegiatannya secara tetap"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan dekomisioning setelah PB UMKU dekomisioning diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan dekomisioning setelah PB UMKU dekomisioning diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penanganan limbah radioaktif yang ditimbulkan dari pelaksanaan dekomisioning"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penanganan limbah radioaktif yang ditimbulkan dari pelaksanaan dekomisioning"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi pada saat proses dekomisioning"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi pada saat proses dekomisioning"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan hasil pelaksanaan dekomisioning kepada BAPETEN"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan hasil pelaksanaan dekomisioning kepada BAPETEN"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan dekomisoning setelah izin diterbitkan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan dekomisoning setelah izin diterbitkan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi pada saat proses dekomisioning"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi pada saat proses dekomisioning"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pelaku Usaha menghentikan kegiatannya secara tetap"
+    },
+    "id": {
+     "syarat_perizinan": "Pelaku Usaha menghentikan kegiatannya secara tetap"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan dekomisioning setelah PB UMKU dekomisioning diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan dekomisioning setelah PB UMKU dekomisioning diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan penanganan limbah radioaktif yang ditimbulkan dari pelaksanaan dekomisioning"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan penanganan limbah radioaktif yang ditimbulkan dari pelaksanaan dekomisioning"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan hasil pelaksanaan dekomisioning kepada Badan Pengawas."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan hasil pelaksanaan dekomisioning kepada Badan Pengawas."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakuan penangananan dilaksanakan setelah izin dekomisioning diterbitkan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melakuan penangananan dilaksanakan setelah izin dekomisioning diterbitkan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi pada saat proses dekomisioning; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi pada saat proses dekomisioning; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan hasil pelaksanaan dekomisioning kepada BAPETEN"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan hasil pelaksanaan dekomisioning kepada BAPETEN"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pelaku Usaha menghen-tikan kegiatannya secara tetap;"
+    },
+    "id": {
+     "syarat_perizinan": "Pelaku Usaha menghen-tikan kegiatannya secara tetap;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Pelaku Usaha menghentikan kegiatannya secara tetap</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan kegiatan dekomisioning setelah PB UMKU dekomisioning diterbitkan</li><li>Melakukan penanganan limbah radioaktif yang ditimbulkan dari pelaksanaan dekomisioning</li><li>Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi pada saat proses dekomisioning</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Melaporkan hasil pelaksanaan dekomisioning kepada BAPETEN</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Pelaku Usaha menghentikan kegiatannya secara tetap</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan kegiatan dekomisioning setelah PB UMKU dekomisioning diterbitkan</li><li>Melakukan penanganan limbah radioaktif yang ditimbulkan dari pelaksanaan dekomisioning</li><li>Melaksanakan sistem manajemen pada saat proses dekomisioning dilakukan</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi pada saat proses dekomisioning</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Melaporkan hasil pelaksanaan dekomisioning kepada BAPETEN</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "50ca7482-d92f-4450-8719-bb4629a2b33f",
+  "kode": "085",
+  "localization": {
+   "id": {
+    "uraian": "Badan Pengawas Tenaga Nuklir",
+    "deskripsi": "Ketenaganukliran"
+   }
+  }
+ },
+ "version": "2025"
+}

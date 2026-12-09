@@ -1,0 +1,4097 @@
+{
+ "kode": "91429",
+ "judul": "Aktivitas Cagar Alam Lainnya",
+ "sumber": "https://oss.go.id/id/kbli/detail/66ca493e-fb12-5413-9a7f-387cda911d36",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "744650a2-c375-5f3c-a9b8-f8761cbf643e",
+   "localization": {
+    "id": {
+     "uraian": "Penyediaan infrastruktur pariwisata alam perairan",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-10-22T02:38:50.663Z",
+   "Kbli": {
+    "id": "66ca493e-fb12-5413-9a7f-387cda911d36",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Cagar Alam Lainnya",
+      "uraian": "Kelompok ini mencakup kegiatan yang terkait dengan pengelolaan, pemeliharaan, dan pemanfaatan kawasan cagar alam lainnya, yang belum tercakup dalam kelompok 91421 s.d. 91426."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "7de1d127-d8aa-5578-9427-ae22d3bff258",
+     "kode": "91429-01-05",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "57133e6b-47b2-52e5-b2d5-5ce3bbb4bfd9",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3e9c2f5c-3275-5ff8-bc4b-1158a29cb61e",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "07432989-c52b-5633-b50a-584a4eef4001",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "31d450be-e9e6-5247-881c-bb223b1c6ccc",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4fac129c-aee5-51c4-b1fe-52994970e25c",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3433a8f3-3ffb-589a-89bc-fcc7b7914ed3",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "593cfab9-1e10-5461-a658-4e5257fa848a",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "6e5b1a78-a827-5144-a716-5ad39c1e7b9b",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "e0709f4c-081c-5291-96d6-8e4b3e7830ed",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "68263e74-f23e-5cf6-9d0e-46e126007836",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "22d34cd9-9464-53a6-83bb-235d8147da15",
+     "kode": "91429-02-06",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "174d1ec7-e7d9-5d6c-992f-10373a3a9aec",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "62525cdd-ac83-5e50-b2c4-367c01d65b9a",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "71eca90e-a719-54d8-bc29-0f2f9ca4832a",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "2a263fb0-3747-5d02-9f34-3ccf44de1efd",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9c71ca9c-aa27-546b-9be7-28cddf73fd6f",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "715fe9b2-ce7f-55e4-824a-09752e1fbe6f",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1014d054-08cb-524d-8f33-860d6c29d876",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "787e267e-8c56-5a91-87ae-e147b083014d",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "7949039d-7667-5024-ae90-a49a45c1d1c7",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ca9c06cd-c7c3-5f2a-af7a-0eb35332a2fa",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "052d3f2e-86f1-5dd3-9f14-b21f4dd30eaf",
+     "kode": "91429-03-07",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "dbefda6e-9e9d-5254-9860-f5540f7a902a",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "94cf9a52-69dd-5ba0-a869-07b5b7246130",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6f8bee24-b88d-5120-a161-eb20ea8ae792",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "4b9a004e-bac4-5977-8b09-071324198b5d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9ec5f9aa-3c18-5192-868b-ff1a545de307",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ab069781-5f51-5f63-a580-5898ec2f895e",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0e2e8ce4-d1b2-5f5f-b507-bdb616cd3f77",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "3ee3c3dc-feeb-5f78-b904-72a1283a7fcf",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "88e984ac-cb06-500f-8376-c46cbc73298f",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4828158f-6bd9-530e-88b5-652b51fd499a",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "fdbbb6ac-dee8-5139-9997-3e7271af943e",
+     "kode": "91429-04-08",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "5e8ba375-10a2-585b-aeb9-8e684050dd48",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e172ab8d-dfb0-55d2-b89d-8ccff2afd3a9",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2157ca76-1fc5-5dbc-ac2f-e9441d7bc526",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "4efee111-867f-5b8f-a252-38fc8b0c1252",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1cd419bf-7b73-5a89-8436-6d3f3f28fb9e",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a3b25e06-4c2f-5f7f-8781-135c5ceb6bb2",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "713a480a-2f6a-5976-8bc4-827c68e4f119",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "6fd4da03-e441-527d-9adc-44bb47d1c0d2",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "b3cc1722-401e-5d53-8fde-9f438817f54c",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c2e597f1-7c88-53b5-bd22-b5cd7e0e44bc",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b436a2ec-a2e4-55f0-90a2-08b36602f100",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d63f36d7-15b1-4d8f-8f95-f0149e9f1e9a",
+    "kode": "032",
+    "localization": {
+     "id": {
+      "uraian": "Kelautan dan Perikanan",
+      "deskripsi": "Kementerian Kelautan dan Perikanan"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "7a8b82cd-646f-5d83-a5cd-27563dc2f436",
+   "localization": {
+    "id": {
+     "uraian": "Penyediaan sarana dan/atau penyewaan peralatan dan jasa pariwisata alam perairan",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-10-22T02:38:50.663Z",
+   "Kbli": {
+    "id": "66ca493e-fb12-5413-9a7f-387cda911d36",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Cagar Alam Lainnya",
+      "uraian": "Kelompok ini mencakup kegiatan yang terkait dengan pengelolaan, pemeliharaan, dan pemanfaatan kawasan cagar alam lainnya, yang belum tercakup dalam kelompok 91421 s.d. 91426."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "2cc0acdf-a592-5064-9805-0a1beff5541c",
+     "kode": "91429-01-09",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "52188457-97d8-5f84-b262-1f63f402e3b9",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e35f97bd-d520-56a3-970b-414d30fcce97",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8aa90a5f-ef7a-5f76-a562-eddeb331c969",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "f117d08a-7ede-54f0-b61c-3dd554ce9bd0",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "08bb6e84-c7f2-5d11-8862-8a82ca7cb5b4",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1d463a9b-f5bc-58db-b810-a7b6ec887b14",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c6668f5a-df7e-5171-95a8-648946810cd9",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "09606971-6245-59d0-83fc-272443f0807e",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "75aa8450-d131-5f13-a03b-f11aa8da2106",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b48c7b3f-7ff6-5bb7-8189-07aa540a09a8",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "a517e238-f56b-56be-8129-0f011c5b1d6d",
+     "kode": "91429-02-10",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "3a581c9b-84d5-599c-97c5-c4316a6614bf",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b0ba6881-da72-5d0f-8e76-a397ac4a13e4",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0fd8c40c-9a2a-59e5-83f3-5f25ad85552f",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "f9fd96b4-b1b7-5519-a5d5-f70993950b10",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6917d071-fd21-585c-8297-2d2a017e5ff1",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "274bf47e-b5ff-5dd5-b8b4-d1038d386279",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2d89bc4f-58d0-5a15-b8d8-756ce12ab990",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "4b785648-eb8e-574f-9139-6c0d63e0b769",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "815ca3e9-609c-52c2-bfd3-60b979e85cae",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4bb7df8a-0abc-55f6-96c0-ca68b72c218e",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "09c94456-dfa1-51ed-b303-4e71887a1104",
+     "kode": "91429-03-11",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "6a5c1212-6d29-584c-96a1-ca378d176027",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cca94efe-dfbd-58f7-b340-3bc6104f6a4d",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "11dbd90a-aa03-556f-ae73-ef4712710449",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "b07f1a65-dc06-513d-bb86-01c8cf72f9b1",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "96ea1b7b-cc78-5f42-833c-141d166e7dd9",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9f127c37-7f42-545e-9228-02687e331ba2",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2bb69953-3734-54dc-ab71-f45459f80191",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "6953b77c-bf12-51a2-bed7-5c227f0c1641",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "195f8daa-7061-59ce-b07d-dc9508a7a177",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ce52a828-9e2c-546c-89a2-d91c2a0c8798",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "246f81cd-29a8-5ee9-a836-c0fee3a6bb08",
+     "kode": "91429-04-12",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "8a35929d-f780-51fd-845a-3ed6d2435b99",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "46654d9c-ac80-5382-ba53-63fd78b0fb4c",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f3efabcd-6262-5f9d-bdf1-cbf46920d467",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "96f5b20e-facb-5ef0-9972-7839e2cf4438",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e2c1f983-6178-5eed-a616-5911efa798ac",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c394e892-6785-53f6-93a6-525b4ae237e6",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1b162ad5-ba21-509c-927d-a868fec68b2e",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "6cd59a9c-eb0b-50c7-b44c-e911ecab6e30",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d8c436d0-0ee7-5e60-bdd6-f1c18b99cb87",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "79adf255-f532-5ae4-9676-3ab68d77bf15",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "31b028ab-7577-5a8c-a2f1-46bfa85f46f0",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d63f36d7-15b1-4d8f-8f95-f0149e9f1e9a",
+    "kode": "032",
+    "localization": {
+     "id": {
+      "uraian": "Kelautan dan Perikanan",
+      "deskripsi": "Kementerian Kelautan dan Perikanan"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "5c0f6e3b-612a-5b90-adef-e9ba70ab7fa4",
+   "localization": {
+    "id": {
+     "uraian": "Penempatan infrastruktur budidaya perikanan",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-10-22T02:38:50.663Z",
+   "Kbli": {
+    "id": "66ca493e-fb12-5413-9a7f-387cda911d36",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Cagar Alam Lainnya",
+      "uraian": "Kelompok ini mencakup kegiatan yang terkait dengan pengelolaan, pemeliharaan, dan pemanfaatan kawasan cagar alam lainnya, yang belum tercakup dalam kelompok 91421 s.d. 91426."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "1bce3bb3-0b8d-5f87-bb7d-14e830d548d6",
+     "kode": "91429-01-13",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "14ac67d0-97b4-520f-af9e-301c45700f75",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fc1b9604-52e4-5905-a00e-1ca106fa6acf",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2be82d3a-6c41-54aa-8c09-ef4ef1ab77d4",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "3ccc05c0-cd59-5a03-adc4-2c5dad65b128",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7df984f6-595a-517f-b256-314b8dc32456",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "436051b0-9380-5f92-8650-34b3ffa89dd2",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "072aaec6-0489-5ed3-96be-6b0e3063a08a",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "669a7f78-c04c-5b42-99b4-52f865a0975e",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "bf7684cd-46a7-55c2-8003-a62a1a686bcb",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5c789a0e-1e6c-572c-a3bc-81b238a7f9c8",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "01b4840b-a517-5103-adc0-103826872eea",
+     "kode": "91429-02-14",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "c15a46cc-9ceb-51c4-9372-e38b7cadaa3a",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d5b508bf-1f75-5ef8-aee2-e295391d4911",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9a12b849-6d8f-5c6a-abee-03683e12fcfe",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "fb77fa4e-6ebe-50de-bf93-514dea97a81e",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4c3642a4-7603-5fba-872d-05340fef5432",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c9dbe78f-37ae-5057-97fa-c6a0419c1d63",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "aea60b85-755e-51f6-a368-aece56482373",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "9e508b04-73be-5853-ad61-71264fba2cbd",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "aaeedf77-8b01-5f88-a721-dec82a32ac22",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "59050ebf-f3f5-5119-9429-8721749ce31b",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "08acb47c-ba8b-52d6-b33d-242452ab823d",
+     "kode": "91429-03-15",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "b97d84ca-3d53-5d4a-871c-452c54575dc7",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c6c6af93-8c74-516d-8f7d-57f619e84fba",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ef9cfec1-81e8-58ab-9b20-4f984b7241e7",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "60d0da25-0c42-5616-90ef-5bb58e9cb07f",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d297f8b0-d780-5479-bbfa-b4caf93ff80c",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5855a928-aac0-5928-938a-5431d95ee768",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9ea7a7e1-5e0b-5e8f-afc0-77301abc0d7e",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "eb3bf422-0841-53a6-9982-fc1248e475be",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "862470dd-23d0-57c5-bab9-5aa432781799",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "45bccad3-6dec-5bda-85a7-4e9bf036eb45",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "7f302518-43af-5d76-95c0-bc2b1efa816d",
+     "kode": "91429-04-16",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "755d117e-f347-53cb-b0d8-51d8b363c611",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c23480be-8bf3-5f36-929f-98e0800e8791",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2af3364f-74e2-52b5-bec4-2a289d387c3c",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "8cce75da-9471-542e-8265-30f03483fbb8",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "90d342e5-2904-59b4-901e-8b341c2ad7ff",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5eecc052-b05b-560e-8557-e10c3dfc74b9",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d5f7aac6-41d8-58ad-a155-bdd3a024d81f",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "8742488b-1a30-5bf6-889b-364e003698d2",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d760ede0-8890-5557-abec-410863123a50",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "897553ae-22ef-50bd-a48d-a06c5a7e03b1",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4b51d564-2339-5b0d-acdc-1d010e4256de",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d63f36d7-15b1-4d8f-8f95-f0149e9f1e9a",
+    "kode": "032",
+    "localization": {
+     "id": {
+      "uraian": "Kelautan dan Perikanan",
+      "deskripsi": "Kementerian Kelautan dan Perikanan"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "b49109fc-e8b1-55b6-b01a-bd6966204c18",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan lain di kawasan konservasi yang bersifat menetap",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-10-22T02:38:50.663Z",
+   "Kbli": {
+    "id": "66ca493e-fb12-5413-9a7f-387cda911d36",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Cagar Alam Lainnya",
+      "uraian": "Kelompok ini mencakup kegiatan yang terkait dengan pengelolaan, pemeliharaan, dan pemanfaatan kawasan cagar alam lainnya, yang belum tercakup dalam kelompok 91421 s.d. 91426."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "24114df8-54a4-5f98-a2ca-cb51196793bf",
+     "kode": "91429-01-17",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "62e22152-a737-5fbc-88f6-2ce41933098c",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9410b267-6c1f-531e-ab4b-fdac958b5f8d",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b63858c5-9ad1-5e64-a0a7-bc4cf1e5fdfc",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "b99a6287-8968-567c-840d-3b63bb86dff1",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b6ba146b-f8fb-5b00-a8bd-fa15a600eb54",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7c55be7e-809f-591f-ae33-b2019c063561",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7eb2a0f7-2e34-5f37-b9f1-c5c9ff841fb1",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "2d30e8eb-555f-58de-8696-75b13f96ea6d",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "c3c5a3ea-8854-506d-ac75-046a545e97c5",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "17c5dd72-4a3f-51d7-925a-b5984a73d9ab",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "9780906b-a3a2-5a4b-9d3f-48e6b44e20d5",
+     "kode": "91429-02-18",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "cea24035-e097-5d9e-aa91-9c10957e519e",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "68ee7e3a-133a-5859-a491-cb55fe4d365d",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "abd06277-dff9-51b5-988d-640dc5cb6305",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "0b7d1ee8-f17e-5752-80dd-354f0db9fc01",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1b9e72db-a181-5a4f-a01a-d91ce9e580bc",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9e8b03ad-c5ae-56ea-9a6d-d87b13be037e",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "17ec5f8b-5f57-5811-ba53-b316fd5330a0",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "7e295b8a-3c67-58c7-a2f6-0eeca9ba1025",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "86229766-b554-50b0-81b7-7834b79d367e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e4011f12-c05c-5a18-aba5-e4af71261a3f",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "a40babbf-8b29-5b0b-b90e-52a460f63147",
+     "kode": "91429-03-19",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "9ce21739-3c89-5bd6-8f52-9abf51e00669",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "27b0d63e-563c-5193-afcd-7414e6ca2321",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5ba47547-054e-59a9-ac67-796424566ee5",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "12e38386-38be-5ac3-802f-b6c3ed847e37",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5cb72616-6910-517a-a583-25fa95c088aa",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "549e2bfb-f13a-5cb8-b87a-f3bccd691085",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c4e8131e-7aa1-5cac-84c7-462f7e99470b",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "38c84a6a-c3f5-54ae-9461-e4b27a65fd74",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "c37fd0f8-8e77-5947-9f26-90afed80cf8f",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f371f22d-2746-5f1b-bc3b-544d8907b783",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "756710f8-8140-51bb-9d4c-8d31b5b3c721",
+     "kode": "91429-04-20",
+     "luas_lahan": null,
+     "jangka_waktu": "17",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "3b42b7f6-c8b9-5bda-8cc9-49f694079f6f",
+       "localization": {
+        "id": {
+         "uraian": "Berita Acara Verifikasi Lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "05d008fa-3bba-5399-a4f7-7d93033bd198",
+       "localization": {
+        "id": {
+         "uraian": "Proposal Rencana Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ee4dfbca-f19e-5113-a4a6-d496c1b558cc",
+       "localization": {
+        "id": {
+         "uraian": "Bukti Pembayaran PNBP atau Retribusi Daerah Penerbitan Izin pengurusan dalam hal peraturan pemerintah yang mengatur jenis dan tarif PNBP atau peraturan daerah yang mengatur jenis dan tarif retribusi di daerah tersebut telah diterbitkan sesuai ketentuan peraturan perundang-undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "3ee23963-72db-5d07-b384-9a63665b3b46",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat kompetensi Perencanaan pengelolaan kawasan konservasi untuk setiap SDM pengusa haan yang berhubungan langsung dengan aktivitas pemanfaatan di dalam kawasan konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "07a94987-deb9-5fc7-82f1-3d8eb07a6cb4",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan pelaksanaan rencana usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "732f2483-c959-5c37-8395-198688ec2caf",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki, meIaksanakan, dan melapor kan Perjanjian Kemitraan dengan Satuan Unit Organisasi Pengelola Kawasan Konservasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9ad90f53-a70e-573a-9efc-5a3916cf4bd7",
+       "localization": {
+        "id": {
+         "uraian": "Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pemanfaatan kawasan konservasi dalam hal peraturan pemerintah yang meng atur jenis dan tarif Penerimaan Negara Bukan Pajak atau peraturan daerah yang mengatur jenis dan tarif retribusi daerah tersebut telah ditetapkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 17,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "275709ab-3292-5cd8-833e-3a956e1423e4",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c2362dc1-0f2f-49f3-8f91-4ea7562a73e5",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Pemanfaatan Kawasan Konservasi"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "e27a3ae1-e3ab-5c48-a74a-3aa3005d307f",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2e117278-72a4-57c5-ba6a-11710b434500",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5e3ea4bf-9fe8-559e-9caa-a2ba99f5c3ba",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "57c85c79-e3fb-56c8-930e-70db6a4fe294",
+        "local": {
+         "id": {
+          "uraian": "Kawasan Konservasi Daerah",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8fb206f1-bfdb-5c41-92b4-8f5098afac44",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d63f36d7-15b1-4d8f-8f95-f0149e9f1e9a",
+    "kode": "032",
+    "localization": {
+     "id": {
+      "uraian": "Kelautan dan Perikanan",
+      "deskripsi": "Kementerian Kelautan dan Perikanan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": []
+}

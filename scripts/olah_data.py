@@ -148,7 +148,9 @@ def olah_kbli(k: dict, mentah, pustaka: Pustaka) -> dict:
         baris = []
         for r in rl.get("KbliResikos") or []:
             izin = sorted({id_(z["JenisPerizinan"]) for z in r.get("KbliIzins") or []})
-            if len(izin) > 1:
+            if izin == ["Izin", "Sertifikat Standar"]:
+                izin = ["Izin dan Sertifikat Standar"]  # OSS mencantumkan keduanya (mis. 85578)
+            elif len(izin) > 1:
                 raise SystemExit(f"KBLI {kode}: lebih dari satu jenis izin dalam satu baris: {izin}")
             baris.append({
                 "kodeOss": r["kode"],

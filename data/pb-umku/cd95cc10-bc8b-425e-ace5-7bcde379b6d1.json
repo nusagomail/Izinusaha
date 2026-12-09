@@ -1,0 +1,608 @@
+{
+ "id": "cd95cc10-bc8b-425e-ace5-7bcde379b6d1",
+ "kode": "085000000018",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Pemanfaatan Sumber Radiasi Pengion untuk Tujuan Pendidikan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "302a49ab-78f1-53ee-8b64-35fae851c825",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kajian justifikasi penggunaan Sumber Radiasi Pengion dalam penelitian dan pengembangan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat kesesuaian mutu Sumber Radiasi Pengion yang digunakan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Data kompetensi dan kewenangan petugas;</p>\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Petugas proteksi radiasi;</li>\n<li>Petugas keamanan zat radioaktif; dan /atau</li>\n<li>Petugas lainnya yang menangani sumber radiasi pengion.</li>\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi dan/atau program keamanan zat radioaktif;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti kepemilikan dan/atau penguasaan Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kajian keselamatan Sumber Radiasi Pengion dan/atau kajian keamanan zat radioaktif;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen hasil justifikasi penggunaan sumber radiasi pengion dalam penelitian dan pengembangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi dan/atau dokumen program keamanan zat radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program pengelolaan limbah radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana teknis fasilitas"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif kategori I, II, dan III, Pelaku Usaha melampirkan jaminan finansial untuk pelaksanaan penanganan limbah radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program pengelolaan limbah radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi dan/atau program keamanan zat radioaktif;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen hasil justifikasi penggunaan sumber radiasi pengion dalam penelitian dan pengembangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti kepemilikan dan/atau penguasaan Sumber Radiasi Pengion;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kajian justifikasi penggunaan Sumber Radiasi Pengion dalam penelitian dan pengembangan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Data kompetensi dan kewenangan petugas;</p>\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Petugas proteksi radiasi;</li>\n<li>Petugas keamanan zat radioaktif; dan /atau</li>\n<li>Petugas lainnya yang menangani sumber radiasi pengion.</li>\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi dan/atau dokumen program keamanan zat radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen kajian keselamatan Sumber Radiasi Pengion dan/atau kajian keamanan zat radioaktif;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif kategori I, II, dan III, Pelaku Usaha melampirkan jaminan finansial untuk pelaksanaan penanganan limbah radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat kesesuaian mutu Sumber Radiasi Pengion yang digunakan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana teknis fasilitas"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan penelitian dan pengem-bangan sesuai dengan izin yang diberikan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan penelitian dan pengem-bangan sesuai dengan izin yang diberikan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi selama masa izin berlaku;"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi selama masa izin berlaku;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan zat radiokatif kepada Badan Pengawas secara berkala setiap tahun terhitung sejak Perizinan Berusaha diterbitkan;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan zat radiokatif kepada Badan Pengawas secara berkala setiap tahun terhitung sejak Perizinan Berusaha diterbitkan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi sesuai dokumen persyaratan izin; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi sesuai dokumen persyaratan izin; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan dokumen program keamanan zat radioaktif."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan dokumen program keamanan zat radioaktif."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan penelitian dan pengembangan sesuai dengan PB UMKU yang diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan penelitian dan pengembangan sesuai dengan PB UMKU yang diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan program proteksi dan keselamatan radiasi dan/atau program keamanan zat radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan program proteksi dan keselamatan radiasi dan/atau program keamanan zat radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif kategori I, II, dan III, Pelaku Usaha melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif kategori I, II, dan III, Pelaku Usaha melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif, Pelaku Usaha melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah"
+    },
+    "id": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif, Pelaku Usaha melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan dokumen program keamanan zat radioaktif."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan dokumen program keamanan zat radioaktif."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan program proteksi dan keselamatan radiasi dan/atau program keamanan zat radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan program proteksi dan keselamatan radiasi dan/atau program keamanan zat radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi sesuai dokumen persyaratan izin; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi sesuai dokumen persyaratan izin; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan zat radiokatif kepada Badan Pengawas secara berkala setiap tahun terhitung sejak Perizinan Berusaha diterbitkan;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan zat radiokatif kepada Badan Pengawas secara berkala setiap tahun terhitung sejak Perizinan Berusaha diterbitkan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan penelitian dan pengembangan sesuai dengan PB UMKU yang diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan penelitian dan pengembangan sesuai dengan PB UMKU yang diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Melaksanakan kegiatan penelitian dan pengembangan sesuai dengan PB UMKU yang diterbitkan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan program proteksi dan keselamatan radiasi dan/atau program keamanan zat radioaktif</li><li>Melaksanakan ketentuan yang tertuang dalam sistem manajemen</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif kategori I, II, dan III, Pelaku Usaha melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif</li><li>Menyampaikan laporan verifikasi keselamatan dan/atau keamanan secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan</li><li>Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif, Pelaku Usaha melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Melaksanakan kegiatan penelitian dan pengembangan sesuai dengan PB UMKU yang diterbitkan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan program proteksi dan keselamatan radiasi dan/atau program keamanan zat radioaktif</li><li>Melaksanakan ketentuan yang tertuang dalam sistem manajemen</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif kategori I, II, dan III, Pelaku Usaha melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif</li><li>Menyampaikan laporan verifikasi keselamatan dan/atau keamanan secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan</li><li>Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif, Pelaku Usaha melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif kategori I, II, dan III, Pelaku Usaha melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif kategori I, II, dan III, Pelaku Usaha melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif, Pelaku Usaha melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah"
+    },
+    "id": {
+     "syarat_perizinan": "Dalam hal kegiatan pemanfaatan sumber radiasi pengion untuk tujuan pendidikan, penelitian, dan/atau pelatihan menggunakan zat radioaktif, Pelaku Usaha melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatan penelitian dan pengem-bangan sesuai dengan izin yang diberikan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatan penelitian dan pengem-bangan sesuai dengan izin yang diberikan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi selama masa izin berlaku;"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan kesempatan kepada Kepala Badan untuk melakukan inspeksi selama masa izin berlaku;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "50ca7482-d92f-4450-8719-bb4629a2b33f",
+  "kode": "085",
+  "localization": {
+   "id": {
+    "uraian": "Badan Pengawas Tenaga Nuklir",
+    "deskripsi": "Ketenaganukliran"
+   }
+  }
+ },
+ "version": "2025"
+}

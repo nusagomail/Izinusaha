@@ -1,0 +1,589 @@
+{
+ "kode": "90310",
+ "judul": "Aktivitas Operasional Tempat dan Fasilitas Kesenian",
+ "sumber": "https://oss.go.id/id/kbli/detail/8c2c8412-f3a3-553a-a639-ca56971c2f4d",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "7de4ca34-1b32-58dd-8671-63948d01346c",
+   "localization": {
+    "id": {
+     "uraian": "Taman Budaya",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "8c2c8412-f3a3-553a-a639-ca56971c2f4d",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Operasional Tempat dan Fasilitas Kesenian",
+      "uraian": "Kelompok ini mencakup\n- pengoperasian fasilitas kesenian, seperti auditorium (hall) untuk pertunjukan konser dan teater, serta pusat kebudayaan/taman budaya;\n- pengoperasian fasilitas kesenian yang mendukung penciptaan karya seni rupa dan fasilitas kesenian lainnya.\nKelompok ini juga mencakup\n- pengoperasian lokasi (venue) pertunjukan live music, klub musik, dan fasilitas yang sejenis tempat seniman melakukan pertunjukan.\nKelompok ini tidak mencakup :\n- perdagangan eceran lukisan dan patung (aktivitas komersial galeri kesenian), lihat subgolongan 4769;\n- pengoperasian gedung bioskop, lihat subgolongan 5914;\n- pemesanan dan penjualan tiket pertunjukan teater, olahraga, serta aktivitas hiburan dan rekreasi lainnya, lihat subgolongan 7990;\n- pengoperasian fasilitas seni yang digunakan untuk kelompok seninya sendiri, lihat subgolongan 9020;\n- pengoperasian berbagai jenis museum, lihat subgolongan 9020;\n- pengoperasian lantai dansa dan ballroom, dengan penyajian minuman bukan sebagai aktivitas utama, lihat subgolongan 9329."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "2e68fd8b-267e-40af-9cf7-63e0b178fa1e",
+      "localization": {
+       "id": {
+        "uraian": "<p>Menunggu konfirmasi Norma, Standar, Prosedur dan Kriteria (NSPK) dari Kementerian/Lembaga terkait.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "0c73ca8a-7907-5995-9cf3-2fa1d71a4224",
+     "kode": "90310-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliKewajibans": [
+      {
+       "id": "ff38d620-1d1b-577d-9326-82a18130e5ab",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "175f332d-8692-5e07-ae1d-0945a4b8b847",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "5d692b36-10d7-5623-807e-3056d1aaef31",
+     "kode": "90310-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliKewajibans": [
+      {
+       "id": "8bf5b2a6-82a6-5bfc-90a5-a77502e94315",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "523e010c-7003-5ac2-a090-5d1622842d7e",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "d75cbf32-e243-56a0-bfec-d5af2897726c",
+     "kode": "90310-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliKewajibans": [
+      {
+       "id": "58897cf7-3cb0-516d-87f5-6b99bf0100a9",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "9cea08ce-3327-587e-95dc-933f7c89f53a",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "c1a5ae38-f6ca-5539-b2a4-543e1a78f015",
+     "kode": "90310-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliKewajibans": [
+      {
+       "id": "c9dc77ce-52d5-52a8-b07b-73b4aeeb64ca",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "27396a5c-19bf-5a88-b091-90d7604914b6",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "81d2817e-c14a-52e8-96eb-45dd60b856db",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "9382d75c-3702-4e99-b0b7-889bd9500896",
+    "kode": "046",
+    "localization": {
+     "id": {
+      "uraian": "Kementerian Ekonomi Kreatif/ Badan Ekonomi Kreatif"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "7703ca1d-1ef0-5040-9f9d-f1875f8ed2a3",
+   "localization": {
+    "id": {
+     "uraian": "Aktivitas Operasional Fasilitas Seni",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-11-11T03:50:36.971Z",
+   "Kbli": {
+    "id": "8c2c8412-f3a3-553a-a639-ca56971c2f4d",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Operasional Tempat dan Fasilitas Kesenian",
+      "uraian": "Kelompok ini mencakup\n- pengoperasian fasilitas kesenian, seperti auditorium (hall) untuk pertunjukan konser dan teater, serta pusat kebudayaan/taman budaya;\n- pengoperasian fasilitas kesenian yang mendukung penciptaan karya seni rupa dan fasilitas kesenian lainnya.\nKelompok ini juga mencakup\n- pengoperasian lokasi (venue) pertunjukan live music, klub musik, dan fasilitas yang sejenis tempat seniman melakukan pertunjukan.\nKelompok ini tidak mencakup :\n- perdagangan eceran lukisan dan patung (aktivitas komersial galeri kesenian), lihat subgolongan 4769;\n- pengoperasian gedung bioskop, lihat subgolongan 5914;\n- pemesanan dan penjualan tiket pertunjukan teater, olahraga, serta aktivitas hiburan dan rekreasi lainnya, lihat subgolongan 7990;\n- pengoperasian fasilitas seni yang digunakan untuk kelompok seninya sendiri, lihat subgolongan 9020;\n- pengoperasian berbagai jenis museum, lihat subgolongan 9020;\n- pengoperasian lantai dansa dan ballroom, dengan penyajian minuman bukan sebagai aktivitas utama, lihat subgolongan 9329."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "2e68fd8b-267e-40af-9cf7-63e0b178fa1e",
+      "localization": {
+       "id": {
+        "uraian": "<p>Menunggu konfirmasi Norma, Standar, Prosedur dan Kriteria (NSPK) dari Kementerian/Lembaga terkait.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "3dc500fd-bb3f-5ba7-962f-6e333810fdee",
+     "kode": "90310-01-05",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliKewajibans": [
+      {
+       "id": "764c0317-9ce5-543c-bec3-900f30c65b14",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "6e90cf04-e8da-56b8-8a40-2e1857744c80",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "2b8b48af-623a-54d5-a961-44031b323a67",
+     "kode": "90310-02-06",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliKewajibans": [
+      {
+       "id": "4692dd93-128f-54e7-8cfb-9d5744adb83c",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "0d9357f9-4cd7-5f1e-8ba1-af4b18ac0ea6",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "e9b360fd-677e-52e5-a304-d79066682d43",
+     "kode": "90310-03-07",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliKewajibans": [
+      {
+       "id": "afef135b-6f73-5431-8886-1c1a7f508893",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "b52c0d05-f3c8-5c11-bb9a-85a8bd3d590d",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "9382d75c-3702-4e99-b0b7-889bd9500896",
+    "kode": "046",
+    "localization": {
+     "id": {
+      "uraian": "Kementerian Ekonomi Kreatif/ Badan Ekonomi Kreatif"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": []
+}

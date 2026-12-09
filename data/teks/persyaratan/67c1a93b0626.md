@@ -4,7 +4,7 @@ jenis: persyaratan
 status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
-dipakai: 15
+dipakai: 22
 ---
 
 <!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->

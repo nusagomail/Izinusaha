@@ -1,0 +1,296 @@
+{
+ "id": "c62aaed3-49bf-4228-8aae-ecbe5bfc1d8f",
+ "kode": "024000000102",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penyelenggaraan pelayanan radioterapi level 1"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "16724bbb-da70-5097-8ec7-b7e7caae5614",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha rumah sakit.                                                             "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen daftar kelengkapan sarana, prasarana dan peralatan sesuai dengan jenis kemampuan Pelayanan Medik Radioterapi/Pelayanan MedikSpesialistik Onkologi Radiasi yang diusulkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen daftar SDM sesuai dengan jenis kemampuan Pelayanan Medik Radioterapi/Pelayanan MedikSpesialistik Onkologi Radiasi yang diusulkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha pemanfaatan zat radioaktif dari BAPETEN.                                 "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen self assessment sesuai dengan persyaratan khusus sarana, ketenagaan, dan peralatan.         "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen organisasi pelayanan Medik Radioterapi/pelayanan medik spesialistik Onkologi Radiasi        "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen profil penyelenggaraan Pelayanan Medik Onkologi Radiasi di rumah sakit.                     "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen surat perjanjian kerjasama rumah sakit dengan pihak penyedia/vendor/importir mengenai <i>re-export</i>/pengelolaan limbah radioaktif, jika Pelayanan Medik Radioterapi menggunakan bahan radiotaktif berupa radioisotope"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan Perpanjangan:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Dokumen perizinan berusaha rumah sakit yang masih berlaku.</li>\r\n<li>Dokumen sertifikat standar pelayanan Medik Radioterapi/pelayanan medik spesialistik Onkologi Radiasi yang masih berlaku</li>\r\n<li>Dokumen perizinan berusaha pemanfaatan zat radioaktif dari BAPETEN</li>\r\n<li>Dokumen organisasi pelayanan Medik Radioterapi/pelayanan medik spesialistik Onkologi Radiasi</li>\r\n<li>Dokumen daftar kelengkapan sarana, prasarana dan peralatan sesuai dengan jenis kemampuan Pelayanan Medik Radioterapi/Pelayanan MedikSpesialistik Onkologi Radiasi yang diusulkan.</li>\r\n<li>Dokumen profil penyelenggaraan Pelayanan Medik Onkologi Radiasi di rumah sakit.</li>\r\n<li>Dokumen surat perjanjian kerjasama rumah sakit dengan pihak penyedia/vendor/importir mengenai <i>re-export</i>/pengelolaan limbah radioaktif, jika Pelayanan Medik Radioterapi menggunakan bahan radiotaktif berupa radioisotope</li>\r\n<li>Dokumen daftar SDM</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen daftar kelengkapan sarana, prasarana dan peralatan sesuai dengan jenis kemampuan Pelayanan Medik Radioterapi/Pelayanan MedikSpesialistik Onkologi Radiasi yang diusulkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen daftar SDM sesuai dengan jenis kemampuan Pelayanan Medik Radioterapi/Pelayanan MedikSpesialistik Onkologi Radiasi yang diusulkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha pemanfaatan zat radioaktif dari BAPETEN.                                 "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan administrasi yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Dokumen perizinan berusaha rumah sakit</li><li>Dokumen perizinan berusaha untuk menunjang kegiatan usaha (PB UMKU) pemanfaatan zat radioaktif dari BAPETEN</li><li>Dokumen self assessment sesuai dengan persyaratan khusus sarana, ketenagaan, dan peralatan.</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha rumah sakit.                                                             "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen surat perjanjian kerjasama rumah sakit dengan pihak penyedia/vendor/importir mengenai <i>re-export</i>/pengelolaan limbah radioaktif, jika Pelayanan Medik Radioterapi menggunakan bahan radiotaktif berupa radioisotope"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen organisasi pelayanan Medik Radioterapi/pelayanan medik spesialistik Onkologi Radiasi        "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen profil penyelenggaraan Pelayanan Medik Onkologi Radiasi di rumah sakit.                     "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan teknis yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Dokumen organisasi pelayanan medik radioterapi/pelayanan medik spesialistik onkologi radiasi</li><li>Daftar kelengkapan sarana, prasarana dan peralatan sesuai dengan jenis kemampuan pelayanan medik radioterapi/pelayanan medik spesialistik onkologi radiasi yang diusulkan</li><li>Dokumen profil penyelenggaraan pelayanan medik onkologi radiasi di rumah sakit</li><li>Dokumen surat perjanjian kerjasama rumah sakit dengan pihak penyedia/ vendor/ importir mengenai re-export/pengelolaan limbah radioaktif, jika pelayanan medik radioterapi menggunakan bahan radioaktif berupa radioisotope</li><li>Daftar SDM</li><li>Daftar sarana, prasarana, dan peralatan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen self assessment sesuai dengan persyaratan khusus sarana, ketenagaan, dan peralatan.         "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan Perpanjangan:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Dokumen perizinan berusaha rumah sakit yang masih berlaku.</li>\r\n<li>Dokumen sertifikat standar pelayanan Medik Radioterapi/pelayanan medik spesialistik Onkologi Radiasi yang masih berlaku</li>\r\n<li>Dokumen perizinan berusaha pemanfaatan zat radioaktif dari BAPETEN</li>\r\n<li>Dokumen organisasi pelayanan Medik Radioterapi/pelayanan medik spesialistik Onkologi Radiasi</li>\r\n<li>Dokumen daftar kelengkapan sarana, prasarana dan peralatan sesuai dengan jenis kemampuan Pelayanan Medik Radioterapi/Pelayanan MedikSpesialistik Onkologi Radiasi yang diusulkan.</li>\r\n<li>Dokumen profil penyelenggaraan Pelayanan Medik Onkologi Radiasi di rumah sakit.</li>\r\n<li>Dokumen surat perjanjian kerjasama rumah sakit dengan pihak penyedia/vendor/importir mengenai <i>re-export</i>/pengelolaan limbah radioaktif, jika Pelayanan Medik Radioterapi menggunakan bahan radiotaktif berupa radioisotope</li>\r\n<li>Dokumen daftar SDM</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Standar pelayanan                                                                                   "
+    },
+    "id": {
+     "syarat_perizinan": "Standar pelayanan                                                                                   "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Nomor registrasi                                                                                    "
+    },
+    "id": {
+     "syarat_perizinan": "Nomor registrasi                                                                                    "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Update/pembaha-ruan jika terjadi perubahan data.�                                                   "
+    },
+    "id": {
+     "syarat_perizinan": "Update/pembaha-ruan jika terjadi perubahan data.�                                                   "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Update/pembaha-ruan jika terjadi perubahan data.�                                                   "
+    },
+    "id": {
+     "syarat_perizinan": "Update/pembaha-ruan jika terjadi perubahan data.�                                                   "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Standar pelayanan                                                                                   "
+    },
+    "id": {
+     "syarat_perizinan": "Standar pelayanan                                                                                   "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Nomor registrasi                                                                                    "
+    },
+    "id": {
+     "syarat_perizinan": "Nomor registrasi                                                                                    "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pelaporan/registrasi pelayanan minimal 1 (satu) kali dalam setahun"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pelaporan/registrasi pelayanan minimal 1 (satu) kali dalam setahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "14 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}
