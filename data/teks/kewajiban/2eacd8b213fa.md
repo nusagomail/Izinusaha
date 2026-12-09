@@ -1,7 +1,7 @@
 ---
 id: 2eacd8b213fa
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 5
@@ -12,4 +12,4 @@ Menerapkan ketentuan tentang Animal Welfare dalam hal melakukan kegiatan pemelih
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Terapkan kesejahteraan hewan (animal welfare)** saat memelihara dan mengangkut ikan hidup.

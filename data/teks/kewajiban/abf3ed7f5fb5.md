@@ -1,7 +1,7 @@
 ---
 id: abf3ed7f5fb5
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 5
@@ -12,4 +12,4 @@ Mewajibkan alih teknologi dalam hal LPK menggunakan Tenaga Kerja Asing (TKA) unt
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bila LPK memakai tenaga kerja asing (TKA) sebagai instruktur:** wajib ada alih teknologi.

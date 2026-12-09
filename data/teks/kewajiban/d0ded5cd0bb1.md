@@ -1,7 +1,7 @@
 ---
 id: d0ded5cd0bb1
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 5
@@ -12,4 +12,4 @@ Memberikan rekomendasi batas usia pengguna produk
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Cantumkan rekomendasi batas usia** pengguna produk.

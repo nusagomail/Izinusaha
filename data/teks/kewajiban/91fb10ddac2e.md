@@ -1,7 +1,7 @@
 ---
 id: 91fb10ddac2e
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 5
@@ -12,4 +12,4 @@ Menyiapkan sarana dan prasarana pendukung sesuai dengan jenis kegiatan pemanfaat
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Siapkan sarana dan prasarana pendukung** sesuai jenis kegiatan pemanfaatan.

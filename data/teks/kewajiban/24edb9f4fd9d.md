@@ -1,7 +1,7 @@
 ---
 id: 24edb9f4fd9d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 5
@@ -12,4 +12,4 @@ Menuangkan setiap kerja sama penyelenggaraan jasa telekomunikasi dalam perjanjia
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Setiap kerja sama jasa telekomunikasi** dituangkan dalam perjanjian tertulis.

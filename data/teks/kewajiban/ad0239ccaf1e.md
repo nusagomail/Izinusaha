@@ -1,7 +1,7 @@
 ---
 id: ad0239ccaf1e
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 5
@@ -12,4 +12,4 @@ Menyampaikan laporan bulanan kegiatan operasional kepada pemberi izin
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan operasional bulanan**, disampaikan kepada pemberi izin.

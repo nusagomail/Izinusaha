@@ -1,7 +1,7 @@
 ---
 id: 56faa0efe3f3
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 5
@@ -12,4 +12,4 @@ Melakukan budidaya sesuai pedoman budidaya yang baik (GAP).
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Budidaya sesuai GAP** (Good Agricultural Practices, pedoman budidaya yang baik).

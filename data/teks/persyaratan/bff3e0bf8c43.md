@@ -1,7 +1,7 @@
 ---
 id: bff3e0bf8c43
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 6
@@ -12,4 +12,4 @@ Wilayah pemasaran
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Wilayah pemasaran.**

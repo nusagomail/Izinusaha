@@ -1,7 +1,7 @@
 ---
 id: fb9ce689fcc6
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 6
@@ -12,4 +12,11 @@ Memiliki dokumen bagan alur: a) bisnis proses penjualan jasa b) proses layanan p
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dokumen usaha jasa:**
 
+- a) bagan alur proses bisnis penjualan jasa;
+- b) bagan alur layanan purna jual;
+- c) dokumen sarana penunjang:
+  - 1) spesifikasi mesin dan/atau daftar peralatan;
+  - 2) foto mesin/peralatan;
+  - 3) perjanjian jual beli atau sewa yang membuktikan Anda menguasai (memiliki atau menyewa) mesin/peralatan untuk menghasilkan jasa.

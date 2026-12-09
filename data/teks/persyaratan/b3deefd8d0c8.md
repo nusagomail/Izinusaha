@@ -1,7 +1,7 @@
 ---
 id: b3deefd8d0c8
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 6
@@ -12,4 +12,4 @@ Dokumen pelayanan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dokumen pelayanan.**
