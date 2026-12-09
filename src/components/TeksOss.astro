@@ -3,8 +3,8 @@
 // teks asli adalah yang berlaku. Draf (belum ditinjau) hanya tampil di situs pratinjau.
 import type { Teks } from '../lib/data';
 import { getSiteUrl, isIndexable } from '../lib/site';
-interface Props { teks: Teks; jangkaWaktuHari?: number }
-const { teks, jangkaWaktuHari } = Astro.props;
+interface Props { teks: Teks; jangkaWaktu?: string }
+const { teks, jangkaWaktu } = Astro.props;
 const tampilDraf = !isIndexable(getSiteUrl());
 const sederhana = teks.sederhana && (teks.status === 'ditinjau' || tampilDraf) ? teks.sederhana : null;
 const draf = sederhana && teks.status === 'draf';
@@ -43,7 +43,7 @@ const ringkasJudul = teks.judul.length > 110 ? `${teks.judul.slice(0, 110).repla
     </details>
   )}
   <p class="mt-1 flex flex-wrap gap-x-3 text-xs text-tinta-3">
-    {jangkaWaktuHari && <span>Dipenuhi dalam {jangkaWaktuHari} hari</span>}
+    {jangkaWaktu && <span>Jangka waktu: {jangkaWaktu}</span>}
     {sederhana && !draf && <span>Disederhanakan izinusaha; bila berbeda, teks asli OSS yang berlaku</span>}
     {!sederhana && !teks.templatKosong && <span>Teks asli OSS, belum disederhanakan</span>}
   </p>

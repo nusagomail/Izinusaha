@@ -1,0 +1,15 @@
+---
+id: e05be69bd7ff
+jenis: ketentuan
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+<p>Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, berlaku pengaturan&nbsp;terhadap Investasi baru hanya untuk pabrik terintegrasi (integrated plant) dan penggilingan semen (grinding plant) dengan kapasitas produksi minimal 1,7 Juta Ton Semen/Tahun atau 1,5 Juta Ton Clinker/Tahun yang dapat dilakukan hanya pada wilayah Papua, Papua Barat, Maluku dan Maluku Utara. Hal ini tidak berlaku bagi perusahaan pabrik terintegrasi (integrated plant) yang telah berdiri dan ingin melakukan perluasan berupa unit penggilingan semen (grinding plant) dan/atau pengantongan semen (packing plant), berdasarkan Surat dari Menteri Perindustrian Nomor B/446/M-IND/IND/VI/2020 tanggal 8 Juni 2020 tentang Usulan Bidang Usaha yang Terbuka dengan Persyaratan Untuk Industri Semen dalam Daftar Prioritas Investasi.</p>
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

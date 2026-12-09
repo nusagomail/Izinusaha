@@ -1,0 +1,160 @@
+{
+ "id": "64f48ff5-8e30-4370-bb45-25a560d17897",
+ "kode": "085000000234",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Impor Bahan Nuklir untuk Menunjang Kegiatan Instalasi Nuklir"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0b5b3e2c-0eea-5036-ba2f-dc9d88d5d8a9",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "2fafcb6a-cdf1-4be7-8c76-aa84f2f49c3e",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen spesifikasi teknis bahan nuklir"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Prosedur yang terkait dengan penanganan dan pengangkutan bahan nuklir"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana proteksi fisik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem safeguards"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat kalibrasi alat ukur proteksi radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem safeguards"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen spesifikasi teknis bahan nuklir"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat kalibrasi alat ukur proteksi radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Prosedur yang terkait dengan penanganan dan pengangkutan bahan nuklir"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana proteksi fisik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan ekspor/impor/pengalihan bahan nuklir dengan memenuhi persyaratan keselamatan, keamanan, dan garda-aman"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan ekspor/impor/pengalihan bahan nuklir dengan memenuhi persyaratan keselamatan, keamanan, dan garda-aman"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan ekspor/impor/pengalihan bahan nuklir dengan memenuhi persyaratan keselamatan, keamanan, dan garda-aman"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan ekspor/impor/pengalihan bahan nuklir dengan memenuhi persyaratan keselamatan, keamanan, dan garda-aman"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

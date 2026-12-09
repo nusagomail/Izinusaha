@@ -125,7 +125,7 @@ const bagian = [
                           <div>
                             <h5 class="text-sm font-semibold text-tinta-3">Persyaratan</h5>
                             <ul class="divide-y divide-garis">
-                              {b.persyaratan.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktuHari={p.jangkaWaktuHari} />)}
+                              {b.persyaratan.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktu={p.jangkaWaktu} />)}
                             </ul>
                           </div>
                         )}
@@ -133,7 +133,7 @@ const bagian = [
                           <div>
                             <h5 class="text-sm font-semibold text-tinta-3">Kewajiban</h5>
                             <ul class="divide-y divide-garis">
-                              {b.kewajiban.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktuHari={p.jangkaWaktuHari} />)}
+                              {b.kewajiban.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktu={p.jangkaWaktu} />)}
                             </ul>
                           </div>
                         )}

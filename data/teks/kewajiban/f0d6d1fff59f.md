@@ -1,10 +1,10 @@
 ---
 id: f0d6d1fff59f
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
-dipakai: 232
+dipakai: 269
 ---
 
 <!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
@@ -12,4 +12,10 @@ Menjamin keamanan dan keselamatan alat, proses, hasil produksi, penyimpanan, ser
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Menjamin keamanan dan keselamatan** sesuai peraturan yang berlaku, untuk:
 
+- alat;
+- proses;
+- hasil produksi;
+- penyimpanan;
+- pengangkutan.

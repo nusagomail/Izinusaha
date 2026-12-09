@@ -10,7 +10,8 @@ export type Tingkat = 'golongan pokok' | 'golongan' | 'subgolongan' | 'kelompok'
 
 export interface Item {
   teks: string;
-  jangkaWaktuHari?: number;
+  /** Jangka waktu pemenuhan dari OSS, mis. "14 hari", "12 bulan" */
+  jangkaWaktu?: string;
 }
 
 export interface Baris {

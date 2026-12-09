@@ -98,11 +98,16 @@ def baca_teks(f: Path):
 def item(o: dict, jenis: str, pustaka: Pustaka, kode: str) -> dict:
     """Persyaratan/kewajiban OSS: `uraian` berisi judul singkat atau dokumen HTML panjang."""
     hasil = {"teks": pustaka.daftar(jenis, id_(o) or "", kode)}
-    if o.get("jangka_waktu") not in (None, ""):
-        satuan = id_(o.get("SatuanJangkaWaktu"))
-        if satuan != "Hari":
-            raise SystemExit(f"KBLI {kode}: satuan jangka waktu tidak dikenal: {satuan!r}")
-        hasil["jangkaWaktuHari"] = int(o["jangka_waktu"])
+    nilai = o.get("jangka_waktu")
+    nilai = int(nilai) if nilai not in (None, "") else None
+    satuan = id_(o.get("SatuanJangkaWaktu")) if o.get("SatuanJangkaWaktu") else None
+    if satuan in ("Hari", "Bulan"):
+        if nilai is not None:
+            hasil["jangkaWaktu"] = f"{nilai} {satuan.lower()}"
+    elif satuan == "Sesuai dengan ketentuan Kementerian/Lembaga":
+        hasil["jangkaWaktu"] = satuan + (f" ({nilai})" if nilai is not None else "")
+    elif satuan or nilai is not None:
+        raise SystemExit(f"KBLI {kode}: satuan jangka waktu tidak dikenal: {satuan!r} (nilai {nilai!r})")
     return hasil
 
 
