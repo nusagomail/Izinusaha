@@ -1,0 +1,15 @@
+---
+id: 34a83dbef2ac
+jenis: persyaratan
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Memiliki tenaga ahli berkerwarnageraan Indonesia minimal Ahli Nautika Tingkat III (ANT-III) atau Ahli Tehnika Tingkat III (ATT-III) atau Diploma III Ketatalaksanaan Angkutan Laut dan Kepelabuhanan (KALK) atau Transportasi Laut Dengan kompetensi dan/atau keterampilan di bidang jasa keagenan kapal yang dibuktikan dengan sertifikat
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

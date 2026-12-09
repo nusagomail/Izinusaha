@@ -1,0 +1,15 @@
+---
+id: bb7ac95add41
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Menyampai-kan laporan tahunan kegiatan perusahaan kepada pejabat pemberi izin yang meliputi data umum perusahaan, data kapal yang dimiliki dan/atau dicharter data kegiatan keagenan kapal serta laporan kinerja keuangan perusahaan
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

@@ -1,0 +1,15 @@
+---
+id: adf56a65c2dd
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 2
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Melaporkan apabila terjadi perubahan penanggung jawab atau pemilik badan usaha angkutan udara niaga, domisili badan usaha angkutan udara niaga dan pemilikan pesawat udara kepada Menteri
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

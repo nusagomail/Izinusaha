@@ -1,0 +1,15 @@
+---
+id: 5adcbbe6e834
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Dokumen standar operasional prosedur berupa prosedur: a. kebersihan ruangan b. pengadaan/pembelian obat hewan c. pengarsipan dokumen d. penerimaan obat hewan e. penyimpanan obat hewan f. pengeluaran obat hewan g. penanganan produk kembalian dan kadaluwarsa h. sistem K3 (Kesehatan dan Keselamatan Kerja) i. pemantauan suhu j. pemilihan jasa pest control k. pengembalian dan penarikan kembali obat hewan (recall) l. pengembalian obat hewan kepada pemasok dan m. pemusnahan obat hewan
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

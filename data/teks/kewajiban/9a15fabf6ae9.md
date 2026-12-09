@@ -1,0 +1,15 @@
+---
+id: 9a15fabf6ae9
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+TBB sebagai pengecer yang berlokasi di dalam kota hanya diizinkan menjual Minuman Beralkohol kepada: a. Anggota korps diplomatik yang bertugas di Indonesia beserta keluarganya yang berdomisili di Indonesia berikut lembaga diplomatik b. Pejabat/ tenaga ahli yang bekerja pada Badan Internasional di Indonesia yang memperoleh kekebalan diplomatik beserta keluarganya atau c. Turis asing yang akan keluar dari daerah pabean, dan wajib dibuktikan dengan Paspor dan/atau Kartu Identitas sesuai ketentuan peraturan perundang undangan
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

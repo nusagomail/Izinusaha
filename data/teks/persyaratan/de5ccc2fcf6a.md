@@ -1,0 +1,15 @@
+---
+id: de5ccc2fcf6a
+jenis: persyaratan
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Memliki tenaga ahli berkerwarnageraan Indonesia dengan ijazah S1/D.III umum Dengan kompetensi dan/atau keterampilan di bidang Penyewaan peralatan angkutan laut atau peralatan jasa terkait dengan angkutan laut yang dibuktikan dengan sertifikat
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

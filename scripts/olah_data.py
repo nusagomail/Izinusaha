@@ -104,8 +104,11 @@ def item(o: dict, jenis: str, pustaka: Pustaka, kode: str) -> dict:
     if satuan in ("Hari", "Bulan", "Tahun"):
         if nilai is not None:
             hasil["jangkaWaktu"] = f"{nilai} {satuan.lower()}"
+    elif satuan and nilai is None:
+        # Keterangan bebas dari OSS, mis. "Sesuai dengan ketentuan Kementerian/Lembaga": tampilkan apa adanya.
+        hasil["jangkaWaktu"] = satuan
     elif satuan and satuan.startswith("Sesuai"):
-        hasil["jangkaWaktu"] = satuan + (f" ({nilai})" if nilai is not None else "")
+        hasil["jangkaWaktu"] = f"{satuan} ({nilai})"
     elif satuan or nilai is not None:
         raise SystemExit(f"KBLI {kode}: satuan jangka waktu tidak dikenal: {satuan!r} (nilai {nilai!r})")
     return hasil

@@ -1,0 +1,528 @@
+{
+ "kode": "62204",
+ "judul": "Aktivitas Konsultansi dan Perancangan Internet of Things (IoT)",
+ "sumber": "https://oss.go.id/id/kbli/detail/f51a3c1c-98cf-5aff-97ed-0f8119fae882",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "80907da4-7b1c-5e7b-b72b-82eede146f5f",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "f51a3c1c-98cf-5aff-97ed-0f8119fae882",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Konsultansi dan Perancangan Internet of Things (IoT)",
+      "uraian": "Kelompok ini mencakup aktivitas jasa konsultansi, perancangan, dan pembuatan solusi sistem terintegrasi berdasarkan pesanan (bukan siap pakai) dengan cara memodifikasi perangkat keras/hardware yang sudah ada, seperti sensor dan mikrokontroler. Modifikasi tersebut dilakukan pada perangkat keras IoT dan/atau perangkat lunak/software yang tertanam di dalamnya.\nKelompok ini tidak mencakup\n- pembuatan cip, lihat kelompok 26120;\n- penerbitan perangkat lunak berbasis internet of things (IoT), lihat kelompok 58290;\n- aktivitas pengembangan perangkat lunak berbasis IoT, lihat kelompok 62199;\n- pembuatan peralatan transmisi atau modul konektivitas, seperti bluetooth, Radio Frequency (RF), GSM, dan bentuk konektivitas lainnya yang digunakan dalam IoT, lihat kelompok 26399;\n- kegiatan manufaktur produk berbasis IoT diklasifikasikan dalam kelompok masing-masing sesuai dengan jenis produk akhirnya, seperti:\n* perangkat/modul monitoring dan pengontrolan kelistrikan dengan kemampuan konektivitas (IoT), lihat kelompok 26512;\n* perangkat/modul monitoring dan pengontrolan elektronik dengan kemampuan konektivitas (IoT), termasuk embedded system, data logger, real-time monitoring unit, early warning system, dan perangkat sejenisnya, lihat kelompok 26513;\n* pembuatan perangkat elektromedik dan elektroterapi yang dilengkapi dengan fitur IoT, lihat kelompok 26602."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "e2e4614b-17d9-5257-985f-c734988a037c",
+     "kode": "62204-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "92de7ff1-5ef7-5c93-ada8-bba02ec1c678",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi Standar Aktivitas Konsultasi dan Perancangan Internet of Things (IoT)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "c0def502-efe1-5b0f-9465-1110bbc0b244",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi self declare untuk tenaga ahli sesuai Standar Kompetensi Kerja Nasional Indonesia (SKKNI) Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Internet of Things (IoT)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "39eaa0e1-0b25-556e-ba3b-2badd11a3779",
+       "localization": {
+        "id": {
+         "uraian": "Pelaporan kegiatan usaha secara berkala setiap 1 (satu) tahun sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "dd3fc52b-f416-5da1-9982-67e88a83b1ef",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "f7841a25-314c-4269-8008-e3cd264d97d8",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "bb1ca636-ee47-5504-bd91-c5eccad5278f",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "66b8b3a3-8e8f-58d5-b531-1184f0a5b9a4",
+     "kode": "62204-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "34dc8d05-d2de-5c8d-b20e-3f94625007b0",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi Standar Aktivitas Konsultasi dan Perancangan Internet of Things (IoT)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a6ea6518-eaa0-5c68-9025-1c406215f318",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi self declare untuk tenaga ahli sesuai Standar Kompetensi Kerja Nasional Indonesia (SKKNI) Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Internet of Things (IoT)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "fd2564b7-91dc-5246-a67d-8bbc647d61ff",
+       "localization": {
+        "id": {
+         "uraian": "Pelaporan kegiatan usaha secara berkala setiap 1 (satu) tahun sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "5c315b4f-7624-5090-b970-1d6499e54a0b",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "f7841a25-314c-4269-8008-e3cd264d97d8",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d6c9c269-26b6-5e1f-9a25-d6e6c75f97cc",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "68cdda74-3d16-5c4c-9ed2-9b5831ecee0c",
+     "kode": "62204-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "32412a6f-fe81-5221-98ce-4bd8c4de6b8a",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi Standar Aktivitas Konsultasi dan Perancangan Internet of Things (IoT)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "422848cf-da60-50da-8519-1d5a48582fdd",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi self declare untuk tenaga ahli sesuai Standar Kompetensi Kerja Nasional Indonesia (SKKNI) Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Internet of Things (IoT)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "95db7e49-caf2-59ac-9454-703bd54af03c",
+       "localization": {
+        "id": {
+         "uraian": "Pelaporan kegiatan usaha secara berkala setiap 1 (satu) tahun sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "c3888da1-7934-540e-841a-f5704cd2f762",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "f7841a25-314c-4269-8008-e3cd264d97d8",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "49652b58-cb26-595f-81cd-ac887e22aecc",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "4faa56cb-ddd2-5b94-937f-5526cc9518f9",
+     "kode": "62204-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "07c9a195-a81a-54d1-b093-5a816b18538b",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi Standar Aktivitas Konsultasi dan Perancangan Internet of Things (IoT)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "00d25ddd-874a-5cad-8422-4a3f50a81721",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi self declare untuk tenaga ahli sesuai Standar Kompetensi Kerja Nasional Indonesia (SKKNI) Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Internet of Things (IoT)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "17eca360-b237-5e8d-ab32-08a7ca4807f1",
+       "localization": {
+        "id": {
+         "uraian": "Pelaporan kegiatan usaha secara berkala setiap 1 (satu) tahun sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "e414e45e-c4df-5d9a-add6-f813d7ab4cf8",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "f7841a25-314c-4269-8008-e3cd264d97d8",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "6ff14303-5c2c-5496-b7ff-c290ae8f8075",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "25768694-29b6-51ac-b4c0-fa45c90f6b60",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d98a00ea-13b2-4b2f-b138-9298c95fbee3",
+    "kode": "059",
+    "localization": {
+     "id": {
+      "uraian": "Komunikasi dan Informatika",
+      "deskripsi": "Kementerian Komunikasi dan Informatika"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "abff1c4a-6e6b-46f7-b0f7-e14cedf345df",
+   "kode": "012000000005",
+   "nama": "Izin Produksi Alat Peralatan Pertahanan dan Keamanan"
+  },
+  {
+   "id": "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+   "kode": "012000000006",
+   "nama": "Izin Pemasaran"
+  },
+  {
+   "id": "28af211b-022c-498e-8ac5-788de3e51286",
+   "kode": "012000000018",
+   "nama": "Izin Penetapan Industri Pertahanan"
+  },
+  {
+   "id": "c217de09-1e4f-4e8f-a2ec-f20b4835064c",
+   "kode": "012000020025",
+   "nama": "Sertifikat Persetujuan Kelaikan Fasilitas Produksi Pertahanan (Certificate of Approval Facility Worthiness of Defence Production): Moda Darat, Moda Laut dan/atau Moda Udara"
+  }
+ ]
+}
