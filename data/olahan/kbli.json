@@ -257632,9 +257632,195 @@
   "uraian": "Kelompok ini mencakup kegiatan pembuatan berbagai macam barang dari kawat logam bukan kabel, termasuk tali kawat logam, seperti kawat berduri, pagar kawat, kasa kawat, jaring kawat, dan alat pemanggang (grill). Kelompok ini juga mencakup pembuatan pegas (selain pegas jam), seperti leaf springs, helical springs, torsion bar springs, dan lembaran untuk pegas, serta pembuatan rantai (kecuali power transmission chain). Kelompok ini tidak mencakup pembuatan kabel dan kawat untuk transmisi listrik, lihat kelompok 27310 dan 27320.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/3017ec3b-5f4a-5ade-8549-603fa2ef3de2",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [
+   "ca34d8423680"
+  ],
+  "ruangLingkup": [
+   {
+    "nama": "Seluruh",
+    "baris": [
+     {
+      "kodeOss": "25951-01-01",
+      "skala": "mikro",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25951-02-02",
+      "skala": "kecil",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25951-03-03",
+      "skala": "menengah",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       },
+       {
+        "teks": "404cda916760"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25951-04-04",
+      "skala": "besar",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "65c8d8fdb060",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b5295b531ff9",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "1d937af6b862",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "8470bdb97c72",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "970ba4bee83d",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "cc83fc035771",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f0d6d1fff59f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "6e0394614163",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "404cda916760",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "7a23f3b1e326",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": [
+   "7735c155-4c0a-4dec-8d1c-9cf33bc59401",
+   "bfec361a-19dc-434b-beea-c90770b57fc4",
+   "132cda2e-6078-44a2-a57a-e3bfa69bb8f0",
+   "953216b6-0df0-43a1-b6ad-73db8438d47a"
+  ]
  },
  {
   "kode": "25952",
@@ -257644,9 +257830,370 @@
   "uraian": "Kelompok ini mencakup kegiatan pembuatan paku, mur, baut, dan barang berulir sejenis yang terbuat dari besi, baja, tembaga, alumunium, dan logam lainnya, termasuk juga pembuatan paku sumbat atau keling, dan paku payung.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/b3177959-2e5e-55b0-8d47-c73a2beff992",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Selain Pembuatan paku sumbat atau keling, dan paku payung.",
+    "baris": [
+     {
+      "kodeOss": "25952-01-01",
+      "skala": "mikro",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25952-02-02",
+      "skala": "kecil",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25952-03-03",
+      "skala": "menengah",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       },
+       {
+        "teks": "404cda916760"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25952-04-04",
+      "skala": "besar",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "65c8d8fdb060",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b5295b531ff9",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "1d937af6b862",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "8470bdb97c72",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "970ba4bee83d",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "cc83fc035771",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f0d6d1fff59f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "6e0394614163",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "404cda916760",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "7a23f3b1e326",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nama": "Pembuatan paku sumbat atau keling, dan paku payung.",
+    "baris": [
+     {
+      "kodeOss": "25952-01-05",
+      "skala": "mikro",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25952-02-06",
+      "skala": "kecil",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25952-03-07",
+      "skala": "menengah",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       },
+       {
+        "teks": "404cda916760"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25952-04-08",
+      "skala": "besar",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "65c8d8fdb060",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b5295b531ff9",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "1d937af6b862",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "8470bdb97c72",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "970ba4bee83d",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "cc83fc035771",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f0d6d1fff59f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "6e0394614163",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "404cda916760",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "7a23f3b1e326",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": [
+   "abff1c4a-6e6b-46f7-b0f7-e14cedf345df",
+   "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+   "28af211b-022c-498e-8ac5-788de3e51286",
+   "c217de09-1e4f-4e8f-a2ec-f20b4835064c",
+   "7735c155-4c0a-4dec-8d1c-9cf33bc59401",
+   "bfec361a-19dc-434b-beea-c90770b57fc4",
+   "132cda2e-6078-44a2-a57a-e3bfa69bb8f0",
+   "953216b6-0df0-43a1-b6ad-73db8438d47a",
+   "782a9baa-31d4-4c0e-a369-b4adceebfd95"
+  ]
  },
  {
   "kode": "2599",
@@ -257667,9 +258214,192 @@
   "uraian": "Kelompok ini mencakup pembuatan alat-alat kantor dari logam, seperti brankas, filling cabinet, tidak termasuk furnitur dari logam. Kelompok ini juga mencakup pembuatan peti besi, pintu lapis baja, dan lain-lain.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/0926122b-4d4d-5194-9a77-d57495d2ea3a",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Seluruh",
+    "baris": [
+     {
+      "kodeOss": "25991-01-01",
+      "skala": "mikro",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25991-02-02",
+      "skala": "kecil",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25991-03-03",
+      "skala": "menengah",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       },
+       {
+        "teks": "404cda916760"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25991-04-04",
+      "skala": "besar",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "65c8d8fdb060",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b5295b531ff9",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "1d937af6b862",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "8470bdb97c72",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "970ba4bee83d",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "cc83fc035771",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f0d6d1fff59f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "6e0394614163",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "404cda916760",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "7a23f3b1e326",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": [
+   "7735c155-4c0a-4dec-8d1c-9cf33bc59401",
+   "bfec361a-19dc-434b-beea-c90770b57fc4",
+   "132cda2e-6078-44a2-a57a-e3bfa69bb8f0"
+  ]
  },
  {
   "kode": "25992",
@@ -257679,9 +258409,194 @@
   "uraian": "Kelompok ini mencakup kegiatan pembuatan alat-alat dapur, baik dari alumunium maupun dari logam bukan alumunium, seperti peralatan makan, piring, piring ceper, mangkuk, teko, panci, wajan ketel, periuk, dandang, ketel masak, rantang, baskom, baki, pot, dan sejenisnya, termasuk peralatan bukan listrik lainnya yang digunakan di meja atau di dapur, peralatan kecil dapur lainnya yang digerakkan dengan tangan dan aksesorinya, dan alat penggosok dari logam.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/94f68a48-4e8c-5b88-9aed-244d132dcecf",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [
+   "ca34d8423680"
+  ],
+  "ruangLingkup": [
+   {
+    "nama": "Seluruh",
+    "baris": [
+     {
+      "kodeOss": "25992-01-01",
+      "skala": "mikro",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25992-02-02",
+      "skala": "kecil",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25992-03-03",
+      "skala": "menengah",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f0d6d1fff59f"
+       },
+       {
+        "teks": "6e0394614163"
+       },
+       {
+        "teks": "404cda916760"
+       }
+      ]
+     },
+     {
+      "kodeOss": "25992-04-04",
+      "skala": "besar",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "65c8d8fdb060",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b5295b531ff9",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "1d937af6b862",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "8470bdb97c72",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "970ba4bee83d",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "cc83fc035771",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f0d6d1fff59f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "6e0394614163",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "404cda916760",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "7a23f3b1e326",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": [
+   "7735c155-4c0a-4dec-8d1c-9cf33bc59401",
+   "bfec361a-19dc-434b-beea-c90770b57fc4",
+   "132cda2e-6078-44a2-a57a-e3bfa69bb8f0"
+  ]
  },
  {
   "kode": "25993",
