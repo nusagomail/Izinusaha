@@ -1,0 +1,167 @@
+{
+ "id": "b78d3e3a-834d-4b70-be1e-83be06847da7",
+ "kode": "024000000111",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat standar penyuluhan Perusahaan Rumah Tangga (PRT) alat kesehatan dan PKRT"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "070e1f15-ef2c-5cab-8025-543a459b1066",
+   "parameter": "Teknologi dan cakupan distribusi dalam satu Provinsi",
+   "kewenangan": "Gubernur"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti Pembayaran Retribusi (jika ada)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "KTP Peserta Penyuluhan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar produk Alat Kesehatan dan/atau PKRT yang akan diproduksi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan akan mematuhi peraturan selama menjalankan usaha PRT Alat Kesehatan dan PKRT."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Identitas pengawas internal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan akan mematuhi peraturan selama menjalankan usaha mikro dan usaha kecil alat kesehatan dan PKRT"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar produk Alat Kesehatan dan/atau PKRT yang akan diproduksi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti Pembayaran Retribusi (jika ada)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan akan mematuhi peraturan selama menjalankan usaha PRT Alat Kesehatan dan PKRT."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "KTP Peserta Penyuluhan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar produk alat kesehatan dan/atau PKRT yang akan diproduksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Laporan produksi dan penjualan produk secara eceran</p><ol style=\"list-style-type: lower-alpha;\"><li>Laporan penanganan keluhan dan retur</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Laporan produksi dan penjualan produk secara eceran</p><ol style=\"list-style-type: lower-alpha;\"><li>Laporan penanganan keluhan dan retur</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan produksi dan penjualan produk secara eceran"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan produksi dan penjualan produk secara eceran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan penanganan keluhan dan retur"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan penanganan keluhan dan retur"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

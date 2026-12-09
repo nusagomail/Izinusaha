@@ -1,18 +1,5 @@
 // Pencarian KBLI di peramban. Indeks (/cari.json) baru diunduh saat kolom pencarian dipakai.
-type Entri = [kode: string, judul: string, ruangLingkup: string];
-
-const normal = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^\p{L}\p{N}\s]/gu, ' ');
-
-function skor(e: Entri, kata: string[], q: string): number {
-  const [kode, judul, rl] = e;
-  if (/^\d+$/.test(q)) return kode.startsWith(q) ? 100 - kode.length : -1;
-  const teks = normal(`${judul} ${rl}`);
-  if (!kata.every((k) => teks.includes(k))) return -1;
-  let s = kode.length * 2; // utamakan tingkat kelompok (5 digit)
-  if (normal(rl).includes(kata.join(' '))) s += 20;
-  if (normal(judul).startsWith(kata[0])) s += 10;
-  return s;
-}
+import { bersihkan, cari, normal, type Entri } from '../lib/cari-skor';
 
 function pasang(wadah: HTMLElement) {
   const input = wadah.querySelector<HTMLInputElement>('input')!;
@@ -46,14 +33,9 @@ function pasang(wadah: HTMLElement) {
       return;
     }
     const data = await muat();
-    const kata = q.split(/\s+/);
-    const hasil = data
-      .map((e) => [e, skor(e, kata, q)] as const)
-      .filter(([, s]) => s >= 0)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 8);
+    const hasil = cari(data, q);
     daftar.replaceChildren(
-      ...hasil.map(([[kode, judul, rl]], i) => {
+      ...hasil.map(([kode, judul, rl, sin], i) => {
         const li = document.createElement('li');
         li.id = `hasil-${i}`;
         li.setAttribute('role', 'option');
@@ -68,10 +50,14 @@ function pasang(wadah: HTMLElement) {
         const t = document.createElement('span');
         t.className = 'min-w-0';
         t.textContent = judul;
-        if (rl) {
+        // tampilkan istilah sehari-hari yang cocok, bila ada; selain itu ruang lingkupnya
+        const inti = bersihkan(q);
+        const cocok = sin.split('; ').find((x) => normal(x).includes(inti));
+        const ket = cocok ? `Termasuk: ${cocok}` : rl;
+        if (ket) {
           const r = document.createElement('span');
           r.className = 'block text-sm text-tinta-3';
-          r.textContent = rl;
+          r.textContent = ket;
           t.append(r);
         }
         a.append(k, t);

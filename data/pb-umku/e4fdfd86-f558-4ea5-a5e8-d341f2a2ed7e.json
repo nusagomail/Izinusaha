@@ -1,0 +1,202 @@
+{
+ "id": "e4fdfd86-f558-4ea5-a5e8-d341f2a2ed7e",
+ "kode": "024000000074",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin edar Perbekalan Kesehatan Rumah Tangga (PKRT) impor"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0c4283cc-654e-5176-8a9e-a7adb2561b21",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "385251b3-b6d9-4684-abcf-1916e9f9f3c3",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan administrasi yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Perizinan berusaha produksi PKRT</li><li>Surat penunjukkan keagenan dari pabrikan/ prinsipal yang telah disahkan perwakilan Pemerintah Republik Indonesia di negara asal</li><li>Certificate of Free Sales (CFS) yang masih berlaku dan diterbitkan oleh instansi berwenang di negara asal</li><li>Surat pernyataan bersedia melepas keagenan yang bermaterai</li><li>Sertifikat merek yang masih berlaku untuk PKRT OEM impor</li><li>Surat pernyataan keaslian dokumen yang bermaterai</li><li>Pakta integritas dalam rangka pencegahan korupsi, kolusi dan nepotisme yang bermeterai</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan teknis yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Formula/ komponen dan prosedur pembuatan</li><li>DKP untuk setiap PKRT yang didaftarkan (*hanya untuk permohonan Izin Edar PKRT Dalam Negeri Notifikasi Kelas 1 & 2)</li><li>Spesifikasi bahan baku dan wadah (*hanya untuk permohonan Izin Edar PKRT Dalam Negeri Kelas 3)</li><li>Spesifikasi dan stabilitas produk jadi</li><li>Kegunaan dan contoh</li><li>Data pendukung</li><li>Persyaratan khusus</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti pembayaran Penerimaan Negara Bukan Pajak (PNBP)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan Berkala setahun 2 (dua) kali "
+    },
+    "id": {
+     "syarat_perizinan": "Laporan Berkala setahun 2 (dua) kali "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan Kejadian yang Tidak Diinginkan (KTD), jika ada kejadian yang tidak diinginkan."
+    },
+    "id": {
+     "syarat_perizinan": "Laporan Kejadian yang Tidak Diinginkan (KTD), jika ada kejadian yang tidak diinginkan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan Berkala setahun 2 (dua) kali"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan Berkala setahun 2 (dua) kali"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan Kejadian yang Tidak Diinginkan (KTD), jika ada kejadian yang tidak diinginkan"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan Kejadian yang Tidak Diinginkan (KTD), jika ada kejadian yang tidak diinginkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan Kejadian yang Tidak Diinginkan (KTD), jika ada kejadian yang tidak diinginkan."
+    },
+    "id": {
+     "syarat_perizinan": "Laporan Kejadian yang Tidak Diinginkan (KTD), jika ada kejadian yang tidak diinginkan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Laporan Berkala setahun 2 (dua) kali</p><ol style=\"list-style-type: lower-alpha;\"><li>Laporan Kejadian yang Tidak Diinginkan (KTD), jika ada kejadian yang tidak diinginkan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Laporan Berkala setahun 2 (dua) kali</p><ol style=\"list-style-type: lower-alpha;\"><li>Laporan Kejadian yang Tidak Diinginkan (KTD), jika ada kejadian yang tidak diinginkan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan Berkala setahun 2 (dua) kali "
+    },
+    "id": {
+     "syarat_perizinan": "Laporan Berkala setahun 2 (dua) kali "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

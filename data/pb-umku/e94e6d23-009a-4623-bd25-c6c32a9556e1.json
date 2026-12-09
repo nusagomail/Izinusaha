@@ -1,0 +1,130 @@
+{
+ "id": "e94e6d23-009a-4623-bd25-c6c32a9556e1",
+ "kode": "024000000121",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat keterangan pendukung ekspor impor - sertifikat pemberitahuan ekspor"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "01ee5f00-c5bc-536b-807f-12a2f49526d7",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0b6f90d6-cb5e-4bf3-9559-015b34554bcb",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Informasi produk meliputi nama produk, nomor izin edar, bahan baku/aktif dan kegunaan, tipe/ukuran, spesifikasi, kemasan, penandaan dan informasi negara tujuan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Distribusi Alat Kesehatan yang masih berlaku"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin edar yang masih berlaku dan penandaan yang disetujui"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

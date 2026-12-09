@@ -52,11 +52,22 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 ```bash
 npm run data     # olah data mentah OSS -> data/olahan dan data/teks
 npm run dev      # http://localhost:4321
-npm run build    # astro check + build
+npm test         # tes unit
+npm run build    # astro check + tes unit + build
 ```
 
 - HTML dari OSS selalu lewat `saringHtml()` sebelum ditampilkan.
 - Teks templat OSS yang nilainya kosong (mis. `{luas_minimum}`) tidak ditampilkan apa adanya.
+
+## Sinonim pencarian
+
+- `data/sinonim.json` memetakan istilah sehari-hari (laundry, kos, barbershop, ...) ke kode KBLI kelompok.
+- Setiap pemetaan harus didukung judul atau uraian KBLI-nya. Istilah yang padanannya belum pasti tidak dipetakan
+  (misalnya "toko online", "event organizer", "konter pulsa").
+- Satu istilah hanya boleh muncul di satu baris. Tes `tests/unit/cari.test.ts` memeriksa kode dan urutan hasil;
+  tambahkan kasus tes untuk istilah baru yang penting.
+- Penilaian hasil ada di `src/lib/cari-skor.ts` (dipakai peramban dan tes); kata pengisi seperti "mau buka usaha"
+  dibuang sebelum mencari.
 
 ## Pustaka teks dan penyederhanaan
 

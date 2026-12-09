@@ -9,7 +9,7 @@
   "scripts": {
     "data": "python3 scripts/olah_data.py",
     "dev": "astro dev",
-    "build": "astro check && astro build",
+    "build": "astro check && vitest run tests/unit && astro build",
     "test": "vitest run tests/unit",
     "preview": "wrangler dev --port 8787"
   },
