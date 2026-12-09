@@ -1,0 +1,352 @@
+{
+ "id": "3dec591a-318b-41cd-8acd-23708fe27fca",
+ "kode": "090000000088",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Keterangan Importir Terdaftar Minuman Beralkohol SK (IT-MB)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "117af63b-cc5f-5894-96af-e33f75bf72ea",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "afbf11b2-494f-45c8-a47d-18921a5c4028",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Badan hukum yang berbentuk Perseroan Terbatas;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Penetapan IT-MB dari Kementerian Perdagangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tanda Daftar Gudang (TDG);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana penjualan Minuman Beralkohol 1 (satu) tahun ke depan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan di atas materai cukup yang menyatakan hanya akan mendistribusikan Minuman Beralkohol kepada Distributor yang ditunjuk."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tanda Daftar Gudang (TDG);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Penetapan IT-MB dari Kementerian Perdagangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tanda Daftar Gudang (TDG)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan di atas materai cukup yang menyatakan hanya akan mendistribusikan Minuman Beralkohol kepada Distributor dan/atau TBB yang ditunjuk"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan di atas materai cukup yang menyatakan hanya akan mendistribusikan Minuman Beralkohol kepada Distributor yang ditunjuk."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana penjualan Minuman Beralkohol 1 (satu) tahun ke depan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana Penjualan Minuman Beralkohol 1 (satu) tahun ke depan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Badan hukum yang berbentuk Perseroan Terbatas;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Badan hukum berbentuk Perseroan Terbatas, kecuali PT Perorangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Penetapan IT MB dari Kementerian Perdagangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan standar K3L;"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan standar K3L;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mendistribusikan Minuman Beralkohol hanya kepada Sub Distributor yang ditunjuk sesuai dengan wilayah pemasarannya;"
+    },
+    "id": {
+     "syarat_perizinan": "Mendistribusikan Minuman Beralkohol hanya kepada Sub Distributor yang ditunjuk sesuai dengan wilayah pemasarannya;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan pengadaan dan realisasi peredaran Minuman Beralkohol kepada Menteri Perdagangan setiap triwulan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan pengadaan dan realisasi peredaran Minuman Beralkohol kepada Menteri Perdagangan setiap triwulan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan penunjukan Distributor kepada Menteri Perdagangan setiap triwulan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan penunjukan Distributor kepada Menteri Perdagangan setiap triwulan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengajukan perubahan SK - IT MB apabila terdapat perubahan data atau informasi pada SK – IT MB"
+    },
+    "id": {
+     "syarat_perizinan": "Mengajukan perubahan SK - IT MB apabila terdapat perubahan data atau informasi pada SK – IT MB"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mendistribusikan Minuman Beralkohol hanya kepada Distributor dan/atau TBB yang ditunjuk sesuai dengan wilayah pemasarannya"
+    },
+    "id": {
+     "syarat_perizinan": "Mendistribusikan Minuman Beralkohol hanya kepada Distributor dan/atau TBB yang ditunjuk sesuai dengan wilayah pemasarannya"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan penunjukan Distributor kepada Menteri Perdagangan setiap triwulan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan penunjukan Distributor kepada Menteri Perdagangan setiap triwulan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan standar K3L"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan standar K3L"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menerapkan standar K3L</p><ol style=\"list-style-type: lower-alpha;\"><li>Mendistribusikan Minuman Beralkohol hanya kepada Distributor dan/atau TBB yang ditunjuk sesuai dengan wilayah pemasarannya</li><li>Menyampaikan laporan kepada Kementerian Perdagangan setiap triwulan mengenai pengadaan dan realisasi peredaran Minuman Beralkohol</li><li>Mengajukan perubahan SK - IT MB apabila terdapat perubahan data atau informasi pada SK – IT MB</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menerapkan standar K3L</p><ol style=\"list-style-type: lower-alpha;\"><li>Mendistribusikan Minuman Beralkohol hanya kepada Distributor dan/atau TBB yang ditunjuk sesuai dengan wilayah pemasarannya</li><li>Menyampaikan laporan kepada Kementerian Perdagangan setiap triwulan mengenai pengadaan dan realisasi peredaran Minuman Beralkohol</li><li>Mengajukan perubahan SK - IT MB apabila terdapat perubahan data atau informasi pada SK – IT MB</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan standar K3L;"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan standar K3L;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kepada Kementerian Perdagangan setiap triwulan mengenai pengadaan dan realisasi peredaran Minuman Beralkohol"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kepada Kementerian Perdagangan setiap triwulan mengenai pengadaan dan realisasi peredaran Minuman Beralkohol"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mendistribusikan Minuman Beralkohol hanya kepada Sub Distributor yang ditunjuk sesuai dengan wilayah pemasarannya;"
+    },
+    "id": {
+     "syarat_perizinan": "Mendistribusikan Minuman Beralkohol hanya kepada Sub Distributor yang ditunjuk sesuai dengan wilayah pemasarannya;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan pengadaan dan realisasi peredaran Minuman Beralkohol kepada Menteri Perdagangan setiap triwulan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan pengadaan dan realisasi peredaran Minuman Beralkohol kepada Menteri Perdagangan setiap triwulan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+  "kode": "090",
+  "localization": {
+   "id": {
+    "uraian": "Perdagangan",
+    "deskripsi": "Kementerian Perdagangan"
+   }
+  }
+ },
+ "version": "2025"
+}
