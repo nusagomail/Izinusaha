@@ -1,0 +1,15 @@
+---
+id: ecdeba36d0f1
+jenis: persyaratan
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Surat Pernyataan memiliki persyaratan teknis seperti fasilitas perlengkapan, peralatan, dan instalasi farmasi, yang dipersyaratkan untuk Rumah Sakit Hewan sesuai dengan ketentuan peraturan perundang-undangan mengenai pelayanan jasa medik veteriner.
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

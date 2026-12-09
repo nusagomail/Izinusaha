@@ -1,7 +1,7 @@
 ---
 id: defbb10c827d
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 34
@@ -12,4 +12,4 @@ Rencana Kerja selama masa perpanjangan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rencana kerja selama masa perpanjangan** izin.

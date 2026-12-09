@@ -1,7 +1,7 @@
 ---
 id: aeabb31d26fd
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 18
@@ -12,4 +12,7 @@ Surat pernyataan memiliki sumber daya manusia, sarana, prasarana dan sistem untu
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Surat pernyataan** bahwa Anda punya SDM, sarana, prasarana, dan sistem untuk:
 
+- membuka lahan tanpa membakar;
+- mengendalikan kebakaran.

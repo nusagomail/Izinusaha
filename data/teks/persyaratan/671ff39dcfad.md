@@ -1,7 +1,7 @@
 ---
 id: 671ff39dcfad
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 34
@@ -12,4 +12,4 @@ Titik koordinat WIUP
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Titik koordinat WIUP** (Wilayah Izin Usaha Pertambangan).

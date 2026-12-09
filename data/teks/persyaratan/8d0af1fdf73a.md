@@ -1,7 +1,7 @@
 ---
 id: 8d0af1fdf73a
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 34
@@ -12,4 +12,4 @@ Laporan studi kelayakan dan persetujuannya.
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan studi kelayakan beserta persetujuannya.**

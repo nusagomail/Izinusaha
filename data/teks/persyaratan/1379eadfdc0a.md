@@ -1,7 +1,7 @@
 ---
 id: 1379eadfdc0a
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 18
@@ -12,4 +12,4 @@ Surat persetujuan masyarakat hukum adat, untuk lahan yang digunakan seluruhnya a
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bila lahan seluruhnya atau sebagian berada di atas tanah hak ulayat:** surat persetujuan dari masyarakat hukum adat.

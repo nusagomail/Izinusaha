@@ -1,7 +1,7 @@
 ---
 id: e1dd204cfe7b
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 34
@@ -12,4 +12,4 @@ Luas Wilayah Pertambangan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Luas wilayah pertambangan.**

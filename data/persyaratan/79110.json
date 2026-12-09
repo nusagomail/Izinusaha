@@ -1,0 +1,369 @@
+{
+ "kode": "79110",
+ "judul": "Aktivitas Agen Perjalanan",
+ "sumber": "https://oss.go.id/id/kbli/detail/671f7fa1-1f9c-50b9-9ff2-d7b186a8fbb7",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "f67a9a54-5851-508b-9003-9fa003aca5d3",
+   "localization": {
+    "id": {
+     "uraian": "Aktivitas Agen Perjalanan Wisata",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "671f7fa1-1f9c-50b9-9ff2-d7b186a8fbb7",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Agen Perjalanan",
+      "uraian": "Kelompok ini mencakup kegiatan perantara penjualan paket perjalanan wisata atau untuk tujuan lainnya seperti tur atau perjalanan ibadah, baik secara daring maupun luring, yang dikemas oleh biro perjalanan dalam partai besar atau eceran pada masyarakat umum dan klien komersial,\nKelompok ini juga mencakup\n- kegiatan perantara penjualan paket ibadah umrah dan haji khusus, baik secara daring maupun luring, yang dikemas oleh biro perjalanan ibadah umrah dan haji khusus;\n- kegiatan perantara penjualan paket perjalanan wisata olahraga yang mencakup berbagai bentuk perjalanan dan pengalaman yang melibatkan kegiatan fisik, kompetisi, atau hiburan berbasis olahraga, seperti perjalanan untuk acara olahraga, wisata olahraga petualangan, dan perjalanan khusus untuk atlet dan tim olahraga yang akan bertanding;\n- kegiatan intermediasi dalam penyelesaian kontrak penyediaan jasa wisata dari biro perjalanan;\n- jasa intermediasi paket perjalanan di destinasi.\nKelompok ini tidak mencakup\n- jasa intermediasi untuk transportasi penumpang saja, lihat subgolongan 5232;\n- jasa intermediasi untuk akomodasi saja, lihat subgolongan 5540;\n- penjualan kotak perjalanan: bentuk distribusi jasa yang terkait dengan perjalanan, tetapi merupakan jasa yang ditangguhkan, yang dapat berupa apa saja: hotel, restoran, perawatan, kegiatan rekreasi, dll., lihat subgolongan 8299;\n- kegiatan tindakan faktual dan hukum yang terkait dengan penyelesaian kontrak penyediaan jasa wisata, atas permintaan pelanggan, lihat golongan pokok 69."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "6530e6f5-1b14-4eec-b4a9-a4e00cb759a5",
+      "localization": {
+       "id": {
+        "uraian": "Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal."
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "a5db00f8-f456-5b3f-836b-731388bf6a6e",
+     "kode": "79110-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "7ea3633f-fd9e-5fa3-bb78-b5dab5c57bdf",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "29775559-f16a-5b8d-84a5-57a27baa7f73",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "0912165c-9db6-57a7-9b36-64e1b97e4ef8",
+     "kode": "79110-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "85db4c48-62d2-5547-a53d-3298c38231cb",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "5baa91db-58e2-5045-bbeb-49a9e5d6458a",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "5f1c2ac8-6dbf-493b-975b-ead6a9be61ab",
+    "kode": "040",
+    "localization": {
+     "id": {
+      "uraian": "Pariwisata",
+      "deskripsi": "Kementerian Pariwisata"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "610e25cc-421f-56c3-bbc9-e58eabf40922",
+   "localization": {
+    "id": {
+     "uraian": "Aktivitas Agen Perjalanan Lainnya",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "671f7fa1-1f9c-50b9-9ff2-d7b186a8fbb7",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Agen Perjalanan",
+      "uraian": "Kelompok ini mencakup kegiatan perantara penjualan paket perjalanan wisata atau untuk tujuan lainnya seperti tur atau perjalanan ibadah, baik secara daring maupun luring, yang dikemas oleh biro perjalanan dalam partai besar atau eceran pada masyarakat umum dan klien komersial,\nKelompok ini juga mencakup\n- kegiatan perantara penjualan paket ibadah umrah dan haji khusus, baik secara daring maupun luring, yang dikemas oleh biro perjalanan ibadah umrah dan haji khusus;\n- kegiatan perantara penjualan paket perjalanan wisata olahraga yang mencakup berbagai bentuk perjalanan dan pengalaman yang melibatkan kegiatan fisik, kompetisi, atau hiburan berbasis olahraga, seperti perjalanan untuk acara olahraga, wisata olahraga petualangan, dan perjalanan khusus untuk atlet dan tim olahraga yang akan bertanding;\n- kegiatan intermediasi dalam penyelesaian kontrak penyediaan jasa wisata dari biro perjalanan;\n- jasa intermediasi paket perjalanan di destinasi.\nKelompok ini tidak mencakup\n- jasa intermediasi untuk transportasi penumpang saja, lihat subgolongan 5232;\n- jasa intermediasi untuk akomodasi saja, lihat subgolongan 5540;\n- penjualan kotak perjalanan: bentuk distribusi jasa yang terkait dengan perjalanan, tetapi merupakan jasa yang ditangguhkan, yang dapat berupa apa saja: hotel, restoran, perawatan, kegiatan rekreasi, dll., lihat subgolongan 8299;\n- kegiatan tindakan faktual dan hukum yang terkait dengan penyelesaian kontrak penyediaan jasa wisata, atas permintaan pelanggan, lihat golongan pokok 69."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "6530e6f5-1b14-4eec-b4a9-a4e00cb759a5",
+      "localization": {
+       "id": {
+        "uraian": "Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal."
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "511af8df-9840-54ea-84cd-2a73f6aacbac",
+     "kode": "79110-01-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "71837323-20ca-56b8-84a6-2adb6a0916d3",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "a01f53c2-d7a7-5e73-bd83-6876232e8648",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "4a707864-966d-54b4-9d7f-34ca79c6b0f5",
+     "kode": "79110-02-04",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "6ea556e0-2c1d-5d20-b851-c96c810546e0",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "17d22e02-4f9c-58fb-b756-87e7d5f521f4",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "5f1c2ac8-6dbf-493b-975b-ead6a9be61ab",
+    "kode": "040",
+    "localization": {
+     "id": {
+      "uraian": "Pariwisata",
+      "deskripsi": "Kementerian Pariwisata"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": []
+}
