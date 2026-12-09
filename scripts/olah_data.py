@@ -137,6 +137,8 @@ def olah_kbli(k: dict, mentah, pustaka: Pustaka) -> dict:
     ketentuan = []
     for rl in rl_list:
         for s in (rl.get("Kbli") or {}).get("KkSyarats") or []:
+            if not (id_(s) or "").strip():
+                continue  # butir kosong di OSS dilewati
             tid = pustaka.daftar("ketentuan", id_(s) or "", kode)
             if tid not in ketentuan:
                 ketentuan.append(tid)
