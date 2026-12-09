@@ -1,0 +1,20 @@
+---
+import Logo from './Logo.astro';
+---
+<footer class="mt-24 border-t border-garis bg-putih">
+  <div class="wadah grid gap-8 py-12 text-sm text-tinta-2 sm:grid-cols-[1.4fr_1fr]">
+    <div class="max-w-md space-y-3">
+      <Logo />
+      <p>
+        Ringkasan perizinan berusaha per KBLI 2025, disusun dari data OSS agar mudah dipahami pelaku usaha.
+        Situs ini bukan situs pemerintah. Ketentuan yang berlaku tetap yang tercantum di{' '}
+        <a class="tautan" href="https://oss.go.id/" rel="noopener">oss.go.id</a>.
+      </p>
+    </div>
+    <ul class="space-y-2 sm:justify-self-end">
+      <li><a class="hover:text-tinta" href="/kbli/">Daftar KBLI 2025</a></li>
+      <li><a class="hover:text-tinta" href="/alur-perizinan/">Alur perizinan</a></li>
+      <li><a class="hover:text-tinta" href="/tentang/">Tentang dan sumber data</a></li>
+    </ul>
+  </div>
+</footer>

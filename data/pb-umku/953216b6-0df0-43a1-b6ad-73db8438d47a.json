@@ -1,0 +1,178 @@
+{
+ "id": "953216b6-0df0-43a1-b6ad-73db8438d47a",
+ "kode": "019000000108",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Rekomendasi Pengguna Gas Bumi Tertentu"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0181bebd-91ea-49bb-b7e2-d7b38630eb6e",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0270d5b1-0dfd-5ac4-b5a3-eccc37d18144",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen berupa:<br>Perhitungan kelayakan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Keekonomian industri"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Nilai tambah yang dapat diberikan oleh perusahaan industri pengguna gas bumi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan keuangan 1 (satu) tahun terakhir perusahaan yang sudah diaudit oleh akuntan publik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perjanjian jual beli gas bumi yang berlaku"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pemakaian gas bumi pada masing-masing pabrik selama 1 (satu) tahun terakhir; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan kebenaran dokumen yang ditandatangani oleh pimpinan perusahaan setingkat direksi sesuai dengan format sebagaimana tercantum dalam ketentuan peraturan perundang-undangan di bidang perindustrian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen berupa:\nPerhitungan kelayakan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Nilai tambah yang dapat diberikan oleh perusahaan industri pengguna gas bumi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Keekonomian industri"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perjanjian jual beli gas bumi yang berlaku"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan kebenaran dokumen yang ditandatangani oleh pimpinan perusahaan setingkat direksi sesuai dengan format sebagaimana tercantum dalam ketentuan peraturan perundang-undangan di bidang perindustrian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan keuangan 1 (satu) tahun terakhir perusahaan yang sudah diaudit oleh akuntan publik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pemakaian gas bumi pada masing-masing pabrik selama 1 (satu) tahun terakhir; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan atas penggunaan gas bumi tertentu"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan atas penggunaan gas bumi tertentu"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan atas penggunaan gas bumi tertentu"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan atas penggunaan gas bumi tertentu"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import AlurDasar from '../components/AlurDasar.astro';
+import { RISIKO, URUT_RISIKO } from '../lib/risiko';
+---
+<Base title="Alur perizinan berusaha berbasis risiko" description="Alur perizinan berusaha yang berlaku untuk semua KBLI: kesesuaian ruang, penapisan persetujuan lingkungan, lalu perizinan sesuai tingkat risiko.">
+  <div class="border-b border-garis bg-putih">
+    <div class="wadah py-12 sm:py-16">
+      <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Alur perizinan berusaha</h1>
+      <p class="mt-3 max-w-2xl text-tinta-2">Urutan ini berlaku untuk semua KBLI. Persyaratan yang berbeda-beda ada di langkah terakhir, sesuai KBLI dan tingkat risikonya.</p>
+    </div>
+  </div>
+  <div class="wadah grid gap-16 py-14 lg:grid-cols-[1.2fr_0.8fr]">
+    <section aria-label="Langkah perizinan"><AlurDasar /></section>
+    <section aria-labelledby="h-r">
+      <h2 id="h-r" class="text-lg font-bold">Perizinan menurut tingkat risiko</h2>
+      <ul class="mt-4 space-y-3">
+        {URUT_RISIKO.map((r) => (
+          <li class="flex items-start gap-3">
+            <span class={`mt-1.5 h-3 w-3 shrink-0 rounded-full ${RISIKO[r].kelas}`} aria-hidden="true"></span>
+            <span><strong class="font-semibold">{RISIKO[r].label}:</strong> {{ rendah: 'NIB', 'menengah-rendah': 'NIB dan Sertifikat Standar', 'menengah-tinggi': 'NIB dan Sertifikat Standar, dengan persyaratan', tinggi: 'NIB dan Izin, dengan persyaratan' }[r]}</span>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-6 text-sm text-tinta-3">Penjelasan rinci tiap langkah dan jenis PKKPR sedang disusun dari peraturan resminya.</p>
+    </section>
+  </div>
+</Base>

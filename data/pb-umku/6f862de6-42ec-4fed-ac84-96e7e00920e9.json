@@ -1,0 +1,244 @@
+{
+ "id": "6f862de6-42ec-4fed-ac84-96e7e00920e9",
+ "kode": "018000000209",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Pendaftaran pakan (dalam negeri)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "12b71503-a762-5a29-ab54-96280e94668b",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "7158fcda-55a6-4cfa-9110-d1e4ab142536",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan Umum\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Pelaku Usaha yang dapat mendaftarkan pakan adalah orang perseorangan atau korporasi baik yang berbadan hukum maupun yang tidak berbadan hukum yang melakukan kegiatan pembuatan Pakan dan/atau memasukkan Pakan dengan maksud untuk diedarkan</li>\n<li>Pelaku usaha dalam memperoleh nomor pendaftaran pakan harus mengajukan permohonan kepada Direktur Jenderal melalui Kepala PPVTPP secara daring</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan Khusus\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Non-UMKM</li>\r\n<li>1) Sertifikat lulus pengujian</li>\r\n<li>2) Sertifikat Cara Pembuat-an Pakan yang Baik (CPPB) Type A</li>\r\n<li>3) Contoh label</li>\r\n<li>4) Jenis Bahan Pakan yang digunakan dan persentase</li>\r\n<li>5) Jenis pelengkap pakan dan imbuhan pakan yang digunakan</li>\r\n<li>UMKM</li>\r\n<li>1) Sertifikat lulus pengujian</li>\r\n<li>2) Minimal sertifikat Cara Pembuatan Pakan yang Baik (CPPB) Type B</li>\r\n<li>3) Contoh label</li>\r\n<li>4) Jenis bahan pakan yang digunakan dan persentase</li>\r\n<li>5) Jenis pelengkap pakan dan imbuhan pakan yang digunakan</li>\r\n<li>Khusus untuk pakan kontrak (Toll Manufacturing)</li>\r\n<li>1) Sertifikat lulus pengujian</li>\r\n<li>2) Sertifikat CPPB produsen pakan penerima kontrak (Type A untuk non-UMKM dan minimal Type B untuk UMKM)</li>\r\n<li>3) Perjanjian kontrak</li>\r\n<li>4) Contoh label</li>\r\n<li>5) Jenis bahan pakan yang digunakan dan persentase</li>\r\n<li>6) Jenis pelengkap pakan dan imbuhan pakan yang digunakan</li>\r\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Contoh label"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Jenis bahan pakan yang digunakan dan persentase"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Usaha Mikro</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat lulus pengujian</li><li>Minimal sertifikat Cara Pembuatan Pakan yang Baik (CPPB) Tipe D</li><li>Contoh label</li><li>Jenis bahan pakan yang digunakan dan persentase</li><li>Jenis pelengkap pakan dan imbuhan pakan yang digunakan.</li><li>Pendaftaran Pakan Kontrak (Toll Manufacturing)</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan Khusus\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Non-UMKM</li>\r\n<li>1) Sertifikat lulus pengujian</li>\r\n<li>2) Sertifikat Cara Pembuat-an Pakan yang Baik (CPPB) Type A</li>\r\n<li>3) Contoh label</li>\r\n<li>4) Jenis Bahan Pakan yang digunakan dan persentase</li>\r\n<li>5) Jenis pelengkap pakan dan imbuhan pakan yang digunakan</li>\r\n<li>UMKM</li>\r\n<li>1) Sertifikat lulus pengujian</li>\r\n<li>2) Minimal sertifikat Cara Pembuatan Pakan yang Baik (CPPB) Type B</li>\r\n<li>3) Contoh label</li>\r\n<li>4) Jenis bahan pakan yang digunakan dan persentase</li>\r\n<li>5) Jenis pelengkap pakan dan imbuhan pakan yang digunakan</li>\r\n<li>Khusus untuk pakan kontrak (Toll Manufacturing)</li>\r\n<li>1) Sertifikat lulus pengujian</li>\r\n<li>2) Sertifikat CPPB produsen pakan penerima kontrak (Type A untuk non-UMKM dan minimal Type B untuk UMKM)</li>\r\n<li>3) Perjanjian kontrak</li>\r\n<li>4) Contoh label</li>\r\n<li>5) Jenis bahan pakan yang digunakan dan persentase</li>\r\n<li>6) Jenis pelengkap pakan dan imbuhan pakan yang digunakan</li>\r\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Usaha Kecil</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat lulus pengujian</li><li>Minimal sertifikat Cara Pembuatan Pakan yang Baik (CPPB) Tipe C</li><li>Contoh label</li><li>Jenis bahan pakan yang digunakan dan persentase</li><li>Jenis pelengkap pakan dan imbuhan pakan yang digunakan.</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Certificate of Analysis (CoA) dari laboratorium yang ditunjuk Negara Asal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan Umum\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Pelaku Usaha yang dapat mendaftarkan pakan adalah orang perseorangan atau korporasi baik yang berbadan hukum maupun yang tidak berbadan hukum yang melakukan kegiatan pembuatan Pakan dan/atau memasukkan Pakan dengan maksud untuk diedarkan</li>\n<li>Pelaku usaha dalam memperoleh nomor pendaftaran pakan harus mengajukan permohonan kepada Direktur Jenderal melalui Kepala PPVTPP secara daring</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Jenis pelengkap pakan dan imbuhan pakan yang digunakan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Usaha Menengah</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat lulus pengujian</li><li>Minimal sertifikat Cara Pembuatan Pakan yang Baik (CPPB) Tipe B</li><li>Contoh label</li><li>Jenis bahan pakan yang digunakan dan persentase</li><li>Jenis pelengkap pakan dan imbuhan pakan yang digunakan.</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Certificate Good Manufacturing Practices (GMP) dari Negara Asal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perjanjian kontrak"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat lulus pengujian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Contoh label"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Jenis bahan pakan yang digunakan dan persentase"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Jenis pelengkap pakan dan imbuhan pakan yang digunakan.</p><ol style=\"list-style-type: lower-alpha;\"><li>Pakan Impor</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>A. Pakan Dalam Negeri\nUsaha Besar</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat Iulus pengujian</li><li>Sertifikat Cara Pembuatan Pakan yang Baik (CPPB) Tipe A</li><li>Contoh label</li><li>Jenis Bahan Pakan yang digunakan dan persentase</li><li>Jenis pelengkap pakan dan imbuhan pakan yang digunakan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat CPPB produsen pakan penerima kontrak (Type A) untuk non UMKM dan minimal Type B untuk UMKM"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "8 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Tidak menggunakan hormon sintetik pada pakan"
+    },
+    "id": {
+     "syarat_perizinan": "Tidak menggunakan hormon sintetik pada pakan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Melaporkan produksi pakan kepada pimpinan instansi sesuai dengan kewenangannya</p><ol style=\"list-style-type: lower-alpha;\"><li>Tidak menggunakan hormon sintetik pada pakan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Melaporkan produksi pakan kepada pimpinan instansi sesuai dengan kewenangannya</p><ol style=\"list-style-type: lower-alpha;\"><li>Tidak menggunakan hormon sintetik pada pakan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "8 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan produksi pakan kepada pimpinan instansi sesuai dengan kewenangannya"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan produksi pakan kepada pimpinan instansi sesuai dengan kewenangannya"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "8 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "3c0da883-1b8f-4753-8ece-147eb2de9647",
+  "kode": "018",
+  "localization": {
+   "id": {
+    "uraian": "Pertanian",
+    "deskripsi": "Kementerian Pertanian"
+   }
+  }
+ },
+ "version": "2025"
+}

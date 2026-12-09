@@ -1,0 +1,88 @@
+{
+ "id": "1ed30374-d9a5-4de0-b5bf-ceadc7301aa1",
+ "kode": "063000000106",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Hasil Uji Praklinik Suplemen Kesehatan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "02cb8182-42be-5900-9f38-9c3d1a1e19e2",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "1181d5f8-f946-4741-99cb-9fa9d639bcce",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji praklinik suplemen kesehatan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung lainnya, sesuai Standar dan/atau Persyaratan Evaluasi Hasil Uji Praklinik Suplemen Kesehatan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pendukung lainnya, sesuai Standar dan/atau Persyaratan Evaluasi Hasil Uji Praklinik Suplemen Kesehatan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji praklinik suplemen kesehatan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Suplemen Kesehatan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Suplemen Kesehatan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Suplemen Kesehatan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Pelaporan Hasil Uji Praklinik Suplemen Kesehatan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

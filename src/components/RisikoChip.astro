@@ -1,0 +1,10 @@
+---
+import { RISIKO, type Risiko } from '../lib/risiko';
+interface Props { risiko: Risiko; singkat?: boolean }
+const { risiko, singkat } = Astro.props;
+const r = RISIKO[risiko];
+---
+<span class={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-semibold ${r.kelasMuda}`}>
+  <span class={`h-2 w-2 rounded-full ${r.kelas}`} aria-hidden="true"></span>
+  {singkat ? <abbr title={`Risiko ${r.label.toLowerCase()}`} class="no-underline">{r.singkat}</abbr> : `Risiko ${r.label.toLowerCase()}`}
+</span>

@@ -1,0 +1,28 @@
+---
+interface Props { besar?: boolean }
+const { besar } = Astro.props;
+---
+<div data-cari class="relative">
+  <label for="cari-kbli" class="sr-only">Cari KBLI</label>
+  <div class:list={['flex items-center gap-3 rounded-2xl bg-putih ring-1 ring-garis focus-within:ring-2 focus-within:ring-utama', besar ? 'px-5 py-4 shadow-[0_12px_40px_-12px_rgba(19,35,58,0.25)]' : 'px-4 py-2.5']}>
+    <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" class="shrink-0 text-tinta-3"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2" /><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+    <input
+      id="cari-kbli"
+      type="search"
+      autocomplete="off"
+      spellcheck="false"
+      role="combobox"
+      aria-autocomplete="list"
+      aria-expanded="false"
+      aria-controls="hasil-cari"
+      placeholder="Cari jenis usaha atau kode KBLI"
+      class:list={['w-full bg-transparent outline-none placeholder:text-tinta-3', besar ? 'text-lg' : '']}
+    />
+  </div>
+  <ul id="hasil-cari" role="listbox" aria-label="Hasil pencarian KBLI" hidden class="absolute inset-x-0 top-full z-30 mt-2 max-h-[26rem] divide-y divide-garis overflow-y-auto rounded-2xl bg-putih text-left shadow-[0_16px_48px_-16px_rgba(19,35,58,0.3)] ring-1 ring-garis [&_[aria-selected=true]]:bg-utama-muda"></ul>
+  <p role="status" class="sr-only"></p>
+  <p data-kosong hidden class="mt-2 text-sm text-tinta-2"></p>
+</div>
+<script>
+  import '../scripts/cari';
+</script>

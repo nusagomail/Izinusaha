@@ -34,6 +34,30 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 - Pengambilan dari OSS harus sopan: satu permintaan per kode, dengan jeda.
 - Kategori (huruf A, B, dst.) tidak ada di data OSS. Jangan ditebak; ambil dari publikasi resmi BPS.
 
+## Situs
+
+Astro 7 statis + Tailwind 4, di-hosting sebagai static assets di Cloudflare Workers (`wrangler.jsonc`).
+CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa blok `<style>`.
+
+| Ingin mengubah | File |
+|---|---|
+| Halaman KBLI `/kbli/<kode>/` | `src/pages/kbli/[kode].astro` |
+| Tabel ringkasan risiko | `src/components/Matriks.astro` |
+| Alur persyaratan dasar (semua KBLI) | `src/components/AlurDasar.astro` |
+| Tampilan teks persyaratan/kewajiban | `src/components/TeksOss.astro` |
+| Pencarian | `src/components/Cari.astro`, `src/scripts/cari.ts`, indeks `src/pages/cari.json.ts` |
+| Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
+| Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
+
+```bash
+npm run data     # olah data mentah OSS -> data/olahan dan data/teks
+npm run dev      # http://localhost:4321
+npm run build    # astro check + build
+```
+
+- HTML dari OSS selalu lewat `saringHtml()` sebelum ditampilkan.
+- Teks templat OSS yang nilainya kosong (mis. `{luas_minimum}`) tidak ditampilkan apa adanya.
+
 ## Pustaka teks dan penyederhanaan
 
 - Teks OSS yang sama dipakai banyak KBLI, jadi penyederhanaan dikerjakan sekali per file di `data/teks/`.

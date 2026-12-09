@@ -1,0 +1,595 @@
+{
+ "id": "9edf1865-792e-45bd-b72a-4f825dece143",
+ "kode": "018000000234",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Pendaftaran pestisida (tetap)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0608e8d4-c91b-5fd6-955d-6b592e4403ed",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0845a911-090a-4980-9b8b-b01c34f1f186",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>\n<li>Memiliki nomor pendaftaran percobaan pestisida.</li>\n<li>Sertifikat hasil analisis uji mutu, kecuali feromon dan atraktan.</li>\n<li>Laporan hasil uji toksisitas akut oral dan akut dermal, kecuali untuk Pestisida biologi, ZPT, feromon, dan atraktan;</li>\n<li>Laporan hasil uji toksisitas lingkungan untuk komoditas padi sawah, kecuali feromon, atraktan, dan rodentisida;</li>\n<li>Untuk pengelolaan tanaman, hasil pengujian efikasi terhadap organisme sasaran sesuai ketentuan yang berlaku dan dilaksanakan pada 2 (dua) lokasi sentra komoditi berbeda untuk masing-masing organisme dan komoditi sasaran kecuali ZPT, feromon, atraktan, rodentisida, dan pestisida alami dilaksanakan pada 1 (satu) lokasi sentra komoditi;</li>\n<li>1 (satu) unit pengujian efikasi hanya untuk 1 (satu) komoditi dan 1 (satu) organisme sasaran; dan</li>\n<li>Hasil pengujian antagonis untuk pendaftaran formulasi pestisida berbahan aktif majemuk bidang penggunaan pengelolaan tanaman, kecuali ZPT, pestisida biologi, feromon, atraktan, dan rodentisida.</li>\n</ol>\n<div id=\"gtx-trans\" style=\"position: absolute; left: 35px; top: 51px;\">&nbsp;</div>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat merek atau bukti pendaftaran merek"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran Pestisida (Perubahan Nama Formulasi)\nDokumen Surat Pernyataan Merk Dagang"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan Hasil Uji Mutu"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen nomor pendaftaran Pestisida"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran Pestisida Untuk Ekspor\nSurat jaminan suplai Bahan Teknis dari pemasok Bahan Teknis"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Khusus untuk pestisida terbatas, pengguna harus memiliki sertifikat dan mengikuti pelatihan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran Ulang\nLaporan Hasil Uji Mutu"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran Pestisida (Perluasan Penggunaan)\nDokumen Nomor Pendaftaran Pestisida"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat komposisi formulasi (certificate of composition/ CoC) dari pembuat formulasi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji toksisitas akut oral dan akut dermal, kecuali untuk Pestisida biologi, ZPT, feromon, dan antraktan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan Hasil Uji Mutu"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis:\nSertifikat analisis (certificate of analysis/CoA) dari laboratorium uji mutu"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan yang berhak menandatangani surat dalam rangka pendaftaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat jaminan suplai bahan aktif atau bahan teknis dari pemasok dan/atau akses data pendaftaran dari pemasok (letter of authorization) bagi yang memproduksi sendiri dengan melampirkan:</p><ol style=\"list-style-type: lower-alpha;\"><li>Data iritasi mata dan kulit dan sensitisasi pada kulit formulasi pestisida</li><li>Data toksisitas akut oral dermal formulasi pestisida</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Keberhasilan pengendalian organisme pengganggu dikeluarkan oleh dinas yang mewakili fungsi di bidang pertanian dan atau kesehatan di wilayah yang terserang outbreaks."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Melampirkan laporan Hasil Uji Efikasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "C. Pendaftaran Pestisida (Sementara)\nPendaftaran pestisida sementara diberikan dalam hal keadaan serangan pengganggu secara massal (outbreaks) di wilayah tertentu dan tidak ada pestisida yang terdaftar untuk organisme pengganggu dimaksud"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran Bahan Teknis Pestisida\nSurat jaminan suplai Bahan Teknis dari pemasok Bahan Teknis"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil pengujian residu dipersyaratkan terhadap 12 (dua belas) komoditas sayuran dan buah"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran pestisida sementara berlaku sampai dengan kejadian serangan organisme pengganggu secara massal (outbreak) dapat dikendalikan atau paling lama 1 (satu) tahun"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil uji toksisitas lingkungan untuk komoditas padi sawah, kecuali feromon, atraktan, dan rodentisida"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran pestisida sementara diberikan kepada pemilik nomor pendaftaran pestisida atau produk pestisida yang mampu mengendalikan organisme pengganggu secara massal (outbreaks)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Bukti Pendaftaran Merk/Sertifikat Merk Dagang dari HKI MENKUMHAM"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran Pestisida (Peralihan Pemegang Nomor Pendaftaran)\nDokumen Surat Perjanjian serah terima"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan Hasil uji efikasi terhadap semua organisme dan komoditi sasaran yang telah terdaftar > 10 tahun"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Untuk pengelolaan tanaman, hasil pengujian efikasi terhadap organisme sasaran sesuai ketentuan yang berlaku dan dilaksanakan pada 2 (dua) lokasi sentra komoditi berbeda untuk masing-masing organisme dan komoditi sasaran kecuali ZPT, feromon, atraktan, rodentisida, dan pestisida alami dilaksanakan pada 1 (satu) lokasi sentra komoditi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat jaminan suplai bahan aktif atau bahan teknis dari pemasok bagi yang tidak memproduksi sendiri (Letter of Access)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kromatogram hasil analisis bahan aktif atau bahan teknis dari laboratorium uji mutu kecuali pestisida alami, feromon, atraktan, ZPT, dan rodentisida dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pendaftaran pestisida (Perubahan dosis/konsentrasi)\nTelah memiliki nomor pendaftaran izin tetap yang masih berlaku"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen NIB Pemilik Baru Pestisida"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti penguasaan sarana produksi (pabrik bahan aktif atau bahan teknis, pabrik formulasi, atau pabrik pengemasan) di dalam negeri yang dibuktikan dengan surat izin industri pestisida"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen nomor pendaftaran pestisida"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kejadian serangan organisme pengganggu secara massal (outbreaks) diusulkan oleh Dinas yang memiliki fungsi di bidang pertanian dan atau kesehatan di wilayah provinsi atau kabupaten/kota kepada Direktorat Jenderal Teknis"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil pengujian antagonis untuk pendaftaran formulasi pestisida berbahan aktif majemuk bidang penggunaan pengelolaan tanaman, kecuali ZPT, pestisida biologi, feromon, atraktan, dan rodentisida."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>\n<li>Memiliki nomor pendaftaran percobaan pestisida.</li>\n<li>Sertifikat hasil analisis uji mutu, kecuali feromon dan atraktan.</li>\n<li>Laporan hasil uji toksisitas akut oral dan akut dermal, kecuali untuk Pestisida biologi, ZPT, feromon, dan atraktan;</li>\n<li>Laporan hasil uji toksisitas lingkungan untuk komoditas padi sawah, kecuali feromon, atraktan, dan rodentisida;</li>\n<li>Untuk pengelolaan tanaman, hasil pengujian efikasi terhadap organisme sasaran sesuai ketentuan yang berlaku dan dilaksanakan pada 2 (dua) lokasi sentra komoditi berbeda untuk masing-masing organisme dan komoditi sasaran kecuali ZPT, feromon, atraktan, rodentisida, dan pestisida alami dilaksanakan pada 1 (satu) lokasi sentra komoditi;</li>\n<li>1 (satu) unit pengujian efikasi hanya untuk 1 (satu) komoditi dan 1 (satu) organisme sasaran; dan</li>\n<li>Hasil pengujian antagonis untuk pendaftaran formulasi pestisida berbahan aktif majemuk bidang penggunaan pengelolaan tanaman, kecuali ZPT, pestisida biologi, feromon, atraktan, dan rodentisida.</li>\n</ol>\n<div id=\"gtx-trans\" style=\"position: absolute; left: 35px; top: 51px;\">&nbsp;</div>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Laporan Uji Efikasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat izin produksi yang dikeluarkan oleh badan yang berwenang di negara asal tentang pembuatan bahan aktif atau bahan teknis (manufacturing license)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat hasil analisis uji mutu, kecuali feromon dan aktraktan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "1 (satu) unit pengujian efikasi hanya untuk 1 (satu) komoditi dan 1 (satu) organisme sasaran dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "B. Pendaftaran Pestisida (Tetap)\nPendaftaran Baru\nMemiliki nomor pendaftaran percobaan pestisida."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "A. Pendaftaran Pestisida (Percobaan)\nPersyaratan Umum:\nFormulir pendaftaran pestisida yang telah diisi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pelaku usaha yang telah memiliki nomor pendaftaran wajib melaporkan hasil produksi per 6 (enam) bulan."
+    },
+    "id": {
+     "syarat_perizinan": "Pelaku usaha yang telah memiliki nomor pendaftaran wajib melaporkan hasil produksi per 6 (enam) bulan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "bulan)"
+    },
+    "id": {
+     "syarat_perizinan": "bulan)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan hasil produksi per 6 (enam)"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan hasil produksi per 6 (enam)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan hasil produksi per 6 (enam) bulan."
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan hasil produksi per 6 (enam) bulan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan hasil produksi per 6 (enam)"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan hasil produksi per 6 (enam)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis)</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan hasil produksi per 6 (enam)</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis)</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan hasil produksi per 6 (enam)</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis dan administrasi)"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis dan administrasi)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "bulan)"
+    },
+    "id": {
+     "syarat_perizinan": "bulan)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis dan administrasi)</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan hasil produksi per 6 (enam)</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis dan administrasi)</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan hasil produksi per 6 (enam)</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis)"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis dan administrasi) dan</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan hasil produksi per 6 (enam) bulan.</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis dan administrasi) dan</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan hasil produksi per 6 (enam) bulan.</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis dan administrasi) dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi syarat pendaftaran (telah memenuhi syarat pendaftaran teknis dan administrasi) dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pelaku usaha yang telah memiliki nomor pendaftaran wajib melaporkan hasil produksi per 6 (enam) bulan."
+    },
+    "id": {
+     "syarat_perizinan": "Pelaku usaha yang telah memiliki nomor pendaftaran wajib melaporkan hasil produksi per 6 (enam) bulan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "3c0da883-1b8f-4753-8ece-147eb2de9647",
+  "kode": "018",
+  "localization": {
+   "id": {
+    "uraian": "Pertanian",
+    "deskripsi": "Kementerian Pertanian"
+   }
+  }
+ },
+ "version": "2025"
+}

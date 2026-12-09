@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/plus-jakarta-sans/wght.css';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-tinta: #13233a;
+  --color-tinta-2: #475569;
+  --color-tinta-3: #6b7789;
+  --color-kertas: #f5f7f9;
+  --color-putih: #ffffff;
+  --color-garis: #dde3ea;
+  --color-utama: #0e7c7b;
+  --color-utama-gelap: #0a5f5e;
+  --color-utama-muda: #e3f2f1;
+
+  /* Spektrum risiko: hanya untuk data risiko, bukan hiasan */
+  --color-risiko-r: #2f9e6e;
+  --color-risiko-r-muda: #e4f4ec;
+  --color-risiko-mr: #7fa82c;
+  --color-risiko-mr-muda: #eef5e0;
+  --color-risiko-mt: #d99a0b;
+  --color-risiko-mt-muda: #fcf1d9;
+  --color-risiko-t: #d64545;
+  --color-risiko-t-muda: #fbe5e5;
+}
+
+@layer base {
+  html {
+    font-feature-settings: 'ss01';
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-kertas text-tinta font-sans leading-relaxed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-utama);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+
+@layer components {
+  .wadah { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .kode { font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .tautan { @apply text-utama underline decoration-utama/30 underline-offset-4 hover:decoration-utama; }
+
+  /* Teks asli OSS (HTML yang sudah disaring) */
+  .teks-oss { @apply text-[0.95rem] leading-7 text-tinta-2; }
+  .teks-oss ol { @apply my-2 list-decimal pl-6; }
+  .teks-oss ol ol { list-style-type: lower-alpha; }
+  .teks-oss ul { @apply my-2 list-disc pl-6; }
+  .teks-oss li { @apply my-1; }
+  .teks-oss p { @apply my-2; }
+  .teks-oss strong, .teks-oss b { @apply font-semibold text-tinta; }
+  .teks-oss table { @apply my-3 w-full border-collapse text-sm; }
+  .teks-oss td, .teks-oss th { @apply border border-garis px-2 py-1 align-top; }
+
+  .sederhana { @apply leading-7; }
+  .sederhana ol { @apply my-2 list-decimal pl-6; }
+  .sederhana ul { @apply my-2 list-disc pl-6; }
+  .sederhana li { @apply my-1; }
+  .sederhana p { @apply my-2; }
+  .sederhana strong { @apply font-semibold; }
+}

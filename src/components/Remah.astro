@@ -1,0 +1,16 @@
+---
+import type { Kbli } from '../lib/data';
+interface Props { jejak: Kbli[] }
+const { jejak } = Astro.props;
+---
+<nav aria-label="Lokasi halaman" class="text-sm text-tinta-3">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+    <li><a href="/kbli/" class="hover:text-tinta">KBLI 2025</a></li>
+    {jejak.map((k) => (
+      <li class="flex items-center gap-2">
+        <span aria-hidden="true">/</span>
+        <a href={`/kbli/${k.kode}/`} class="hover:text-tinta" title={k.judul}><span class="kode font-medium">{k.kode}</span></a>
+      </li>
+    ))}
+  </ol>
+</nav>

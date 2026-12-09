@@ -1,0 +1,31 @@
+---
+// Satu teks dari pustaka: versi sederhana bila sudah ditinjau, selain itu teks asli OSS.
+import type { Teks } from '../lib/data';
+interface Props { teks: Teks; jangkaWaktuHari?: number }
+const { teks, jangkaWaktuHari } = Astro.props;
+const pendek = teks.polos.length <= 160 && !/<(ol|ul|table|br)>/.test(teks.asli);
+---
+<li class="py-3">
+  {teks.templatKosong ? (
+    <p class="text-tinta-2">Teks ini tidak lengkap di OSS (ada nilai yang kosong). Periksa langsung di halaman OSS.</p>
+  ) : teks.sederhana ? (
+    <div class="sederhana" set:html={teks.sederhana} />
+  ) : pendek ? (
+    <p class="font-medium">{teks.polos}</p>
+  ) : (
+    <details class="group">
+      <summary class="cursor-pointer list-none font-medium marker:hidden">
+        <span class="inline-flex items-center gap-2">
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" class="transition-transform group-open:rotate-90"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+          {teks.judul.length > 110 ? `${teks.judul.slice(0, 110).replace(/\s\S*$/, '')}…` : teks.judul}
+        </span>
+        <span class="ml-5 block text-sm font-normal text-tinta-3">Dokumen lengkap, buka untuk membaca teks OSS</span>
+      </summary>
+      <div class="teks-oss mt-2 ml-5 border-l-2 border-garis pl-4" set:html={teks.asli} />
+    </details>
+  )}
+  <p class="mt-1 flex flex-wrap gap-x-3 text-xs text-tinta-3">
+    {jangkaWaktuHari && <span>Dipenuhi dalam {jangkaWaktuHari} hari</span>}
+    {!teks.sederhana && <span>Teks asli OSS, belum disederhanakan</span>}
+  </p>
+</li>

@@ -1,0 +1,33 @@
+---
+import Logo from './Logo.astro';
+const path = Astro.url.pathname;
+const menu: { href: string; label: string; lebar?: boolean }[] = [
+  { href: '/kbli/', label: 'Daftar KBLI' },
+  { href: '/alur-perizinan/', label: 'Alur perizinan' },
+  { href: '/tentang/', label: 'Tentang', lebar: true },
+];
+---
+<header class="sticky top-0 z-40 border-b border-garis bg-kertas/90 backdrop-blur">
+  <div class="wadah flex h-16 items-center justify-between gap-6">
+    <a href="/" aria-label="izinusaha, beranda"><Logo /></a>
+    <nav aria-label="Menu utama">
+      <ul class="flex items-center gap-1 text-[0.95rem] sm:gap-2">
+        {menu.map((m) => {
+          const aktif = path.startsWith(m.href);
+          return (
+            <li class:list={[m.lebar && 'hidden sm:block']}>
+              <a
+                href={m.href}
+                aria-current={aktif ? 'page' : undefined}
+                class:list={[
+                  'whitespace-nowrap rounded-md px-2.5 py-1.5 font-medium transition-colors sm:px-3',
+                  aktif ? 'bg-utama-muda text-utama-gelap' : 'text-tinta-2 hover:text-tinta',
+                ]}
+              >{m.label}</a>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  </div>
+</header>

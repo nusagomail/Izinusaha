@@ -1,0 +1,92 @@
+{
+ "id": "4d53e382-0bfa-4c74-9d0d-a79b695647af",
+ "kode": "063000000085",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan Iklan Suplemen Kesehatan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "006f3c54-0869-553e-9d2d-a54dcea23a76",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan persyaratan persetujuan iklan Obat Tradisional, Obat Kuasi, dan Suplemen Kesehatan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan persyaratan persetujuan iklan Obat Tradisional, Obat Kuasi, dan Suplemen Kesehatan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin iklan Obat Tradisional, Obat Kuasi dan Suplemen Kesehatan yang dipublikasikan memenuhi ketentuan periklanan."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin iklan Obat Tradisional, Obat Kuasi dan Suplemen Kesehatan yang dipublikasikan memenuhi ketentuan periklanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin iklan Obat Tradisional, Obat Kuasi dan Suplemen Kesehatan yang dipublikasikan memenuhi ketentuan periklanan."
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin iklan Obat Tradisional, Obat Kuasi dan Suplemen Kesehatan yang dipublikasikan memenuhi ketentuan periklanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

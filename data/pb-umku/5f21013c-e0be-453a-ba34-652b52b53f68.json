@@ -1,0 +1,152 @@
+{
+ "id": "5f21013c-e0be-453a-ba34-652b52b53f68",
+ "kode": "063000000015",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Edar Suplemen Kesehatan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0213716d-b19b-5d8b-9d5e-1879b8da0a7c",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kriteria dan Tata Laksana Registrasi Suplemen Kesehatan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Keamanan dan Mutu Suplemen Kesehatan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar kompendial yang dapat dijadikan sebagai acuan: Farmakope Indonesia, Farmakope Herbal Indonesia, Kompendial/ Standar Internasional dan/atau referensi metode analisis lainnya."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Keamanan dan Mutu Suplemen Kesehatan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kriteria dan Tata Laksana Registrasi Suplemen Kesehatan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar kompendial yang dapat dijadikan sebagai acuan: Farmakope Indonesia, Farmakope Herbal Indonesia, Kompendial/ Standar Internasional dan/atau referensi metode analisis lainnya."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu dan penandaan Suplemen Kesehatan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu dan penandaan Suplemen Kesehatan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    },
+    "id": {
+     "syarat_perizinan": "Melengkapi dokumen registrasi."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu dan penandaan Suplemen Kesehatan"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, khasiat, mutu dan penandaan Suplemen Kesehatan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,37 @@
+---
+// Alur yang berlaku untuk semua KBLI. Isinya mengikuti keputusan pemilik di CLAUDE.md.
+interface Props { ringkas?: boolean }
+const { ringkas } = Astro.props;
+const langkah = [
+  {
+    judul: 'Kesesuaian kegiatan pemanfaatan ruang',
+    isi: 'PKKPR atau KKPR untuk lokasi usaha. Ada beberapa jenis, tergantung lokasi dan kegiatan.',
+  },
+  {
+    judul: 'Penapisan persetujuan lingkungan',
+    isi: 'Menentukan dokumen lingkungan yang wajib dimiliki untuk kegiatan usaha di lokasi tersebut.',
+  },
+  {
+    judul: 'Perizinan sesuai tingkat risiko KBLI',
+    isi: 'Untuk risiko menengah tinggi dan tinggi, persyaratan KBLI harus dipenuhi sebelum perizinan terbit.',
+  },
+];
+---
+<div>
+  <ol class="relative space-y-6 border-l-2 border-garis pl-7">
+    {langkah.map((l, i) => (
+      <li class="relative">
+        <span class="absolute -left-[2.45rem] flex h-7 w-7 items-center justify-center rounded-full border-2 border-garis bg-putih text-sm font-bold text-utama">{i + 1}</span>
+        <h3 class="font-semibold">{l.judul}</h3>
+        <p class="text-tinta-2">{l.isi}</p>
+      </li>
+    ))}
+  </ol>
+  {!ringkas && (
+    <div class="mt-6 grid gap-3 text-sm sm:grid-cols-2">
+      <p class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><strong class="font-semibold">Lokasi di kawasan hutan:</strong> perlu PPKH.</p>
+      <p class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><strong class="font-semibold">Lokasi di laut:</strong> memakai KKPRL.</p>
+      <p class="rounded-lg px-4 py-3 text-tinta-2 sm:col-span-2">PBG dan SLF untuk bangunan diurus terpisah dari alur ini.</p>
+    </div>
+  )}
+</div>

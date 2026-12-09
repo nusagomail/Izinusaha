@@ -1,0 +1,46 @@
+---
+// Ringkasan: baris = ruang lingkup, kolom = skala usaha, sel = tingkat risiko dan jenis perizinan.
+import { RISIKO, SKALA, LABEL_SKALA } from '../lib/risiko';
+import { anchor, grupkan, type Kbli } from '../lib/data';
+interface Props { kbli: Kbli }
+const { kbli } = Astro.props;
+const rl = kbli.ruangLingkup ?? [];
+---
+<div class="overflow-x-auto rounded-xl border border-garis bg-putih">
+  <table class="w-full min-w-[34rem] border-collapse text-sm">
+    <caption class="sr-only">Tingkat risiko dan perizinan per ruang lingkup dan skala usaha</caption>
+    <thead>
+      <tr class="text-left text-tinta-3">
+        <th scope="col" class="px-4 py-3 font-medium">Ruang lingkup</th>
+        {SKALA.map((s) => <th scope="col" class="px-2 py-3 text-center font-medium">{LABEL_SKALA[s]}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {rl.map((r, i) => {
+        const grup = grupkan(r.baris);
+        return (
+          <tr class="border-t border-garis">
+            <th scope="row" class="px-4 py-3 text-left font-semibold">{r.nama}</th>
+            {SKALA.map((s) => {
+              const b = r.baris.find((x) => x.skala === s);
+              if (!b) return <td class="px-2 py-3 text-center text-tinta-3"><span aria-label="tidak tersedia">–</span></td>;
+              const g = grup.find((x) => x.skala.includes(s))!;
+              const R = RISIKO[b.risiko];
+              return (
+                <td class="px-1.5 py-2">
+                  <a
+                    href={`#${anchor(i, g.skala)}`}
+                    class={`block rounded-lg px-2 py-2 text-center leading-tight transition-[filter] hover:brightness-95 ${R.kelasMuda}`}
+                  >
+                    <span class="block font-semibold">{R.label}</span>
+                    <span class="block text-xs text-tinta-2">{b.perizinan}</span>
+                  </a>
+                </td>
+              );
+            })}
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</div>

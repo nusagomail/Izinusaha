@@ -1,0 +1,18 @@
+---
+// Uraian KBLI dari OSS: teks polos dengan baris "- " sebagai butir daftar.
+interface Props { teks: string }
+const blok: { jenis: 'p' | 'ul'; isi: string[] }[] = [];
+for (const baris of Astro.props.teks.split('\n').map((b) => b.trim()).filter(Boolean)) {
+  const butir = baris.match(/^[-•]\s*(.*)$/);
+  const akhir = blok.at(-1);
+  if (butir) {
+    if (akhir?.jenis === 'ul') akhir.isi.push(butir[1]);
+    else blok.push({ jenis: 'ul', isi: [butir[1]] });
+  } else blok.push({ jenis: 'p', isi: [baris] });
+}
+---
+<div class="space-y-2 text-tinta-2">
+  {blok.map((b) => b.jenis === 'p'
+    ? <p>{b.isi[0]}</p>
+    : <ul class="list-disc space-y-1 pl-6">{b.isi.map((x) => <li>{x}</li>)}</ul>)}
+</div>

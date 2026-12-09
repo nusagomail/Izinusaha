@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import Cari from '../components/Cari.astro';
+import AlurDasar from '../components/AlurDasar.astro';
+import { semuaKbli, kbli } from '../lib/data';
+import { RISIKO, URUT_RISIKO } from '../lib/risiko';
+
+const jumlahKelompok = semuaKbli().filter((k) => k.tingkat === 'kelompok').length;
+const contoh = ['56101', '10761', '47243'].map((k) => kbli(k)).filter((k) => k !== undefined);
+const arti: Record<string, string> = {
+  rendah: 'Cukup NIB.',
+  'menengah-rendah': 'NIB dan Sertifikat Standar. Umumnya tanpa persyaratan tambahan sebelum terbit.',
+  'menengah-tinggi': 'NIB dan Sertifikat Standar, setelah persyaratan KBLI dipenuhi.',
+  tinggi: 'NIB dan Izin, setelah persyaratan KBLI dipenuhi.',
+};
+---
+<Base
+  title="izinusaha: persyaratan izin usaha per KBLI 2025, dalam bahasa sederhana"
+  description="Cari KBLI usaha Anda dan lihat tingkat risiko, perizinan, persyaratan, dan kewajibannya per skala usaha. Diringkas dari data OSS."
+>
+  <section class="border-b border-garis bg-putih">
+    <div class="wadah grid gap-12 py-16 sm:py-24 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+      <div>
+        <h1 class="max-w-2xl text-4xl font-extrabold leading-[1.08] tracking-tight text-balance sm:text-6xl">Izin apa yang dibutuhkan usaha Anda?</h1>
+        <p class="mt-5 max-w-xl text-lg text-tinta-2">
+          Cari KBLI usaha Anda untuk melihat tingkat risiko, perizinan, dan dokumen persyaratannya.
+          Diringkas dari OSS supaya lebih mudah dipahami.
+        </p>
+        <div class="mt-8 max-w-2xl">
+          <Cari besar />
+          <p class="mt-1 text-sm text-tinta-2">
+            Contoh:{' '}
+            {contoh.map((k, i) => <>{i > 0 && ', '}<a class="tautan" href={`/kbli/${k!.kode}/`}>{k!.kode} {k!.judul.toLowerCase()}</a></>)}
+          </p>
+        </div>
+      </div>
+      <figure class="hidden lg:block" aria-hidden="true">
+        <div class="flex h-64 items-end gap-3">
+          {URUT_RISIKO.map((r, i) => (
+            <div class="flex flex-1 flex-col justify-end">
+              <span class="mb-2 text-sm font-semibold text-tinta-2">{RISIKO[r].label}</span>
+              <div class={`rounded-t-xl ${RISIKO[r].kelas} ${['h-20', 'h-32', 'h-44', 'h-56'][i]}`}></div>
+            </div>
+          ))}
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wadah py-20" aria-labelledby="h-risiko">
+    <div class="max-w-2xl">
+      <h2 id="h-risiko" class="text-2xl font-bold sm:text-3xl">Tingkat risiko menentukan izinnya</h2>
+      <p class="mt-3 text-tinta-2">
+        Setiap KBLI punya tingkat risiko yang bisa berbeda menurut ruang lingkup dan skala usaha.
+        Makin tinggi risikonya, makin banyak yang harus dipenuhi.
+      </p>
+    </div>
+    <ol class="mt-10 grid gap-px overflow-hidden rounded-2xl bg-garis ring-1 ring-garis sm:grid-cols-2 lg:grid-cols-4">
+      {URUT_RISIKO.map((r) => (
+        <li class="bg-putih p-6">
+          <span class={`block h-1.5 w-10 rounded-full ${RISIKO[r].kelas}`} aria-hidden="true"></span>
+          <h3 class="mt-4 text-lg font-bold">Risiko {RISIKO[r].label.toLowerCase()}</h3>
+          <p class="mt-1 text-tinta-2">{arti[r]}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="border-y border-garis bg-putih" aria-labelledby="h-alur">
+    <div class="wadah grid gap-12 py-20 lg:grid-cols-[0.8fr_1.2fr]">
+      <div>
+        <h2 id="h-alur" class="text-2xl font-bold sm:text-3xl">Alurnya sama untuk semua KBLI</h2>
+        <p class="mt-3 max-w-md text-tinta-2">
+          Yang membedakan satu usaha dengan usaha lain ada di langkah terakhir: persyaratan sesuai KBLI dan tingkat risikonya.
+        </p>
+        <a href="/alur-perizinan/" class="mt-6 inline-block font-semibold text-utama hover:underline">Baca alur perizinan</a>
+      </div>
+      <AlurDasar />
+    </div>
+  </section>
+
+  <section class="wadah py-20" aria-labelledby="h-daftar">
+    <h2 id="h-daftar" class="text-2xl font-bold sm:text-3xl">Belum tahu KBLI usaha Anda?</h2>
+    <p class="mt-3 max-w-2xl text-tinta-2">
+      Telusuri {jumlahKelompok.toLocaleString('id-ID')} kelompok usaha KBLI 2025, mulai dari golongan pokoknya.
+    </p>
+    <a href="/kbli/" class="mt-6 inline-flex rounded-xl bg-tinta px-5 py-3 font-semibold text-white hover:bg-utama-gelap">Lihat daftar KBLI 2025</a>
+  </section>
+</Base>

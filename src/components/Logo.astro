@@ -1,0 +1,14 @@
+---
+// Tanda: empat batang naik dengan warna spektrum risiko, dari rendah ke tinggi.
+interface Props { class?: string }
+const { class: kelas = '' } = Astro.props;
+---
+<span class={`inline-flex items-center gap-2 font-bold tracking-tight text-tinta ${kelas}`}>
+  <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+    <rect x="1" y="13" width="4" height="8" rx="1.5" class="fill-risiko-r" />
+    <rect x="6.5" y="9" width="4" height="12" rx="1.5" class="fill-risiko-mr" />
+    <rect x="12" y="5" width="4" height="16" rx="1.5" class="fill-risiko-mt" />
+    <rect x="17.5" y="1" width="4" height="20" rx="1.5" class="fill-risiko-t" />
+  </svg>
+  <span class="text-[1.15rem]">izinusaha</span>
+</span>

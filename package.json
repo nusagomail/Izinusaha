@@ -1,0 +1,32 @@
+{
+  "name": "izinusaha",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "data": "python3 scripts/olah_data.py",
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "test": "vitest run tests/unit",
+    "preview": "wrangler dev --port 8787"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource-variable/plus-jakarta-sans": "^5.2.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "~7.4.14",
+    "marked": "^18.4.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.11",
+    "node-html-parser": "^9.0.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.1"
+  }
+}
