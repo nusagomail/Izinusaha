@@ -1,7 +1,7 @@
 ---
 id: b511a8ff9ebe
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 15
@@ -12,4 +12,4 @@ Menyampaikan Laporan Kegiatan Usaha Secara Periodik kepada pimpinan instansi ses
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan kegiatan usaha berkala**, disampaikan kepada pimpinan instansi yang berwenang.

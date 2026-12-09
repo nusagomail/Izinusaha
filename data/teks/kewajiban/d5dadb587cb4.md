@@ -1,7 +1,7 @@
 ---
 id: d5dadb587cb4
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 31
@@ -12,4 +12,9 @@ Menyampaikan data dan/atau informasi secara berkala kepada lembaga pemerintah ya
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Berikan data kepada pemerintah:**
 
+- secara berkala, kepada lembaga pemerintah di bidang statistik; dan/atau
+- sewaktu-waktu, data perusahaan dan kegiatan usaha untuk pembinaan dan pengawasan, bila:
+  - dibutuhkan data terbaru, akurat, dan cepat; atau
+  - data yang diminta tidak termasuk dalam data yang sudah disampaikan ke lembaga statistik.

@@ -1,7 +1,7 @@
 ---
 id: a3edea297cd8
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 23
@@ -12,4 +12,4 @@ Memenuhi kewajiban yang ditetapkan oleh, Kementerian Pendidikan, Kebudayaan, Ris
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Penuhi kewajiban dari Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi**, sesuai peraturan yang berlaku.

@@ -1,7 +1,7 @@
 ---
 id: eecd2191ddf4
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 31
@@ -12,4 +12,4 @@ Memenuhi ketentuan persyaratan teknis yang ditetapkan oleh instansi terkait dan 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Penuhi persyaratan teknis** dari instansi terkait dan dapatkan **Sertifikat Keandalan**, sesuai peraturan yang berlaku.

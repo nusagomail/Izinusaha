@@ -1,7 +1,7 @@
 ---
 id: 49acbebac6f4
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 19
@@ -12,4 +12,4 @@ Menyampaikan laporan populasi dan produksi kepada pimpinan instansi sesuai denga
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan populasi dan produksi**, disampaikan kepada pimpinan instansi yang berwenang.

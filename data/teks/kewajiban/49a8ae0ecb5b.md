@@ -1,7 +1,7 @@
 ---
 id: 49a8ae0ecb5b
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 60
@@ -12,4 +12,4 @@ SBU masih berlaku
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**SBU** (Sertifikat Badan Usaha) harus selalu masih berlaku.
