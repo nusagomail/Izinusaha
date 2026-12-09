@@ -441869,9 +441869,261 @@
   "uraian": "Kelompok ini mencakup aktivitas konsultansi komputer dan manajemen fasilitas komputer lainnya yang belum tercakup dalam kelompok lain, meliputi\n- konsultansi mengenai jenis atau tipe, konfigurasi, dan kebutuhan perangkat keras dan/atau perangkat lunak komputer;\n- perencanaan dan perancangan sistem komputer yang mengintegrasikan perangkat keras, perangkat lunak, dan teknologi komunikasi komputer, dengan atau tanpa layanan terkait seperti instalasi sistem, pelatihan, dan dukungan pengguna;\n- penyediaan jasa manajemen dan pengoperasian sistem komputer dan/atau fasilitas pengolahan data milik klien secara langsung di lokasi klien (on-site), serta layanan pendukung terkait seperti perangkat lunak yang digunakan pada alat kesehatan;\n- konsultansi terkait spesifikasi teknis dan pengadaan komponen sistem, baik perangkat keras maupun perangkat lunak, yang dapat disediakan langsung atau melalui pihak ketiga/vendor.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/52191533-e235-5ea3-ac3e-262c0af4e88e",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Seluruh",
+    "baris": [
+     {
+      "kodeOss": "62209-01-01",
+      "skala": "mikro",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b0690390d527",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "87cef6d73ecb",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "518c7f7e3d5a",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f32f435710c8",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "c183eeff6278",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     },
+     {
+      "kodeOss": "62209-02-02",
+      "skala": "kecil",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b0690390d527",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "87cef6d73ecb",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "518c7f7e3d5a",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f32f435710c8",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "c183eeff6278",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     },
+     {
+      "kodeOss": "62209-03-03",
+      "skala": "menengah",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b0690390d527",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "87cef6d73ecb",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "518c7f7e3d5a",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f32f435710c8",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "c183eeff6278",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     },
+     {
+      "kodeOss": "62209-04-04",
+      "skala": "besar",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f4ccd816af1e",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "e58d0adfe90e",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "fb84db0a9120",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "f32f435710c8",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "c183eeff6278",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": []
  },
  {
   "kode": "629",
@@ -441903,9 +442155,152 @@
   "uraian": "Kelompok ini mencakup aktivitas jasa teknologi informasi dan jasa komputer lainnya yang belum tercakup dalam kelompok lain, seperti jasa pemulihan kerusakan komputer/disaster recovery, jasa instalasi penyiapan/setting-up personal komputer, dan jasa instalasi perangkat lunak. Kelompok ini juga mencakup jasa dukungan TI lainnya seperti manajemen insiden dan digital forensik, kecuali termasuk kegiatan konsultansi atau perencanaan sistem informasi (lihat subgolongan 6220).",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/c8aa40fd-213d-52e0-a8f5-32ac267f398a",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Seluruh",
+    "baris": [
+     {
+      "kodeOss": "62900-01-01",
+      "skala": "mikro",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d51b1dbb9e2c"
+       },
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f32f435710c8"
+       }
+      ]
+     },
+     {
+      "kodeOss": "62900-02-02",
+      "skala": "kecil",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f32f435710c8"
+       },
+       {
+        "teks": "d51b1dbb9e2c"
+       }
+      ]
+     },
+     {
+      "kodeOss": "62900-03-03",
+      "skala": "menengah",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f32f435710c8"
+       },
+       {
+        "teks": "d51b1dbb9e2c"
+       }
+      ]
+     },
+     {
+      "kodeOss": "62900-04-04",
+      "skala": "besar",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "f32f435710c8"
+       },
+       {
+        "teks": "5db4161584d6"
+       },
+       {
+        "teks": "712e8cefba70"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": []
  },
  {
   "kode": "63",
@@ -441948,9 +442343,209 @@
   "uraian": "Kelompok ini mencakup aktivitas pengolahan dan tabulasi berbagai jenis data, termasuk big data (baik terstruktur, semi terstruktur, maupun tidak terstruktur) dan data citra satelit atau penginderaan jauh. Aktivitas ini mencakup sebagian atau seluruh tahapan pengolahan data, meliputi\n- persiapan data (misalnya entri data, migrasi data, pembersihan data, dan normalisasi data);\n- pengembangan algoritma untuk penyimpanan dan pengolahan data;\n- pengolahan data dan pembuatan laporan khusus berdasarkan data yang disediakan oleh klien/pemilik data, yang dilakukan oleh data controller atau data processor, termasuk pengolahan data menggunakan blockchain atau distributed ledger technology (DLT).\nKelompok ini juga mencakup aktivitas pembagian fasilitas komputasi untuk pemrosesan dan analisis data, digitalisasi dokumen (untuk keperluan pengolahan data lebih lanjut), pengelolaan data besar (big data management), dan penyediaan layanan informasi dari data yang diolah.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/43817156-0b86-5656-8494-d234cd296275",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Seluruh",
+    "baris": [
+     {
+      "kodeOss": "63101-01-01",
+      "skala": "mikro",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "127db7919962"
+       },
+       {
+        "teks": "82f453690edb"
+       },
+       {
+        "teks": "ec1cb286fa97"
+       },
+       {
+        "teks": "d51b1dbb9e2c"
+       },
+       {
+        "teks": "eef53e477a2c"
+       },
+       {
+        "teks": "712e8cefba70"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63101-02-02",
+      "skala": "kecil",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "127db7919962"
+       },
+       {
+        "teks": "82f453690edb"
+       },
+       {
+        "teks": "ec1cb286fa97"
+       },
+       {
+        "teks": "d51b1dbb9e2c"
+       },
+       {
+        "teks": "eef53e477a2c"
+       },
+       {
+        "teks": "712e8cefba70"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63101-03-03",
+      "skala": "menengah",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "127db7919962"
+       },
+       {
+        "teks": "82f453690edb"
+       },
+       {
+        "teks": "ec1cb286fa97"
+       },
+       {
+        "teks": "d51b1dbb9e2c"
+       },
+       {
+        "teks": "eef53e477a2c"
+       },
+       {
+        "teks": "712e8cefba70"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63101-04-04",
+      "skala": "besar",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f4ccd816af1e",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "5d767077fef3",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "82f453690edb",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "ec1cb286fa97",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eef53e477a2c",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": [
+   "abff1c4a-6e6b-46f7-b0f7-e14cedf345df",
+   "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+   "28af211b-022c-498e-8ac5-788de3e51286",
+   "c217de09-1e4f-4e8f-a2ec-f20b4835064c"
+  ]
  },
  {
   "kode": "63102",
@@ -441960,9 +442555,229 @@
   "uraian": "Kelompok ini mencakup aktivitas penyediaan infrastruktur komputasi dan hosting, serta berbagai jasa terkait lainnya yang mendukung aktivitas pengelolaan dan distribusi data secara digital, termasuk penyediaan infrastruktur komputasi awan (cloud computing), seperti layanan Infrastructure as a Service (Iaas) dan Platform as a Service (PaaS); penyediaan layanan hosting, seperti web hosting, hosting layanan streaming (tanpa mengelola atau mengkurasi konten), dan aplikasi hosting.\nKelompok ini juga mencakup penyediaan fasilitas mainframe secara bersama (time sharing) kepada klien, penyewaan ruang server dan jaringan dalam pusat data (data center colocation), penyimpanan data dan dokumen secara elektronik untuk keperluan akses terbatas, serta layanan penyimpanan data komputer lainnya.\nKelompok ini tidak mencakup aktivitas pengolahan data dan entri data atas permintaan pelanggan/klien, lihat kelompok 63101.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/4be9f0ac-583b-5323-9839-7372e1708032",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Seluruh",
+    "baris": [
+     {
+      "kodeOss": "63102-01-01",
+      "skala": "mikro",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b0690390d527",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "e58d0adfe90e",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f32f435710c8",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63102-02-02",
+      "skala": "kecil",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b0690390d527",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "e58d0adfe90e",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f32f435710c8",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63102-03-03",
+      "skala": "menengah",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "b0690390d527",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "e58d0adfe90e",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f32f435710c8",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63102-04-04",
+      "skala": "besar",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f4ccd816af1e",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "e58d0adfe90e",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f32f435710c8",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": []
  },
  {
   "kode": "639",
@@ -441994,9 +442809,296 @@
   "uraian": "Kelompok ini mencakup\n- pengoperasian situs web yang menggunakan mesin pencari (search engine) untuk menghasilkan dan memelihara basis data besar dari alamat dan konten internet dalam format yang mudah dicari;\n- pengoperasian situs web perbandingan harga, spesifikasi produk dan sejenisnya, serta situs media yang menyediakan konten yang diperbarui secara berkala dengan menyediakan tautan ke situs lain;\n- pengoperasian situs web atau portal informasi terkait organisasi, institusi, atau perusahaan yang menyediakan informasi secara berkala, baik untuk tujuan internal maupun eksternal, seperti situs web sekolah, rumah sakit, sistem informasi perusahaan, dan sejenisnya.\nKelompok ini juga mencakup jasa informasi lainnya, seperti layanan informasi berbasis telepon, layanan pencarian informasi berdasarkan kontrak atau biaya, layanan kliping berita atau kliping pers, serta penyusunan informasi atau direktori berdasarkan kontrak atau biaya.\nKelompok ini tidak mencakup\n- pengoperasian situs web, aplikasi, atau platform digital lain yang memfasilitasi transaksi elektronik yang berdampak pada pemindahan kepemilikan barang dan/atau jasa, seperti aktivitas lokapasar (marketplace), iklan digital (digital advertising), dan layanan daring sesuai permintaan (on demand online services). Cakupan ini diklasifikasikan pada masing-masing kelompoknya sesuai sektor usaha utama yang dilayani, misalnya\n* jasa intermediasi terkait perdagangan eceran barang fisik, lihat golongan pokok 47;\n* jasa intermediasi terkait akomodasi, lihat golongan pokok 55;\n* jasa intermediasi terkait pos dan kurir, lihat golongan pokok 53;\n* jasa intermediasi terkait telekomunikasi, lihat golongan pokok 61;\n* dan sebagainya;\n- aktivitas penerbitan seperti surat kabar, lihat golongan pokok 58;\n- aktivitas penyiaran, lihat golongan pokok 60;\n- aktivitas sindikat berita dan kantor berita, lihat subgolongan 6031;\n- aktivitas pusat panggilan (call center), lihat subgolongan 8220;\n- aktivitas teknologi keuangan atau financial technology (fintech), seperti fintech peer-to-peer (P2P) lending (lihat subgolongan 6495) dan penyelenggaraan sistem pembayaran (lihat golongan pokok 66).",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/6fb24a48-6641-528c-bd3b-d83a102a9c75",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Perindustrian"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Portal Web Dan/Atau Platform Digital Tanpa Tujuan Komersial",
+    "baris": [
+     {
+      "kodeOss": "63900-01-01",
+      "skala": "mikro",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "137d22668315"
+       },
+       {
+        "teks": "d51b1dbb9e2c"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63900-02-02",
+      "skala": "kecil",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "137d22668315"
+       },
+       {
+        "teks": "d51b1dbb9e2c"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63900-03-03",
+      "skala": "menengah",
+      "risiko": "rendah",
+      "perizinan": "NIB",
+      "kewenangan": [
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "137d22668315"
+       },
+       {
+        "teks": "d51b1dbb9e2c"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63900-04-04",
+      "skala": "besar",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "1d33a7fa2bb3",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "e58d0adfe90e",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "137d22668315",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nama": "Portal Web Dan/Atau Platform Digital Dengan Tujuan Komersial selain PPMSE",
+    "baris": [
+     {
+      "kodeOss": "63900-02-09",
+      "skala": "kecil",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "ec1cb286fa97"
+       },
+       {
+        "teks": "5db4161584d6"
+       },
+       {
+        "teks": "712e8cefba70"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63900-03-10",
+      "skala": "menengah",
+      "risiko": "menengah-rendah",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota"
+       },
+       {
+        "instansi": "Bupati/Walikota",
+        "parameter": "Lokasi industrinya berada pada Kab./Kota bersangkutan"
+       }
+      ],
+      "persyaratan": [],
+      "kewajiban": [
+       {
+        "teks": "d3abcc7b7413"
+       },
+       {
+        "teks": "ec1cb286fa97"
+       },
+       {
+        "teks": "5db4161584d6"
+       },
+       {
+        "teks": "712e8cefba70"
+       }
+      ]
+     },
+     {
+      "kodeOss": "63900-04-11",
+      "skala": "besar",
+      "risiko": "menengah-tinggi",
+      "perizinan": "Sertifikat Standar",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi"
+       },
+       {
+        "instansi": "Gubernur",
+        "parameter": "Lokasi industrinya berada pada Provinsi bersangkutan"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "78c27952484f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "f4ccd816af1e",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "eaaaf0d6a05f",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "e58d0adfe90e",
+        "jangkaWaktu": "7 hari"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "a342f365dffa",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "137d22668315",
+        "jangkaWaktu": "7 hari"
+       },
+       {
+        "teks": "d51b1dbb9e2c",
+        "jangkaWaktu": "7 hari"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": []
  },
  {
   "kode": "64",
@@ -442066,9 +443168,611 @@
   "uraian": "Kelompok ini mencakup kegiatan perbankan secara konvensional, meliputi penghimpunan dana dari masyarakat dalam bentuk simpanan atau bentuk lain yang sejenis dan menyalurkannya kepada masyarakat dalam bentuk kredit dan/atau bentuk-bentuk lainnya, serta menyelenggarakan kegiatan jasa dalam sistem pembayaran. Kelompok ini juga mencakup aktivitas penghimpunan dana dalam bentuk giro atau bentuk lainnya yang digunakan sebagai margin, dana kompensasi, dan dana jaminan secara konvensional.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/496d1107-2b6a-5783-b04c-d01ea08b246a",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Otoritas Jasa Keuangan",
+   "Perdagangan"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Bank Penyimpan Margin/Dana Nasabah, Bank Penyimpan Dana Kompensasi, Bank Penitipan Sentra Dana Berjangka dan Bank Penyimpan Dana Jaminan",
+    "baris": [
+     {
+      "kodeOss": "64121-01-01",
+      "skala": "mikro",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "07e37ae19057",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "cfc85cec2588",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "6c44fd389377",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "c6b4aeb73142",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "9deeed9eb0bf",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "75ad00afbe21",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "f0a256751e03",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "262bca06f0bc",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "2467749bcc58",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "12591bb717de",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "4ba97bc55d3b",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "12591bb717de",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "07e37ae19057",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "cfc85cec2588",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "6c44fd389377",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "c6b4aeb73142",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "9deeed9eb0bf",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "75ad00afbe21",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "f0a256751e03",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "262bca06f0bc",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "2467749bcc58",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "4ba97bc55d3b",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "b2256c95f738",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "b2256c95f738",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       }
+      ]
+     },
+     {
+      "kodeOss": "64121-02-02",
+      "skala": "kecil",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "07e37ae19057",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "cfc85cec2588",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "6c44fd389377",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "c6b4aeb73142",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "9deeed9eb0bf",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "75ad00afbe21",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "f0a256751e03",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "262bca06f0bc",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "2467749bcc58",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "12591bb717de",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "4ba97bc55d3b",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "f0a256751e03",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "12591bb717de",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "262bca06f0bc",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "07e37ae19057",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "cfc85cec2588",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "6c44fd389377",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "c6b4aeb73142",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "9deeed9eb0bf",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "75ad00afbe21",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "2467749bcc58",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "4ba97bc55d3b",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "b2256c95f738",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "b2256c95f738",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       }
+      ]
+     },
+     {
+      "kodeOss": "64121-03-03",
+      "skala": "menengah",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "262bca06f0bc",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "f0a256751e03",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "07e37ae19057",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "cfc85cec2588",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "6c44fd389377",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "c6b4aeb73142",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "9deeed9eb0bf",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "75ad00afbe21",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "2467749bcc58",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "12591bb717de",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "4ba97bc55d3b",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "12591bb717de",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "262bca06f0bc",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "f0a256751e03",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "07e37ae19057",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "cfc85cec2588",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "6c44fd389377",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "c6b4aeb73142",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "9deeed9eb0bf",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "75ad00afbe21",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "2467749bcc58",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "4ba97bc55d3b",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "b2256c95f738",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "b2256c95f738",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       }
+      ]
+     },
+     {
+      "kodeOss": "64121-04-04",
+      "skala": "besar",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "4ba97bc55d3b",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "07e37ae19057",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "cfc85cec2588",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "6c44fd389377",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "c6b4aeb73142",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "9deeed9eb0bf",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "75ad00afbe21",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "f0a256751e03",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "262bca06f0bc",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "2467749bcc58",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "12591bb717de",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "12591bb717de",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "4ba97bc55d3b",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "6c44fd389377",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "07e37ae19057",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "cfc85cec2588",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "c6b4aeb73142",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "9deeed9eb0bf",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "75ad00afbe21",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "f0a256751e03",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "262bca06f0bc",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "2467749bcc58",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "b2256c95f738",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       },
+       {
+        "teks": "b2256c95f738",
+        "jangkaWaktu": "Sesuai dengan ketentuan Kementerian/Lembaga"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nama": "Kegiatan usaha bank secara konvensional, tidak termasuk Bank Penyimpan Margin/Dana Nasabah, Bank Penyimpan Dana Kompensasi, Bank Penitipan Sentra Dana Berjangka dan Bank Penyimpan Dana Jaminan",
+    "baris": [
+     {
+      "kodeOss": "64121-01-05",
+      "skala": "mikro",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64121-02-06",
+      "skala": "kecil",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64121-03-07",
+      "skala": "menengah",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64121-04-08",
+      "skala": "besar",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": []
  },
  {
   "kode": "64122",
@@ -442078,9 +443782,153 @@
   "uraian": "Kelompok ini mencakup kegiatan perbankan berdasarkan prinsip syariah, meliputi penghimpunan dana dari masyarakat dalam bentuk simpanan atau bentuk lain yang sejenis serta menyalurkannya kepada masyarakat dalam bentuk pembiayaan dan/atau bentuk lainnya berdasarkan prinsip syariah, serta memberikan jasa dalam sistem pembayaran. Kelompok ini juga mencakup aktivitas penghimpunan dana dalam bentuk giro atau bentuk lainnya yang digunakan sebagai margin, dana kompensasi, dan dana jaminan berdasarkan prinsip syariah.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/91837797-11bf-5c70-8c5a-ec722859ccd5",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Otoritas Jasa Keuangan"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Kegiatan usaha bank berdasarkan prinsip syariah, meliputi penghimpunan dana dari masyarakat dalam bentuk simpanan dan/atau investasi serta menyalurkannya kepada masyarakat dalam bentuk pembiayaan dan/atau bentuk lainnya berdasarkan prinsip syariah, serta memberikan jasa dalam sistem pembayaran.",
+    "baris": [
+     {
+      "kodeOss": "64122-01-01",
+      "skala": "mikro",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64122-02-02",
+      "skala": "kecil",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64122-03-03",
+      "skala": "menengah",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64122-04-04",
+      "skala": "besar",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": []
  },
  {
   "kode": "64123",
@@ -442090,9 +443938,153 @@
   "uraian": "Kelompok ini mencakup kegiatan sistem perbankan secara konvensional lainnya yang berbeda dengan sistem perbankan umum, misalnya aktivitas Bank Perekonomian Rakyat Konvensional dengan sistem perbankan yang menghimpun dana dari masyarakat dalam bentuk simpanan berupa deposito, tabungan, dan/ atau bentuk lainnya yang dipersamakan dengan itu dan menyalurkannya kepada masyarakat dalam bentuk kredit, tetapi tidak memberikan jasa dalam lalu lintas pembayaran (seperti layanan pemindahan dana).",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/d510b069-a564-5b16-b8b2-d9c3a6534457",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Otoritas Jasa Keuangan"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Kegiatan usaha bank secara konvensional, meliputi penghimpunan dana dari masyarakat dalam bentuk simpanan berupa deposito, tabungan, dan/ atau bentuk lainnya yang dipersamakan dengan itu  dan menyalurkannya kepada masyarakat dalam bentuk kredit, yang dalam kegiatannya tidak memberikan jasa dalam lalu lintas pembayaran.",
+    "baris": [
+     {
+      "kodeOss": "64123-01-01",
+      "skala": "mikro",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64123-02-02",
+      "skala": "kecil",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64123-03-03",
+      "skala": "menengah",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64123-04-04",
+      "skala": "besar",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": []
  },
  {
   "kode": "64124",
@@ -442102,9 +444094,153 @@
   "uraian": "Kelompok ini mencakup kegiatan sistem perbankan lainnya berdasarkan prinsip syariah yang berbeda dengan sistem perbankan umum, misalnya Bank Perekonomian Rakyat Syariah dengan sistem perbankan syariah yang melakukan penghimpunan dana dari masyarakat dalam bentuk simpanan dan/atau investasi serta menyalurkannya kepada masyarakat dalam bentuk pembiayaan dan/atau bentuk lainnya berdasarkan prinsip syariah, tetapi tidak memberikan jasa dalam lalu lintas pembayaran (seperti layanan pemindahan dana atau transfer), termasuk Bank Perkreditan Rakyat Syariah.",
   "sumber": {
    "url": "https://oss.go.id/id/kbli/detail/bb45195b-4d1d-55a8-a773-560c3f60de49",
-   "diambil": null
+   "diambil": "2026-12-09"
   },
-  "dataOss": "belum-diambil"
+  "dataOss": "ada",
+  "sektor": [
+   "Otoritas Jasa Keuangan"
+  ],
+  "ketentuanPenanamanModal": [],
+  "ruangLingkup": [
+   {
+    "nama": "Kegiatan usaha bank berdasarkan prinsip syariah, meliputi penghimpunan dana dari masyarakat dalam bentuk simpanan dan/atau investasi serta menyalurkannya kepada masyarakat dalam bentuk pembiayaan dan/atau bentuk lainnya berdasarkan prinsip syariah, yang dalam kegiatannya tidak memberikan jasa dalam lalu lintas pembayaran.",
+    "baris": [
+     {
+      "kodeOss": "64124-01-01",
+      "skala": "mikro",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64124-02-02",
+      "skala": "kecil",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64124-03-03",
+      "skala": "menengah",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     },
+     {
+      "kodeOss": "64124-04-04",
+      "skala": "besar",
+      "risiko": "tinggi",
+      "perizinan": "Izin",
+      "kewenangan": [
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "PMA"
+       },
+       {
+        "instansi": "Menteri/Kepala Badan",
+        "parameter": "Seluruh"
+       }
+      ],
+      "persyaratan": [
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "74a7f2d7c738",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ],
+      "kewajiban": [
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       },
+       {
+        "teks": "9587a414604a",
+        "jangkaWaktu": "Sesuai yang ditetapkan oleh Otoritas Jasa Keuangan (OJK)."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pbUmku": []
  },
  {
   "kode": "6419",
