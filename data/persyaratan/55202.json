@@ -1,0 +1,349 @@
+{
+ "kode": "55202",
+ "judul": "Aktivitas Hostel Remaja (Youth Hostel)",
+ "sumber": "https://oss.go.id/id/kbli/detail/f6ff4f07-24fa-5c9f-98b4-1c37a7a4ec0a",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "f5ea43a3-0a29-599c-ac93-17224ede5ade",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "f6ff4f07-24fa-5c9f-98b4-1c37a7a4ec0a",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Hostel Remaja (Youth Hostel)",
+      "uraian": "Kelompok ini mencakup penyediaan akomodasi jangka pendek berupa ruangan/kamar yang dapat digunakan untuk bermalam bersama-sama (sharing room) atau sendiri dalam rangka kegiatan pariwisata dengan tujuan untuk rekreasi, memperluas pengetahuan/pengalaman, dan perjalanan. Kelompok ini juga mencakup aktivitas penginapan remaja dan aktivitas pondok pemuda."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "8868dfb8-ade5-5612-9cdf-68d47978ec34",
+     "kode": "55202-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "9bbe9f66-d0b8-54ce-a697-cdc6b58d9661",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "b7f20549-1f58-547e-8bf2-83ea50453371",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "2a9d6f82-0975-5979-a619-ef8e51677ca4",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "3378a08c-6352-5737-b14f-4d8d096cc964",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "aa237e54-c555-5de0-96bf-6b94f35b4b59",
+     "kode": "55202-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "59611730-c8ad-5b74-9824-e638d5310b3d",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "1b3d5dee-6c77-5301-af29-912c63286ffe",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "1cc24364-9320-5f2d-95b8-e5d00a759dcd",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "15088aa6-bb8f-5b15-87f9-dd5689762a69",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "265adaeb-db6f-5201-b524-62bd83782e88",
+     "kode": "55202-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "d2a757d5-5dfc-5db5-afb6-7e9d2d746c2e",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan secara berkala",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "12b1b04e-0c88-54d4-bb55-7763be222f71",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "3f90c6b2-7d85-5e14-a3d3-e54aa37f3d97",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "f1aa1b46-1bff-5cbb-be28-8c13e4c3ae1d",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "5f1c2ac8-6dbf-493b-975b-ead6a9be61ab",
+    "kode": "040",
+    "localization": {
+     "id": {
+      "uraian": "Pariwisata",
+      "deskripsi": "Kementerian Pariwisata"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "3329fab1-d61d-4bb7-9afd-0e5b60b2bb7b",
+   "kode": "024000000109",
+   "nama": "Sertifikat laik sehat - di wilayah"
+  }
+ ]
+}

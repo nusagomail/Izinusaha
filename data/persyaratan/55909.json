@@ -1,0 +1,469 @@
+{
+ "kode": "55909",
+ "judul": "Penyediaan Akomodasi Lainnya YTDL",
+ "sumber": "https://oss.go.id/id/kbli/detail/823eb992-82d7-5bf5-87db-9174f315620c",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "705b9794-e2d2-506f-b0b7-997040ec3fdc",
+   "localization": {
+    "id": {
+     "uraian": "Tempat Tinggal Pelajar, Asrama Sekolah, Asrama atau Pondok Pekerja dan Rumah Kost.",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "823eb992-82d7-5bf5-87db-9174f315620c",
+    "localization": {
+     "id": {
+      "judul": "Penyediaan Akomodasi Lainnya YTDL",
+      "uraian": "Kelompok ini mencakup penyediaan akomodasi untuk jangka waktu sementara, baik dengan makan maupun tidak, baik kamar sendiri maupun bersama, atau asrama untuk pelajar, pekerja musiman, dan individu lainnya.\nKelompok ini mencakup akomodasi di:\n- asrama pekerja;\n- rumah kos;\n- akomodasi pelajar yang disediakan kurang dari satu tahun;\n- pengoperasian gerbong tidur kereta api yang tidak dioperasikan oleh perusahaan kereta api;\n- communal living (co-living).\nKelompok ini tidak mencakup\n- pengoperasian gerbong tidur kereta api sebagai kegiatan yang terintegrasi dengan perusahaan kereta api, lihat subgolongan 4911;\n- pengoperasian kapal pesiar, lihat subgolongan 5011 dan 5021;\n- aktivitas jasa intermediasi untuk akomodasi, lihat subgolongan 5540;\n- semua jenis akomodasi dalam jangka waktu satu tahun atau lebih, lihat subgolongan 6811;\n- aktivitas yang mengkombinasikan aktivitas akomodasi, travel dan makanan seperti agen perjalanan dan operator wisata, lihat subgolongan 7911, 7912."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "c6b0c5e5-abf1-544c-894c-51d0f31609de",
+     "kode": "55909-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "c79184b0-ed3b-5a37-8a8a-2cd5dec7eef4",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "f9ed2e0f-6f1a-570e-b9fe-2053d67242ec",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "ba0cd40f-ad5d-55fa-bc16-ab6b1af8aa60",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Dokumen Penilaian Mandiri Kesiapan Penerapan Standar usaha penyediaan akomodasi jasa manajemen hotel meliputi Sarana, Struktur Organisasi dan SDM, Pelayanan, Produk Usaha dan Sistem Manajemen Usaha.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "fd466564-ccf4-5cdf-a2a4-0d0b3db9c90d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ]
+    },
+    {
+     "id": "703b35c9-b0c7-5572-a357-69dcd0d8b04d",
+     "kode": "55909-02-01",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "092f3721-f4b3-5480-a445-05e24f19bcb3",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "de2cbb87-4793-521a-b2cc-32335f99e3f2",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "5a9673e6-f433-50f2-af93-7ab80772e628",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Dokumen Penilaian Mandiri Kesiapan Penerapan Standar usaha penyediaan akomodasi jasa manajemen hotel meliputi Sarana, Struktur Organisasi dan SDM, Pelayanan, Produk Usaha dan Sistem Manajemen Usaha.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "5862a270-a527-5744-b894-a3b118cc9f5d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ]
+    },
+    {
+     "id": "1e03cb0f-c12d-5055-bca9-3d58a9b662c0",
+     "kode": "55909-03-01",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "6564afc1-1316-5d63-b75d-b14d121d253c",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "b219db0b-171d-578a-9195-e5a808206130",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "edea2e85-249c-518a-b1dd-da17ce38b58d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Dokumen Penilaian Mandiri Kesiapan Penerapan Standar usaha penyediaan akomodasi jasa manajemen hotel meliputi Sarana, Struktur Organisasi dan SDM, Pelayanan, Produk Usaha dan Sistem Manajemen Usaha.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a270e304-1eb1-5b1d-bf44-3ded57b153cb",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ]
+    },
+    {
+     "id": "1acfd993-3c41-5074-8a10-e1ff4132291f",
+     "kode": "55909-04-01",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "bc691e01-926e-5822-b2b9-2a5460254485",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "c607bff1-6048-5663-8ea8-2f44e4bc45ef",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "38ee3b54-db8f-52c8-baaa-087f2e58571a",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "a6c5a38a-c2a4-5333-b838-9eaed3712c3e",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Dokumen Penilaian Mandiri Kesiapan Penerapan Standar usaha penyediaan akomodasi jasa manajemen hotel meliputi Sarana, Struktur Organisasi dan SDM, Pelayanan, Produk Usaha dan Sistem Manajemen Usaha.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "618cdc67-9442-57e7-a907-2133de799f30",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "5f1c2ac8-6dbf-493b-975b-ead6a9be61ab",
+    "kode": "040",
+    "localization": {
+     "id": {
+      "uraian": "Pariwisata",
+      "deskripsi": "Kementerian Pariwisata"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "3329fab1-d61d-4bb7-9afd-0e5b60b2bb7b",
+   "kode": "024000000109",
+   "nama": "Sertifikat laik sehat - di wilayah"
+  }
+ ]
+}

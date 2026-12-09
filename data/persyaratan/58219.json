@@ -1,0 +1,1351 @@
+{
+ "kode": "58219",
+ "judul": "Penerbitan Perangkat Lunak Video Gim Lainnya",
+ "sumber": "https://oss.go.id/id/kbli/detail/0e8600db-dd7f-5988-be46-0e2fcee94715",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "dabc3f1a-4fee-5920-baea-0405114160eb",
+   "localization": {
+    "id": {
+     "uraian": "1. Penyelenggara Perdagangan Melalui Sistem Elektronik (PPMSE) dan Penyelenggara Sarana Perantara (PSP) yang tidak dikecualikan yang berkedudukan dalam wilayah hukum Negara Kesatuan Republik Indonesia 2. PPMSE dan Penyelenggara Sarana Perantara (PSP) yang tidak dikecualikan yang berkedudukan di luar wilayah hukum Negara Kesatuan Republik Indonesia yang melakukan kegiatan usaha di bidang PMSE di wilayah hukum Negara Kesatuan Republik Indonesia",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "0e8600db-dd7f-5988-be46-0e2fcee94715",
+    "localization": {
+     "id": {
+      "judul": "Penerbitan Perangkat Lunak Video Gim Lainnya",
+      "uraian": "Kelompok ini mencakup aktivitas penerbitan perangkat lunak video gim lainnya yang siap dioperasikan untuk semua platform sistem operasi dan perangkat, serta aktivitas jasa intermediasi untuk penerbitan perangkat lunak video gim lainnya, termasuk video gim yang berbasis di luar jaringan (game offline)."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "1388fb80-ec93-5cd4-a993-78a91f7f523e",
+      "localization": {
+       "id": {
+        "uraian": "KBLI 63122 (Portal Web Dan/Atau Platform Digital Dengan Tujuan Komersial) ruang lingkup Penyelenggara Perdagangan Melalui Sistem Elektronik (PPMSE) bidang usaha Social-Commerce TERTUTUP untuk penanaman modal, berdasarkan Peraturan Menteri Perdagangan Nomor 31 Tahun 2023 tentang Perizinan Berusaha, Periklanan, Pembinaan, dan Pengawasan Pelaku Usaha dalam Perdagangan Melalui Sistem Elektronik pada Pasal 13 ayat (3) huruf a dan Pasal 21 ayat 3, bahwa PPMSE dengan model bisnis Social-Commerce berlaku ketentuan:<br> <ul> <li> tidak adanya keterhubungan atau interkoneksi antara Sistem Elektronik yang digunakan sebagai sarana PMSE dengan Sistem Elektronik yang digunakan di luar sarana PMSE; dan </li> <li> dilarang memfasilitasi transaksi pembayaran pada Sistem Elektroniknya.</li> </ul>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "c79c0e8e-eb2a-5870-84b5-ecc68ceff2f8",
+     "kode": "58219-01-08",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "7a475f93-9104-52b4-a5c9-62019f39e9f5",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "cc4d2566-fe47-51b2-9031-219fc3048559",
+        "local": {
+         "id": {
+          "uraian": "Lokasi industrinya berada pada Kab./Kota bersangkutan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "dfd373b0-4ebf-5fc7-8dcd-9a3dc7ed9501",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "83c29f6e-c362-50bc-be27-1afeb893b0bb",
+        "local": {
+         "id": {
+          "uraian": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "122cd57f-7c52-54e5-bcb3-b24a6243266b",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "50662b5e-23fb-50f6-ad42-6b66cefcbf66",
+        "local": {
+         "id": {
+          "uraian": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c9b0b2be-6a1a-588e-89e9-92d19ca8d3a1",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "0f4c0763-57eb-5090-b947-6c819d2cb136",
+     "kode": "58219-02-09",
+     "luas_lahan": null,
+     "jangka_waktu": "3",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "d32226ab-e04a-5756-b47b-1a4a084c96eb",
+       "localization": {
+        "id": {
+         "uraian": "Alamat website dan/atau nama aplikasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "27ad0304-8966-5823-bb2d-6cc40fe42b9c",
+       "localization": {
+        "id": {
+         "uraian": "Layanan pengaduan konsumen berupa nomor kontak dan/atau alamat surat elektronik (email)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "11abe57c-f6d2-52e7-8f91-5d53ed0d72a0",
+       "localization": {
+        "id": {
+         "uraian": "Layanan pengaduan konsumen yang memuat informasi kontak pengaduan konsumen oleh unit kerja di lingkungan Kementerian Perdagangan yang membidangi perlindungan konsumen dan tertib niaga",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d66cd67c-23fc-53b0-a2f5-d2a5c1c8fefc",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal sistem elektronik berbentuk aplikasi mobile, wajib menyediakan sistem elektronik berbasis situs atau web yang identic (mirroring) dengan sistem elektronik berbasis aplikasi mobile",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "6eb86faf-ad1d-54d5-998f-21cae45d0a27",
+       "localization": {
+        "id": {
+         "uraian": "Pendaftaran Penyelenggara Sistem Elektronik (PPSE) Lingkup Privat.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2af43c2b-c96d-5e7d-9604-8211cae597e5",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan data dan/atau informasi secara berkala kepada lembaga pemerintah yang menyelenggarakan urusan pemerintah di bidang statistik dan/atau menyampaikan data/ informasi perusahaan dan kegiatan usaha sewaktu waktu dalam rangka pembinaan dan pengawasan dalam hal: a. Diperlukan data muta-khir, akurat dan cepat b. Data yang diminta tidak tercakup dalam data dan /atau informasi yang disampaikan kepada lembaga pemerintah yang menyelenggarakan urusan pemerintahan di bidang statistik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7ed024d4-a496-5aef-beb3-42d8362487bb",
+       "localization": {
+        "id": {
+         "uraian": "Menyimpan data dan informasi PMSE yang terkait dengan transaksi keuangan dalam jangka waktu paling singkat 10 (sepuluh) tahun terhitung dan data dan informasi PMSE yang tidak terkait dengan transaksi keuangan dalam jangka waktu paling singkat 5 (lima) tahun sejak data dan informasi diperoleh",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "24049001-e1fa-5b1a-9d3e-eaeb9b3e58ab",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan persyaratan teknis yang ditetapkan oleh instansi terkait dan memperoleh Sertifikat Keandalan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4dd37fe3-16cc-583a-96ba-b3de39e04ff3",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan sarana kontrol teknologi dan/atau sarana penerimaan laporan atau aduan masyarakat terhadap keberadaan konten informasi elektronik ilegal ataupun penyalahgunaan ruang pada sistem elektronik yang dikelolanya sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3044ab72-c7b9-59f7-bbf6-063fd067ce5e",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki atau menyediakan mekanisme yang dapat memastikan pengembalian dana konsumen apabila terjadi pembatalan pembelian oleh konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e566f5f2-4e05-5ff1-a76c-eb6daa2ae508",
+       "localization": {
+        "id": {
+         "uraian": "Menyajikan syarat penggunaan atau perjanjian lisensi kepada penggunanya untuk melakukan pemanfaatan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b4cc777c-0188-56f9-b1c7-9bf8c67d8f22",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan kontrak elektronik yang dapat diunduh dan/atau disimpan oleh konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fb1e47f7-3b55-590b-a7e4-6ceabcfe1a80",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan jangka waktu paling sedikit 2 (dua) Hari untuk penukaran barang dan/atau jasa, atau pembatalan pembelian, terhitung sejak barang dan/atau jasa diterima oleh Konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2c4dc8db-c078-54d8-9129-e0164e307ba9",
+       "localization": {
+        "id": {
+         "uraian": "Mengutamakan penggunaan nama domain tingkat tinggi Indonesia bagi sistem elektronik yang berbentuk situs",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2b58a642-8f06-56bd-955f-c6e09cbc5a3d",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan pusat atau unit pengembangan di dalam negeri secara mandiri atau dapat bekerja sama dengan instansi atau badan usaha dalam negeri",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "6cef15f7-9515-5ea0-8cda-3486301bf282",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "fa107012-ef75-450f-90fe-a8811ef14abf",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Perdagangan Melalui Sistem Elektronik (SIUPMSE)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "57c7d971-3bd1-5d6b-956d-18ecbe3a6e49",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "d788da89-a10d-598c-90d6-03ef0f357323",
+     "kode": "58219-03-10",
+     "luas_lahan": null,
+     "jangka_waktu": "3",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "bc203bad-f153-540b-a4a2-753d3f959597",
+       "localization": {
+        "id": {
+         "uraian": "Alamat website dan/atau nama aplikasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a460e58e-2a5e-5977-ac12-7db34210c6f2",
+       "localization": {
+        "id": {
+         "uraian": "Layanan pengaduan konsumen berupa nomor kontak dan/atau alamat surat elektronik (email)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c02e38d6-53fe-5425-89e8-0250e07918bb",
+       "localization": {
+        "id": {
+         "uraian": "Layanan pengaduan konsumen yang memuat informasi kontak pengaduan konsumen oleh unit kerja di lingkungan Kementerian Perdagangan yang membidangi perlindungan konsumen dan tertib niaga",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a8c3b817-7dfa-5cb4-b69b-07561991dc79",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal sistem elektronik berbentuk aplikasi mobile, wajib menyediakan sistem elektronik berbasis situs atau web yang identic (mirroring) dengan sistem elektronik berbasis aplikasi mobile",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "5424e0b2-daaf-5332-bc0e-0d63a1043782",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan persyaratan teknis yang ditetapkan oleh instansi terkait dan memperoleh Sertifikat Keandalan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "38959950-f2ac-5663-be27-5987b95dc169",
+       "localization": {
+        "id": {
+         "uraian": "Pendaftaran Penyelenggara Sistem Elektronik (PPSE) Lingkup Privat.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cb322303-c7dc-56bd-a60b-42e8987aa96a",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan data dan/atau informasi secara berkala kepada lembaga pemerintah yang menyelenggarakan urusan pemerintah di bidang statistik dan/atau menyampaikan data/ informasi perusahaan dan kegiatan usaha sewaktu waktu dalam rangka pembinaan dan pengawasan dalam hal: a. Diperlukan data muta-khir, akurat dan cepat b. Data yang diminta tidak tercakup dalam data dan /atau informasi yang disampaikan kepada lembaga pemerintah yang menyelenggarakan urusan pemerintahan di bidang statistik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f3d9106a-2fff-56d6-91fc-bd642a7d7364",
+       "localization": {
+        "id": {
+         "uraian": "Menyimpan data dan informasi PMSE yang terkait dengan transaksi keuangan dalam jangka waktu paling singkat 10 (sepuluh) tahun terhitung dan data dan informasi PMSE yang tidak terkait dengan transaksi keuangan dalam jangka waktu paling singkat 5 (lima) tahun sejak data dan informasi diperoleh",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d60b6c04-2750-50d5-b59f-5a2f46154edb",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan sarana kontrol teknologi dan/atau sarana penerimaan laporan atau aduan masyarakat terhadap keberadaan konten informasi elektronik ilegal ataupun penyalahgunaan ruang pada sistem elektronik yang dikelolanya sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5dd8ee8f-3c9c-514c-ad76-7234191bffa4",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki atau menyediakan mekanisme yang dapat memastikan pengembalian dana konsumen apabila terjadi pembatalan pembelian oleh konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "802e2e82-fc7f-5e6d-8632-a88520ccf27c",
+       "localization": {
+        "id": {
+         "uraian": "Menyajikan syarat penggunaan atau perjanjian lisensi kepada penggunanya untuk melakukan pemanfaatan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3ce13f37-936a-5b63-877a-04e622dbefd0",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan kontrak elektronik yang dapat diunduh dan/atau disimpan oleh konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0d28b250-3afa-5eeb-a5fb-cb2db628ff2a",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan jangka waktu paling sedikit 2 (dua) Hari untuk penukaran barang dan/atau jasa, atau pembatalan pembelian, terhitung sejak barang dan/atau jasa diterima oleh Konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "986a3741-fd4c-5a6a-8fd9-07edc46a4cb5",
+       "localization": {
+        "id": {
+         "uraian": "Mengutamakan penggunaan nama domain tingkat tinggi Indonesia bagi sistem elektronik yang berbentuk situs",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1eba0a91-ac96-5d34-8042-ad575b286c6f",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan pusat atau unit pengembangan di dalam negeri secara mandiri atau dapat bekerja sama dengan instansi atau badan usaha dalam negeri",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "53f6589e-145a-5acd-b7e3-f40ddb519403",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "fa107012-ef75-450f-90fe-a8811ef14abf",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Perdagangan Melalui Sistem Elektronik (SIUPMSE)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "5c0e63fe-f3ed-54b2-935f-9480ce09f7f3",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "0c1e9086-53c6-5439-b15d-06c7f060fcc1",
+     "kode": "58219-04-11",
+     "luas_lahan": null,
+     "jangka_waktu": "3",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "b325192f-c007-58f3-b327-9dda6a9aba48",
+       "localization": {
+        "id": {
+         "uraian": "Alamat website dan/atau nama aplikasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2e5480e6-1f17-5d01-a1da-fed9b27ce4ee",
+       "localization": {
+        "id": {
+         "uraian": "Layanan pengaduan konsumen berupa nomor kontak dan/atau alamat surat elektronik (email)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "42914526-9aea-5b0f-8181-81d82b9a0a55",
+       "localization": {
+        "id": {
+         "uraian": "Layanan pengaduan konsumen yang memuat informasi kontak pengaduan konsumen oleh unit kerja di lingkungan Kementerian Perdagangan yang membidangi perlindungan konsumen dan tertib niaga",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e73f87bc-fdf0-5035-8e77-4f6451c241fa",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal sistem elektronik berbentuk aplikasi mobile, wajib menyediakan sistem elektronik berbasis situs atau web yang identic (mirroring) dengan sistem elektronik berbasis aplikasi mobile",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "3cbd9478-bc5e-57e1-8564-7dfa24ea36e3",
+       "localization": {
+        "id": {
+         "uraian": "Pendaftaran Penyelenggara Sistem Elektronik (PPSE) Lingkup Privat.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d3abc7c2-889e-580a-b6b9-2501f67fdb09",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan data dan/atau informasi secara berkala kepada lembaga pemerintah yang menyelenggarakan urusan pemerintah di bidang statistik dan/atau menyampaikan data/ informasi perusahaan dan kegiatan usaha sewaktu waktu dalam rangka pembinaan dan pengawasan dalam hal: a. Diperlukan data muta-khir, akurat dan cepat b. Data yang diminta tidak tercakup dalam data dan /atau informasi yang disampaikan kepada lembaga pemerintah yang menyelenggarakan urusan pemerintahan di bidang statistik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fb3dddd7-ceae-5368-9f3a-bf624435720b",
+       "localization": {
+        "id": {
+         "uraian": "Menyimpan data dan informasi PMSE yang terkait dengan transaksi keuangan dalam jangka waktu paling singkat 10 (sepuluh) tahun terhitung dan data dan informasi PMSE yang tidak terkait dengan transaksi keuangan dalam jangka waktu paling singkat 5 (lima) tahun sejak data dan informasi diperoleh",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b713987d-b132-5c1f-8b9c-f9e62686cb18",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan persyaratan teknis yang ditetapkan oleh instansi terkait dan memperoleh Sertifikat Keandalan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "adf9e039-f428-50fd-b561-bb9fd3720ba5",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan sarana kontrol teknologi dan/atau sarana penerimaan laporan atau aduan masyarakat terhadap keberadaan konten informasi elektronik ilegal ataupun penyalahgunaan ruang pada sistem elektronik yang dikelolanya sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "49a79efb-7cd2-51e0-b081-0759b9f5b2be",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki atau menyediakan mekanisme yang dapat memastikan pengembalian dana konsumen apabila terjadi pembatalan pembelian oleh konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "07df299a-6641-5809-8402-351808f2bab6",
+       "localization": {
+        "id": {
+         "uraian": "Menyajikan syarat penggunaan atau perjanjian lisensi kepada penggunanya untuk melakukan pemanfaatan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8c589771-83be-510f-8441-2f9ae8c38c77",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan kontrak elektronik yang dapat diunduh dan/atau disimpan oleh konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "99699298-76c1-520c-a839-8201cff0d4b8",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan jangka waktu paling sedikit 2 (dua) Hari untuk penukaran barang dan/atau jasa, atau pembatalan pembelian, terhitung sejak barang dan/atau jasa diterima oleh Konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "26b59601-fd97-55d6-9acb-b3851a18f14a",
+       "localization": {
+        "id": {
+         "uraian": "Mengutamakan penggunaan nama domain tingkat tinggi Indonesia bagi sistem elektronik yang berbentuk situs",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "84ae2bb8-1977-5d13-b2b4-f20294a7cbd9",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan pusat atau unit pengembangan di dalam negeri secara mandiri atau dapat bekerja sama dengan instansi atau badan usaha dalam negeri",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 3,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "d9042245-24fb-50db-ae34-59519a4ff320",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "fa107012-ef75-450f-90fe-a8811ef14abf",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Perdagangan Melalui Sistem Elektronik (SIUPMSE)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "9c6f8d49-e7c2-501f-a0f6-356d9d7647b0",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c7193914-9d05-5103-a905-2f28b1d7553c",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+    "kode": "090",
+    "localization": {
+     "id": {
+      "uraian": "Perdagangan",
+      "deskripsi": "Kementerian Perdagangan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "abff1c4a-6e6b-46f7-b0f7-e14cedf345df",
+   "kode": "012000000005",
+   "nama": "Izin Produksi Alat Peralatan Pertahanan dan Keamanan"
+  },
+  {
+   "id": "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+   "kode": "012000000006",
+   "nama": "Izin Pemasaran"
+  },
+  {
+   "id": "28af211b-022c-498e-8ac5-788de3e51286",
+   "kode": "012000000018",
+   "nama": "Izin Penetapan Industri Pertahanan"
+  },
+  {
+   "id": "c217de09-1e4f-4e8f-a2ec-f20b4835064c",
+   "kode": "012000020025",
+   "nama": "Sertifikat Persetujuan Kelaikan Fasilitas Produksi Pertahanan (Certificate of Approval Facility Worthiness of Defence Production): Moda Darat, Moda Laut dan/atau Moda Udara"
+  },
+  {
+   "id": "4e9dcfb0-3e65-42fa-9120-bbb4c98e3387",
+   "kode": "024000000100",
+   "nama": "Penyelenggara Sistem Elektronik Farmasi"
+  },
+  {
+   "id": "13d0fe3f-cc88-4462-aed8-53f0056a7857",
+   "kode": "024000000155",
+   "nama": "Tanda Daftar Penyelenggara Sistem Elektronik Farmasi (PSEF) Distribusi"
+  },
+  {
+   "id": "9c26633d-188f-4fdf-95c9-d4f7e0930334",
+   "kode": "063000000003",
+   "nama": "Sertifikat Cara Distribusi Obat yang Baik"
+  },
+  {
+   "id": "4b43beed-ed24-46bc-b4b5-0f7d0c0e8825",
+   "kode": "063000000051",
+   "nama": "Sertifikat Pemenuhan Standar Sistem Manajemen Keamanan Pangan Olahan di Sarana Peredaran"
+  }
+ ]
+}

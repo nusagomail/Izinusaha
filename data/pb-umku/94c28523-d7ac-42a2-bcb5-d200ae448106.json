@@ -1,0 +1,519 @@
+{
+ "id": "94c28523-d7ac-42a2-bcb5-d200ae448106",
+ "kode": "022000000132",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin operasi prasarana perkeretaapian umum"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "230523ce-f7d9-5868-b9b5-b53310eb2675",
+   "parameter": "Lingkup Operasional Provinsi/ Lokasi berada di DKI Jakarta",
+   "kewenangan": "Gubernur"
+  },
+  {
+   "id": "2802d323-bc39-5849-a7bd-d65c1a1951eb",
+   "parameter": "Lingkup Operasional Kabupaten/ Kota",
+   "kewenangan": "Bupati/Walikota"
+  },
+  {
+   "id": "977905c7-7015-5668-9209-27a9cb65e6aa",
+   "parameter": "Lingkup Operasional Nasional",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kelaikan Prasarana yang telah lulus uji pertama dan dibuktikan dengan sertifikat uji pertama;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan prasarana perkeretaapian;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "menyediakan petugas atau tenaga perawatan, pemeriksa, dan pengoperasian prasarana perkeretaapian yang memiliki sertfikat kecakapan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan peralatan untuk perawatan prasarana perkeretaapian;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan peralatan untuk perawatan prasarana perkeretaapian;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian dan perawatan Prasarana Perkeretaapian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian dan perawatan Prasarana Perkeretaapian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Prasarana Perkeretaapian yang telah dibangun telah sesuai dengan persyaratan kelaikan teknis dan operasional Prasarana Perkeretaapian dan telah lulus uji pertama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "menyediakan petugas atau tenaga perawatan, pemeriksa, dan pengoperasian prasarana perkeretaapian yang memiliki sertfikat kecakapan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya tenaga perawatan Prasarana Perkeretaapian, tenaga pemeriksa Prasarana Perkeretaapian dan petugas pengoperasian Prasarana Perkeretaapian yang dibuktikan dengan sertifikat"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan prasarana perkeretaapian;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Prasarana Perkeretaapian yang telah dibangun telah sesuai dengan persyaratan kelaikan teknis dan operasional Prasarana Perkeretaapian dan telah lulus uji pertama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya tenaga perawatan Prasarana Perkeretaapian, tenaga pemeriksa Prasarana Perkeretaapian dan petugas pengoperasian Prasarana Perkeretaapian yang dibuktikan dengan sertifikat"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Prasarana Perkeretaapian yang telah dibangun telah sesuai dengan persyaratan kelaikan teknis dan operasional Prasarana Perkeretaapian dan telah lulus uji pertama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya tenaga perawatan Prasarana Perkeretaapian, tenaga pemeriksa Prasarana Perkeretaapian dan petugas pengoperasian Prasarana Perkeretaapian yang dibuktikan dengan sertifikat"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kelaikan Prasarana yang telah lulus uji pertama dan dibuktikan dengan sertifikat uji pertama;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan peralatan untuk perawatan Prasarana Perkeretaapian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan peralatan untuk perawatan Prasarana Perkeretaapian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan peralatan untuk perawatan Prasarana Perkeretaapian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian dan perawatan Prasarana Perkeretaapian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "44 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengoperasikan prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Mengoperasikan prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengoperasikan prasarana perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup</li><li>Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian</li><li>Bertanggung jawab atas pengoperasian prasarana perkeretaapian</li><li>Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin</li><li>Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengoperasikan prasarana perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup</li><li>Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian</li><li>Bertanggung jawab atas pengoperasian prasarana perkeretaapian</li><li>Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin</li><li>Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengoperasikan prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Mengoperasikan prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengoperasikan prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Mengoperasikan prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengoperasikan prasarana perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup</li><li>Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian</li><li>Bertanggung jawab atas pengoperasian prasarana perkeretaapian</li><li>Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin</li><li>Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengoperasikan prasarana perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup</li><li>Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian</li><li>Bertanggung jawab atas pengoperasian prasarana perkeretaapian</li><li>Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin</li><li>Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengoperasikan prasarana perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup</li><li>Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian</li><li>Bertanggung jawab atas pengoperasian prasarana perkeretaapian</li><li>Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin</li><li>Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengoperasikan prasarana perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup</li><li>Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian</li><li>Bertanggung jawab atas pengoperasian prasarana perkeretaapian</li><li>Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin</li><li>Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Mendapat persetujuan menteri apabila melaksanakan pembangunan prasarana/ fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 satu tahun sekali kepada pemberi izin"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "44 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+  "kode": "022",
+  "localization": {
+   "id": {
+    "uraian": "Perhubungan",
+    "deskripsi": "Kementerian Perhubungan"
+   }
+  }
+ },
+ "version": "2025"
+}

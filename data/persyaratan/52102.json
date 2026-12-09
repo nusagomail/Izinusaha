@@ -1,0 +1,720 @@
+{
+ "kode": "52102",
+ "judul": "Aktivitas Gudang Dingin",
+ "sumber": "https://oss.go.id/id/kbli/detail/5ae3eef7-df67-58b8-99f2-49e711790e76",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "e2bd508b-ce52-58b4-ac19-4a3a34419096",
+   "localization": {
+    "id": {
+     "uraian": "Aktivitas Gudang Dingin (Kemendag)",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "5ae3eef7-df67-58b8-99f2-49e711790e76",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Gudang Dingin",
+      "uraian": "Kelompok ini mencakup pengoperasian penyimpanan barang yang memerlukan pendinginan dalam jangka waktu pengawetan tertentu atas dasar balas jasa (fee) atau kontrak, sebelum barang tersebut dikirim ke tujuan akhir.\nKelompok ini juga mencakup\n- pengoperasian gudang dingin di kawasan berikat;\n- pengoperasian gudang pembekuan cepat (blast freezing);\n- pengoperasian tempat penyimpanan komoditas fisik dengan pembekuan atau pendingin.\nKelompok ini tidak mencakup\n- pengoperasian gudang dingin dengan sistem resi gudang, lihat kelompok 52101;\n- pengoperasian gudang dingin untuk penyimpanan minyak dan gas bumi, lihat kelompok 52104;\n- pengoperasian gudang dingin untuk penyimpanan barang berbahaya dan beracun, lihat kelompok 52105;\n- pengoperasian gudang dingin untuk penyimpanan sumber radiasi pengion, lihat kelompok 52106;\n- pengoperasian gudang dingin untuk penyimpanan mineral ikutan radioaktif, lihat kelompok 52107."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "28eea0d6-364b-56fa-a3a1-e124036dd17c",
+     "kode": "52102-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "387ac3ed-eb5a-5aa5-b44a-866db562b2c4",
+       "localization": {
+        "id": {
+         "uraian": "Bagi Pemilik Gudang: Memiliki Tanda Daftar Gudang Bagi Pengelola Gudang:",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e06ab7d5-4342-53f1-9b7a-d28eb020ad36",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan usaha kepada Menteri Perdagangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "33ab56b1-242e-5e4a-9048-5205f30d6a4f",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan pencatatan administrasi gudang mengenai jenis dan jumlah barang yang disimpan, yang masuk dan yang keluar dari gudang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "2ebf6663-4b95-5ff3-a4f6-7750a8e53202",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan data dan informasi mengenai ketersediaan barang yang ada di gudang sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "cd2bb25b-b1d6-51a1-84b5-7a30229e88f4",
+       "localization": {
+        "id": {
+         "uraian": "Bagi yang menyimpan barang kebutuhan pokok dan/atau barang penting wajib menyampaikan laporan pencatatan administrasi Gudang sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "f191bb27-0a0c-57be-a71d-8fef80660694",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ddb985ff-f2fe-519b-b6eb-6367187ded00",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a380457b-46e6-5658-b40d-37419c82f731",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "178a1fb3-739f-5354-b02c-744a38d5cb9d",
+     "kode": "52102-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "e33f2ca2-671e-5788-aa0d-939aa394dd82",
+       "localization": {
+        "id": {
+         "uraian": "Bagi Pemilik Gudang: Memiliki Tanda Daftar Gudang Bagi Pengelola Gudang:",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a3f8f996-2d3c-5599-963d-2f412c835426",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan usaha kepada Menteri Perdagangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "2ac7c136-58fd-510e-a4c5-40161b1050eb",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan pencatatan administrasi gudang mengenai jenis dan jumlah barang yang disimpan, yang masuk dan yang keluar dari gudang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "de672ab4-6bf0-5d47-ba93-f407c5f85f87",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan data dan informasi mengenai ketersediaan barang yang ada di gudang sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f0c7542e-ebc5-5c09-a522-e3d62eed28ef",
+       "localization": {
+        "id": {
+         "uraian": "Bagi yang menyimpan barang kebutuhan pokok dan/atau barang penting wajib menyampaikan laporan pencatatan administrasi Gudang sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "1f098085-3323-5d6e-a6f4-4529f54f585b",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "19516684-c13d-5d4b-acfe-7a35afb17f00",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "30eb9191-889f-572d-9c93-28b8a04a72dc",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "4b15a76b-c34c-5b52-875c-a292281be7a6",
+     "kode": "52102-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "e64253aa-8b20-5b94-9733-16acfa5e797e",
+       "localization": {
+        "id": {
+         "uraian": "Bagi Pemilik Gudang: Memiliki Tanda Daftar Gudang Bagi Pengelola Gudang:",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "df10442c-1885-5fe6-8f5b-7c2d3cc47af1",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan usaha kepada Menteri Perdagangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "45e50aec-aac0-5ddf-9032-91b3e439ad15",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan pencatatan administrasi gudang mengenai jenis dan jumlah barang yang disimpan, yang masuk dan yang keluar dari gudang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "d3a1f7d3-6561-5682-b485-1372353946f8",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan data dan informasi mengenai ketersediaan barang yang ada di gudang sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "3675ec1b-f6f1-5a06-9b65-c419f619801e",
+       "localization": {
+        "id": {
+         "uraian": "Bagi yang menyimpan barang kebutuhan pokok dan/atau barang penting wajib menyampaikan laporan pencatatan administrasi Gudang sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "4e9af084-d186-5946-a854-dbc7047c7bad",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b3587f4f-38cf-546c-9ca1-f4c2d2de1d52",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "86cb69e0-3d08-5ae4-9332-284471f6bcfb",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "bf30b1ac-a799-58ed-bfeb-f3e13deebca7",
+     "kode": "52102-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "c38cc29b-03c8-543c-85c6-1c96bf547af1",
+       "localization": {
+        "id": {
+         "uraian": "Bagi Pemilik Gudang: Memiliki Tanda Daftar Gudang Bagi Pengelola Gudang:",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "dff57813-6803-5ad7-8b72-d8b17366f84a",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan usaha kepada Menteri Perdagangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "7676fbd2-6bd9-5192-b212-3543eff2fd1c",
+       "localization": {
+        "id": {
+         "uraian": "Menyelenggarakan pencatatan administrasi gudang mengenai jenis dan jumlah barang yang disimpan, yang masuk dan yang keluar dari gudang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "975360d8-4fc7-5b55-ae6b-7db3266ed62d",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan data dan informasi mengenai ketersediaan barang yang ada di gudang sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "7350fe92-2d03-5bb5-964e-ff3b810e0ee1",
+       "localization": {
+        "id": {
+         "uraian": "Bagi yang menyimpan barang kebutuhan pokok dan/atau barang penting wajib menyampaikan laporan pencatatan administrasi Gudang sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "bef5402d-42b5-5d0f-8edc-329d71a9acf8",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2d937b4e-fa5a-52a7-a3c6-59860b484664",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9046e509-5a26-539e-a882-662a0b6e5629",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "310e8437-820e-56dc-8ba1-494e85185f5c",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+    "kode": "090",
+    "localization": {
+     "id": {
+      "uraian": "Perdagangan",
+      "deskripsi": "Kementerian Perdagangan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "71884297-71f9-4c5d-a475-b0a37b7fbfe6",
+   "kode": "018000000204",
+   "nama": "Sertifikasi nomor kontrol veteriner"
+  },
+  {
+   "id": "6d36baa9-1609-4469-83db-1b71ca55a47b",
+   "kode": "018000000207",
+   "nama": "Registrasi produk hewan"
+  },
+  {
+   "id": "6986f766-0686-442a-a6d6-72a315e3a922",
+   "kode": "032000000023",
+   "nama": "Sertifikat Kelayakan Pengolahan (SKP)"
+  },
+  {
+   "id": "582a522e-5a99-49eb-8716-50b83c7ee09e",
+   "kode": "032000000072",
+   "nama": "Sertifikat Penerapan Program Manajemen Mutu Terpadu/ Hazard Analysis and Critical Control Point"
+  },
+  {
+   "id": "fcab89ff-28ef-4dcb-a711-1f47cd734ec9",
+   "kode": "032000000087",
+   "nama": "Sertifikat Penerapan Distribusi Ikan"
+  },
+  {
+   "id": "4b43beed-ed24-46bc-b4b5-0f7d0c0e8825",
+   "kode": "063000000051",
+   "nama": "Sertifikat Pemenuhan Standar Sistem Manajemen Keamanan Pangan Olahan di Sarana Peredaran"
+  },
+  {
+   "id": "4fad4b92-f08f-4fc5-85b3-8fd03f1c153b",
+   "kode": "094000000101",
+   "nama": "Sertifikat Penerapan Penanganan yang Baik Pangan Segar Asal Tumbuhan (SPPB-PSAT)-(permohonan baru/perpanjangan/penambahan ruang lingkup)"
+  },
+  {
+   "id": "8450e74b-5b8f-4277-a80d-247f3cfa6e29",
+   "kode": "094000000102",
+   "nama": "Sertifikat Penerapan Penanganan yang Baik Pangan Segar Asal Tumbuhan (SPPB-PSAT)-(pengalihan kepemilikan)"
+  }
+ ]
+}

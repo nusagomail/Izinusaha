@@ -1,0 +1,1584 @@
+{
+ "kode": "49232",
+ "judul": "Angkutan Bermotor untuk Barang Khusus",
+ "sumber": "https://oss.go.id/id/kbli/detail/1af93ff8-d0cd-52c6-9443-a903011aaabe",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "6d8607c1-c817-5f98-9d84-de1008e3c370",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "1af93ff8-d0cd-52c6-9443-a903011aaabe",
+    "localization": {
+     "id": {
+      "judul": "Angkutan Bermotor untuk Barang Khusus",
+      "uraian": "Kelompok ini mencakup operasional transportasi barang dengan kendaraan bermotor untuk barang yang secara khusus mengangkut satu jenis barang.\nKelompok ini juga mencakup\n- transportasi bahan bakar minyak, minyak bumi, hasil olahan, LPG, LNG dan CNG;\n- transportasi barang berbahaya, limbah bahan berbahaya dan beracun;\n- transportasi untuk karbon dioksida (CO2)\n- transportasi barang alat-alat berat;\n- transportasi peti kemas;\n- transportasi tumbuhan hidup;\n- transportasi hewan hidup;\n- transportasi kendaraan bermotor;\n- transportasi dan distribusi ikan dan biota air lainnya;\n- distribusi bahan bakar tanpa karbon dalam bentuk gas, padatan, atau cairan, tergantung pada kebutuhan dan kondisi penyimpanan, sebagai pembawa energi, seperti hidrogen, amonia, dan senyawa lainnya, menggunakan angkutan bermotor.\nKelompok ini tidak mencakup\n- penyaluran/distribusi air menggunakan truk, lihat subgolongan 3600,"
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "bfb2a61a-27a9-584b-9753-a7710cc5fbe6",
+     "kode": "49232-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "d2e11867-2a8a-5bcd-9394-14c8d3c48212",
+       "localization": {
+        "id": {
+         "uraian": "Menggunakan Mobil Barang, Kereta Gandengan, dan/atau Kereta Tempelan dengan melengkapi foto dokumentasi kendaraan pada setiap sisi kendaraan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cd1ac9d2-1070-5813-9147-33156371c9b7",
+       "localization": {
+        "id": {
+         "uraian": "Foto dan denah tempat penyimpanan kendaraan (pool) dan/atau fasilitas bongkar muat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ee94d140-ae7f-57c0-9593-a5ebcdf5fe2f",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen rencana lintasan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2e81eeb6-8322-5dd5-a355-4f4a48d5ccd5",
+       "localization": {
+        "id": {
+         "uraian": "Melampirkan sertifikat kompetensi awak angkutan barang khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "70c99996-5b00-52a4-8283-ce86447e3efb",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi persyaratan teknis dan laik jalan yang dibuktikan dengan bukti kartu lulus uji",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6a1c073a-7ab7-5f57-b831-1a6602c83526",
+       "localization": {
+        "id": {
+         "uraian": "IP Global Positioning System yang terpasang dikendaraan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "5db7c60c-0ef0-525f-a438-e127d679ecab",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "84de2b3e-2407-4f52-b12d-c0eb6d52cee1",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Penyelenggaraan Angkutan Barang  Khusus"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "d071a110-6018-5374-b9b3-13b4caea75da",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin muatan barang dan risiko pengangkutan barang khusus dalam melaksanakan pelayanan Angkutan Barang telah diasuransikan yang dibuktikan dengan dokumen polis asuransi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b7510500-4663-5f31-bc7b-6dc64f53cb75",
+       "localization": {
+        "id": {
+         "uraian": "Mengansuransikan orang yang dipekerjakan sebagai Awak Kendaraan yang dibuktikan dengan dokumen kartu asuransi ketenagakerjaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fd17517d-4abc-58de-b0e5-f86dd90bbcd9",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi standar pelayanan minimal angkutan barang khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f3b85418-7e4f-5c02-aabc-116efe325e2e",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan sistem manajemen keselamatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "124f29ec-d5c1-52fe-865d-c2ebeb06cb20",
+       "localization": {
+        "id": {
+         "uraian": "Mengisi emanifes angkutan sebelum melakukan kegiatan pengangkutan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ae90f9cf-4e28-57c9-ba7d-0050b4c1be92",
+       "localization": {
+        "id": {
+         "uraian": "Memperbaharui kartu pengawasan setiap tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7541ab06-952d-5503-848f-690527b6f62b",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usaha pengangkutan setiap 1 (satu) tahun sekali kepada pemberi izin",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c5299054-1059-536f-8414-f3f39280e822",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Rekomendasi khusus untuk angkutan barang berbahaya dari Menteri/ Kepala Lembaga terkait",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "7902ed91-6cc9-522d-9870-322b7088bebc",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "96ddb8f1-e826-528b-9068-34c092686f69",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya antar Kabupaten/ Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "96200b12-130c-5fd9-9a81-37237cb927b0",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "803111ac-58b2-5a2e-925f-45375fccd75c",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Nasional Dan/Atau Internasional",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "82f76ac8-4df1-589d-be58-2b0f920f5597",
+     "kode": "49232-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "19e0c95c-6412-5352-add2-5a7f5fc6233b",
+       "localization": {
+        "id": {
+         "uraian": "Menggunakan Mobil Barang, Kereta Gandengan, dan/atau Kereta Tempelan dengan melengkapi foto dokumentasi kendaraan pada setiap sisi kendaraan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "aa6a4aa7-d909-5d9c-9667-d8f0bd9941bc",
+       "localization": {
+        "id": {
+         "uraian": "Foto dan denah tempat penyimpanan kendaraan (pool) dan/atau fasilitas bongkar muat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "277961e3-b32c-5d9c-a134-d37205855c02",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen rencana lintasan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "56149d13-a4d7-50bb-9963-725063ba5ee3",
+       "localization": {
+        "id": {
+         "uraian": "Melampirkan sertifikat kompetensi awak angkutan barang khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "57eb5d31-206c-573f-94c8-1774e5ecb93b",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi persyaratan teknis dan laik jalan yang dibuktikan dengan bukti kartu lulus uji",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fd239212-cd0c-5c44-8ad3-1f5ea4cd877b",
+       "localization": {
+        "id": {
+         "uraian": "IP Global Positioning System yang terpasang dikendaraan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "c1372618-1b5e-525b-9026-d8e9e2753621",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "84de2b3e-2407-4f52-b12d-c0eb6d52cee1",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Penyelenggaraan Angkutan Barang  Khusus"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "bab635cf-0969-5632-8b8f-729a868ff8ec",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin muatan barang dan risiko pengangkutan barang khusus dalam melaksanakan pelayanan Angkutan Barang telah diasuransikan yang dibuktikan dengan dokumen polis asuransi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cdd4303a-6fca-5fa2-9ea2-ae82d911cee4",
+       "localization": {
+        "id": {
+         "uraian": "Mengansuransikan orang yang dipekerjakan sebagai Awak Kendaraan yang dibuktikan dengan dokumen kartu asuransi ketenagakerjaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "468b2d3c-d848-5197-9d56-d0367e74b380",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi standar pelayanan minimal angkutan barang khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a84de1cb-05d4-56ec-8b9d-dcdc890f9b62",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan sistem manajemen keselamatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6fbfde7c-5609-503b-bbcf-bac45a5a26f4",
+       "localization": {
+        "id": {
+         "uraian": "Mengisi emanifes angkutan sebelum melakukan kegiatan pengangkutan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "329f7413-ae67-5b15-b6ce-312ad9ef7dec",
+       "localization": {
+        "id": {
+         "uraian": "Memperbaharui kartu pengawasan setiap tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4027149c-f575-5312-a08c-881bc8a42284",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usaha pengangkutan setiap 1 (satu) tahun sekali kepada pemberi izin",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e24d2fe3-c6f5-5aa1-96bc-10f263b58f7d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Rekomendasi khusus untuk angkutan barang berbahaya dari Menteri/ Kepala Lembaga terkait",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "14726832-ff0a-5fd8-bc73-e1de1cbadeea",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "96ddb8f1-e826-528b-9068-34c092686f69",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya antar Kabupaten/ Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0f5794ee-ff05-5898-baa6-efdbd8fbf0bb",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "803111ac-58b2-5a2e-925f-45375fccd75c",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Nasional Dan/Atau Internasional",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "b63c5b3f-2bdc-58b6-81f3-368fb35fee38",
+     "kode": "49232-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "3a74a893-b23c-505b-80e9-f6f7e68e0bab",
+       "localization": {
+        "id": {
+         "uraian": "Menggunakan Mobil Barang, Kereta Gandengan, dan/atau Kereta Tempelan dengan melengkapi foto dokumentasi kendaraan pada setiap sisi kendaraan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5f00f37e-644c-5c98-a92f-3dd41de0bc84",
+       "localization": {
+        "id": {
+         "uraian": "Foto dan denah tempat penyimpanan kendaraan (pool) dan/atau fasilitas bongkar muat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0032334b-3be0-5d64-998a-e3dbe63a9b6b",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen rencana lintasan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "267e8500-7367-5c51-982f-318abb8dafdf",
+       "localization": {
+        "id": {
+         "uraian": "Melampirkan sertifikat kompetensi awak angkutan barang khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d5ea78bb-dcfe-5514-8586-a41febd3e807",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi persyaratan teknis dan laik jalan yang dibuktikan dengan bukti kartu lulus uji",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "891c8eaf-f65f-5793-9049-5096793ae79a",
+       "localization": {
+        "id": {
+         "uraian": "IP Global Positioning System yang terpasang dikendaraan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "db13048d-f09e-5957-b1a1-454a4fdb51cd",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "84de2b3e-2407-4f52-b12d-c0eb6d52cee1",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Penyelenggaraan Angkutan Barang  Khusus"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "03b42911-a0ba-5518-a587-011220b8c55a",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin muatan barang dan risiko pengangkutan barang khusus dalam melaksanakan pelayanan Angkutan Barang telah diasuransikan yang dibuktikan dengan dokumen polis asuransi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "414767f8-e65e-5a94-8ccc-500666c21dc7",
+       "localization": {
+        "id": {
+         "uraian": "Mengansuransikan orang yang dipekerjakan sebagai Awak Kendaraan yang dibuktikan dengan dokumen kartu asuransi ketenagakerjaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "034b93d8-6997-5ae6-b79a-f2c69198e5a8",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi standar pelayanan minimal angkutan barang khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0291b091-23a3-5020-9a0a-fd8821069f15",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan sistem manajemen keselamatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6776528f-5100-5754-bc4b-f27d3f371897",
+       "localization": {
+        "id": {
+         "uraian": "Mengisi emanifes angkutan sebelum melakukan kegiatan pengangkutan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "992fe40a-5fdc-5fad-af5d-4e9681cf39ae",
+       "localization": {
+        "id": {
+         "uraian": "Memperbaharui kartu pengawasan setiap tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "01b15802-d43d-5ffe-a030-50f805c6c314",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usaha pengangkutan setiap 1 (satu) tahun sekali kepada pemberi izin",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5aa1c238-a3b9-5054-bdfc-c6c7877684f6",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Rekomendasi khusus untuk angkutan barang berbahaya dari Menteri/ Kepala Lembaga terkait",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "bd35785f-d460-5ede-a235-c71821eb488b",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "96ddb8f1-e826-528b-9068-34c092686f69",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya antar Kabupaten/ Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7a9b28ff-af55-55e4-93b1-6ad417d3f82c",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "803111ac-58b2-5a2e-925f-45375fccd75c",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Nasional Dan/Atau Internasional",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "8d8260c1-04ef-5180-806d-ae1123c40108",
+     "kode": "49232-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "6be5c8c6-d66f-56dd-82e0-4f84427c5c3f",
+       "localization": {
+        "id": {
+         "uraian": "Melampirkan sertifikat kompetensi awak angkutan barang khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a8630427-2103-5532-adf0-0c02203ca594",
+       "localization": {
+        "id": {
+         "uraian": "Menggunakan Mobil Barang, Kereta Gandengan, dan/atau Kereta Tempelan dengan melengkapi foto dokumentasi kendaraan pada setiap sisi kendaraan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a48205a2-14b1-5ac4-a8e2-948339c65638",
+       "localization": {
+        "id": {
+         "uraian": "Foto dan denah tempat penyimpanan kendaraan (pool) dan/atau fasilitas bongkar muat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "baaab971-e769-5caa-bda0-f6c0391fcab0",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen rencana lintasan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8804f030-fd67-5e2a-8c8d-1bf005c54057",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi persyaratan teknis dan laik jalan yang dibuktikan dengan bukti kartu lulus uji",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "50b7f421-f4c4-5f90-8672-5f25c44531fa",
+       "localization": {
+        "id": {
+         "uraian": "IP Global Positioning System yang terpasang dikendaraan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "f64d5bb4-6eb2-5b21-a0d4-1b8c893c08c4",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "84de2b3e-2407-4f52-b12d-c0eb6d52cee1",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Penyelenggaraan Angkutan Barang  Khusus"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "e0eda59a-408f-5d98-9971-4243ac381b9d",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin muatan barang dan risiko pengangkutan barang khusus dalam melaksanakan pelayanan Angkutan Barang telah diasuransikan yang dibuktikan dengan dokumen polis asuransi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "30a69144-73b7-5ac3-ba0e-29ba7466c02b",
+       "localization": {
+        "id": {
+         "uraian": "Mengansuransikan orang yang dipekerjakan sebagai Awak Kendaraan yang dibuktikan dengan dokumen kartu asuransi ketenagakerjaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b4bacc3d-0a32-56d4-a600-311ad60039a6",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi standar pelayanan minimal angkutan barang khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1f3f39e0-bb36-5ecb-892d-e8f9af9b0929",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan sistem manajemen keselamatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "47aa18c7-de2c-512e-bb52-e32c935bc328",
+       "localization": {
+        "id": {
+         "uraian": "Mengisi emanifes angkutan sebelum melakukan kegiatan pengangkutan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cf4714ee-bd3f-5f27-96d2-ed111727272c",
+       "localization": {
+        "id": {
+         "uraian": "Memperbaharui kartu pengawasan setiap tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4b4970a0-9aad-5b27-b42f-8ce697e5e605",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usaha pengangkutan setiap 1 (satu) tahun sekali kepada pemberi izin",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "dc798b12-e940-5ad4-97a4-30abf9e8c39d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Rekomendasi khusus untuk angkutan barang berbahaya dari Menteri/ Kepala Lembaga terkait",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "cdf5e722-7910-5db0-8ce3-aa9762b2f693",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "803111ac-58b2-5a2e-925f-45375fccd75c",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Nasional Dan/Atau Internasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fc19929e-3379-5572-90d2-5fd293646f03",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0b73b2ca-8cc3-5f32-a3b6-3efa0821756e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "96ddb8f1-e826-528b-9068-34c092686f69",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya antar Kabupaten/ Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+    "kode": "022",
+    "localization": {
+     "id": {
+      "uraian": "Perhubungan",
+      "deskripsi": "Kementerian Perhubungan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "abff1c4a-6e6b-46f7-b0f7-e14cedf345df",
+   "kode": "012000000005",
+   "nama": "Izin Produksi Alat Peralatan Pertahanan dan Keamanan"
+  },
+  {
+   "id": "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+   "kode": "012000000006",
+   "nama": "Izin Pemasaran"
+  },
+  {
+   "id": "28af211b-022c-498e-8ac5-788de3e51286",
+   "kode": "012000000018",
+   "nama": "Izin Penetapan Industri Pertahanan"
+  },
+  {
+   "id": "fcab89ff-28ef-4dcb-a711-1f47cd734ec9",
+   "kode": "032000000087",
+   "nama": "Sertifikat Penerapan Distribusi Ikan"
+  }
+ ]
+}

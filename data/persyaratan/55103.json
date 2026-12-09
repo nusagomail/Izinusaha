@@ -1,0 +1,1116 @@
+{
+ "kode": "55103",
+ "judul": "Aktivitas Hotel Bintang Tiga",
+ "sumber": "https://oss.go.id/id/kbli/detail/a7c20bc3-e432-5633-b05f-d5b7374b0fbb",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "1423a595-28a0-5dfd-acda-93b1068de913",
+   "localization": {
+    "id": {
+     "uraian": "Dengan Luas bangunan ≤ 6.000 M²",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "a7c20bc3-e432-5633-b05f-d5b7374b0fbb",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Hotel Bintang Tiga",
+      "uraian": "Kelompok ini mencakup kegiatan penyediaan akomodasi yang biasanya berbasis harian atau mingguan, untuk tinggal dalam jangka waktu yang singkat, memenuhi ketentuan sebagai hotel bintang tiga, serta menggunakan sebagian atau seluruh bangunan.\nKelompok ini mencakup penyediaan akomodasi yang dilengkapi dengan perabot di ruang tamu dan suite. Berbagai layanan tambahan dapat disediakan seperti pembersihan dan merapikan tempat tidur harian, layanan makanan dan minuman, layanan binatu, serta fasilitas konferensi dan konvensi. Aktivitas di kelompok ini secara umum ditandai dengan penyediaan layanan pelanggan/customer service secara langsung di tempat."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "b44eaf0e-c8fa-4616-8e80-f8d5a98a2b0d",
+      "localization": {
+       "id": {
+        "uraian": "<p>Bidang Usaha Jasa Penginapan:</p>\r\n<ul>\r\n<li>Hotel Bintang I</li>\r\n</ul>\r\n<p>Dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "ec95174c-683a-5c35-bfc0-b0b9a9527b0d",
+     "kode": "55103-02-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "841e835e-c708-586c-9d70-01f59f612e72",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "a55ee132-e1a8-5c01-b5c6-eb7695b6f3a9",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Dokumen Penilaian Mandiri Kesiapan Penerapan Standar usaha Hotel Bintang meliputi Sarana, Struktur Organisasi dan SDM, Pelayanan, Produk usaha dan Sistem Manajemen Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "6ceabc06-7cd8-5197-b582-a35601c69a57",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "3e9eeab2-1a0d-5d54-9269-9d49315d854b",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat klasifikasi hotel bintang yang dikeluarkan oleh LSPr atau lembaga yang ditetapkan oleh Menteri yang membidangi pariwisata",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "0d539a36-4afd-5c00-8781-f4b2ed7e4650",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "c1e15fa0-6f27-5eb2-9cd7-b685ada4ccfd",
+     "kode": "55103-03-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "5bed00d6-9f0f-5d3c-83c8-0c1a2acd12ba",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "c5f63c52-7317-57aa-92ca-ba96032981b2",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Dokumen Penilaian Mandiri Kesiapan Penerapan Standar usaha Hotel Bintang meliputi Sarana, Struktur Organisasi dan SDM, Pelayanan, Produk usaha dan Sistem Manajemen Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "63667a60-9eec-5e65-98e9-629c319f67ec",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "bbd583a1-fc24-5c24-9ebf-c8fa0f4c5436",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat klasifikasi hotel bintang yang dikeluarkan oleh LSPr atau lembaga yang ditetapkan oleh Menteri yang membidangi pariwisata",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "dfa8c9be-ac17-5f8a-ac60-142be304141b",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "7f53a733-862f-5720-bb2a-121fb440ec11",
+     "kode": "55103-04-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "bdd440dd-c713-575c-beaa-e890fe7d7e12",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "ae8dae34-22dc-5828-9f18-51c188e2559d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Dokumen Penilaian Mandiri Kesiapan Penerapan Standar usaha Hotel Bintang meliputi Sarana, Struktur Organisasi dan SDM, Pelayanan, Produk usaha dan Sistem Manajemen Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "5f0798ac-3c51-58f5-9a6d-0898c1be08ef",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "8481a879-2497-5b6b-a926-5f6663bc3b9d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat klasifikasi hotel bintang yang dikeluarkan oleh LSPr atau lembaga yang ditetapkan oleh Menteri yang membidangi pariwisata",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "04196dca-79da-526b-8625-cec216fcd564",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "11839994-2f33-5117-8885-6d6df0069ca3",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "5f1c2ac8-6dbf-493b-975b-ead6a9be61ab",
+    "kode": "040",
+    "localization": {
+     "id": {
+      "uraian": "Pariwisata",
+      "deskripsi": "Kementerian Pariwisata"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "d6eea527-04aa-5a42-be76-7f82944836b8",
+   "localization": {
+    "id": {
+     "uraian": "Dengan Luas bangunan > 6.000 M²",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "a7c20bc3-e432-5633-b05f-d5b7374b0fbb",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Hotel Bintang Tiga",
+      "uraian": "Kelompok ini mencakup kegiatan penyediaan akomodasi yang biasanya berbasis harian atau mingguan, untuk tinggal dalam jangka waktu yang singkat, memenuhi ketentuan sebagai hotel bintang tiga, serta menggunakan sebagian atau seluruh bangunan.\nKelompok ini mencakup penyediaan akomodasi yang dilengkapi dengan perabot di ruang tamu dan suite. Berbagai layanan tambahan dapat disediakan seperti pembersihan dan merapikan tempat tidur harian, layanan makanan dan minuman, layanan binatu, serta fasilitas konferensi dan konvensi. Aktivitas di kelompok ini secara umum ditandai dengan penyediaan layanan pelanggan/customer service secara langsung di tempat."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "b44eaf0e-c8fa-4616-8e80-f8d5a98a2b0d",
+      "localization": {
+       "id": {
+        "uraian": "<p>Bidang Usaha Jasa Penginapan:</p>\r\n<ul>\r\n<li>Hotel Bintang I</li>\r\n</ul>\r\n<p>Dialokasikan untuk Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "12f3d015-43db-5c0c-90cb-13f78e057a46",
+     "kode": "55103-02-04",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "0e89ea56-d772-5dd9-94cf-8f0ec97917e9",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "d541dd25-4a41-5b72-9a53-8e4696280c19",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat standar usaha pariwisata dari LSPr",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0cba7251-6f58-50d4-b1e7-d3ac6e75ded5",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9c1cbe0f-7115-5da8-ac8c-500ba32dd293",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal mempekerjakan TKA, wajib memiliki dokumen pengesahan Rencana Penggunaan Tenaga Kerja Asing (RPTKA)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "75f6ddbe-1da1-5b04-bfa8-0dcce97c64ab",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat klasifikasi hotel bintang yang dikeluarkan oleh LSPr atau lembaga yang ditetapkan oleh Menteri yang membidangi pariwisata",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "3160d166-d7f5-5c67-b4ca-f6ba492bebbd",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen penilaian mandiri Kesiapan Penerapan Standar",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "338e4340-9d03-5b04-bd89-aa3525400fd4",
+       "localization": {
+        "id": {
+         "uraian": "<strong>Dokumen Penilaian Mandiri Kesiapan Penerapan Standar</strong><br>\nSilakan kirim semua dokumen yang diminta <strong>dalam satu file.</strong><br>\n<strong>1. Unduh dan lengkapi formulir Penilaian Mandiri.</strong><br>\n<strong>2. Dokumentasi Standar Pelaksanaan Kegiatan Usaha.\n</strong><br>\n<strong>Lampirkan 6 dokumen Sarana</strong><br>\n<ol type=\"\"a\"\">\n<li>Petunjuk identitas/nama usaha dengan tulisan yang terbaca.</li>\n<li>Ruang kantor/area administrasi yang dilengkapi peralatan dan perlengkapan kerja.</li>\n<li>Peralatan Pertolongan Pertama pada Kecalakaan (P3K) dan Alat Pemadam Api Ringan (APAR) yang berfungsi dengan baik.</li>\n<li>Ketersediaan air bersih yang tidak berwarna, tidak berbau, tidak berasa, dan jernih.</li>\n<li>Ketersediaan gudang atau tempat penyimpanan barang yang aman.</li>\n<li>Status kepemilikan kantor/tempat usaha yang jelas.</li>\n</ol>\n<strong>Lampirkan 1 dokumen Sumber Daya Manusia</strong><br>\nPerlindungan asuransi kesehatan dan/atau kecelakaan bagi karyawan tersedia dan berlaku.<br>\n<strong>Lampirkan 1 dokumen Ketentuan Produksi</strong><br>\nPelayanan kesehatan, seperti informasi tentang dokter, rumah sakit, atau klinik terdekat terdokumentasi.<br>\n<strong>Lampirkan 3 dokumen Sistem Manajemen Usaha\n</strong><br>\n<ol type=\"\"a\"\">\n<li>Struktur organisasi dan uraian tugas setiap jabatan jalas dan terdokumentasi.</li>\n<li>rencana bisnis (business plan) masih berlaku dan terdokumentasi.</li>\n<li>S0P dan/atau petunjuk teknis pelaksanaan karja masih berlaku dan terdokumentasi.</li></ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "34fd39a5-d787-5c4c-8910-758909411062",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "bf266acb-0679-55d1-ac3d-6df261618e78",
+     "kode": "55103-03-05",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "da24c380-2538-5cca-92c6-7a8e02bd3f9e",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "034e3bdf-91a0-54b2-94ca-da18a157ebac",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat standar usaha pariwisata dari LSPr",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "18cfb9a5-e41f-5355-aaef-a7bb1d4bdb23",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "353acac9-72b7-5d2e-abde-2f385760c373",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal mempekerjakan TKA, wajib memiliki dokumen pengesahan Rencana Penggunaan Tenaga Kerja Asing (RPTKA)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "932f91f0-0b37-5f1c-b684-01c4a8e9783a",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat klasifikasi hotel bintang yang dikeluarkan oleh LSPr atau lembaga yang ditetapkan oleh Menteri yang membidangi pariwisata",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "d5eb3d0d-3bc4-565b-b8c7-396427d20777",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen penilaian mandiri Kesiapan Penerapan Standar",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1440cd01-16fd-54b9-a680-46a7c2c1d79f",
+       "localization": {
+        "id": {
+         "uraian": "<strong>Dokumen Penilaian Mandiri Kesiapan Penerapan Standar</strong><br>\nSilakan kirim semua dokumen yang diminta <strong>dalam satu file.</strong><br>\n<strong>1. Unduh dan lengkapi formulir Penilaian Mandiri.</strong><br>\n<strong>2. Dokumentasi Standar Pelaksanaan Kegiatan Usaha.\n</strong><br>\n<strong>Lampirkan 6 dokumen Sarana</strong><br>\n<ol type=\"\"a\"\">\n<li>Petunjuk identitas/nama usaha dengan tulisan yang terbaca.</li>\n<li>Ruang kantor/area administrasi yang dilengkapi peralatan dan perlengkapan kerja.</li>\n<li>Peralatan Pertolongan Pertama pada Kecalakaan (P3K) dan Alat Pemadam Api Ringan (APAR) yang berfungsi dengan baik.</li>\n<li>Ketersediaan air bersih yang tidak berwarna, tidak berbau, tidak berasa, dan jernih.</li>\n<li>Ketersediaan gudang atau tempat penyimpanan barang yang aman.</li>\n<li>Status kepemilikan kantor/tempat usaha yang jelas.</li>\n</ol>\n<strong>Lampirkan 1 dokumen Sumber Daya Manusia</strong><br>\nPerlindungan asuransi kesehatan dan/atau kecelakaan bagi karyawan tersedia dan berlaku.<br>\n<strong>Lampirkan 1 dokumen Ketentuan Produksi</strong><br>\nPelayanan kesehatan, seperti informasi tentang dokter, rumah sakit, atau klinik terdekat terdokumentasi.<br>\n<strong>Lampirkan 3 dokumen Sistem Manajemen Usaha\n</strong><br>\n<ol type=\"\"a\"\">\n<li>Struktur organisasi dan uraian tugas setiap jabatan jalas dan terdokumentasi.</li>\n<li>rencana bisnis (business plan) masih berlaku dan terdokumentasi.</li>\n<li>S0P dan/atau petunjuk teknis pelaksanaan karja masih berlaku dan terdokumentasi.</li></ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "905bc227-11a0-5cfc-ac47-bd9ce72ebd63",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "6a89dfd7-05fd-5085-a829-c1823b81d1bf",
+     "kode": "55103-04-06",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliIzins": [
+      {
+       "id": "a9934ded-00a4-58d1-8a70-a5f2678eaf00",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "37f4a605-49ac-4b55-8949-0dc51e30089e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "6c93f131-193e-5ea1-b02f-7c10b70b2628",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat standar usaha pariwisata dari LSPr",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cc1bfc51-2b27-5f9e-af81-7d5d80c3b773",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat laik sehat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2f2b52f2-a239-5bd4-ac7d-7b1ff97200c3",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal mempekerjakan TKA, wajib memiliki dokumen pengesahan Rencana Penggunaan Tenaga Kerja Asing (RPTKA)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4c7f7e15-f63a-55b1-988a-cdfe269b42f2",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat klasifikasi hotel bintang yang dikeluarkan oleh LSPr atau lembaga yang ditetapkan oleh Menteri yang membidangi pariwisata",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "f8cf09fd-79a1-5f4d-9068-e3d96d18e6d9",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen penilaian mandiri Kesiapan Penerapan Standar",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1718b8ef-e31e-5b5c-8174-4a3d133f307b",
+       "localization": {
+        "id": {
+         "uraian": "<strong>Dokumen Penilaian Mandiri Kesiapan Penerapan Standar</strong><br>\nSilakan kirim semua dokumen yang diminta <strong>dalam satu file.</strong><br>\n<strong>1. Unduh dan lengkapi formulir Penilaian Mandiri.</strong><br>\n<strong>2. Dokumentasi Standar Pelaksanaan Kegiatan Usaha.\n</strong><br>\n<strong>Lampirkan 6 dokumen Sarana</strong><br>\n<ol type=\"\"a\"\">\n<li>Petunjuk identitas/nama usaha dengan tulisan yang terbaca.</li>\n<li>Ruang kantor/area administrasi yang dilengkapi peralatan dan perlengkapan kerja.</li>\n<li>Peralatan Pertolongan Pertama pada Kecalakaan (P3K) dan Alat Pemadam Api Ringan (APAR) yang berfungsi dengan baik.</li>\n<li>Ketersediaan air bersih yang tidak berwarna, tidak berbau, tidak berasa, dan jernih.</li>\n<li>Ketersediaan gudang atau tempat penyimpanan barang yang aman.</li>\n<li>Status kepemilikan kantor/tempat usaha yang jelas.</li>\n</ol>\n<strong>Lampirkan 1 dokumen Sumber Daya Manusia</strong><br>\nPerlindungan asuransi kesehatan dan/atau kecelakaan bagi karyawan tersedia dan berlaku.<br>\n<strong>Lampirkan 1 dokumen Ketentuan Produksi</strong><br>\nPelayanan kesehatan, seperti informasi tentang dokter, rumah sakit, atau klinik terdekat terdokumentasi.<br>\n<strong>Lampirkan 3 dokumen Sistem Manajemen Usaha\n</strong><br>\n<ol type=\"\"a\"\">\n<li>Struktur organisasi dan uraian tugas setiap jabatan jalas dan terdokumentasi.</li>\n<li>rencana bisnis (business plan) masih berlaku dan terdokumentasi.</li>\n<li>S0P dan/atau petunjuk teknis pelaksanaan karja masih berlaku dan terdokumentasi.</li></ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "f91b1d4b-deda-5387-a70f-a3b1149e4438",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b699f0c4-e241-5a53-b808-d07c28eec847",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "5f1c2ac8-6dbf-493b-975b-ead6a9be61ab",
+    "kode": "040",
+    "localization": {
+     "id": {
+      "uraian": "Pariwisata",
+      "deskripsi": "Kementerian Pariwisata"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "3329fab1-d61d-4bb7-9afd-0e5b60b2bb7b",
+   "kode": "024000000109",
+   "nama": "Sertifikat laik sehat - di wilayah"
+  },
+  {
+   "id": "e0d27aab-7b75-44f0-99d6-304fe84f6322",
+   "kode": "090000000086",
+   "nama": "Surat Keterangan Penjual Langsung Minuman Beralkohol Golongan A (SKPL-A)"
+  },
+  {
+   "id": "60bd3c9d-e48c-431b-a16b-449c4f9c9923",
+   "kode": "090000000087",
+   "nama": "Surat Keterangan Penjual Langsung Minuman Beralkohol Golongan B dan C (SKPL-B dan SKPL-C)"
+  }
+ ]
+}

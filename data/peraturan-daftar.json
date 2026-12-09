@@ -1,5 +1,5 @@
 {
-  "_catatan": "Daftar kurasi peraturan yang ditautkan situs. Data resminya (judul, tanggal, status, relasi) diambil dari JDIH Setneg oleh scripts/ambil_peraturan.py ke data/peraturan.json. 'peran': dasar = berlaku untuk semua KBLI; alur = langkah alur perizinan; penanaman-modal = ketentuan penanaman modal; sektor = dipetakan ke nama sektor OSS; disebut-oss = hanya ditampilkan di halaman yang teks OSS-nya menyebut peraturan ini. 'catatan' ditulis manusia: hanya kaitan yang pasti, tanpa menafsirkan isi.",
+  "_catatan": "Daftar kurasi peraturan yang ditautkan situs. Data resminya (judul, tanggal, status, relasi) diambil dari JDIH Setneg oleh scripts/ambil_peraturan.py ke data/peraturan.json. 'peran': dasar = berlaku untuk semua KBLI; alur = langkah alur perizinan; penanaman-modal = ketentuan penanaman modal; sektor = dipetakan ke nama sektor OSS; disebut-oss = hanya ditampilkan di halaman yang teks OSS-nya menyebut peraturan ini. 'catatan' ditulis manusia: hanya kaitan yang pasti, tanpa menafsirkan isi. Peraturan menteri (jns PERMEN) diambil dari JDIH kementeriannya lewat 'url'; 'dicabutOleh' diisi manusia hanya bila relasinya tercantum di halaman JDIH sumber.",
   "peraturan": [
     {
       "jns": "UU",
@@ -238,6 +238,74 @@
         "Badan Pengawas Tenaga Nuklir"
       ],
       "catatan": "Keselamatan radiasi pengion dan keamanan zat radioaktif."
+    },
+    {
+      "jns": "PERMEN",
+      "instansi": "Perdagangan",
+      "singkat": "Permendag 33/2025",
+      "no": "33",
+      "thn": "2025",
+      "peran": "sektor",
+      "sektor": [
+        "Perdagangan"
+      ],
+      "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-33-tahun-2025-tentang-standar-kegiatan-usaha-danatau-standar-produkjasa-pada-penyelenggaraan-perizinan-berusaha-berbasis-risiko-sektor-perdagangan-dan-metrologi-legal",
+      "catatan": "Standar kegiatan usaha sektor perdagangan dan metrologi legal. Mencabut Permendag 26/2021 dan perubahannya (Permendag 21/2023)."
+    },
+    {
+      "jns": "PERMEN",
+      "instansi": "Perdagangan",
+      "singkat": "Permendag 19/2026",
+      "no": "19",
+      "thn": "2026",
+      "peran": "sektor",
+      "sektor": [
+        "Perdagangan"
+      ],
+      "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-19-tahun-2026-tentang-penyelenggaraan-usaha-perdagangan-melalui-sistem-elektronik-1",
+      "catatan": "Usaha perdagangan melalui sistem elektronik (PMSE). Mencabut Permendag 31/2023."
+    },
+    {
+      "jns": "PERMEN",
+      "instansi": "Perdagangan",
+      "singkat": "Permendag 31/2023",
+      "no": "31",
+      "thn": "2023",
+      "peran": "disebut-oss",
+      "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-nomor-31-tahun-2023-tentang-perizinan-berusaha-periklanan-pembinaan-dan-pengawasan-pelaku-usaha-dalam-perdagangan-melalui-sistem-elektronik-1",
+      "dicabutOleh": [
+        {
+          "singkat": "Permendag 19/2026",
+          "id": "permen-perdagangan-19-2026"
+        }
+      ],
+      "catatan": "Peraturan lama tentang perdagangan melalui sistem elektronik. Masih disebut di sebagian teks OSS."
+    },
+    {
+      "jns": "PERMEN",
+      "instansi": "Energi dan Sumber Daya Mineral",
+      "singkat": "Permen ESDM 7/2026",
+      "no": "7",
+      "thn": "2026",
+      "peran": "sektor",
+      "sektor": [
+        "Energi dan Sumber Daya Mineral"
+      ],
+      "url": "https://jdih.esdm.go.id/dokumen/view?id=2780",
+      "catatan": "Standar kegiatan usaha sektor energi dan sumber daya mineral."
+    },
+    {
+      "jns": "PERMEN",
+      "instansi": "Kelautan dan Perikanan",
+      "singkat": "Permen KP 15/2026",
+      "no": "15",
+      "thn": "2026",
+      "peran": "sektor",
+      "sektor": [
+        "Kelautan dan Perikanan"
+      ],
+      "url": "https://jdih.kkp.go.id/Homedev/DetailPeraturan/7144",
+      "catatan": "Standar kegiatan usaha dan/atau standar produk/jasa sektor kelautan dan perikanan. Mencabut Permen KP 10/2021."
     }
   ]
 }

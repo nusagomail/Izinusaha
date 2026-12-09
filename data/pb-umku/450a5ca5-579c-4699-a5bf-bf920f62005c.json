@@ -1,0 +1,331 @@
+{
+ "id": "450a5ca5-579c-4699-a5bf-bf920f62005c",
+ "kode": "022000000142",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan pengoperasian peralatan khusus"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0bc33bee-76f4-5668-8788-f56399e88b51",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "16e675e9-6a73-4b98-96a7-984e69decf49",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Akte pendirian badan usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat keterangan domisili perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "NPWP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Spesifikasi teknis peralatan khusus yang akan dioperasikan harus sesuai dengan standar spesifikasi teknis peralatan khusus yang ditetapkan oleh Menteri dan telah mendapat persetujuan Direktur Jenderal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki perjanjian kerjasama dengan penyelenggara prasarana perkeretaapian umum"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Peralatan khusus yang akan dioperasikan telah lulus uji pertama atau uji berkala yang dinyatakan dengan sertifikat uji"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya awak sarana perkeretaapian, tenaga perawatan, dan tenaga pemeriksa sarana perkeretaapian yang memiliki sertifikat kecakapan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan peralatan khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menguasai fasilitas perawatan peralatan khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menguasai fasilitas perawatan peralatan khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Spesifikasi teknis peralatan khusus yang akan dioperasikan harus sesuai dengan standar spesifikasi teknis peralatan khusus yang ditetapkan oleh Menteri dan telah mendapat persetujuan Direktur Jenderal Perkeretaapian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki perjanjian kerjasama dengan penyelenggara prasarana perkeretaapian umum"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Spesifikasi teknis peralatan khusus yang akan dioperasikan harus sesuai dengan standar spesifikasi teknis peralatan khusus yang ditetapkan oleh Menteri dan telah mendapat persetujuan Direktur Jenderal"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya awak sarana perkeretaapian, tenaga perawatan, dan tenaga pemeriksa sarana perkeretaapian yang memiliki sertifikat kecakapan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Peralatan khusus yang akan dioperasikan telah lulus uji pertama atau uji berkala yang dinyatakan dengan sertifikat uji"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat keterangan domisili perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan peralatan khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan peralatan khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menguasai fasilitas perawatan peralatan khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya awak sarana perkeretaapian, tenaga perawatan, dan tenaga pemeriksa sarana perkeretaapian yang memiliki sertifikat kecakapan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Peralatan khusus yang akan dioperasikan telah lulus uji pertama atau uji berkala yang dinyatakan dengan sertifikat uji"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki perjanjian kerjasama dengan penyelenggara prasarana perkeretaapian umum"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Akte pendirian badan usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "NPWP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional peralatan khusus setiap 6 (enam) bulan kepada Direktur Jenderal Perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional peralatan khusus setiap 6 (enam) bulan kepada Direktur Jenderal Perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengoperasikan peralatan khusus sesuai dengan ketentuan peraturan perundang-undangan yang berlaku</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan perawatan peralatan khusus sesuai dengan ketentuan yang berlaku</li><li>Menaati peraturan perundang-undangan di bidang perkeretaapian</li><li>Melaporkan kegiatan operasional peralatan khusus setiap 6 (enam) bulan kepada Direktur Jenderal Perkeretaapian</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengoperasikan peralatan khusus sesuai dengan ketentuan peraturan perundang-undangan yang berlaku</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan perawatan peralatan khusus sesuai dengan ketentuan yang berlaku</li><li>Menaati peraturan perundang-undangan di bidang perkeretaapian</li><li>Melaporkan kegiatan operasional peralatan khusus setiap 6 (enam) bulan kepada Direktur Jenderal Perkeretaapian</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan perawatan peralatan khusus sesuai dengan ketentuan yang berlaku"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan perawatan peralatan khusus sesuai dengan ketentuan yang berlaku"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengoperasikan peralatan khusus sesuai dengan ketentuan peraturan perundang-undangan yang berlaku"
+    },
+    "id": {
+     "syarat_perizinan": "Mengoperasikan peralatan khusus sesuai dengan ketentuan peraturan perundang-undangan yang berlaku"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+  "kode": "022",
+  "localization": {
+   "id": {
+    "uraian": "Perhubungan",
+    "deskripsi": "Kementerian Perhubungan"
+   }
+  }
+ },
+ "version": "2025"
+}

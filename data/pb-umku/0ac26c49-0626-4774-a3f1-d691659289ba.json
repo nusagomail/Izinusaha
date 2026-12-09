@@ -1,0 +1,382 @@
+{
+ "id": "0ac26c49-0626-4774-a3f1-d691659289ba",
+ "kode": "085000000230",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Operasi Fasilitas Pemeriksaan Peti Kemas Menggunakan Sumber Radiasi Pengion"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0619f5e5-5656-5ede-876a-9edf87d4e9fd",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "6f24af17-c795-4d00-82dc-035d8368654b",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pelaksanaan komisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi yang diperbarui sesuai dengan tahap operasi dan/atau dokumen program keamanan zat radioaktif yang diperbaharui sesuai dengan tahap operasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen yang diperbarui sesuai dengan tahap operasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program dekomisioning fasilitas sumber radiasi pengion"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Jaminan finansial untuk pelaksanaan dekomisioning dan penanganan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program pengelolaan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program proteksi dan keselamatan radiasi yang diperbarui sesuai dengan tahap operasi dan/atau dokumen program keamanan zat radioaktif yang diperbaharui sesuai dengan tahap operasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program pengelolaan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Jaminan finansial untuk pelaksanaan dekomisioning dan penanganan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil pelaksanaan komisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen sistem manajemen yang diperbarui sesuai dengan tahap operasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen program dekomisioning fasilitas sumber radiasi pengion"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen pada tahap operasi"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen pada tahap operasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dan/atau keamanan zat radioaktif dilakukan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dan/atau keamanan zat radioaktif dilakukan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan perawatan sesuai dengan program perawatan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan perawatan sesuai dengan program perawatan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    },
+    "id": {
+     "syarat_perizinan": "Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan verifikasi keselamatan dan/atau keamanan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dan/atau keamanan zat radioaktif dilakukan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dan/atau keamanan zat radioaktif dilakukan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan ketentuan yang tertuang dalam sistem manajemen pada tahap operasi</li><li>Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dan/atau keamanan zat radioaktif dilakukan</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif</li><li>Menyampaikan laporan verifikasi keselamatan dan/atau keamanan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan</li><li>Melakukan perawatan sesuai dengan program perawatan</li><li>Melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memastikan bahwa kegiatan yang dilakukan sesuai dengan PB UMKU yang diterbitkan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaksanakan ketentuan yang tertuang dalam sistem manajemen pada tahap operasi</li><li>Memastikan bahwa ketentuan proteksi dan keselamatan radiasi dan/atau keamanan zat radioaktif dilakukan</li><li>Memberikan akses kepada BAPETEN untuk melakukan inspeksi</li><li>Menindaklanjuti ketidaksesuaian hasil inspeksi sesuai jangka waktu yang disepakati</li><li>Melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif</li><li>Menyampaikan laporan verifikasi keselamatan dan/atau keamanan kepada BAPETEN secara berkala setiap tahun terhitung sejak PB UMKU diterbitkan</li><li>Melakukan perawatan sesuai dengan program perawatan</li><li>Melakukan pengelolaan limbah radioaktif sesuai dengan program pengelolaan limbah radioaktif untuk fasilitas pemeriksaan peti kemas menggunakan sumber radioaktif</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen pada tahap operasi"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan ketentuan yang tertuang dalam sistem manajemen pada tahap operasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan perawatan sesuai dengan program perawatan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan perawatan sesuai dengan program perawatan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan tindakan yang diperlukan untuk mencegah pemindahan tidak sah, pencurian, dan sabotase zat radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

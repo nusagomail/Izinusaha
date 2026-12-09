@@ -13,13 +13,14 @@ const kelompok = [
   { judul: 'Masih disebut di teks OSS', isi: perPeran('disebut-oss') },
 ];
 ---
-<Base title="Peraturan perizinan berusaha dan sumber resminya" description="Daftar undang-undang, peraturan pemerintah, dan peraturan presiden tentang perizinan berusaha berbasis risiko, dengan tautan ke sumber resminya di JDIH Setneg.">
+<Base title="Peraturan perizinan berusaha dan sumber resminya" description="Daftar undang-undang, peraturan pemerintah, peraturan presiden, dan peraturan menteri tentang perizinan berusaha berbasis risiko, dengan tautan ke sumber resminya di JDIH.">
   <div class="wadah max-w-4xl py-14 sm:py-20">
     <h1 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Peraturan perizinan berusaha</h1>
     <p class="mt-6 max-w-3xl text-lg text-tinta-2">
-      Undang-undang, peraturan pemerintah, dan peraturan presiden yang menjadi dasar perizinan berusaha. izinusaha tidak
-      menyimpan salinan peraturan: setiap tautan menuju JDIH Kementerian Sekretariat Negara, tempat Anda bisa membaca dan
-      mengunduh dokumen resminya. Judul, tanggal, dan status perubahan diambil dari JDIH Setneg pada {tgl}.
+      Undang-undang, peraturan pemerintah, peraturan presiden, dan peraturan menteri yang menjadi dasar perizinan
+      berusaha. izinusaha tidak menyimpan salinan peraturan: setiap tautan menuju JDIH resmi, tempat Anda bisa membaca
+      dan mengunduh dokumennya. UU, PP, dan Perpres dari JDIH Kementerian Sekretariat Negara; peraturan menteri dari JDIH
+      kementeriannya. Judul dan status diambil dari sumber tersebut pada {tgl}.
     </p>
     {kelompok.filter((k) => k.isi.length).map((k) => (
       <section class="mt-12">
@@ -28,8 +29,8 @@ const kelompok = [
       </section>
     ))}
     <p class="mt-12 text-sm text-tinta-3">
-      Ketentuan teknis tiap sektor juga diatur peraturan menteri atau kepala lembaga. Dokumen itu tersedia di JDIH
-      kementerian/lembaga masing-masing dan belum dimuat di halaman ini.
+      Peraturan menteri baru dimuat untuk sektor perdagangan, ESDM, serta kelautan dan perikanan. JDIH kementerian lain
+      belum bisa diakses otomatis dari sistem kami; peraturannya akan ditambahkan setelah bisa diverifikasi.
     </p>
   </div>
 </Base>

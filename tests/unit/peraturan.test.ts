@@ -9,17 +9,19 @@ const daftar = JSON.parse(readFileSync(join(__dirname, '../../data/peraturan-daf
 
 describe('peraturan', () => {
   it('setiap peraturan di daftar kurasi sudah diambil dari JDIH Setneg', () => {
-    const ada = new Set(semuaPeraturan().map((p) => p.id));
-    for (const e of daftar) expect(ada.has(`${e.jns.toLowerCase()}-${e.no}-${e.thn}`), `${e.jns} ${e.no}/${e.thn}`).toBe(true);
+    const ada = new Set(semuaPeraturan().map((p) => `${p.jns}-${p.no}-${p.thn}`));
+    for (const e of daftar) expect(ada.has(`${e.jns}-${e.no}-${e.thn}`), `${e.jns} ${e.no}/${e.thn}`).toBe(true);
     expect(semuaPeraturan()).toHaveLength(daftar.length);
   });
 
   it('tautan menuju sumber resmi, dengan judul dan catatan', () => {
     for (const p of semuaPeraturan()) {
-      expect(p.url).toMatch(/^https:\/\/jdih\.setneg\.go\.id\/detailperaturan\?jns=/);
+      if (p.jns === 'PERMEN') expect(p.url).toMatch(/^https:\/\/jdih\.(kemendag|esdm|kkp)\.go\.id\//);
+      else expect(p.url).toMatch(/^https:\/\/jdih\.setneg\.go\.id\/detailperaturan\?jns=/);
+      expect(p.sumber, p.id).toMatch(/^JDIH /);
       expect(p.tentang.length, p.id).toBeGreaterThan(5);
       expect(p.catatan.length, p.id).toBeGreaterThan(5);
-      for (const r of Object.values(p.relasi).flat()) expect(r!.url).toMatch(/^https:\/\/jdih\.setneg\.go\.id\//);
+      for (const r of Object.values(p.relasi).flat()) expect(r!.url).toMatch(/^https:\/\/jdih\.(setneg|kemendag|esdm|kkp)\.go\.id\//);
     }
   });
 
@@ -33,10 +35,14 @@ describe('peraturan', () => {
     expect(pp5.map((p) => p.id)).toEqual(['pp-5-2021']);
     expect(dicabut(pp5[0])).toBe(true);
     expect(disebut('Peraturan Pemerintah Nomor 99 Tahun 2099')).toEqual([]);
+    const pmse = disebut('Peraturan Menteri Perdagangan Nomor 31 Tahun 2023 tentang Perizinan Berusaha');
+    expect(pmse.map((p) => p.id)).toEqual(['permen-perdagangan-31-2023']);
+    expect(dicabut(pmse[0])).toBe(true);
   });
 
   it('memetakan sektor OSS ke peraturan sektornya', () => {
     expect(untukSektor(['Perindustrian']).map((p) => p.id)).toContain('pp-28-2021');
+    expect(untukSektor(['Perdagangan']).map((p) => p.id)).toContain('permen-perdagangan-33-2025');
     expect(untukSektor(['Pariwisata'])).toEqual([]);
   });
 });

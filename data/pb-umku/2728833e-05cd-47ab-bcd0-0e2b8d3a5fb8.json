@@ -1,0 +1,88 @@
+{
+ "id": "2728833e-05cd-47ab-bcd0-0e2b8d3a5fb8",
+ "kode": "085000000232",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Pernyataan Pembebasan Fasilitas Pemeriksaan Peti Kemas Menggunakan Sumber Radiasi Pengion"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0df9302c-b576-4305-8455-a63ca05f40e3",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0ffd17fb-cc9c-56f6-96ad-286b2c5d77df",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan dekomisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan sistem manajemen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan pelaksanaan dekomisioning"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    },
+    "id": {
+     "syarat_perizinan": "Memberikan akses kepada BAPETEN untuk melakukan inspeksi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

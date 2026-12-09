@@ -74,7 +74,12 @@ npm run build    # astro check + tes unit + build
 - `catatan` hanya menyebut kaitan yang pasti (judul, relasi); jangan merangkum isi pasal tanpa membaca peraturannya.
 - Peraturan yang disebut teks OSS dikenali otomatis (`src/lib/peraturan.ts`, `disebut()`); bila sudah dicabut
   (mis. PP 5/2021 oleh PP 28/2025) halaman KBLI menandainya.
-- Peraturan menteri/lembaga ada di JDIH masing-masing kementerian dan belum dimuat.
+- Peraturan menteri (`jns: PERMEN`) diambil dari halaman detail JDIH kementeriannya (`url` di daftar): judul harus
+  memuat nomor dan tahun yang sama, status dibaca apa adanya ("Berlaku"/"Tidak Berlaku"). Sumber yang bisa diakses
+  otomatis: JDIH Kemendag, ESDM, KKP. JDIH Nasional, peraturan.go.id, Pertanian (403), Perindustrian, PU, Pariwisata,
+  dan LHK tidak bisa diakses dari server pengambil; jangan menambah Permen dari sana tanpa verifikasi di sumbernya.
+- Relasi dicabut untuk Permen (`dicabutOleh`) hanya diisi bila tercantum di halaman JDIH sumber. Relasi yang janggal
+  (mis. Permen ESDM 7/2026 tercatat "mencabut PP 5/2021") tidak dimuat.
 
 ## Sinonim pencarian
 

@@ -1,0 +1,235 @@
+{
+ "id": "c529a482-8382-4fd6-801c-775d65d8e273",
+ "kode": "022000000141",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan pengoperasian fasilitas perawatan sarana perkeretaapian"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0009ced7-1e36-4cda-9723-10628fe73d3d",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "35458e52-09b6-5625-9c47-0f2d33bef221",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat uji jalur untuk perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Peralatan perawatan sesuai dengan standar dan telah dikalibrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tenaga perawatan yang dibuktikan dengan sertifikat keahlian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sistem dan prosedur perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki tenaga perawatan yang dibuktikan dengan sertifikat keahlian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sistem dan prosedur perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Peralatan perawatan sesuai dengan standar dan telah dikalibrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki peralatan perawatan sesuai dengan standar dan telah dikalibrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tenaga perawatan yang dibuktikan dengan sertifikat keahlian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat uji jalur untuk perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat uji jalur untuk perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sistem dan prosedur perawatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan perawatan sarana perkeretaapian sesuai dengan ketentuan yang berlaku"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan perawatan sarana perkeretaapian sesuai dengan ketentuan yang berlaku"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional perawatan sarana perkeretaapian secara berkala setiap tahun kepada Direktur Jenderal Perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional perawatan sarana perkeretaapian secara berkala setiap tahun kepada Direktur Jenderal Perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab atas perawatan sarana perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab atas perawatan sarana perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Melaksanakan perawatan sarana perkeretaapian sesuai dengan ketentuan yang berlaku</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan di bidang perkeretaapian</li><li>Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup</li><li>Bertanggung jawab atas perawatan sarana perkeretaapian</li><li>Melaporkan kegiatan operasional perawatan sarana perkeretaapian secara berkala setiap tahun kepada Direktur Jenderal Perkeretaapian</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Melaksanakan perawatan sarana perkeretaapian sesuai dengan ketentuan yang berlaku</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan di bidang perkeretaapian</li><li>Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup</li><li>Bertanggung jawab atas perawatan sarana perkeretaapian</li><li>Melaporkan kegiatan operasional perawatan sarana perkeretaapian secara berkala setiap tahun kepada Direktur Jenderal Perkeretaapian</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+  "kode": "022",
+  "localization": {
+   "id": {
+    "uraian": "Perhubungan",
+    "deskripsi": "Kementerian Perhubungan"
+   }
+  }
+ },
+ "version": "2025"
+}

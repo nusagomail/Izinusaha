@@ -1,0 +1,142 @@
+{
+ "id": "91b3255d-b158-43a2-9d0f-ab9c926bbd01",
+ "kode": "059000000027",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Hak Labuh Satelit"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "20bd813f-2c7d-51a5-afab-25f0007277ca",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "31b54462-e53f-4cd0-93c9-5c3dbe7cb995",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>\n<li>Menggunakan satelit asing yang telah ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li>\n<li>Surat pernyataan yang menyatakan bahwa data dan dokumen yang disampaikan adalah benar dan valid;</li>\n<li>Surat pernyataan dukungan penyediaan kapasitas (bandwidth) dari operator satelit asing;</li>\n<li>Mengisi formulir teknis data penggunaan satelit asing; dan</li>\n<li>Telah memiliki Izin Penyelenggaraan Telekomunikasi atau Izin Penyelenggaraan Penyiaran.</li>\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menggunakan satelit asing yang telah ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "1 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>\n<li>Menggunakan satelit asing yang telah ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li>\n<li>Surat pernyataan yang menyatakan bahwa data dan dokumen yang disampaikan adalah benar dan valid;</li>\n<li>Surat pernyataan dukungan penyediaan kapasitas (bandwidth) dari operator satelit asing;</li>\n<li>Mengisi formulir teknis data penggunaan satelit asing; dan</li>\n<li>Telah memiliki Izin Penyelenggaraan Telekomunikasi atau Izin Penyelenggaraan Penyiaran.</li>\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyatakan bahwa data dan dokumen yang disampaikan adalah benar dan valid"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "1 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Melampirkan:</p><ol style=\"list-style-type: lower-alpha;\"><li>Surat pernyataan dukungan penyediaan kapasitas (bandwidth) dari penyelenggara satelit asing</li><li>Formulir teknis data penggunaan satelit asing dan</li><li>Izin penyelenggaraan telekomunikasi atau izin penyelenggaraan penyiaran</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "1 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<ol>\n<li>memperoleh ISR sebelum mengoperasikan stasiun bumi; dan</li>\n<li>melakukan mitigasi gangguan spektrum frekuensi radio yang merugikan (harmful interference) terhadap filing Satelit Indonesia dan/atau terhadap stasiun radio terestrial Indonesia.</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<ol>\n<li>memperoleh ISR sebelum mengoperasikan stasiun bumi; dan</li>\n<li>melakukan mitigasi gangguan spektrum frekuensi radio yang merugikan (harmful interference) terhadap filing Satelit Indonesia dan/atau terhadap stasiun radio terestrial Indonesia.</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan mitigasi gangguan spektrum frekuensi radio yang merugikan (harmful interference) terhadap filing Satelit Indonesia dan/atau terhadap stasiun radio terestrial Indonesia"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan mitigasi gangguan spektrum frekuensi radio yang merugikan (harmful interference) terhadap filing Satelit Indonesia dan/atau terhadap stasiun radio terestrial Indonesia"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "1 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memperoleh ISR sebelum mengoperasikan stasiun bumi dan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melakukan mitigasi gangguan spektrum frekuensi radio yang merugikan (harmful interference) terhadap filing Satelit Indonesia dan/atau terhadap stasiun radio terestrial Indonesia</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memperoleh ISR sebelum mengoperasikan stasiun bumi dan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melakukan mitigasi gangguan spektrum frekuensi radio yang merugikan (harmful interference) terhadap filing Satelit Indonesia dan/atau terhadap stasiun radio terestrial Indonesia</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "1 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<ol>\n<li>memperoleh ISR sebelum mengoperasikan stasiun bumi; dan</li>\n<li>melakukan mitigasi gangguan spektrum frekuensi radio yang merugikan (harmful interference) terhadap filing Satelit Indonesia dan/atau terhadap stasiun radio terestrial Indonesia.</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<ol>\n<li>memperoleh ISR sebelum mengoperasikan stasiun bumi; dan</li>\n<li>melakukan mitigasi gangguan spektrum frekuensi radio yang merugikan (harmful interference) terhadap filing Satelit Indonesia dan/atau terhadap stasiun radio terestrial Indonesia.</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memperoleh ISR sebelum mengoperasikan stasiun bumi dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memperoleh ISR sebelum mengoperasikan stasiun bumi dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "1 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "d98a00ea-13b2-4b2f-b138-9298c95fbee3",
+  "kode": "059",
+  "localization": {
+   "id": {
+    "uraian": "Komunikasi dan Informatika",
+    "deskripsi": "Kementerian Komunikasi dan Informatika"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,452 @@
+{
+ "kode": "49120",
+ "judul": "Transportasi Kereta Api untuk Barang",
+ "sumber": "https://oss.go.id/id/kbli/detail/1f42a7da-fb71-52d2-b6a0-fce736caf184",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "45d95832-c533-5887-864b-cdaebd3ab2a6",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "1f42a7da-fb71-52d2-b6a0-fce736caf184",
+    "localization": {
+     "id": {
+      "judul": "Transportasi Kereta Api untuk Barang",
+      "uraian": "Kelompok ini mencakup\n- transportasi barang melalui jalur kereta jarak jauh maupun jalur khusus angkutan barang jarak pendek, seperti barang hasil pertanian, pertambangan dan penggalian (termasuk bahan bakar minyak, minyak bumi, hasil olahan, LPG, LNG dan CNG), bahan bakar tanpa karbon sebagai pembawa energi (hidrogen, amonia, dan senyawa lainnya), angkutan barang berbahaya, limbah bahan berbahaya dan beracun, serta barang hasil industri. Proses transportasi ini dapat dilakukan dalam bentuk gas, padatan, atau cairan yang tergantung pada kebutuhan dan kondisi penyimpanan.\nSubgolongan ini juga mencakup\n- angkutan barang dengan kereta kabel atau gantung;\n- layanan traksi/penarikan yang disediakan untuk jarak jauh.\nSubgolongan ini tidak mencakup\n- pergudangan dan penyimpanan, lihat subgolongan 5210;\n- aktivitas stasiun barang, lihat kelompok 52212;\n- pengoperasian infrastruktur/prasarana perkeretaapian dan kegiatan terkait seperti pengalihan dan penyusunan rangkaian kereta, lihat kelompok 52212;\n- bongkar muat/penanganan kargo atas nama pihak lain, lihat subgolongan 5224."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "5f100a01-2b1f-5080-8291-c397d350f1db",
+     "kode": "49120-03-01",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "c7607076-ffbf-50e7-8cf3-f7f7463a946a",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Rencana Kerja yang paling sedikit memuat: a. Surat pernyataan kesanggupan menyediakan rangkaian kereta api sesuai kebutuhan b. Aliran kas Badan Usaha c. Fasilitas pelayanan dan fasilitas keselamatan yang akan tersedia di dalam sarana perkeretaapian d. Jadwal pelaksanaan pengadaan, pegoperasian, perawatan, dan pemeriksaan sarana perkeretaapian e. Jumlah dan Jenis Sarana Perkeretaapian yang akan dioperasikan f. Jumlah dan kompetensi awak sarana perkereta-apian, tenaga perawatan dan tenaga pemeriksa sarana perkeretaapian g. Kepemilikan modal h. Lintas pelayanan yang dioperasikan i. Neraca perusahaan j. Sasaran penyelenggaraan sarana perkeretaapian dan k. Menyediakan tempat pemeriksaan dan perawatan sarana perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "d7615df0-a72b-5a32-891a-4e35c2453e52",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usahanya setiap tahun kepada direktur jenderal perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4f598e8e-d822-5aa5-a4c3-dcd363529f00",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan izin operasi paling lama 2 (dua) tahun sejak izin usaha diterbitkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "40242e62-a544-5a5d-a3d2-cd68380bbdaa",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan kegiatan pengadaan sarana perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d30d4c00-27f6-5d39-9294-16ebeff6248b",
+       "localization": {
+        "id": {
+         "uraian": "Rekomendasi dari Kementerian/ Lembaga terkait untuk pengangkutan Barang B3 dan Limbah B3",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "57c4c448-411e-5b00-a476-818ce775fa48",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "965ffbd0-f2bf-4d61-8439-ccc848e04d00",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Usaha Penyelenggaraan Sarana Perkeretaapian Umum"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "c41a8621-db27-5d24-a0b9-238539c64205",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "ed1d681e-ef18-5898-96a0-bcd69ee25e84",
+     "kode": "49120-04-02",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "f37617f2-f593-566a-b35d-553e8354cc88",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Rencana Kerja yang paling sedikit memuat: a. Surat pernyataan kesanggupan menyediakan rangkaian kereta api sesuai kebutuhan b. Aliran kas Badan Usaha c. Fasilitas pelayanan dan fasilitas keselamatan yang akan tersedia di dalam sarana perkeretaapian d. Jadwal pelaksanaan pengadaan, pegoperasian, perawatan, dan pemeriksaan sarana perkeretaapian e. Jumlah dan Jenis Sarana Perkeretaapian yang akan dioperasikan f. Jumlah dan kompetensi awak sarana perkereta-apian, tenaga perawatan dan tenaga pemeriksa sarana perkeretaapian g. Kepemilikan modal h. Lintas pelayanan yang dioperasikan i. Neraca perusahaan j. Sasaran penyelenggaraan sarana perkeretaapian dan k. Menyediakan tempat pemeriksaan dan perawatan sarana perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "c438a807-0c2e-5861-835f-2db391672735",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan usahanya setiap tahun kepada direktur jenderal perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8520dca1-62a8-547f-86b0-b65d9a1071c9",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan izin operasi paling lama 2 (dua) tahun sejak izin usaha diterbitkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7310287c-e0ec-5d95-af5c-130bd5d14887",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan kegiatan pengadaan sarana perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5f3cd406-beb0-5bc1-8841-4c122404a262",
+       "localization": {
+        "id": {
+         "uraian": "Rekomendasi dari Kementerian/ Lembaga terkait untuk pengangkutan Barang B3 dan Limbah B3",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "1e7969f8-7e5c-5402-ab5e-1e249a3a7dd3",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "965ffbd0-f2bf-4d61-8439-ccc848e04d00",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Usaha Penyelenggaraan Sarana Perkeretaapian Umum"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "426bd02e-fa47-57bc-b37a-a1b59ebbf88a",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "af09c583-db51-555d-a502-c60a251307bb",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+    "kode": "022",
+    "localization": {
+     "id": {
+      "uraian": "Perhubungan",
+      "deskripsi": "Kementerian Perhubungan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "15324480-95a1-481e-bd8e-017b3ff0470e",
+   "kode": "022000000133",
+   "nama": "Izin operasi sarana perkeretaapian umum"
+  },
+  {
+   "id": "964fcbae-b37f-4550-91c6-8c704b251f47",
+   "kode": "022000000140",
+   "nama": "Persetujuan pembangunan fasilitas perawatan sarana perkeretaapian"
+  },
+  {
+   "id": "c529a482-8382-4fd6-801c-775d65d8e273",
+   "kode": "022000000141",
+   "nama": "Persetujuan pengoperasian fasilitas perawatan sarana perkeretaapian"
+  },
+  {
+   "id": "450a5ca5-579c-4699-a5bf-bf920f62005c",
+   "kode": "022000000142",
+   "nama": "Persetujuan pengoperasian peralatan khusus"
+  }
+ ]
+}

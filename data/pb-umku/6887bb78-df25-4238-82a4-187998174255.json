@@ -1,0 +1,193 @@
+{
+ "id": "6887bb78-df25-4238-82a4-187998174255",
+ "kode": "059000000023",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penomoran Telekomunikasi (Non Blok Nomor)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0050e0d6-b3ff-5039-a7d5-076cdd169218",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "1126bf6c-2f86-4840-b78e-6041713dc2ba",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>\n<li>Untuk permohonan Blok Nomor Pelaku Usaha harus terlebih dahulu memperoleh Izin penyelenggaraan jaringan tetap lokal yang menyelenggarakan jasa Telepon dasar;</li>\n<li>Untuk permohonan National Destination Code (NDC) Pelaku Usaha harus terlebih dahulu memperoleh Izin penyelenggaraan:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Jaringan bergerak seluler; dan</li>\n<li>Jaringan bergerak satelit.</li>\n</ol>\n</li>\n<li>Untuk permohonan Signalling Point Code (SPC) terlebih dahulu memperoleh Izin penyelenggaraan:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Jaringan tetap lokal yang menyelenggara-kan jasa telepon dasar;</li>\n<li>Jaringan bergerak seluler; dan</li>\n<li>Jaringan bergerak satelit.</li>\n</ol>\n</li>\n<li>Untuk permohonan International Signalling Point Code (ISPC) terlebih dahulu memperoleh Izin penyelenggaraan:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Jaringan tetap sambungan internasional;</li>\n<li>Jaringan bergerak seluler; dan</li>\n<li>Jaringan bergerak satelit.</li>\n</ol>\n</li>\n<li>Untuk permohonan Public Land Mobile Network Identity (PLMNID) terlebih dahulu memperoleh Izin penyelenggaraan:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Jaringan tetap lokal untuk kebutuhan mobilitas pengguna pada jaringan tetap;</li>\n<li>Jaringan bergerak seluler; dan</li>\n<li>Jaringan bergerak satelit.</li>\n</ol>\n</li>\n<li>Untuk permohonan kode akses Intelligent Network (IN) terlebih dahulu memperoleh Izin penyelenggaraan jaringan tetap lokal yang menyelenggarakan jasa telepon dasar;</li>\n<li>Untuk permohonan kode akses Sambungan Internasional terlebih dahulu memperoleh Izin penyelenggaraan jaringan tetap sambungan internasional;</li>\n<li>Untuk permohonan kode akses Sambungan Langsung Jarak Jauh (SLJJ) terlebih dahulu memperoleh Izin penyelenggaraan jaringan tetap sambungan langsung jarak jauh;</li>\n<li>Untuk permohonan kode akses Internet Telepon untuk Keperluan Publik (ITKP) terlebih dahulu memperoleh izin penyelenggaraan jasa nilai tambah Telepon layanan Internet Telepon untuk Keperluan Publik (ITKP);</li>\n<li>Untuk permohonan kode akses Pusat Panggilan Informasi (Call Center) terlebih dahulu memperoleh Izin penyelenggaraan jasa nilai tambah Telepon layanan Pusat Panggilan Informasi (Call Center);</li>\n<li>Untuk permohonan kode akses Pesan Pendek Premium (SMS Premium) dapat diajukan oleh pelaku usaha yang menyelenggarakan jasa nilai tambah Telepon layanan konten pesan pendek premium (SMS Premium);</li>\n<li>Untuk permohonan kode akses Panggilan Terkelola (Calling Card) dapat diajukan oleh Pelaku Usaha yang menyelenggarakan jasa nilai tambah Telepon layanan Panggilan Terkelola (Calling Card).</li>\n<li>Untuk permohonan Kode akses pusat layanan masyarakat terlebih dahulu memperoleh Izin penyelenggaraan:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Jaringan tetap lokal yang menyelenggara-kan jasa Telepon dasar;</li>\n<li>Jaringan tetap sambungan internasional;</li>\n<li>Jaringan tetap lokal sambungan langsung jarak jauh;</li>\n<li>Jaringan bergerak seluler; dan</li>\n<li>Jaringan bergerak satelit.</li>\n</ol>\n</li>\n<li>Untuk permohonan Kode akses Pesan Singkat Layanan Masyarakat terlebih dahulu memperoleh Izin penyelenggaraan:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Jaringan tetap lokal yang menyelenggara-kan jasa telepon dasar;</li>\n<li>Jaringan tetap sambungan internasional;</li>\n<li>Jaringan tetap lokal sambungan langsung jarak jauh;</li>\n<li>Jaringan bergerak seluler; dan</li>\n<li>Jaringan bergerak satelit;</li>\n</ol>\n</li>\n<li>Untuk permohonan baru penomoran telekomunikasi hanya dapat mengajukan 1 (satu) nomor atau 1 (satu) blok nomor.</li>\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Perizinan Berusaha sesuai peruntukan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "11 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan penggunaan penomoran yang telah ditetapkan sebelumnya untuk permohonan tambahan penomoran telekomunikasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "11 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Perizinan Berusaha "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan penggunaan Blok Nomor yang telah ditetapkan sebelumnya\n"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "NIB "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perubahan nama badan hukum dan/atau perubahan alamat:<br>\n<ol>\n<li>Dokumen penetapan penomoran; dan </li>\n<li>Dokumen Perizinan Berusaha Penyelenggaraan Telekomunikasi sebelum dan sesudah dilakukan perubahan nama badan hukum dan/atau perubahan alamat</li>_x000B_</ol>\n\nPerubahan ketentuan peraturan perundang-undangan:\n<ol>\n<li>Dokumen Perizinan Berusaha Penyelenggaraan Telekomunikasi; </li>\n<li>Dokumen penetapan penomoran; </li>\n<li>Referensi perubahan ketentuan peraturan perundang-undangan; dan </li>\n<li>Dokumen lainnya yang dipersyaratkan dalam ketentuan peraturan perundang-undangan baru yang ditetapkan\n</li>\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen lainnya sesuai dengan ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "11 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatannya sesuai dengan ketentuan peraturan perundang-undangan; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatannya sesuai dengan ketentuan peraturan perundang-undangan; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menggunakan dan melaporkan penomoran sesuai peruntukannya."
+    },
+    "id": {
+     "syarat_perizinan": "Menggunakan dan melaporkan penomoran sesuai peruntukannya."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan kegiatannya sesuai dengan ketentuan peraturan perundang-undangan; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan kegiatannya sesuai dengan ketentuan peraturan perundang-undangan; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menggunakan dan melaporkan penomoran sesuai peruntukannya."
+    },
+    "id": {
+     "syarat_perizinan": "Menggunakan dan melaporkan penomoran sesuai peruntukannya."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menggunakan penomoran telekomunikasi sesuai dengan peruntukannya</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan penggunaan penomoran telekomunikasi setiap tahun</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menggunakan penomoran telekomunikasi sesuai dengan peruntukannya</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan penggunaan penomoran telekomunikasi setiap tahun</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "11 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan penggunaan penomoran telekomunikasi setiap tahun"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan penggunaan penomoran telekomunikasi setiap tahun"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "11 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menggunakan penomoran telekomunikasi sesuai dengan peruntukannya"
+    },
+    "id": {
+     "syarat_perizinan": "Menggunakan penomoran telekomunikasi sesuai dengan peruntukannya"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "11 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "d98a00ea-13b2-4b2f-b138-9298c95fbee3",
+  "kode": "059",
+  "localization": {
+   "id": {
+    "uraian": "Komunikasi dan Informatika",
+    "deskripsi": "Kementerian Komunikasi dan Informatika"
+   }
+  }
+ },
+ "version": "2025"
+}

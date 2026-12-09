@@ -1,17 +1,17 @@
 ---
 // Satu peraturan: judul resmi, kaitannya, status dari JDIH Setneg, dan tautan ke sumber resmi untuk dibaca/diunduh.
-import type { Peraturan, Rujukan } from '../lib/peraturan';
+import { dicabut, type Peraturan, type Rujukan } from '../lib/peraturan';
 interface Props { p: Peraturan; catatan?: boolean }
 const { p, catatan = true } = Astro.props;
 const daftar = (r: Rujukan[] | undefined) => r ?? [];
-const nama = (r: Rujukan) => `${r.jns === 'PERPRES' ? 'Perpres' : r.jns} ${r.no}/${r.thn}`;
+const nama = (r: Rujukan) => r.singkat ?? `${r.jns === 'PERPRES' ? 'Perpres' : r.jns} ${r.no}/${r.thn}`;
 const status: [string, Rujukan[]][] = [
   ['Dicabut oleh', daftar(p.relasi.dicabutOleh)],
   ['Sebagian dicabut oleh', daftar(p.relasi.dicabutSebagianOleh)],
   ['Diubah oleh', daftar(p.relasi.diubahOleh)],
   ['Sebagian diubah oleh', daftar(p.relasi.diubahSebagianOleh)],
 ].filter(([, r]) => (r as Rujukan[]).length) as [string, Rujukan[]][];
-const tercabut = daftar(p.relasi.dicabutOleh).length > 0;
+const tercabut = dicabut(p);
 ---
 <li class="py-4">
   <p class="font-semibold">
@@ -26,5 +26,6 @@ const tercabut = daftar(p.relasi.dicabutOleh).length > 0;
       {r.map((x, i) => <>{i > 0 && ', '}<a class="tautan" href={x.url} rel="noopener" title={x.tentang}>{nama(x)}</a></>)}
     </p>
   ))}
-  <p class="mt-1 text-sm"><a class="tautan" href={p.url} rel="noopener">Baca dan unduh di JDIH Setneg</a></p>
+  {p.statusSumber && <p class="mt-1 text-sm">Status di {p.sumber}: {p.statusSumber.toLowerCase()}</p>}
+  <p class="mt-1 text-sm"><a class="tautan" href={p.url} rel="noopener">Baca dan unduh di {p.sumber.replace('Kementerian Sekretariat Negara', 'Setneg')}</a></p>
 </li>

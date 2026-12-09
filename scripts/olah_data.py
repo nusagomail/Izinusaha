@@ -101,10 +101,10 @@ def item(o: dict, jenis: str, pustaka: Pustaka, kode: str) -> dict:
     nilai = o.get("jangka_waktu")
     nilai = int(nilai) if nilai not in (None, "") else None
     satuan = id_(o.get("SatuanJangkaWaktu")) if o.get("SatuanJangkaWaktu") else None
-    if satuan in ("Hari", "Bulan"):
+    if satuan in ("Hari", "Bulan", "Tahun"):
         if nilai is not None:
             hasil["jangkaWaktu"] = f"{nilai} {satuan.lower()}"
-    elif satuan == "Sesuai dengan ketentuan Kementerian/Lembaga":
+    elif satuan and satuan.startswith("Sesuai"):
         hasil["jangkaWaktu"] = satuan + (f" ({nilai})" if nilai is not None else "")
     elif satuan or nilai is not None:
         raise SystemExit(f"KBLI {kode}: satuan jangka waktu tidak dikenal: {satuan!r} (nilai {nilai!r})")

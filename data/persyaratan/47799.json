@@ -1,0 +1,2442 @@
+{
+ "kode": "47799",
+ "judul": "Perdagangan Eceran Barang Baru Lainnya YTDL",
+ "sumber": "https://oss.go.id/id/kbli/detail/a9bfe579-93dd-5a7b-a829-1e9eefe55bd3",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "e087452f-1d38-5617-bf2e-ef6b44e2b17d",
+   "localization": {
+    "id": {
+     "uraian": "Selain Penjualan Langsung",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "a9bfe579-93dd-5a7b-a829-1e9eefe55bd3",
+    "localization": {
+     "id": {
+      "judul": "Perdagangan Eceran Barang Baru Lainnya YTDL",
+      "uraian": "Kelompok ini mencakup perdagangan eceran khusus barang baru lainnya yang tidak diklasifikasikan di tempat lain, seperti kegiatan perdagangan eceran bahan pembersih, bambu, kayu cendana, getah damar, senjata, dan amunisi."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "54c31022-3ee4-4ac4-8276-2628de68c0fd",
+      "localization": {
+       "id": {
+        "uraian": "Merupakan Bidang Usaha Perdagangan Eceran, sehingga tidak dapat dijalankan secara bersamaan dengan Bidang Usaha Perdagangan Besar sebagaimana diatur di dalam Peraturan Pemerintah No. 29 Tahun 2021."
+       }
+      }
+     },
+     {
+      "id": "fcbb23c8-3cf2-4e3d-8a01-2424e2eddc92",
+      "localization": {
+       "id": {
+        "uraian": "<p>Ruang Lingkup Kegiatan Penjualan Langsung, berdasarkan Peraturan Pemerintah Nomor 5 Tahun 2021 Tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko pada Lampiran II Sektor Perdagangan, dipersyaratkan:</p>\r\n<ul>\r\n<li> Badan usaha berbentuk PT; dan</li>\r\n<li> Mempekerjakan paling sedikit 1 orang WNI sebagai anggota dewan direksi dan 1 orang WNI sebagai anggota dewan komisaris.</li>\r\n</ul>"
+       }
+      }
+     },
+     {
+      "id": "f313a4b3-3952-5a9d-8f0c-9c8ad1968083",
+      "localization": {
+       "id": {
+        "uraian": "Bidang Usaha/ KBLI 47919 tidak bisa dipilih untuk sementara waktu"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "edda49c1-7924-5ae6-aec0-9c141f22921a",
+     "kode": "47799-01-40",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "90f6e90f-184b-57b0-901c-515691139811",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan usaha kepada Menteri Perdagangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "c610517f-58c0-5a9b-9512-5ab2920164c4",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5c0f580c-e3a8-5910-9525-f61f7bf426c9",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "81832c65-83fd-566a-ae7b-d6f44f236c4f",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "544eac55-6358-5e51-bd52-d8f5985b5513",
+     "kode": "47799-02-70",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "c09372dd-aea5-5604-a0fa-2c33a3d9f0b6",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan usaha kepada Menteri Perdagangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "9db79476-f238-547c-8bbb-9823e0112332",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "00d216e4-e071-5331-8fd1-d32ccd9ada0c",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6b71f8f5-19ab-5055-8a06-9f44318651a5",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "8e757fe0-4b42-5340-8ae4-f0695e547bd4",
+     "kode": "47799-03-111",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "ab8b8fc8-2c68-5d20-bcac-7673e0e547e0",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan usaha kepada Menteri Perdagangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d9bbb913-5375-5e05-9ddf-7be871a1a47f",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "744fc855-eda5-5efe-99ab-b0e8c2dd6462",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "0960605a-05a9-5751-9dfe-745d08c314f1",
+     "kode": "47799-04-216",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "4339f9a8-709f-5e29-be67-8210604758c5",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan kegiatan usaha kepada Menteri Perdagangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliPersyaratans": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "63cb822e-0806-550c-ba35-d2772b8987a3",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "bdce2492-918a-51b9-9a3c-b32cbef20f6d",
+        "local": {
+         "id": {
+          "uraian": "Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "163ae9f5-fbf8-5f76-978a-908d8fe1f0e3",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "908ba3c9-85d5-527f-b27a-86d0532ede42",
+        "local": {
+         "id": {
+          "uraian": "Provinsi Daerah Khusus Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a5f66dbb-5e79-5575-8ed2-ff0f23ea8a35",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d1605ca3-9569-5ba4-ab98-6c797e895eb2",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+    "kode": "090",
+    "localization": {
+     "id": {
+      "uraian": "Perdagangan",
+      "deskripsi": "Kementerian Perdagangan"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "0271eda0-f938-5238-8f0b-f4356266a1f1",
+   "localization": {
+    "id": {
+     "uraian": "Penjualan Langsung",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "a9bfe579-93dd-5a7b-a829-1e9eefe55bd3",
+    "localization": {
+     "id": {
+      "judul": "Perdagangan Eceran Barang Baru Lainnya YTDL",
+      "uraian": "Kelompok ini mencakup perdagangan eceran khusus barang baru lainnya yang tidak diklasifikasikan di tempat lain, seperti kegiatan perdagangan eceran bahan pembersih, bambu, kayu cendana, getah damar, senjata, dan amunisi."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "fcbb23c8-3cf2-4e3d-8a01-2424e2eddc92",
+      "localization": {
+       "id": {
+        "uraian": "<p>Ruang Lingkup Kegiatan Penjualan Langsung, berdasarkan Peraturan Pemerintah Nomor 5 Tahun 2021 Tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko pada Lampiran II Sektor Perdagangan, dipersyaratkan:</p>\r\n<ul>\r\n<li> Badan usaha berbentuk PT; dan</li>\r\n<li> Mempekerjakan paling sedikit 1 orang WNI sebagai anggota dewan direksi dan 1 orang WNI sebagai anggota dewan komisaris.</li>\r\n</ul>"
+       }
+      }
+     },
+     {
+      "id": "f313a4b3-3952-5a9d-8f0c-9c8ad1968083",
+      "localization": {
+       "id": {
+        "uraian": "Bidang Usaha/ KBLI 47919 tidak bisa dipilih untuk sementara waktu"
+       }
+      }
+     },
+     {
+      "id": "54c31022-3ee4-4ac4-8276-2628de68c0fd",
+      "localization": {
+       "id": {
+        "uraian": "Merupakan Bidang Usaha Perdagangan Eceran, sehingga tidak dapat dijalankan secara bersamaan dengan Bidang Usaha Perdagangan Besar sebagaimana diatur di dalam Peraturan Pemerintah No. 29 Tahun 2021."
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "50c97c1d-592e-56de-b703-c058442db501",
+     "kode": "47799-01-221",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "4518fe60-a572-53b1-b179-6d20a4f8a3f0",
+       "localization": {
+        "id": {
+         "uraian": "Perusahaan memberikan keterangan secara lisan dan tertulis dengan benar kepada calon penjual langsung paling sedikit mengenai: a. Identitas perusahaan b. Mutu dan spesifikasi barang c. Kondisi dan jaminan barang serta memberi penjelasan penggunaan, perbaikan dan pemeliharaannya d. Program pemasaran (marke-ting plan) e. Kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "141b4d4d-0379-5bcb-a9db-6e5cfd8c5b84",
+       "localization": {
+        "id": {
+         "uraian": "Perusahaan yang telah melakukan perekrutan penjual langsung wajib:",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9b23d577-d4de-539f-8ca8-a34da239a43e",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan alat bantu penjualan (starter kit) kepada setiap penjual langsung yang paling sedikit berisikan keterangan mengenai barang, program pemasaran (market-ing plan) dan kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c8a760bd-6577-5572-93fa-3aa6c6b6f679",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan kegiatan yang dilakukan oleh penjual langsung sesuai dengan program pemasaran (market-ing plan) dan kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a9ed940a-f529-561d-a05a-8987f76c6ab1",
+       "localization": {
+        "id": {
+         "uraian": "Mencantumkan label pada barang dan/atau kemasan yang memuat paling sedikit nama Perusahaan dan keterangan bahwa barang dijual dengan sistem penjualan langsung (direct selling)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "22cc85e2-a11c-5513-b20e-71409727d10e",
+       "localization": {
+        "id": {
+         "uraian": "Menetapkan harga barang yang dijual dalam mata uang rupiah dan berlaku untuk penjual langsung dan konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6e236309-1d93-597f-9f00-da5837877f52",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan komisi dan/atau bonus berdasarkan hasil kegiatan penjualan barang yang dilakukan oleh penjual langsung dan jaringannya sesuai dengan yang diperjanjikan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "63b50b92-a279-56af-9fc5-4df72e94b5cc",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan tenggang waktu kepada konsumen untuk mengembalikan barang dengan jangka waktu 7 (tujuh) Hari terhitung sejak barang diterima, apabila ternyata barang tersebut tidak sesuai dengan yang diperjanjikan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "31e22f45-210b-5458-ac4e-e38c3ef9b21f",
+       "localization": {
+        "id": {
+         "uraian": "Memberi kompen-sasi, ganti rugi dan/atau penggantian atas kerugian yang ditimbulkan akibat penggunaan, pemakai-an, dan pemanfaatan barang yang diperdagangkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "60cdb6cb-7c26-55c5-a4e5-a53cb1cfe9b9",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pembinaan dan pelatihan untuk meningkatkan kemampuan dan pengetahuan para penjual langsung, agar bertindak dengan benar, jujur, dan bertanggung jawab paling sedikit 1 (satu) sekali dalam 1 (satu) tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d9aae46b-34b8-5d7d-80b8-aa8a4018ee1b",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan kesempatan yang sama kepada semua penjual langsung untuk berprestasi dalam memasarkan barang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "df8fb244-145c-5d93-a3dc-f6f69c4a8671",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki daftar penjual langsung yang menjadi anggota jaringan pemasarannya yang dilengkapi dengan data identitas penjual langsung dimaksud",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2aabba0d-8f58-5169-afbb-e525f283011d",
+       "localization": {
+        "id": {
+         "uraian": "Menjual barang yang telah memiliki izin edar atau telah memenuhi ketentuan standar mutu sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e28f1ede-6667-5e14-8166-d246dcff3ae5",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan penjual langsung tidak menjual barang melalui saluran distribusi tidak langsung dan/atau online market place",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "25ba6d16-59eb-5254-b634-8b5742e256f3",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan kegiatan usaha penjualan langsung kepada Menteri Perdagangan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "68e32832-1a3b-5548-940a-7360e18f1f49",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d0a734ff-9956-44fb-8ec6-b09fbd3f51b0",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Perdagangan (SIUP)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "1fc5b853-c19b-5d70-8435-4f2fd87ea740",
+       "localization": {
+        "id": {
+         "uraian": "Badan Usaha Berbentuk Perseroan Terbatas yang didirikan oleh 2 (dua) orang atau lebih",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "56279e8c-da43-542d-a798-9de7be08bfec",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi Kriteria: a. Memiliki hak distribusi eksklusif terhadap barang yang akan didistribusikan melalui penjualan secara langsung b. Memiliki program pemasaran (marketing plan) c. Memiliki kode etik d. Melakukan perekrutan penjual langsung melalui sistem jaringan e. Melakukan penjualan barang secara langsung kepada konsumen melalui jaringan pemasaran yang dikembangkan oleh penjual langsung f. Mempekerjakan paling sedikit 1 orang WNI sebagai anggota dewan direksi dan 1 orang WNI sebagai anggota dewan komisaris",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0e494188-2d63-516e-9d92-c9bb6e14253c",
+       "localization": {
+        "id": {
+         "uraian": "Program pemasaran dan kode etik dibuat dalam Bahasa Indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "74d08c6d-7d96-58bb-ad8c-dca617b2fd24",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "96832471-dd75-59e3-b373-371c6d972fce",
+     "kode": "47799-02-222",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "14b559f6-bb87-5868-b399-1a09d5d2c831",
+       "localization": {
+        "id": {
+         "uraian": "Perusahaan memberikan keterangan secara lisan dan tertulis dengan benar kepada calon penjual langsung paling sedikit mengenai: a. Identitas perusahaan b. Mutu dan spesifikasi barang c. Kondisi dan jaminan barang serta memberi penjelasan penggunaan, perbaikan dan pemeliharaannya d. Program pemasaran (marke-ting plan) e. Kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fc209e07-045c-59f7-b610-a7a0ffda84d7",
+       "localization": {
+        "id": {
+         "uraian": "Perusahaan yang telah melakukan perekrutan penjual langsung wajib:",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "91e0c21f-099c-5c73-a1e2-1a14d83ef45a",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan alat bantu penjualan (starter kit) kepada setiap penjual langsung yang paling sedikit berisikan keterangan mengenai barang, program pemasaran (market-ing plan) dan kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "400a02c5-4483-5408-b827-813d023ec171",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan kegiatan yang dilakukan oleh penjual langsung sesuai dengan program pemasaran (market-ing plan) dan kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8378c763-50b6-55f5-8308-17c8afc32f21",
+       "localization": {
+        "id": {
+         "uraian": "Mencantumkan label pada barang dan/atau kemasan yang memuat paling sedikit nama Perusahaan dan keterangan bahwa barang dijual dengan sistem penjualan langsung (direct selling)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a83033f8-14c5-5a54-869c-4f7e98cae6fa",
+       "localization": {
+        "id": {
+         "uraian": "Menetapkan harga barang yang dijual dalam mata uang rupiah dan berlaku untuk penjual langsung dan konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "19238bb3-d432-55ee-b9ac-8e0a2313e3b2",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan komisi dan/atau bonus berdasarkan hasil kegiatan penjualan barang yang dilakukan oleh penjual langsung dan jaringannya sesuai dengan yang diperjanjikan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b3d1ab56-267b-5b64-aa99-8570b1dff6df",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan tenggang waktu kepada konsumen untuk mengembalikan barang dengan jangka waktu 7 (tujuh) Hari terhitung sejak barang diterima, apabila ternyata barang tersebut tidak sesuai dengan yang diperjanjikan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5de7ae6d-9b9e-5a42-8572-ba5d6bfc02b3",
+       "localization": {
+        "id": {
+         "uraian": "Memberi kompen-sasi, ganti rugi dan/atau penggantian atas kerugian yang ditimbulkan akibat penggunaan, pemakai-an, dan pemanfaatan barang yang diperdagangkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8f956722-1b5e-546d-9707-9e7166b88fd4",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pembinaan dan pelatihan untuk meningkatkan kemampuan dan pengetahuan para penjual langsung, agar bertindak dengan benar, jujur, dan bertanggung jawab paling sedikit 1 (satu) sekali dalam 1 (satu) tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0c0c3000-0f36-5fc2-9276-56213ecc99ca",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan kesempatan yang sama kepada semua penjual langsung untuk berprestasi dalam memasarkan barang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "dbcbba42-ac4d-570f-8518-4b4060bb44e0",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki daftar penjual langsung yang menjadi anggota jaringan pemasarannya yang dilengkapi dengan data identitas penjual langsung dimaksud",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9702eb78-fbde-56a0-b37b-4676caa5d505",
+       "localization": {
+        "id": {
+         "uraian": "Menjual barang yang telah memiliki izin edar atau telah memenuhi ketentuan standar mutu sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "46e14d48-50e0-589c-86b5-6e4a52b3d4fb",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan penjual langsung tidak menjual barang melalui saluran distribusi tidak langsung dan/atau online market place",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b2b0f7a6-21b0-54cd-bb1e-e829085f126f",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan kegiatan usaha penjualan langsung kepada Menteri Perdagangan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "d3b76c30-aac7-5ca0-8927-8a634a9d14ed",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d0a734ff-9956-44fb-8ec6-b09fbd3f51b0",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Perdagangan (SIUP)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "1768d954-e3db-56c7-8853-b06eb319120d",
+       "localization": {
+        "id": {
+         "uraian": "Badan Usaha Berbentuk Perseroan Terbatas yang didirikan oleh 2 (dua) orang atau lebih",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f5cf6cb5-83e6-5818-96e6-476501c82d58",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi Kriteria: a. Memiliki hak distribusi eksklusif terhadap barang yang akan didistribusikan melalui penjualan secara langsung b. Memiliki program pemasaran (marketing plan) c. Memiliki kode etik d. Melakukan perekrutan penjual langsung melalui sistem jaringan e. Melakukan penjualan barang secara langsung kepada konsumen melalui jaringan pemasaran yang dikembangkan oleh penjual langsung f. Mempekerjakan paling sedikit 1 orang WNI sebagai anggota dewan direksi dan 1 orang WNI sebagai anggota dewan komisaris",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "70a82c9e-6bb6-57e6-8bf4-ff77a86caf87",
+       "localization": {
+        "id": {
+         "uraian": "Program pemasaran dan kode etik dibuat dalam Bahasa Indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "b08ee044-9792-54f1-b1d2-5bce1c2819c4",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "1848cbfb-1f60-5490-9795-e90c05e1aa41",
+     "kode": "47799-03-223",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "ab52ae75-aa81-58b7-98be-3fe010a8ae26",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan penjual langsung tidak menjual barang melalui saluran distribusi tidak langsung dan/atau online market place",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b58367a9-c698-524a-87e2-c56a9033bc2a",
+       "localization": {
+        "id": {
+         "uraian": "Perusahaan memberikan keterangan secara lisan dan tertulis dengan benar kepada calon penjual langsung paling sedikit mengenai: a. Identitas perusahaan b. Mutu dan spesifikasi barang c. Kondisi dan jaminan barang serta memberi penjelasan penggunaan, perbaikan dan pemeliharaannya d. Program pemasaran (marke-ting plan) e. Kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "34404fda-efd4-5eab-bef1-e50d25acd81b",
+       "localization": {
+        "id": {
+         "uraian": "Perusahaan yang telah melakukan perekrutan penjual langsung wajib:",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "728b989e-efc0-55c6-a2a5-aa46a0dc061b",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan alat bantu penjualan (starter kit) kepada setiap penjual langsung yang paling sedikit berisikan keterangan mengenai barang, program pemasaran (market-ing plan) dan kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2f557c03-1d25-514e-905a-db864ca4c8ca",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan kegiatan yang dilakukan oleh penjual langsung sesuai dengan program pemasaran (market-ing plan) dan kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7813b99e-3733-5674-a9a0-8d00d35ce07d",
+       "localization": {
+        "id": {
+         "uraian": "Mencantumkan label pada barang dan/atau kemasan yang memuat paling sedikit nama Perusahaan dan keterangan bahwa barang dijual dengan sistem penjualan langsung (direct selling)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b83d8890-252c-577a-9b20-49d054de0f92",
+       "localization": {
+        "id": {
+         "uraian": "Menetapkan harga barang yang dijual dalam mata uang rupiah dan berlaku untuk penjual langsung dan konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b62ee557-6912-5ca6-a71f-495eee153a8c",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan komisi dan/atau bonus berdasarkan hasil kegiatan penjualan barang yang dilakukan oleh penjual langsung dan jaringannya sesuai dengan yang diperjanjikan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "56209e5d-458e-5d14-9a53-8c3e08eb292e",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan tenggang waktu kepada konsumen untuk mengembalikan barang dengan jangka waktu 7 (tujuh) Hari terhitung sejak barang diterima, apabila ternyata barang tersebut tidak sesuai dengan yang diperjanjikan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "60fecd2e-1306-5287-ac70-b5da437c0f67",
+       "localization": {
+        "id": {
+         "uraian": "Memberi kompen-sasi, ganti rugi dan/atau penggantian atas kerugian yang ditimbulkan akibat penggunaan, pemakai-an, dan pemanfaatan barang yang diperdagangkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "18f4dc10-c783-5c70-bbfc-f084a1c994cb",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pembinaan dan pelatihan untuk meningkatkan kemampuan dan pengetahuan para penjual langsung, agar bertindak dengan benar, jujur, dan bertanggung jawab paling sedikit 1 (satu) sekali dalam 1 (satu) tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5a2aeafe-6d41-57ad-b2f3-008f2c403696",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan kesempatan yang sama kepada semua penjual langsung untuk berprestasi dalam memasarkan barang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "117f9a63-5085-5498-91e9-54ef2dee229d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki daftar penjual langsung yang menjadi anggota jaringan pemasarannya yang dilengkapi dengan data identitas penjual langsung dimaksud",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0dd7387c-efe4-5de8-881f-ba21aac6c245",
+       "localization": {
+        "id": {
+         "uraian": "Menjual barang yang telah memiliki izin edar atau telah memenuhi ketentuan standar mutu sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3d0fec84-c482-5bc9-bee9-e0ab888430af",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan kegiatan usaha penjualan langsung kepada Menteri Perdagangan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "bfbc2947-65b7-50c2-a0f2-7d3ee0606760",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d0a734ff-9956-44fb-8ec6-b09fbd3f51b0",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Perdagangan (SIUP)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "7f439485-ddaa-5c8e-86fa-75566f8a3ce6",
+       "localization": {
+        "id": {
+         "uraian": "Badan Usaha Berbentuk Perseroan Terbatas yang didirikan oleh 2 (dua) orang atau lebih",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4ddefd42-1a14-5143-992a-5b248aa2ecef",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi Kriteria: a. Memiliki hak distribusi eksklusif terhadap barang yang akan didistribusikan melalui penjualan secara langsung b. Memiliki program pemasaran (marketing plan) c. Memiliki kode etik d. Melakukan perekrutan penjual langsung melalui sistem jaringan e. Melakukan penjualan barang secara langsung kepada konsumen melalui jaringan pemasaran yang dikembangkan oleh penjual langsung f. Mempekerjakan paling sedikit 1 orang WNI sebagai anggota dewan direksi dan 1 orang WNI sebagai anggota dewan komisaris",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5b05dc81-f17a-54bc-a93e-6e461860e40b",
+       "localization": {
+        "id": {
+         "uraian": "Program pemasaran dan kode etik dibuat dalam Bahasa Indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "8b30e3b3-5a67-5ac8-9f05-c919f08633cd",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "14d83c23-2c26-535f-8016-d787c6432e2f",
+     "kode": "47799-04-224",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "46cc7378-d786-58bc-8e64-08028e4077f8",
+       "localization": {
+        "id": {
+         "uraian": "Perusahaan memberikan keterangan secara lisan dan tertulis dengan benar kepada calon penjual langsung paling sedikit mengenai: a. Identitas perusahaan b. Mutu dan spesifikasi barang c. Kondisi dan jaminan barang serta memberi penjelasan penggunaan, perbaikan dan pemeliharaannya d. Program pemasaran (marke-ting plan) e. Kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2667525b-d10f-5aeb-b47d-0937597f1385",
+       "localization": {
+        "id": {
+         "uraian": "Perusahaan yang telah melakukan perekrutan penjual langsung wajib:",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "616f1caf-b4f6-5798-9598-623119f30051",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan alat bantu penjualan (starter kit) kepada setiap penjual langsung yang paling sedikit berisikan keterangan mengenai barang, program pemasaran (market-ing plan) dan kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1092dda5-7a0c-595a-b1f3-9a49fcd79869",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan kegiatan yang dilakukan oleh penjual langsung sesuai dengan program pemasaran (market-ing plan) dan kode etik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "bd3d54d3-731e-5f55-ad18-6fc6a020133b",
+       "localization": {
+        "id": {
+         "uraian": "Mencantumkan label pada barang dan/atau kemasan yang memuat paling sedikit nama Perusahaan dan keterangan bahwa barang dijual dengan sistem penjualan langsung (direct selling)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cf9c6ee3-b319-59a8-8571-e0ced719d166",
+       "localization": {
+        "id": {
+         "uraian": "Menetapkan harga barang yang dijual dalam mata uang rupiah dan berlaku untuk penjual langsung dan konsumen",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7dd707ad-5518-50fa-983e-4e3966d7e91c",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan komisi dan/atau bonus berdasarkan hasil kegiatan penjualan barang yang dilakukan oleh penjual langsung dan jaringannya sesuai dengan yang diperjanjikan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "04e4e3ad-d6ae-548c-8c7d-d49abbd4f0d0",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan tenggang waktu kepada konsumen untuk mengembalikan barang dengan jangka waktu 7 (tujuh) Hari terhitung sejak barang diterima, apabila ternyata barang tersebut tidak sesuai dengan yang diperjanjikan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "588e1c61-6d82-5f38-9636-18b88e1e858e",
+       "localization": {
+        "id": {
+         "uraian": "Memberi kompen-sasi, ganti rugi dan/atau penggantian atas kerugian yang ditimbulkan akibat penggunaan, pemakai-an, dan pemanfaatan barang yang diperdagangkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "725e15f0-84bc-5f17-aa9e-0075e7daf0a8",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pembinaan dan pelatihan untuk meningkatkan kemampuan dan pengetahuan para penjual langsung, agar bertindak dengan benar, jujur, dan bertanggung jawab paling sedikit 1 (satu) sekali dalam 1 (satu) tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c3670e60-f538-57a6-bc24-708eb149e4ce",
+       "localization": {
+        "id": {
+         "uraian": "Memberikan kesempatan yang sama kepada semua penjual langsung untuk berprestasi dalam memasarkan barang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d5eba291-3c52-5fff-9040-579c32a65606",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki daftar penjual langsung yang menjadi anggota jaringan pemasarannya yang dilengkapi dengan data identitas penjual langsung dimaksud",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "07b3138b-1845-55ab-b801-088925f35c92",
+       "localization": {
+        "id": {
+         "uraian": "Menjual barang yang telah memiliki izin edar atau telah memenuhi ketentuan standar mutu sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "72602a66-6456-5444-aafe-efdd85815bf6",
+       "localization": {
+        "id": {
+         "uraian": "Memastikan penjual langsung tidak menjual barang melalui saluran distribusi tidak langsung dan/atau online market place",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f5fafff6-2e8e-5784-8618-4c707ea125ce",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan tahunan kegiatan usaha penjualan langsung kepada Menteri Perdagangan sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "2597330b-1140-5417-b8ae-11f98f74ddbf",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d0a734ff-9956-44fb-8ec6-b09fbd3f51b0",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Surat Izin Usaha Perdagangan (SIUP)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "c027b9e1-87ac-515c-8315-0866832b7b0b",
+       "localization": {
+        "id": {
+         "uraian": "Badan Usaha Berbentuk Perseroan Terbatas yang didirikan oleh 2 (dua) orang atau lebih",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d562c329-f41d-5c96-804e-f74eca6c81f6",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi Kriteria: a. Memiliki hak distribusi eksklusif terhadap barang yang akan didistribusikan melalui penjualan secara langsung b. Memiliki program pemasaran (marketing plan) c. Memiliki kode etik d. Melakukan perekrutan penjual langsung melalui sistem jaringan e. Melakukan penjualan barang secara langsung kepada konsumen melalui jaringan pemasaran yang dikembangkan oleh penjual langsung f. Mempekerjakan paling sedikit 1 orang WNI sebagai anggota dewan direksi dan 1 orang WNI sebagai anggota dewan komisaris",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f568d748-ff15-528b-bfa7-02f1a131d183",
+       "localization": {
+        "id": {
+         "uraian": "Program pemasaran dan kode etik dibuat dalam Bahasa Indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "8d924f82-a550-5f09-b2ba-dd7e827bf26e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a2c5942a-d218-54f0-9869-741f3f73d5ba",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+    "kode": "090",
+    "localization": {
+     "id": {
+      "uraian": "Perdagangan",
+      "deskripsi": "Kementerian Perdagangan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "4d7b01cb-57cc-4dfe-9289-ea5c4d0c7a3d",
+   "kode": "063000000011",
+   "nama": "Izin Edar Obat Tradisional"
+  },
+  {
+   "id": "bab5d26a-31eb-4a0f-9179-8bbfbd1798a3",
+   "kode": "063000000012",
+   "nama": "Izin Edar Kosmetika"
+  },
+  {
+   "id": "5f21013c-e0be-453a-ba34-652b52b53f68",
+   "kode": "063000000015",
+   "nama": "Izin Edar Suplemen Kesehatan"
+  },
+  {
+   "id": "60bb28a7-6ac5-4a98-b842-eb32da873ccc",
+   "kode": "063000000027",
+   "nama": "Izin Edar Obat Kuasi"
+  },
+  {
+   "id": "6ff68521-b421-4484-8bad-747facb2cd2e",
+   "kode": "063000000028",
+   "nama": "Persetujuan Pelaksanaan Uji Praklinik Obat Tradisional"
+  },
+  {
+   "id": "83c0ac27-94df-46b5-93ac-14bdd98d4628",
+   "kode": "063000000029",
+   "nama": "Persetujuan Pelaksanaan Uji Klinik Obat Tradisional"
+  },
+  {
+   "id": "2281b9a9-1a63-4cf4-bc49-e8e4c0ae183f",
+   "kode": "063000000031",
+   "nama": "Persetujuan Iklan Obat Tradisional"
+  },
+  {
+   "id": "9f37c810-5670-4de2-aefe-8e9bd9a4a902",
+   "kode": "063000000032",
+   "nama": "Rekomendasi Sebagai Pemohon Notifikasi Kosmetika"
+  },
+  {
+   "id": "4b43beed-ed24-46bc-b4b5-0f7d0c0e8825",
+   "kode": "063000000051",
+   "nama": "Sertifikat Pemenuhan Standar Sistem Manajemen Keamanan Pangan Olahan di Sarana Peredaran"
+  },
+  {
+   "id": "63c2cbfb-176a-43e1-aab0-abeb173a2ae5",
+   "kode": "063000000064",
+   "nama": "Hasil Pra Registrasi Obat Tradisional"
+  },
+  {
+   "id": "3d652e9c-19bf-49cf-8b2f-2348260e24ff",
+   "kode": "063000000065",
+   "nama": "Surat Persetujuan Perubahan Izin Edar Obat Tradisional"
+  },
+  {
+   "id": "dd8c3849-edfc-40b5-a142-85d0a8c23c3f",
+   "kode": "063000000066",
+   "nama": "Izin Edar Registrasi Ulang Obat Tradisional"
+  },
+  {
+   "id": "bee44760-7983-4c0c-ab54-d0bb410ae918",
+   "kode": "063000000072",
+   "nama": "Pembaharuan Notifikasi Kosmetika"
+  },
+  {
+   "id": "4f38a84f-f8cb-4fab-b8ec-1a633b368753",
+   "kode": "063000000073",
+   "nama": "Sertifikat Standar Notifikasi Perubahan/Variasi Perusahaan"
+  },
+  {
+   "id": "6f8b66eb-a5ac-4be0-8b55-efdd11493171",
+   "kode": "063000000074",
+   "nama": "Sertifikat Standar Notifikasi Perubahan/Variasi Kemasan"
+  },
+  {
+   "id": "ce06728d-61b0-4111-8fba-48c9752061c6",
+   "kode": "063000000075",
+   "nama": "Sertifikat Standar Notifikasi Kosmetika KIT"
+  },
+  {
+   "id": "4e78dbaf-6d4a-4f3c-859f-e60f96aff582",
+   "kode": "063000000078",
+   "nama": "Persetujuan Pelaksanaan Uji Praklinik Obat Kuasi"
+  },
+  {
+   "id": "046c3873-765b-4018-9e13-af4d877c90f5",
+   "kode": "063000000079",
+   "nama": "Persetujuan Pelaksanaan Uji Praklinik Suplemen Kesehatan"
+  },
+  {
+   "id": "56ecf1f4-ad10-4f46-977e-7f41695c6db8",
+   "kode": "063000000080",
+   "nama": "Persetujuan Pelaksanaan Uji Praklinik Kosmetika"
+  },
+  {
+   "id": "5a6ea05f-a626-4fcf-86ee-66fc062097e3",
+   "kode": "063000000081",
+   "nama": "Persetujuan Pelaksanaan Uji Klinik Obat Kuasi"
+  },
+  {
+   "id": "35649541-ee6b-4570-b3e9-ce412ebb96ca",
+   "kode": "063000000082",
+   "nama": "Persetujuan Pelaksanaan Uji Klinik Suplemen Kesehatan"
+  },
+  {
+   "id": "f031df36-6e28-41cb-babe-adc89845699b",
+   "kode": "063000000083",
+   "nama": "Persetujuan Pelaksanaan Uji Klinik Kosmetika"
+  },
+  {
+   "id": "872bebdb-e396-47ee-a4a3-6e65d93033fe",
+   "kode": "063000000084",
+   "nama": "Persetujuan Iklan Obat Kuasi"
+  },
+  {
+   "id": "4d53e382-0bfa-4c74-9d0d-a79b695647af",
+   "kode": "063000000085",
+   "nama": "Persetujuan Iklan Suplemen Kesehatan"
+  },
+  {
+   "id": "48bf54a7-e37c-4717-891d-eff319e0c68c",
+   "kode": "063000000099",
+   "nama": "Notifikasi Baru Kosmetik Khusus Ekspor"
+  },
+  {
+   "id": "9f7e6cec-b637-4d1a-8af4-4ee38b73ab44",
+   "kode": "063000000111",
+   "nama": "Pembaruan Notifikasi Kosmetik Kit"
+  },
+  {
+   "id": "5512d80e-5f16-473d-be2a-02c5645a7403",
+   "kode": "063000000112",
+   "nama": "Pembaruan Notifikasi Kosmetik Khusus Ekspor"
+  }
+ ]
+}

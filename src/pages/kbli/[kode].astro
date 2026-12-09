@@ -194,8 +194,8 @@ const bagian = [
       <section id="dasar-hukum" aria-labelledby="h-hukum">
         <h2 id="h-hukum" class="text-xl font-bold">Dasar hukum</h2>
         <p class="mt-1 text-tinta-2">
-          Baca dan unduh peraturannya langsung dari sumber resmi, JDIH Kementerian Sekretariat Negara. Status peraturan
-          dicek pada {tanggal(tanggalCek())}.
+          Baca dan unduh peraturannya langsung dari sumber resmi: JDIH Kementerian Sekretariat Negara untuk UU, PP, dan
+          Perpres, serta JDIH kementerian untuk peraturan menteri. Status peraturan dicek pada {tanggal(tanggalCek())}.
         </p>
         {hukumDisebut.length > 0 && (
           <>
@@ -222,8 +222,8 @@ const bagian = [
           <ul class="divide-y divide-garis">{hukumAlur.map((p) => <PeraturanItem p={p} />)}</ul>
         </details>
         <p class="mt-4 text-sm text-tinta-3">
-          Ketentuan teknis tiap sektor juga diatur peraturan menteri atau kepala lembaga, yang tersedia di JDIH
-          kementerian/lembaga masing-masing. Daftar lengkap ada di <a class="tautan" href="/peraturan/">halaman peraturan</a>.
+          Peraturan menteri yang sudah dimuat baru untuk sektor perdagangan, ESDM, serta kelautan dan perikanan. Daftar
+          lengkap ada di <a class="tautan" href="/peraturan/">halaman peraturan</a>.
         </p>
       </section>
 

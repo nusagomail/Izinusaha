@@ -1,0 +1,1404 @@
+{
+ "kode": "49291",
+ "judul": "Angkutan Kereta Api Lainnya",
+ "sumber": "https://oss.go.id/id/kbli/detail/b9640cbd-ea6f-5df3-bf67-accf18bf8def",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "0773a104-e924-5087-a2fc-24e10f9442cc",
+   "localization": {
+    "id": {
+     "uraian": "Pembangunan perkeretaapian khusus",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "b9640cbd-ea6f-5df3-bf67-accf18bf8def",
+    "localization": {
+     "id": {
+      "judul": "Angkutan Kereta Api Lainnya",
+      "uraian": "Kelompok ini mencakup pengoperasian kereta yang bukan bagian dari transportasi kereta jarak jauh (antarkota) dan kereta jarak dekat perkotaan (dalam kota).\nKelompok ini juga mencakup\n- pengoperasian kereta gantung, kereta kabel (gondola), dan kereta lainnya yang bukan merupakan bagian dari transportasi antarkota maupun dalam kota.\nKelompok ini tidak mencakup\n- transportasi kereta wisata jarak dekat (dalam kota), lihat kelompok 49221;\n- pengoperasian kereta gantung, kereta kabel (gondola), kursi gantung, dan kereta lainnya sebagai bagian dari pengoperasian arena hiburan dan rekreasi, lihat subgolongan 9329."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "7e091c6d-4615-5aef-ae50-c70882ccc21b",
+     "kode": "49291-03-01",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "eac7daaa-c508-5e95-b18e-53b05246d2fc",
+       "localization": {
+        "id": {
+         "uraian": "Jadwal pelaksanaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2970ce57-f19b-532f-847f-e17897494a55",
+       "localization": {
+        "id": {
+         "uraian": "Metode pelaksanaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ed976859-8398-558b-b4ab-e2927765fd50",
+       "localization": {
+        "id": {
+         "uraian": "Rancang bangun dibuat berdasarkan perhitungan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "61e3b7af-cc54-57e9-9942-7a8e43fe64b8",
+       "localization": {
+        "id": {
+         "uraian": "Spesifikasi Teknis kinerja, dan gambar teknis sarana Perkeretaapian Khusus yang akan dibangun.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e3ab90d5-c720-5aa7-b04f-6757574ad36a",
+       "localization": {
+        "id": {
+         "uraian": "Spesifikasi Teknis Prasarana Perkeretaapian yang akan dibangun disahkan oleh Direktur Jenderal Perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6252ecd6-7e53-56b7-b2a4-f6e688a777d7",
+       "localization": {
+        "id": {
+         "uraian": "Spesifikasi Sarana Perkeretaapian yang memuat komponen dan konstruksi, sarana perkeretaapian khusus yang akan dibangun dan ukuran, kinerja, dan gambar teknis sarana perkeretaapian khusus yang akan dibangun disahkan oleh Direktur Jenderal Perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "45690aaa-7fd3-58a6-a4f3-79902b283dd8",
+       "localization": {
+        "id": {
+         "uraian": "Gambar teknis yang merupakan gambar desain prasarana perkeretaapian disahkan oleh Direktur Jenderal Perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "279de791-484c-5ad9-9517-db93d59f4d1e",
+       "localization": {
+        "id": {
+         "uraian": "Data lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5e7167ff-1da1-5857-aea3-a34b7e90d8ca",
+       "localization": {
+        "id": {
+         "uraian": "Bukti pembebasan tanah paling sedikit 5% (lima persen) dari luas tanah yang dibutuhkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8c3c1a0b-dd96-5c01-957a-0e8eaa02b711",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan mendirikan bangunan dari instansi yang berwenang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "c8981d9b-78b4-5fe9-9dc9-0044b5e189c7",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d5a3f363-f0cd-4289-9dc9-58b4c1e7afd4",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Persetujuan Prinsip Pembangunan Perkeretaapian Khusus"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "2e34d197-6902-555b-ad3a-1491aa956ee2",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "cdb5667c-3c83-558d-8ea5-a98ef0906b03",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3ffef4db-05ef-59ce-aada-364154414d9e",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "74b99dda-0df8-517d-b7f5-8e383fe71a9c",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "36376036-7352-5c30-a200-f7b489b070c0",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "fa97872e-5df0-5582-b9e6-095c66751508",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "58c9bc53-7947-5d45-b7fc-8041c1ca5448",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pembangunan prasarana dan pengadaan sarana paling lambat 2 (dua) tahun sejak izin diterbitkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "79daaf78-1d9c-5a49-b013-7dfb67faafbe",
+       "localization": {
+        "id": {
+         "uraian": "Bertanggung jawab terhadap dampak lingkungan yang timbul selama pelaksanaan pembangunan prasarana dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8f979b01-0a33-5f54-b5d6-35e063e59517",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan pembangunan secara berkala setiap 6 (enam) bulan kepada pemberi izin pembangunan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "3f824e95-46e3-5097-a8c4-2d43ae071ce3",
+     "kode": "49291-04-02",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "9f3d3a7e-e636-5964-9753-5538959de08b",
+       "localization": {
+        "id": {
+         "uraian": "Rancang bangun dibuat berdasarkan perhitungan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "76545b3d-ac74-5b13-b0f3-f786d4d259ac",
+       "localization": {
+        "id": {
+         "uraian": "Spesifikasi Teknis kinerja, dan gambar teknis sarana Perkeretaapian Khusus yang akan dibangun.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "99909276-a526-5709-ae01-20d203176681",
+       "localization": {
+        "id": {
+         "uraian": "Spesifikasi Teknis Prasarana Perkeretaapian yang akan dibangun disahkan oleh Direktur Jenderal Perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "763f8f17-ea0e-5a49-8b6d-a233111d0d4c",
+       "localization": {
+        "id": {
+         "uraian": "Spesifikasi Sarana Perkeretaapian yang memuat komponen dan konstruksi, sarana perkeretaapian khusus yang akan dibangun dan ukuran, kinerja, dan gambar teknis sarana perkeretaapian khusus yang akan dibangun disahkan oleh Direktur Jenderal Perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4f98c34b-a552-55bd-8da7-a75447b309be",
+       "localization": {
+        "id": {
+         "uraian": "Gambar teknis yang merupakan gambar desain prasarana perkeretaapian disahkan oleh Direktur Jenderal Perkeretaapian",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "597bfb5b-7ed0-59e9-8391-502eeeb3d6f6",
+       "localization": {
+        "id": {
+         "uraian": "Data lapangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f2e55dbd-89cc-572f-beda-d92bcfc2e175",
+       "localization": {
+        "id": {
+         "uraian": "Jadwal pelaksanaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8960f327-ff1c-5f77-9949-e79d9e87faf6",
+       "localization": {
+        "id": {
+         "uraian": "Metode pelaksanaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ffb593b9-65a7-5381-88b1-a3d2c3fb5c4d",
+       "localization": {
+        "id": {
+         "uraian": "Bukti pembebasan tanah paling sedikit 5% (lima persen) dari luas tanah yang dibutuhkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "701335c2-71cd-5382-aeaa-4a991e89c90b",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan mendirikan bangunan dari instansi yang berwenang",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "24435892-fc35-58a3-b56c-6d7e6a29d2f8",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d5a3f363-f0cd-4289-9dc9-58b4c1e7afd4",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Persetujuan Prinsip Pembangunan Perkeretaapian Khusus"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "15b071e7-05dd-5431-9278-1907ee6eec4d",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "cdb5667c-3c83-558d-8ea5-a98ef0906b03",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "33ed293f-fbe9-5213-b373-026b5bd3c08d",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "74b99dda-0df8-517d-b7f5-8e383fe71a9c",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9605806c-cfc0-5cc0-ae8c-2abfdfd99c54",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "fa97872e-5df0-5582-b9e6-095c66751508",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4150e652-e274-529a-a43d-3321dc21cf51",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "1125437d-620e-5c94-8bab-6102e334ca5b",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pembangunan prasarana dan pengadaan sarana paling lambat 2 (dua) tahun sejak izin diterbitkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6e056d46-6cd6-5523-b1bd-30c37b89532e",
+       "localization": {
+        "id": {
+         "uraian": "Bertanggung jawab terhadap dampak lingkungan yang timbul selama pelaksanaan pembangunan prasarana dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "23adcca6-fe2f-5101-90cc-caba69c54145",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kegiatan pembangunan secara berkala setiap 6 (enam) bulan kepada pemberi izin pembangunan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+    "kode": "022",
+    "localization": {
+     "id": {
+      "uraian": "Perhubungan",
+      "deskripsi": "Kementerian Perhubungan"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "d8c51ddd-26bf-51fd-9060-34a40e7ff75a",
+   "localization": {
+    "id": {
+     "uraian": "Penyelenggaraan Perkeretaapian Khusus",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "b9640cbd-ea6f-5df3-bf67-accf18bf8def",
+    "localization": {
+     "id": {
+      "judul": "Angkutan Kereta Api Lainnya",
+      "uraian": "Kelompok ini mencakup pengoperasian kereta yang bukan bagian dari transportasi kereta jarak jauh (antarkota) dan kereta jarak dekat perkotaan (dalam kota).\nKelompok ini juga mencakup\n- pengoperasian kereta gantung, kereta kabel (gondola), dan kereta lainnya yang bukan merupakan bagian dari transportasi antarkota maupun dalam kota.\nKelompok ini tidak mencakup\n- transportasi kereta wisata jarak dekat (dalam kota), lihat kelompok 49221;\n- pengoperasian kereta gantung, kereta kabel (gondola), kursi gantung, dan kereta lainnya sebagai bagian dari pengoperasian arena hiburan dan rekreasi, lihat subgolongan 9329."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "e3d5b927-745c-5ea6-8a74-65cccaaa0b8a",
+     "kode": "49291-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "f58b17ca-c6fc-5c02-80ff-3b8918c77e10",
+       "localization": {
+        "id": {
+         "uraian": "Perizinan Berusaha kegiatan pokok",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b94fbe98-8655-5660-b9aa-d862cb47da5d",
+       "localization": {
+        "id": {
+         "uraian": "Peta lokasi prasarana perkeretaapian khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b16f6093-4196-594d-a9ab-d838bec1ba01",
+       "localization": {
+        "id": {
+         "uraian": "Kajian kesesuaian antara kebutuhan perkeretaapian khusus dan kegiatan pokoknya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "86135985-11ab-58f6-b211-7a961519f091",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d5a3f363-f0cd-4289-9dc9-58b4c1e7afd4",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Persetujuan Prinsip Pembangunan Perkeretaapian Khusus"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "dff92ff8-ea8c-5894-994d-8018f8a20d2e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "cdb5667c-3c83-558d-8ea5-a98ef0906b03",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "93a9e53f-6a7c-5b11-a734-8fa2330fd558",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "74b99dda-0df8-517d-b7f5-8e383fe71a9c",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "31a04cd8-490f-5dcb-8108-7a535c97071c",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "fa97872e-5df0-5582-b9e6-095c66751508",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "c503cb9f-5c6b-5be1-98b8-203454fecf7a",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan perencanaan teknis",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8473bff6-525f-5d12-b38f-a9d7da8b2f30",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pengadaan tanah",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e26e76d2-6bff-5f48-bd35-ba444f1b906c",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan izin pembangunan prasarana perkeretaapian khusus sebelum memulai pelaksanaan pembangunan fisik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "8bd4238d-f2fd-5d45-bfa7-edb8586f8877",
+     "kode": "49291-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "0c2e1229-8826-5046-b84c-86698ca2633b",
+       "localization": {
+        "id": {
+         "uraian": "Perizinan Berusaha kegiatan pokok",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "720ce147-62a7-5ff4-b424-4d7d446c54e9",
+       "localization": {
+        "id": {
+         "uraian": "Peta lokasi prasarana perkeretaapian khusus",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3996528c-44f5-58e0-9a17-819712b57312",
+       "localization": {
+        "id": {
+         "uraian": "Kajian kesesuaian antara kebutuhan perkeretaapian khusus dan kegiatan pokoknya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "c75d6872-3288-5223-9a88-20ce7d54d29a",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d5a3f363-f0cd-4289-9dc9-58b4c1e7afd4",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Persetujuan Prinsip Pembangunan Perkeretaapian Khusus"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "67aa2ac8-88a0-58b7-bb35-99300a4d2a46",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "cdb5667c-3c83-558d-8ea5-a98ef0906b03",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6bfcfb08-e644-57d9-9658-de1170103aad",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "74b99dda-0df8-517d-b7f5-8e383fe71a9c",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "70e15de0-5702-5d1d-9003-56056974ed5a",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "fa97872e-5df0-5582-b9e6-095c66751508",
+        "local": {
+         "id": {
+          "uraian": "Lingkup Operasionalnya Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "888329df-1823-56fe-92ed-860a7a69398e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "2807a685-841c-5628-9f3d-87d88aae5fe4",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan perencanaan teknis",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b09dea2d-1ee4-5adb-9f27-fe72ed106069",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan pengadaan tanah",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "18f30fbe-7635-5321-90e5-3b3316b12754",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan izin pembangunan prasarana perkeretaapian khusus sebelum memulai pelaksanaan pembangunan fisik",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+    "kode": "022",
+    "localization": {
+     "id": {
+      "uraian": "Perhubungan",
+      "deskripsi": "Kementerian Perhubungan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "9ac6fb30-849a-4a12-8d33-2797875a2400",
+   "kode": "022000000004",
+   "nama": "Izin perpotongan dan/atau persinggungan antara jalan dengan kereta api dan bangunan lainnya"
+  },
+  {
+   "id": "2381ee04-0f57-444f-af76-dcfdc5be0fe4",
+   "kode": "022000000135",
+   "nama": "Izin operasi perkeretaapian khusus"
+  },
+  {
+   "id": "0e378a1e-65ef-4cc1-97da-c382cd24fd1b",
+   "kode": "022000000136",
+   "nama": "Izin Pengalihan izin operasi perkeretaapian khusus"
+  },
+  {
+   "id": "2bdc7e4f-f078-4a89-a247-d5e982318dd2",
+   "kode": "022000000137",
+   "nama": "Izin Peningkatan perkeretaapian khusus"
+  },
+  {
+   "id": "5107104b-1182-4490-beb1-456c528e7e8b",
+   "kode": "022000000138",
+   "nama": "Izin Interkoneksi penyelenggaraan perkeretaapian khusus"
+  },
+  {
+   "id": "964fcbae-b37f-4550-91c6-8c704b251f47",
+   "kode": "022000000140",
+   "nama": "Persetujuan pembangunan fasilitas perawatan sarana perkeretaapian"
+  },
+  {
+   "id": "c529a482-8382-4fd6-801c-775d65d8e273",
+   "kode": "022000000141",
+   "nama": "Persetujuan pengoperasian fasilitas perawatan sarana perkeretaapian"
+  },
+  {
+   "id": "450a5ca5-579c-4699-a5bf-bf920f62005c",
+   "kode": "022000000142",
+   "nama": "Persetujuan pengoperasian peralatan khusus"
+  }
+ ]
+}

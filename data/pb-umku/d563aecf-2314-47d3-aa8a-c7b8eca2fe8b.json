@@ -1,0 +1,161 @@
+{
+ "id": "d563aecf-2314-47d3-aa8a-c7b8eca2fe8b",
+ "kode": "024000000112",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat pelatihan pengelolaan toko alat kesehatan yang baik"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "4063795d-6119-5943-9314-2cdfb3da3754",
+   "parameter": "Penjualan eceran, jenis produk tertentu, dan cakupan distribusi dalam satu Provinsi",
+   "kewenangan": "Gubernur"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti Pembayaran Retribusi (jika ada);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "KTP Peserta Pelatihan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Ijasah Peserta Pelatihan (minimal DIII semua bidang ilmu)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar produk Alat Kesehatan yang akan dijual;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan akan mematuhi peraturan selama menjalankan usaha toko Alat Kesehatan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti Pembayaran Retribusi (jika ada);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar sarana dan prasarana berupa denah, foto sarana"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar produk Alat Kesehatan yang akan dijual;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Identitas penanggung jawab toko alat kesehatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Ijasah Peserta Pelatihan (minimal DIII semua bidang ilmu)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "KTP Peserta Pelatihan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar alat kesehatan yang dijual"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan akan mematuhi peraturan selama menjalankan usaha toko Alat Kesehatan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan penjualan produk secara eceran"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan penjualan produk secara eceran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

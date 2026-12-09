@@ -1,0 +1,572 @@
+{
+ "kode": "62194",
+ "judul": "Aktivitas Pengembangan Komponen Dasar Kecerdasan Buatan",
+ "sumber": "https://oss.go.id/id/kbli/detail/28ad0c05-b36d-582d-b96c-48d4a6b53ed6",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "745459bf-df28-55f6-8627-e9bc4a0ad37a",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "28ad0c05-b36d-582d-b96c-48d4a6b53ed6",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Pengembangan Komponen Dasar Kecerdasan Buatan",
+      "uraian": "Kelompok ini mencakup aktivitas perancangan struktur dan konten, serta penulisan, modifikasi (termasuk pembaruan dan patch), kustomisasi, pengujian, dan dukungan terhadap kode program komputer yang diperlukan untuk menciptakan dan mengimplementasikan modul, pustaka (library), atau kerangka kerja (framework) kecerdasan buatan (artificial intelligence atau AI) yang bersifat reusable dan tidak dikembangkan untuk kebutuhan pengguna akhir tertentu, melainkan untuk digunakan oleh pengembang lain sebagai komponen dalam membangun dan mengembangkan sistem atau aplikasi berbasis AI.\nKelompok ini tidak mencakup\n- aktivitas penerbitan perangkat lunak berbasis kecerdasan buatan (AI), lihat subgolongan 5829."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "653048bf-47a6-5e51-ba9b-c44369608846",
+     "kode": "62194-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "f16f989c-b5ab-5cfb-a37e-acb93bcc3bdf",
+       "localization": {
+        "id": {
+         "uraian": "Membuat dan menerapkan internal company policies mengenai data dan etika internal Kecerdasan Artifisial",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "52290d48-fd25-5d95-b51a-f2a980467837",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi self declare untuk tenaga ahli sesuai Standar Kompetensi Kerja Nasional Indonesia (SKKNI) minimal untuk Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer dan Kegiatan Yang Berhubungan Dengan Itu (YBDI) bidang Keahlian Artificial Intelligence Sub Bidang Data Science",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "7dd27e25-1a5f-5d4f-b3cf-e73ce8415235",
+       "localization": {
+        "id": {
+         "uraian": "Mempublikasikan inovasi dan pengembangan teknologi kepada publik melalui event, demo, maupun cara cara yang dapat diakses oleh publik dengan memperhatikan aspek privasi dan legalitas informasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "73f1782b-610b-5a1c-961f-326c1c2462fb",
+       "localization": {
+        "id": {
+         "uraian": "Pelaporan secara berkala setiap 1 (satu) tahun mengenai kegiatan manajemen dan keamanan data (data security and governance) yang dilakukan kepada Menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "f1787089-96d8-588c-bd1a-5da1e02d2fda",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "f7841a25-314c-4269-8008-e3cd264d97d8",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "c44b5708-c5e3-5199-9cac-195bf55ca616",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "1ece8413-7c34-5188-b8c7-debb415d83f1",
+     "kode": "62194-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "1a34b11b-504e-5e48-96e6-1f389d3f852c",
+       "localization": {
+        "id": {
+         "uraian": "Membuat dan menerapkan internal company policies mengenai data dan etika internal Kecerdasan Artifisial",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "4e7ee89c-bb53-53ca-b0ae-a80087ac11d4",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi self declare untuk tenaga ahli sesuai Standar Kompetensi Kerja Nasional Indonesia (SKKNI) minimal untuk Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer dan Kegiatan Yang Berhubungan Dengan Itu (YBDI) bidang Keahlian Artificial Intelligence Sub Bidang Data Science",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "ca2d2abf-41e0-5c69-9ab3-f83e51a9c751",
+       "localization": {
+        "id": {
+         "uraian": "Mempublikasikan inovasi dan pengembangan teknologi kepada publik melalui event, demo, maupun cara cara yang dapat diakses oleh publik dengan memperhatikan aspek privasi dan legalitas informasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "40d6df39-9b05-5c5d-84e4-b2ec0d0ee90c",
+       "localization": {
+        "id": {
+         "uraian": "Pelaporan secara berkala setiap 1 (satu) tahun mengenai kegiatan manajemen dan keamanan data (data security and governance) yang dilakukan kepada Menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "b48bcdee-f27a-50fd-b0cb-71dfc173f72e",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "f7841a25-314c-4269-8008-e3cd264d97d8",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "ea541c15-61f7-5324-9066-464a4ed62f1d",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "1b52ac01-37fc-5c36-b7d4-f87efd6efc5b",
+     "kode": "62194-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "6d9c65d0-bffa-5e5b-95d3-1959f0a7f3f7",
+       "localization": {
+        "id": {
+         "uraian": "Membuat dan menerapkan internal company policies mengenai data dan etika internal Kecerdasan Artifisial",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "1eff30fc-be8d-59f4-8d62-6876cf262f47",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi self declare untuk tenaga ahli sesuai Standar Kompetensi Kerja Nasional Indonesia (SKKNI) minimal untuk Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer dan Kegiatan Yang Berhubungan Dengan Itu (YBDI) bidang Keahlian Artificial Intelligence Sub Bidang Data Science",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "aeb6cd31-02d0-5487-bc9b-473eab250146",
+       "localization": {
+        "id": {
+         "uraian": "Mempublikasikan inovasi dan pengembangan teknologi kepada publik melalui event, demo, maupun cara cara yang dapat diakses oleh publik dengan memperhatikan aspek privasi dan legalitas informasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "95b2b8fc-7daa-5c5f-aa02-42b03ff7f91c",
+       "localization": {
+        "id": {
+         "uraian": "Pelaporan secara berkala setiap 1 (satu) tahun mengenai kegiatan manajemen dan keamanan data (data security and governance) yang dilakukan kepada Menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "1e09fb11-42aa-56b3-9bd3-5cb676ffc00c",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "f7841a25-314c-4269-8008-e3cd264d97d8",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "5a209875-0bc4-5d71-a72b-54c8d646ba19",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "e4481dc9-4bfe-5e9e-96e9-c3b3ce2eb153",
+     "kode": "62194-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "f8d0fe83-9910-5bad-b397-894f87d5c53a",
+       "localization": {
+        "id": {
+         "uraian": "Membuat dan menerapkan internal company policies mengenai data dan etika internal Kecerdasan Artifisial",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "18c5c764-1a90-56a4-a856-5b259796e926",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi self declare untuk tenaga ahli sesuai Standar Kompetensi Kerja Nasional Indonesia (SKKNI) minimal untuk Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer dan Kegiatan Yang Berhubungan Dengan Itu (YBDI) bidang Keahlian Artificial Intelligence Sub Bidang Data Science",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "79e71d3b-d996-5fc4-be08-e2155891153e",
+       "localization": {
+        "id": {
+         "uraian": "Mempublikasikan inovasi dan pengembangan teknologi kepada publik melalui event, demo, maupun cara cara yang dapat diakses oleh publik dengan memperhatikan aspek privasi dan legalitas informasi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "df3ea4f3-4997-5669-aaaa-c12370d1d5ca",
+       "localization": {
+        "id": {
+         "uraian": "Pelaporan secara berkala setiap 1 (satu) tahun mengenai kegiatan manajemen dan keamanan data (data security and governance) yang dilakukan kepada Menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "73c39f7a-fd67-59d4-b113-3ec162d84214",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "f7841a25-314c-4269-8008-e3cd264d97d8",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "19e83d97-71c4-5dfc-953a-c55f54a95802",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "23ec812c-029f-53b4-96b8-1a6c4ed9fff9",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d98a00ea-13b2-4b2f-b138-9298c95fbee3",
+    "kode": "059",
+    "localization": {
+     "id": {
+      "uraian": "Komunikasi dan Informatika",
+      "deskripsi": "Kementerian Komunikasi dan Informatika"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "abff1c4a-6e6b-46f7-b0f7-e14cedf345df",
+   "kode": "012000000005",
+   "nama": "Izin Produksi Alat Peralatan Pertahanan dan Keamanan"
+  },
+  {
+   "id": "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+   "kode": "012000000006",
+   "nama": "Izin Pemasaran"
+  },
+  {
+   "id": "28af211b-022c-498e-8ac5-788de3e51286",
+   "kode": "012000000018",
+   "nama": "Izin Penetapan Industri Pertahanan"
+  },
+  {
+   "id": "c217de09-1e4f-4e8f-a2ec-f20b4835064c",
+   "kode": "012000020025",
+   "nama": "Sertifikat Persetujuan Kelaikan Fasilitas Produksi Pertahanan (Certificate of Approval Facility Worthiness of Defence Production): Moda Darat, Moda Laut dan/atau Moda Udara"
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "id": "2381ee04-0f57-444f-af76-dcfdc5be0fe4",
+ "kode": "022000000135",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin operasi perkeretaapian khusus"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "11cd9d89-a817-543a-aa7f-53732ac86a76",
+   "parameter": "Lingkup Operasional Provinsi/ Lokasi berada di DKI Jakarta",
+   "kewenangan": "Gubernur"
+  },
+  {
+   "id": "1ef6377e-0912-4580-b710-eb3e6ee31ed0",
+   "parameter": "Lingkup Operasional Kabupaten/ Kota",
+   "kewenangan": "Bupati/Walikota"
+  },
+  {
+   "id": "33587954-9e94-5753-8350-70251d769916",
+   "parameter": "Lingkup Operasional Nasional",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan fasiitas perawatan sarana perkeretaapian; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan perkeretaapian."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pembangunan Prasarana dan pengadaan Sarana Perkeretaapian Khusus telah dilaksanakan sesuai dengan persyaratan kelaikan dan telah lulus uji pertama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan fasilitas perawatan Sarana Perkeretaapian dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan Prasarana dan Sarana Perkeretaapian Khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pembangunan prasarana dan pengadaan sarana perkeretaapian khusus telah dilaksanakan sesuai dengan persyaratan kelaikan teknis dan operasional prasarana perkeretapian dan telah lulus uji pertama;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian dan perawatan prasarana dan sarana perkeretaapian khusus;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan Prasarana dan Sarana Perkeretaapian Khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya petugas pengoperasian Prasarana Perkeretaapian, Awak Sarana Perkeretaapian, tenaga perawatan serta tenaga pemeriksa Prasarana dan Sarana Perkeretaapian Khusus yang memiliki sertifikat kompetensi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya tenaga pengoperasian prasarana perkeretaapian, awak sarana perkeretaapian, tenaga perawatan serta tenaga pemeriksa prasarana dan sarana perkeretaapian khusus yang memiliki sertifikat kompetensi;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyusun sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan Prasarana dan Sarana Perkeretaapian Khusus"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membuat dan melaksanakan sistem manajemen keselamatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya petugas pengoperasian Prasarana Perkeretaapian, Awak Sarana Perkeretaapian, tenaga perawatan serta tenaga pemeriksa Prasarana dan Sarana Perkeretaapian Khusus yang memiliki sertifikat kompetensi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan fasilitas perawatan Sarana Perkeretaapian dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tersedianya petugas pengoperasian Prasarana Perkeretaapian, Awak Sarana Perkeretaapian, tenaga perawatan serta tenaga pemeriksa Prasarana dan Sarana Perkeretaapian Khusus yang memiliki sertifikat kompetensi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pembangunan Prasarana dan pengadaan Sarana Perkeretaapian Khusus telah dilaksanakan sesuai dengan persyaratan kelaikan dan telah lulus uji pertama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Menyediakan fasilitas perawatan Sarana Perkeretaapian dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pembangunan Prasarana dan pengadaan Sarana Perkeretaapian Khusus telah dilaksanakan sesuai dengan persyaratan kelaikan dan telah lulus uji pertama"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian perkeretaapian khusus"
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian perkeretaapian khusus"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian perkeretaapian khusus"
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian perkeretaapian khusus"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menaati peraturan perundang-undangan di bidang perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup</li><li>Bertanggung jawab atas pengoperasian perkeretaapian khusus</li><li>Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menaati peraturan perundang-undangan di bidang perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup</li><li>Bertanggung jawab atas pengoperasian perkeretaapian khusus</li><li>Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menaati peraturan perundang-undangan di bidang perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup</li><li>Bertanggung jawab atas pengoperasian perkeretaapian khusus</li><li>Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menaati peraturan perundang-undangan di bidang perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup</li><li>Bertanggung jawab atas pengoperasian perkeretaapian khusus</li><li>Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    },
+    "id": {
+     "syarat_perizinan": "Menaati peraturan perundang-undangan di bidang perkeretaapian"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menaati peraturan perundang-undangan di bidang perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup</li><li>Bertanggung jawab atas pengoperasian perkeretaapian khusus</li><li>Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menaati peraturan perundang-undangan di bidang perkeretaapian</p><ol style=\"list-style-type: lower-alpha;\"><li>Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup</li><li>Bertanggung jawab atas pengoperasian perkeretaapian khusus</li><li>Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian perkeretaapian khusus"
+    },
+    "id": {
+     "syarat_perizinan": "Bertanggung jawab atas pengoperasian perkeretaapian khusus"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pem-beri izin"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+  "kode": "022",
+  "localization": {
+   "id": {
+    "uraian": "Perhubungan",
+    "deskripsi": "Kementerian Perhubungan"
+   }
+  }
+ },
+ "version": "2025"
+}

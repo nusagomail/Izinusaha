@@ -1,0 +1,2392 @@
+{
+ "kode": "60102",
+ "judul": "Aktivitas Penyiaran Radio Digital",
+ "sumber": "https://oss.go.id/id/kbli/detail/7c3af190-c8e5-5ca0-b455-a4b8a9fc640b",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "98cb0a10-a0e0-5c60-82f0-bf6740032ec6",
+   "localization": {
+    "id": {
+     "uraian": "Izin penyelenggara penyiaran radio komunitas",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "7c3af190-c8e5-5ca0-b455-a4b8a9fc640b",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Penyiaran Radio Digital",
+      "uraian": "Kelompok ini mencakup aktivitas penyelenggaraan jasa penyiaran radio menggunakan sinyal digital di dalam studio penyiaran radio dan fasilitas untuk transmisi audio kepada publik, afiliasi, dan/atau pelanggan melalui teresterial, kabel, atau satelit.\nKelompok ini juga mencakup jasa penyiaran radio melalui internet secara linear (bukan atas permintaan pengguna).\nKelompok ini tidak mencakup\n- aktivitas jasa penyiaran radio menggunakan sinyal analog, lihat kelompok 60101;\n- aktivitas jasa distribusi dan streaming audio atas permintaan (audio on demand), lihat kelompok 60103;\n- aktivitas produksi konten radio atau rekaman audio (nonlive), lihat kelompok 59201."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "2acd640c-0e32-4cad-a833-e39163759dd0",
+      "localization": {
+       "id": {
+        "uraian": "<p>Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, hanya terbuka untuk modal dalam negeri 100% dalam rangka pendirian dan modal asing maksimal 20% dalam rangka penambahan atau pengembangan usaha, sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "b47e20e9-f107-58f2-8c89-7731ed35e579",
+     "kode": "60102-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "1",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "9d1c921d-24ee-5327-ab74-d0ecc408ce5e",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin Penyelenggaraan Penyiaran berdasarkan zona sesuai ketentuan peraturan perundang- undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "39f1e8f1-d7ed-514f-9503-a99f5e0b5a74",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan Penyelenggaraan Penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "7bd09044-5375-56da-aaa8-b77c90a6c63d",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan rencana dasar teknik penyiaran dan persyaratan teknis perangkat penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "453ccd1d-8ac3-548a-81bf-a5cd645aee23",
+       "localization": {
+        "id": {
+         "uraian": "Dilarang memindahtangankan izin penyelenggaraan penyiaran kepada pihak lain",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "d2613d1d-20f1-5163-94eb-c057d72854b2",
+       "localization": {
+        "id": {
+         "uraian": "Tidak melanggar ketentuan larangan, tidak melakukan siaran lebih dari 3 (tiga) bulan secara akumulatif tanpa pemberitahuan berdasarkan alasan yang sah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "2652e18c-b304-5530-9a33-db69b3e93930",
+       "localization": {
+        "id": {
+         "uraian": "Isi siaran sesuai dengan perlindungan hak cipta dan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "bdf425ec-673e-5ce1-9a9b-391c21cb87cb",
+       "localization": {
+        "id": {
+         "uraian": "<p>Tidak melanggar ketentuan larangan berupa siaran iklan niaga yang dilakukan dengan:</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Promosi yang dihubungkan dengan ajaran suatu agama, ideologi, pribadi dan/atau kelompok, yang menyinggung perasaan dan/atau merendahkan martabat agama lain, ideologi lain, pribadi lain, atau kelompok lain;</li> \n<li>Promosi minuman keras atau sejenisnya dan bahan atau zat adiktif;</li> \n<li>Promosi rokok yang memperagakan wujud rokok;</li> \n<li>Hal-hal yang bertentangan dengan kesusilaan masyarakat dan nilai-nilai agama; dan/atau</li> \n<li>Eksploitasi anak di bawah umur 18 (delapan belas) tahun.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "821480d4-8650-54dc-b671-607dc066104a",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penyelenggaraan penyiaran sesuai ketentuan peraturan perundang-undangan;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a88b9c24-07af-5f0d-8bae-aa20ef7f6b29",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan isi siaran sesuai dengan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f31f799a-48d7-5cc1-90a1-b09de1777837",
+       "localization": {
+        "id": {
+         "uraian": "<p>Tidak melanggar ketentuan larangan berupa siaran iklan niaga yang dilakukan dengan:</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Promosi yang dihubungkan dengan ajaran suatu agama, ideologi, pribadi dan/atau kelompok, yang menyinggung perasaan dan/atau merendahkan martabat agama lain, ideologi lain, pribadi lain, atau kelompok lain;</li> \n<li>Promosi minuman keras atau sejenisnya dan bahan atau zat adiktif;</li> \n<li>Promosi rokok yang memperagakan wujud rokok;</li> \n<li>Hal-hal yang bertentangan dengan kesusilaan masyarakat dan nilai-nilai agama; dan/atau</li> \n<li>Eksploitasi anak di bawah umur 18 (delapan belas) tahun.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "6745be61-e9e8-525c-8192-398d82b3cd0a",
+       "localization": {
+        "id": {
+         "uraian": "Tidak melanggar ketentuan larangan, tidak melakukan siaran lebih dari 3 (tiga) bulan secara akumulatif tanpa pemberitahuan berdasarkan alasan yang sah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "5a281e73-73d9-524d-9d40-a252d0672c98",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin Penyelenggaraan Penyiaran berdasarkan zona sesuai ketentuan peraturan perundang- undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "7bed2067-7e7a-54c2-8c81-206d87feeaf0",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan Penyelenggaraan Penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "c40a07cd-8fea-54a1-9e15-f9fa1cad127f",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan rencana dasar teknik penyiaran dan persyaratan teknis perangkat penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "ceb619e6-5d77-569d-a7e1-ff1d677ad962",
+       "localization": {
+        "id": {
+         "uraian": "Dilarang memindahtangankan izin penyelenggaraan penyiaran kepada pihak lain",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "8d68f787-39a9-5341-aade-8af87d628c94",
+       "localization": {
+        "id": {
+         "uraian": "Isi siaran sesuai dengan perlindungan hak cipta dan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e60e9360-4950-5692-95c8-c35d7c2b9b0b",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penyelenggaraan penyiaran sesuai ketentuan peraturan perundang-undangan;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "8b5633a9-0407-5577-b214-aea2caa38759",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan isi siaran sesuai dengan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "f4a0b618-cb48-57b8-bf33-53f4bef78194",
+       "localization": {
+        "id": {
+         "uraian": "<p>Rencana penyelenggaraan penyiaran yang memuat:</p> \n<ol> \n<li>Latar belakang, maksud, dan tujuan pendirian, serta mencantumkan nama, visi, misi, dan format siaran yang akan diselenggarakan;</li> \n<li>Peraturan Daerah pembentukan badan hukum untuk Lembaga Penyiaran Publik Lokal;</li> \n<li>Susunan pengurus untuk membuktikan bahwa Direksi, Pengurus, dan/atau Badan Hukum Pelaku Usaha tidak ditetapkan dalam Daftar Hitam Penyelenggara;</li> \n<li>Stasiun pemancar dan peta lokasi stasiun pemancar, serta gambar peta wilayah jangkauan siaran dan wilayah layanan siarannya; dan</li> \n<li>Spesifikasi teknik dan sistem peralatan yang akan digunakan beserta diagram blok sistem konfigurasinya.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "22e8f463-7361-5363-8f68-e67b819a5a67",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pernyataan:</p> \n<ol> \n<li>Sanggup membayar biaya izin penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan</li> \n<li>Sanggup memenuhi dokumen kerjasama dengan penyelenggara layanan multipleksing.</li> \n<li>Sanggup memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio sesuai dengan ketentuan peraturan perundang- undangan;</li> \n<li>Sanggup memenuhi ketentuan penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan;&nbsp;</li> \n<li>Sanggup memenuhi ketentuan terkait isi siaran sesuai dengan ketentuan peraturan perundang-undangan;</li> \n<li>Sanggup membangun dan/atau menyediakan sarana dan prasarana penyiaran berdasarkan ketentuan perundang- undangan sebelum mengajukan permohonan Uji Laik Operasi penyiaran; dan</li> \n<li>Sanggup menyampaikan dokumen yang valid dan benar.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9cbdee3f-7a1a-5e55-9caa-b328a9dd37bb",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal penyelenggaraan layanan program siaran jasa penyiaran televisi digital dengan media terestrial, wajib melampirkan dokumen kerjasama dengan penyelenggara layanan multipleksing;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "02ff5349-7578-517e-9f7b-5b959a02cf41",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan satelit asing, wajib memperoleh hak labuh satelit asing.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "537d5d0d-3d65-5c1d-8048-5b522576c622",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan spektrum frekuensi radio, wajib memperoleh izin penggunaan spektrum frekuensi radio (ISR);",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "21f8a3bd-66b4-53e5-951d-ce59c8b727e0",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 2,
+       "SatuanJangkaWaktu": {
+        "id": "853e04cc-0343-4e1e-9934-a1572eecdfe6",
+        "localization": {
+         "id": {
+          "uraian": "Bulan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ba2d26cf-11a9-58f7-8f9c-eaa12f19d789",
+       "localization": {
+        "id": {
+         "uraian": "Memperoleh surat keterangan laik operasi Penyiaran berdasarkan pelaksanaan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "20115e22-47b9-5788-8178-c12f2c4380e3",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin penyelenggaraan penyiaran dalam jangka waktu 15 hari kerja sejak surat perintah pembayaran ditetapkan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "af697fb0-33f7-50c9-a274-643020c35af5",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pelaku Usaha yang telah memperoleh Izin Penyelenggaraan Penyiaran dapat memperpanjang Izin Penyelenggaraan Penyiaran setelah dilakukan evaluasi, dengan persyaratan sebagai berikut;</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Pengajuan perpanjangan Izin Penyelenggaraan Penyiaran paling cepat 4 (empat) bulan dan paling lambat 3 (tiga) bulan sebelum berakhirnya Izin Penyelenggaraan Penyiaran dan memenuhi catatan hasil evaluasi atau dinyatakan layak;</li> \n<li>Tidak memiliki kewajiban Penerimaan Negara Bukan Pajak yang terhutang kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li> \n<li>Dalam hal menggunakan spektrum frekuensi radio, wajib menyampaikan izin penggunaan spektrum frekuensi radio (ISR) yang masih berlaku;</li> \n<li>Dalam hal menggunakan slot multipleksing, wajib menyampaikan dokumen kerjasama dengan penyelenggara layanan multipleksing sesuai dengan peraturan perundangndangan; dan</li> \n<li>Membayar biaya Izin penyelenggaraan Penyiaran.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "89242bfb-4ebf-5fe9-84f3-6d9afb777981",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pelaku Usaha yang telah memperoleh Izin Penyelenggaraan Penyiaran dapat memperpanjang Izin Penyelenggaraan Penyiaran setelah dilakukan evaluasi, dengan persyaratan sebagai berikut;</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Pengajuan perpanjangan Izin Penyelenggaraan Penyiaran paling cepat 4 (empat) bulan dan paling lambat 3 (tiga) bulan sebelum berakhirnya Izin Penyelenggaraan Penyiaran dan memenuhi catatan hasil evaluasi atau dinyatakan layak;</li> \n<li>Tidak memiliki kewajiban Penerimaan Negara Bukan Pajak yang terhutang kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li> \n<li>Dalam hal menggunakan spektrum frekuensi radio, wajib menyampaikan izin penggunaan spektrum frekuensi radio (ISR) yang masih berlaku;</li> \n<li>Dalam hal menggunakan slot multipleksing, wajib menyampaikan dokumen kerjasama dengan penyelenggara layanan multipleksing sesuai dengan peraturan perundangndangan; dan</li> \n<li>Membayar biaya Izin penyelenggaraan Penyiaran.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "7ffa2280-c91e-5992-b6bc-c9443ad65e03",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pernyataan:</p> \n<ol> \n<li>Sanggup membayar biaya izin penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan</li> \n<li>Sanggup memenuhi dokumen kerjasama dengan penyelenggara layanan multipleksing.</li> \n<li>Sanggup memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio sesuai dengan ketentuan peraturan perundang- undangan;</li> \n<li>Sanggup memenuhi ketentuan penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan;&nbsp;</li> \n<li>Sanggup memenuhi ketentuan terkait isi siaran sesuai dengan ketentuan peraturan perundang-undangan;</li> \n<li>Sanggup membangun dan/atau menyediakan sarana dan prasarana penyiaran berdasarkan ketentuan perundang- undangan sebelum mengajukan permohonan Uji Laik Operasi penyiaran; dan</li> \n<li>Sanggup menyampaikan dokumen yang valid dan benar.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "30aa0714-9b22-5147-b116-909e147edbbc",
+       "localization": {
+        "id": {
+         "uraian": "<p>Rencana penyelenggaraan penyiaran yang memuat:</p> \n<ol> \n<li>Latar belakang, maksud, dan tujuan pendirian, serta mencantumkan nama, visi, misi, dan format siaran yang akan diselenggarakan;</li> \n<li>Peraturan Daerah pembentukan badan hukum untuk Lembaga Penyiaran Publik Lokal;</li> \n<li>Susunan pengurus untuk membuktikan bahwa Direksi, Pengurus, dan/atau Badan Hukum Pelaku Usaha tidak ditetapkan dalam Daftar Hitam Penyelenggara;</li> \n<li>Stasiun pemancar dan peta lokasi stasiun pemancar, serta gambar peta wilayah jangkauan siaran dan wilayah layanan siarannya; dan</li> \n<li>Spesifikasi teknik dan sistem peralatan yang akan digunakan beserta diagram blok sistem konfigurasinya.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7280adbc-6261-5e2d-8f57-69129b3a7da3",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan satelit asing, wajib memperoleh hak labuh satelit asing.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a19fdec1-2674-52c7-8121-47ace6c62bac",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan spektrum frekuensi radio, wajib memperoleh izin penggunaan spektrum frekuensi radio (ISR);",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4db83c61-c04c-5ea0-966d-615f0b0563d0",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 2,
+       "SatuanJangkaWaktu": {
+        "id": "853e04cc-0343-4e1e-9934-a1572eecdfe6",
+        "localization": {
+         "id": {
+          "uraian": "Bulan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4fd6a6f8-2f4d-557e-b377-2c5283a7465b",
+       "localization": {
+        "id": {
+         "uraian": "Memperoleh surat keterangan laik operasi Penyiaran berdasarkan pelaksanaan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "b05b49a6-939c-5949-b60e-cbd9d65a635e",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal penyelenggaraan layanan program siaran jasa penyiaran televisi digital dengan media terestrial, wajib melampirkan dokumen kerjasama dengan penyelenggara layanan multipleksing;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "40622720-f31f-5820-ae2f-e593005024b9",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin penyelenggaraan penyiaran dalam jangka waktu 15 hari kerja sejak surat perintah pembayaran ditetapkan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "feece2c5-c74b-584e-aba9-b25e6f99bb35",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ace72cd0-d02f-4cc4-8e46-7e652750b060",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Penyelenggaraan Penyiaran Radio Komunitas"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "7c000310-b306-500f-af0c-fca946acc4da",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "d887fa2c-5782-52a7-9620-9597403d3c65",
+     "kode": "60102-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "1",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "9d38a27c-614e-5c04-aa8d-83cce93dbbd8",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin Penyelenggaraan Penyiaran berdasarkan zona sesuai ketentuan peraturan perundang- undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "84ac6200-8f38-5647-bb58-f7d774858036",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan Penyelenggaraan Penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "8ab1a2ce-e0e8-5a14-b20f-06338cc0d7d5",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan rencana dasar teknik penyiaran dan persyaratan teknis perangkat penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e8130b90-1965-511d-b2a6-1467ec32f5b2",
+       "localization": {
+        "id": {
+         "uraian": "Dilarang memindahtangankan izin penyelenggaraan penyiaran kepada pihak lain",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "6bff822b-53a6-5462-bc1e-59c522433333",
+       "localization": {
+        "id": {
+         "uraian": "Tidak melanggar ketentuan larangan, tidak melakukan siaran lebih dari 3 (tiga) bulan secara akumulatif tanpa pemberitahuan berdasarkan alasan yang sah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "2a08fe68-5d2b-5f5f-8ec0-cc98c729af80",
+       "localization": {
+        "id": {
+         "uraian": "Isi siaran sesuai dengan perlindungan hak cipta dan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "b55d8a76-e1c2-5dd0-a383-beb363f71eae",
+       "localization": {
+        "id": {
+         "uraian": "<p>Tidak melanggar ketentuan larangan berupa siaran iklan niaga yang dilakukan dengan:</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Promosi yang dihubungkan dengan ajaran suatu agama, ideologi, pribadi dan/atau kelompok, yang menyinggung perasaan dan/atau merendahkan martabat agama lain, ideologi lain, pribadi lain, atau kelompok lain;</li> \n<li>Promosi minuman keras atau sejenisnya dan bahan atau zat adiktif;</li> \n<li>Promosi rokok yang memperagakan wujud rokok;</li> \n<li>Hal-hal yang bertentangan dengan kesusilaan masyarakat dan nilai-nilai agama; dan/atau</li> \n<li>Eksploitasi anak di bawah umur 18 (delapan belas) tahun.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "07aa0eb6-4a04-5ed7-8bbf-c4af433359e2",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penyelenggaraan penyiaran sesuai ketentuan peraturan perundang-undangan;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "9c6bbcd1-978a-53da-b788-c05530127e68",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan isi siaran sesuai dengan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f2eecd66-a93d-51fb-a7e3-60565482dce5",
+       "localization": {
+        "id": {
+         "uraian": "<p>Tidak melanggar ketentuan larangan berupa siaran iklan niaga yang dilakukan dengan:</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Promosi yang dihubungkan dengan ajaran suatu agama, ideologi, pribadi dan/atau kelompok, yang menyinggung perasaan dan/atau merendahkan martabat agama lain, ideologi lain, pribadi lain, atau kelompok lain;</li> \n<li>Promosi minuman keras atau sejenisnya dan bahan atau zat adiktif;</li> \n<li>Promosi rokok yang memperagakan wujud rokok;</li> \n<li>Hal-hal yang bertentangan dengan kesusilaan masyarakat dan nilai-nilai agama; dan/atau</li> \n<li>Eksploitasi anak di bawah umur 18 (delapan belas) tahun.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "9f0811ae-d8e9-5b42-ab51-288d4fdd66ba",
+       "localization": {
+        "id": {
+         "uraian": "Tidak melanggar ketentuan larangan, tidak melakukan siaran lebih dari 3 (tiga) bulan secara akumulatif tanpa pemberitahuan berdasarkan alasan yang sah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "330c4a75-9511-50d3-892c-5ac3af09bf9f",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin Penyelenggaraan Penyiaran berdasarkan zona sesuai ketentuan peraturan perundang- undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e67c5451-89a9-548e-88a9-304cadf040b5",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan Penyelenggaraan Penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "2bc1e558-80d5-5a26-bf12-9f89f8feea9c",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan rencana dasar teknik penyiaran dan persyaratan teknis perangkat penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "3bb03b31-257f-5805-a103-68ec26f852ec",
+       "localization": {
+        "id": {
+         "uraian": "Dilarang memindahtangankan izin penyelenggaraan penyiaran kepada pihak lain",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "ca73afd3-df6d-5633-a4ca-7e8ce82c2eb6",
+       "localization": {
+        "id": {
+         "uraian": "Isi siaran sesuai dengan perlindungan hak cipta dan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "89a68eff-7ae5-559c-8a2b-7399b2524dec",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penyelenggaraan penyiaran sesuai ketentuan peraturan perundang-undangan;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "44131167-345a-5e7c-9602-a657a9e24dc0",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan isi siaran sesuai dengan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "f5611b9d-f634-50fb-bfb9-fc0584b5f1ce",
+       "localization": {
+        "id": {
+         "uraian": "<p>Rencana penyelenggaraan penyiaran yang memuat:</p> \n<ol> \n<li>Latar belakang, maksud, dan tujuan pendirian, serta mencantumkan nama, visi, misi, dan format siaran yang akan diselenggarakan;</li> \n<li>Peraturan Daerah pembentukan badan hukum untuk Lembaga Penyiaran Publik Lokal;</li> \n<li>Susunan pengurus untuk membuktikan bahwa Direksi, Pengurus, dan/atau Badan Hukum Pelaku Usaha tidak ditetapkan dalam Daftar Hitam Penyelenggara;</li> \n<li>Stasiun pemancar dan peta lokasi stasiun pemancar, serta gambar peta wilayah jangkauan siaran dan wilayah layanan siarannya; dan</li> \n<li>Spesifikasi teknik dan sistem peralatan yang akan digunakan beserta diagram blok sistem konfigurasinya.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ac8e0190-a4da-577e-bd85-4fdcb8112972",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pernyataan:</p> \n<ol> \n<li>Sanggup membayar biaya izin penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan</li> \n<li>Sanggup memenuhi dokumen kerjasama dengan penyelenggara layanan multipleksing.</li> \n<li>Sanggup memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio sesuai dengan ketentuan peraturan perundang- undangan;</li> \n<li>Sanggup memenuhi ketentuan penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan;&nbsp;</li> \n<li>Sanggup memenuhi ketentuan terkait isi siaran sesuai dengan ketentuan peraturan perundang-undangan;</li> \n<li>Sanggup membangun dan/atau menyediakan sarana dan prasarana penyiaran berdasarkan ketentuan perundang- undangan sebelum mengajukan permohonan Uji Laik Operasi penyiaran; dan</li> \n<li>Sanggup menyampaikan dokumen yang valid dan benar.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f9ae33d5-57e5-5fc3-bd1c-6a5d5f852ef4",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal penyelenggaraan layanan program siaran jasa penyiaran televisi digital dengan media terestrial, wajib melampirkan dokumen kerjasama dengan penyelenggara layanan multipleksing;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "35baf80a-5e28-58b4-8633-59d75af80bd0",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan satelit asing, wajib memperoleh hak labuh satelit asing.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "42da5fae-b0e1-57fd-be55-b0637ea2fa12",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan spektrum frekuensi radio, wajib memperoleh izin penggunaan spektrum frekuensi radio (ISR);",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c9273971-925d-585d-a57f-8a3ce973dae0",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 2,
+       "SatuanJangkaWaktu": {
+        "id": "853e04cc-0343-4e1e-9934-a1572eecdfe6",
+        "localization": {
+         "id": {
+          "uraian": "Bulan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "afbec454-f362-5893-bc6d-def71412a37b",
+       "localization": {
+        "id": {
+         "uraian": "Memperoleh surat keterangan laik operasi Penyiaran berdasarkan pelaksanaan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "b74ed9e8-9686-5a06-9a09-53e5bd7bdc69",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin penyelenggaraan penyiaran dalam jangka waktu 15 hari kerja sejak surat perintah pembayaran ditetapkan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "810c30f4-44e0-514c-8563-330de9c08e89",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pelaku Usaha yang telah memperoleh Izin Penyelenggaraan Penyiaran dapat memperpanjang Izin Penyelenggaraan Penyiaran setelah dilakukan evaluasi, dengan persyaratan sebagai berikut;</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Pengajuan perpanjangan Izin Penyelenggaraan Penyiaran paling cepat 4 (empat) bulan dan paling lambat 3 (tiga) bulan sebelum berakhirnya Izin Penyelenggaraan Penyiaran dan memenuhi catatan hasil evaluasi atau dinyatakan layak;</li> \n<li>Tidak memiliki kewajiban Penerimaan Negara Bukan Pajak yang terhutang kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li> \n<li>Dalam hal menggunakan spektrum frekuensi radio, wajib menyampaikan izin penggunaan spektrum frekuensi radio (ISR) yang masih berlaku;</li> \n<li>Dalam hal menggunakan slot multipleksing, wajib menyampaikan dokumen kerjasama dengan penyelenggara layanan multipleksing sesuai dengan peraturan perundangndangan; dan</li> \n<li>Membayar biaya Izin penyelenggaraan Penyiaran.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "857163e3-a892-551d-b9db-154fa871f700",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pelaku Usaha yang telah memperoleh Izin Penyelenggaraan Penyiaran dapat memperpanjang Izin Penyelenggaraan Penyiaran setelah dilakukan evaluasi, dengan persyaratan sebagai berikut;</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Pengajuan perpanjangan Izin Penyelenggaraan Penyiaran paling cepat 4 (empat) bulan dan paling lambat 3 (tiga) bulan sebelum berakhirnya Izin Penyelenggaraan Penyiaran dan memenuhi catatan hasil evaluasi atau dinyatakan layak;</li> \n<li>Tidak memiliki kewajiban Penerimaan Negara Bukan Pajak yang terhutang kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li> \n<li>Dalam hal menggunakan spektrum frekuensi radio, wajib menyampaikan izin penggunaan spektrum frekuensi radio (ISR) yang masih berlaku;</li> \n<li>Dalam hal menggunakan slot multipleksing, wajib menyampaikan dokumen kerjasama dengan penyelenggara layanan multipleksing sesuai dengan peraturan perundangndangan; dan</li> \n<li>Membayar biaya Izin penyelenggaraan Penyiaran.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "5ba747be-e9cf-54aa-9bf0-8c3ff68e8805",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pernyataan:</p> \n<ol> \n<li>Sanggup membayar biaya izin penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan</li> \n<li>Sanggup memenuhi dokumen kerjasama dengan penyelenggara layanan multipleksing.</li> \n<li>Sanggup memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio sesuai dengan ketentuan peraturan perundang- undangan;</li> \n<li>Sanggup memenuhi ketentuan penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan;&nbsp;</li> \n<li>Sanggup memenuhi ketentuan terkait isi siaran sesuai dengan ketentuan peraturan perundang-undangan;</li> \n<li>Sanggup membangun dan/atau menyediakan sarana dan prasarana penyiaran berdasarkan ketentuan perundang- undangan sebelum mengajukan permohonan Uji Laik Operasi penyiaran; dan</li> \n<li>Sanggup menyampaikan dokumen yang valid dan benar.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f2f3c884-2995-58f9-9e63-134efd7458dc",
+       "localization": {
+        "id": {
+         "uraian": "<p>Rencana penyelenggaraan penyiaran yang memuat:</p> \n<ol> \n<li>Latar belakang, maksud, dan tujuan pendirian, serta mencantumkan nama, visi, misi, dan format siaran yang akan diselenggarakan;</li> \n<li>Peraturan Daerah pembentukan badan hukum untuk Lembaga Penyiaran Publik Lokal;</li> \n<li>Susunan pengurus untuk membuktikan bahwa Direksi, Pengurus, dan/atau Badan Hukum Pelaku Usaha tidak ditetapkan dalam Daftar Hitam Penyelenggara;</li> \n<li>Stasiun pemancar dan peta lokasi stasiun pemancar, serta gambar peta wilayah jangkauan siaran dan wilayah layanan siarannya; dan</li> \n<li>Spesifikasi teknik dan sistem peralatan yang akan digunakan beserta diagram blok sistem konfigurasinya.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ae15d276-cedc-5e6e-8a6f-7206aae61397",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal penyelenggaraan layanan program siaran jasa penyiaran televisi digital dengan media terestrial, wajib melampirkan dokumen kerjasama dengan penyelenggara layanan multipleksing;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2e790d3f-8b3f-56e8-8b96-9e995f94837c",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan satelit asing, wajib memperoleh hak labuh satelit asing.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f7928194-f531-5131-bbb0-45f014c8103a",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan spektrum frekuensi radio, wajib memperoleh izin penggunaan spektrum frekuensi radio (ISR);",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "95cfcd17-7dba-5c9c-946c-b0e7cf31b54c",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 2,
+       "SatuanJangkaWaktu": {
+        "id": "853e04cc-0343-4e1e-9934-a1572eecdfe6",
+        "localization": {
+         "id": {
+          "uraian": "Bulan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8d77c584-b063-505e-85b8-86bb85107476",
+       "localization": {
+        "id": {
+         "uraian": "Memperoleh surat keterangan laik operasi Penyiaran berdasarkan pelaksanaan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "bd001d5e-d813-56db-bbf6-bb3c11082703",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin penyelenggaraan penyiaran dalam jangka waktu 15 hari kerja sejak surat perintah pembayaran ditetapkan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "9dcbbcd2-a22f-56e7-89c1-ea9279fb4313",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ace72cd0-d02f-4cc4-8e46-7e652750b060",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Penyelenggaraan Penyiaran Radio Komunitas"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "016f9416-b87a-5c79-abc4-2d0f983eaf80",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "427b1b9d-ba80-5753-af7f-ec8880978b89",
+     "kode": "60102-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "1",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "aa40caae-4441-5225-af91-03c7dac9bc75",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin Penyelenggaraan Penyiaran berdasarkan zona sesuai ketentuan peraturan perundang- undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f6b149e4-38e8-5b64-964a-a5ecde20bf26",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan Penyelenggaraan Penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "5163929f-5f84-54c3-b3c4-0462a335269d",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan rencana dasar teknik penyiaran dan persyaratan teknis perangkat penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "6beecb83-96c2-5a41-a752-7081c3a00f57",
+       "localization": {
+        "id": {
+         "uraian": "Dilarang memindahtangankan izin penyelenggaraan penyiaran kepada pihak lain",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "12258562-78c1-5e04-a591-7afb2c0205a3",
+       "localization": {
+        "id": {
+         "uraian": "Tidak melanggar ketentuan larangan, tidak melakukan siaran lebih dari 3 (tiga) bulan secara akumulatif tanpa pemberitahuan berdasarkan alasan yang sah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "67b7c2a7-9d9c-5b3e-b83c-5ba3af79e3c7",
+       "localization": {
+        "id": {
+         "uraian": "Isi siaran sesuai dengan perlindungan hak cipta dan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "af75726f-d49d-5759-a149-3c30fb3757f2",
+       "localization": {
+        "id": {
+         "uraian": "<p>Tidak melanggar ketentuan larangan berupa siaran iklan niaga yang dilakukan dengan:</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Promosi yang dihubungkan dengan ajaran suatu agama, ideologi, pribadi dan/atau kelompok, yang menyinggung perasaan dan/atau merendahkan martabat agama lain, ideologi lain, pribadi lain, atau kelompok lain;</li> \n<li>Promosi minuman keras atau sejenisnya dan bahan atau zat adiktif;</li> \n<li>Promosi rokok yang memperagakan wujud rokok;</li> \n<li>Hal-hal yang bertentangan dengan kesusilaan masyarakat dan nilai-nilai agama; dan/atau</li> \n<li>Eksploitasi anak di bawah umur 18 (delapan belas) tahun.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f06034d5-3dce-5743-a38c-0d3fedd83a3a",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penyelenggaraan penyiaran sesuai ketentuan peraturan perundang-undangan;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "2e8defef-b38f-5e93-b040-01cf1c301a3d",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan isi siaran sesuai dengan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "8f99f01c-4121-514d-bf27-70f79248e0b5",
+       "localization": {
+        "id": {
+         "uraian": "<p>Tidak melanggar ketentuan larangan berupa siaran iklan niaga yang dilakukan dengan:</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Promosi yang dihubungkan dengan ajaran suatu agama, ideologi, pribadi dan/atau kelompok, yang menyinggung perasaan dan/atau merendahkan martabat agama lain, ideologi lain, pribadi lain, atau kelompok lain;</li> \n<li>Promosi minuman keras atau sejenisnya dan bahan atau zat adiktif;</li> \n<li>Promosi rokok yang memperagakan wujud rokok;</li> \n<li>Hal-hal yang bertentangan dengan kesusilaan masyarakat dan nilai-nilai agama; dan/atau</li> \n<li>Eksploitasi anak di bawah umur 18 (delapan belas) tahun.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "15aeda28-ecd3-5454-a3a5-1a2f4b69a2e4",
+       "localization": {
+        "id": {
+         "uraian": "Tidak melanggar ketentuan larangan, tidak melakukan siaran lebih dari 3 (tiga) bulan secara akumulatif tanpa pemberitahuan berdasarkan alasan yang sah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "aa0c9adb-2869-5e38-8e54-ae767fddbf89",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan Penyelenggaraan Penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "49275450-4572-597a-b0b8-6a7d672b7830",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin Penyelenggaraan Penyiaran berdasarkan zona sesuai ketentuan peraturan perundang- undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "64af86d0-8c5e-50ca-a457-7d3e59873e57",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan rencana dasar teknik penyiaran dan persyaratan teknis perangkat penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "bb41b2f0-aff1-51ba-9bac-19aaa537ba37",
+       "localization": {
+        "id": {
+         "uraian": "Dilarang memindahtangankan izin penyelenggaraan penyiaran kepada pihak lain",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "73923ceb-5275-53fa-b726-510f05d69c06",
+       "localization": {
+        "id": {
+         "uraian": "Isi siaran sesuai dengan perlindungan hak cipta dan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "6fc1a743-d102-5f7d-beb5-c731db21d5bd",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penyelenggaraan penyiaran sesuai ketentuan peraturan perundang-undangan;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "d053aded-4f5e-5499-affc-432bc37d3c60",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan isi siaran sesuai dengan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "049a29d2-e77d-551a-9024-565cddd3764b",
+       "localization": {
+        "id": {
+         "uraian": "<p>Rencana penyelenggaraan penyiaran yang memuat:</p> \n<ol> \n<li>Latar belakang, maksud, dan tujuan pendirian, serta mencantumkan nama, visi, misi, dan format siaran yang akan diselenggarakan;</li> \n<li>Peraturan Daerah pembentukan badan hukum untuk Lembaga Penyiaran Publik Lokal;</li> \n<li>Susunan pengurus untuk membuktikan bahwa Direksi, Pengurus, dan/atau Badan Hukum Pelaku Usaha tidak ditetapkan dalam Daftar Hitam Penyelenggara;</li> \n<li>Stasiun pemancar dan peta lokasi stasiun pemancar, serta gambar peta wilayah jangkauan siaran dan wilayah layanan siarannya; dan</li> \n<li>Spesifikasi teknik dan sistem peralatan yang akan digunakan beserta diagram blok sistem konfigurasinya.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f9480601-c4d0-5655-9959-269565b7a45b",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pernyataan:</p> \n<ol> \n<li>Sanggup membayar biaya izin penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan</li> \n<li>Sanggup memenuhi dokumen kerjasama dengan penyelenggara layanan multipleksing.</li> \n<li>Sanggup memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio sesuai dengan ketentuan peraturan perundang- undangan;</li> \n<li>Sanggup memenuhi ketentuan penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan;&nbsp;</li> \n<li>Sanggup memenuhi ketentuan terkait isi siaran sesuai dengan ketentuan peraturan perundang-undangan;</li> \n<li>Sanggup membangun dan/atau menyediakan sarana dan prasarana penyiaran berdasarkan ketentuan perundang- undangan sebelum mengajukan permohonan Uji Laik Operasi penyiaran; dan</li> \n<li>Sanggup menyampaikan dokumen yang valid dan benar.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "badea0ba-508c-54fe-9b9f-7d6cb8ba9817",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal penyelenggaraan layanan program siaran jasa penyiaran televisi digital dengan media terestrial, wajib melampirkan dokumen kerjasama dengan penyelenggara layanan multipleksing;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "23cd532f-339b-5233-bc7e-3d3e56c7927a",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan satelit asing, wajib memperoleh hak labuh satelit asing.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f2ac4466-23fd-5ba7-a94b-3e1901ae44a8",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan spektrum frekuensi radio, wajib memperoleh izin penggunaan spektrum frekuensi radio (ISR);",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4193adcb-59d0-59a6-a270-4a53978bdf5b",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 2,
+       "SatuanJangkaWaktu": {
+        "id": "853e04cc-0343-4e1e-9934-a1572eecdfe6",
+        "localization": {
+         "id": {
+          "uraian": "Bulan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ae873a10-724c-5b05-a31b-fd37fef0998d",
+       "localization": {
+        "id": {
+         "uraian": "Memperoleh surat keterangan laik operasi Penyiaran berdasarkan pelaksanaan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a9bb896b-2840-5fa8-b087-c408afc47ce5",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin penyelenggaraan penyiaran dalam jangka waktu 15 hari kerja sejak surat perintah pembayaran ditetapkan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "56e81db0-bee9-5e09-9f4a-ef45f8076fc1",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pelaku Usaha yang telah memperoleh Izin Penyelenggaraan Penyiaran dapat memperpanjang Izin Penyelenggaraan Penyiaran setelah dilakukan evaluasi, dengan persyaratan sebagai berikut;</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Pengajuan perpanjangan Izin Penyelenggaraan Penyiaran paling cepat 4 (empat) bulan dan paling lambat 3 (tiga) bulan sebelum berakhirnya Izin Penyelenggaraan Penyiaran dan memenuhi catatan hasil evaluasi atau dinyatakan layak;</li> \n<li>Tidak memiliki kewajiban Penerimaan Negara Bukan Pajak yang terhutang kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li> \n<li>Dalam hal menggunakan spektrum frekuensi radio, wajib menyampaikan izin penggunaan spektrum frekuensi radio (ISR) yang masih berlaku;</li> \n<li>Dalam hal menggunakan slot multipleksing, wajib menyampaikan dokumen kerjasama dengan penyelenggara layanan multipleksing sesuai dengan peraturan perundangndangan; dan</li> \n<li>Membayar biaya Izin penyelenggaraan Penyiaran.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "919757e7-47a5-5455-971b-cb70a2e6ebbe",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pelaku Usaha yang telah memperoleh Izin Penyelenggaraan Penyiaran dapat memperpanjang Izin Penyelenggaraan Penyiaran setelah dilakukan evaluasi, dengan persyaratan sebagai berikut;</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Pengajuan perpanjangan Izin Penyelenggaraan Penyiaran paling cepat 4 (empat) bulan dan paling lambat 3 (tiga) bulan sebelum berakhirnya Izin Penyelenggaraan Penyiaran dan memenuhi catatan hasil evaluasi atau dinyatakan layak;</li> \n<li>Tidak memiliki kewajiban Penerimaan Negara Bukan Pajak yang terhutang kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li> \n<li>Dalam hal menggunakan spektrum frekuensi radio, wajib menyampaikan izin penggunaan spektrum frekuensi radio (ISR) yang masih berlaku;</li> \n<li>Dalam hal menggunakan slot multipleksing, wajib menyampaikan dokumen kerjasama dengan penyelenggara layanan multipleksing sesuai dengan peraturan perundangndangan; dan</li> \n<li>Membayar biaya Izin penyelenggaraan Penyiaran.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "17a24d53-645e-5f72-8cf6-432d86439be2",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pernyataan:</p> \n<ol> \n<li>Sanggup membayar biaya izin penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan</li> \n<li>Sanggup memenuhi dokumen kerjasama dengan penyelenggara layanan multipleksing.</li> \n<li>Sanggup memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio sesuai dengan ketentuan peraturan perundang- undangan;</li> \n<li>Sanggup memenuhi ketentuan penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan;&nbsp;</li> \n<li>Sanggup memenuhi ketentuan terkait isi siaran sesuai dengan ketentuan peraturan perundang-undangan;</li> \n<li>Sanggup membangun dan/atau menyediakan sarana dan prasarana penyiaran berdasarkan ketentuan perundang- undangan sebelum mengajukan permohonan Uji Laik Operasi penyiaran; dan</li> \n<li>Sanggup menyampaikan dokumen yang valid dan benar.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2875944d-9b8f-54ae-b926-3902051e2674",
+       "localization": {
+        "id": {
+         "uraian": "<p>Rencana penyelenggaraan penyiaran yang memuat:</p> \n<ol> \n<li>Latar belakang, maksud, dan tujuan pendirian, serta mencantumkan nama, visi, misi, dan format siaran yang akan diselenggarakan;</li> \n<li>Peraturan Daerah pembentukan badan hukum untuk Lembaga Penyiaran Publik Lokal;</li> \n<li>Susunan pengurus untuk membuktikan bahwa Direksi, Pengurus, dan/atau Badan Hukum Pelaku Usaha tidak ditetapkan dalam Daftar Hitam Penyelenggara;</li> \n<li>Stasiun pemancar dan peta lokasi stasiun pemancar, serta gambar peta wilayah jangkauan siaran dan wilayah layanan siarannya; dan</li> \n<li>Spesifikasi teknik dan sistem peralatan yang akan digunakan beserta diagram blok sistem konfigurasinya.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0986b725-f3d5-5693-9980-cb18601ed7d4",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal penyelenggaraan layanan program siaran jasa penyiaran televisi digital dengan media terestrial, wajib melampirkan dokumen kerjasama dengan penyelenggara layanan multipleksing;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4504d4f7-6619-572f-a0db-54d78eef2b2d",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan satelit asing, wajib memperoleh hak labuh satelit asing.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a4fd8818-b838-5dc4-be72-0050ac91a21a",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan spektrum frekuensi radio, wajib memperoleh izin penggunaan spektrum frekuensi radio (ISR);",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6a2fbbcf-d887-5390-af87-563bd47fe2d0",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 2,
+       "SatuanJangkaWaktu": {
+        "id": "853e04cc-0343-4e1e-9934-a1572eecdfe6",
+        "localization": {
+         "id": {
+          "uraian": "Bulan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "580a6462-0dd5-5735-ba98-b4a36cd8282a",
+       "localization": {
+        "id": {
+         "uraian": "Memperoleh surat keterangan laik operasi Penyiaran berdasarkan pelaksanaan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "b90beb6b-f6e5-51e8-9dad-f5fd1d46f797",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin penyelenggaraan penyiaran dalam jangka waktu 15 hari kerja sejak surat perintah pembayaran ditetapkan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "07e8feee-982e-5f4a-8f9d-3ade15441100",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ace72cd0-d02f-4cc4-8e46-7e652750b060",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Penyelenggaraan Penyiaran Radio Komunitas"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d2820c63-122d-5aa4-9a6f-a1ef80c60e20",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "fbdb5fe2-2565-5342-968b-d5ae9d12abc0",
+     "kode": "60102-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "1",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "b122db17-2ab7-52bc-b32c-33459ec0b69c",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin Penyelenggaraan Penyiaran berdasarkan zona sesuai ketentuan peraturan perundang- undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "0058d025-c4cb-5c73-8ef2-2bae0689ce58",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan Penyelenggaraan Penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "83525322-4ede-539f-998d-89a177efafb4",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan rencana dasar teknik penyiaran dan persyaratan teknis perangkat penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "2a1d5fc4-e3a1-51be-a45f-3b20c04c0361",
+       "localization": {
+        "id": {
+         "uraian": "Dilarang memindahtangankan izin penyelenggaraan penyiaran kepada pihak lain",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a4e13e8d-407c-5942-b21a-b4ef551990ca",
+       "localization": {
+        "id": {
+         "uraian": "Tidak melanggar ketentuan larangan, tidak melakukan siaran lebih dari 3 (tiga) bulan secara akumulatif tanpa pemberitahuan berdasarkan alasan yang sah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "de4fd8b7-f63d-52ae-b657-ba941f50a1e3",
+       "localization": {
+        "id": {
+         "uraian": "Isi siaran sesuai dengan perlindungan hak cipta dan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "97426f2c-92cc-54f6-9f78-2c9cf9cc98e3",
+       "localization": {
+        "id": {
+         "uraian": "<p>Tidak melanggar ketentuan larangan berupa siaran iklan niaga yang dilakukan dengan:</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Promosi yang dihubungkan dengan ajaran suatu agama, ideologi, pribadi dan/atau kelompok, yang menyinggung perasaan dan/atau merendahkan martabat agama lain, ideologi lain, pribadi lain, atau kelompok lain;</li> \n<li>Promosi minuman keras atau sejenisnya dan bahan atau zat adiktif;</li> \n<li>Promosi rokok yang memperagakan wujud rokok;</li> \n<li>Hal-hal yang bertentangan dengan kesusilaan masyarakat dan nilai-nilai agama; dan/atau</li> \n<li>Eksploitasi anak di bawah umur 18 (delapan belas) tahun.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "60004f70-b3a8-5e93-bbff-a6995d58bc02",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penyelenggaraan penyiaran sesuai ketentuan peraturan perundang-undangan;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "79ae413d-5c2c-5f45-bc5c-3995f233dbdd",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan isi siaran sesuai dengan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "93ccc969-4776-573c-9463-7e1a79ee11f4",
+       "localization": {
+        "id": {
+         "uraian": "<p>Tidak melanggar ketentuan larangan berupa siaran iklan niaga yang dilakukan dengan:</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Promosi yang dihubungkan dengan ajaran suatu agama, ideologi, pribadi dan/atau kelompok, yang menyinggung perasaan dan/atau merendahkan martabat agama lain, ideologi lain, pribadi lain, atau kelompok lain;</li> \n<li>Promosi minuman keras atau sejenisnya dan bahan atau zat adiktif;</li> \n<li>Promosi rokok yang memperagakan wujud rokok;</li> \n<li>Hal-hal yang bertentangan dengan kesusilaan masyarakat dan nilai-nilai agama; dan/atau</li> \n<li>Eksploitasi anak di bawah umur 18 (delapan belas) tahun.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "3c0c24c6-6073-58e8-b711-debd5161b660",
+       "localization": {
+        "id": {
+         "uraian": "Tidak melanggar ketentuan larangan, tidak melakukan siaran lebih dari 3 (tiga) bulan secara akumulatif tanpa pemberitahuan berdasarkan alasan yang sah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "c439112b-d54c-5982-8834-775ade805801",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan Penyelenggaraan Penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "2688b118-11ff-5950-a979-983e3a33743a",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin Penyelenggaraan Penyiaran berdasarkan zona sesuai ketentuan peraturan perundang- undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "1721cce8-a875-578d-9ae2-002ac31dcd4d",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan rencana dasar teknik penyiaran dan persyaratan teknis perangkat penyiaran.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "3786cbd8-ebee-5d05-b5e4-ac8fb436f896",
+       "localization": {
+        "id": {
+         "uraian": "Dilarang memindahtangankan izin penyelenggaraan penyiaran kepada pihak lain",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "998afa7d-87fe-5a64-9272-b2c7b8e94a76",
+       "localization": {
+        "id": {
+         "uraian": "Isi siaran sesuai dengan perlindungan hak cipta dan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e4802f43-e443-5be8-b5b6-e0587916ea86",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penyelenggaraan penyiaran sesuai ketentuan peraturan perundang-undangan;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "53b55b79-403d-5658-bc0f-e00b57b63fd0",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi ketentuan isi siaran sesuai dengan ketentuan peraturan perundang-undangan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "74181895-42f6-582b-90e4-8371c04219b3",
+       "localization": {
+        "id": {
+         "uraian": "<p>Rencana penyelenggaraan penyiaran yang memuat:</p> \n<ol> \n<li>Latar belakang, maksud, dan tujuan pendirian, serta mencantumkan nama, visi, misi, dan format siaran yang akan diselenggarakan;</li> \n<li>Peraturan Daerah pembentukan badan hukum untuk Lembaga Penyiaran Publik Lokal;</li> \n<li>Susunan pengurus untuk membuktikan bahwa Direksi, Pengurus, dan/atau Badan Hukum Pelaku Usaha tidak ditetapkan dalam Daftar Hitam Penyelenggara;</li> \n<li>Stasiun pemancar dan peta lokasi stasiun pemancar, serta gambar peta wilayah jangkauan siaran dan wilayah layanan siarannya; dan</li> \n<li>Spesifikasi teknik dan sistem peralatan yang akan digunakan beserta diagram blok sistem konfigurasinya.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3f51a11e-c8c1-5623-a453-588846bb835e",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pernyataan:</p> \n<ol> \n<li>Sanggup membayar biaya izin penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan</li> \n<li>Sanggup memenuhi dokumen kerjasama dengan penyelenggara layanan multipleksing.</li> \n<li>Sanggup memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio sesuai dengan ketentuan peraturan perundang- undangan;</li> \n<li>Sanggup memenuhi ketentuan penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan;&nbsp;</li> \n<li>Sanggup memenuhi ketentuan terkait isi siaran sesuai dengan ketentuan peraturan perundang-undangan;</li> \n<li>Sanggup membangun dan/atau menyediakan sarana dan prasarana penyiaran berdasarkan ketentuan perundang- undangan sebelum mengajukan permohonan Uji Laik Operasi penyiaran; dan</li> \n<li>Sanggup menyampaikan dokumen yang valid dan benar.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "07347567-fdd0-5d60-add4-370b85bd5c2e",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal penyelenggaraan layanan program siaran jasa penyiaran televisi digital dengan media terestrial, wajib melampirkan dokumen kerjasama dengan penyelenggara layanan multipleksing;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "43dcab68-6211-5e70-b4b8-15de3acb7688",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan satelit asing, wajib memperoleh hak labuh satelit asing.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "719980d7-caaa-50d6-8ed3-7d91e91f933b",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan spektrum frekuensi radio, wajib memperoleh izin penggunaan spektrum frekuensi radio (ISR);",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a8ea66eb-a398-5168-8610-83719226f0c4",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 2,
+       "SatuanJangkaWaktu": {
+        "id": "853e04cc-0343-4e1e-9934-a1572eecdfe6",
+        "localization": {
+         "id": {
+          "uraian": "Bulan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "641555be-09ac-5930-88de-588e77d6bf57",
+       "localization": {
+        "id": {
+         "uraian": "Memperoleh surat keterangan laik operasi Penyiaran berdasarkan pelaksanaan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "405a6efb-50b9-5787-adce-e2fa5c64bc69",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin penyelenggaraan penyiaran dalam jangka waktu 15 hari kerja sejak surat perintah pembayaran ditetapkan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "98cbfc58-52e9-5b4a-9451-b20266ad3841",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pelaku Usaha yang telah memperoleh Izin Penyelenggaraan Penyiaran dapat memperpanjang Izin Penyelenggaraan Penyiaran setelah dilakukan evaluasi, dengan persyaratan sebagai berikut;</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Pengajuan perpanjangan Izin Penyelenggaraan Penyiaran paling cepat 4 (empat) bulan dan paling lambat 3 (tiga) bulan sebelum berakhirnya Izin Penyelenggaraan Penyiaran dan memenuhi catatan hasil evaluasi atau dinyatakan layak;</li> \n<li>Tidak memiliki kewajiban Penerimaan Negara Bukan Pajak yang terhutang kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li> \n<li>Dalam hal menggunakan spektrum frekuensi radio, wajib menyampaikan izin penggunaan spektrum frekuensi radio (ISR) yang masih berlaku;</li> \n<li>Dalam hal menggunakan slot multipleksing, wajib menyampaikan dokumen kerjasama dengan penyelenggara layanan multipleksing sesuai dengan peraturan perundangndangan; dan</li> \n<li>Membayar biaya Izin penyelenggaraan Penyiaran.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e8d2f41f-6a9b-55c1-91a6-64c0a2298f48",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pelaku Usaha yang telah memperoleh Izin Penyelenggaraan Penyiaran dapat memperpanjang Izin Penyelenggaraan Penyiaran setelah dilakukan evaluasi, dengan persyaratan sebagai berikut;</p> \n<ol style=\"list-style-type: lower-alpha;\"> \n<li>Pengajuan perpanjangan Izin Penyelenggaraan Penyiaran paling cepat 4 (empat) bulan dan paling lambat 3 (tiga) bulan sebelum berakhirnya Izin Penyelenggaraan Penyiaran dan memenuhi catatan hasil evaluasi atau dinyatakan layak;</li> \n<li>Tidak memiliki kewajiban Penerimaan Negara Bukan Pajak yang terhutang kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika;</li> \n<li>Dalam hal menggunakan spektrum frekuensi radio, wajib menyampaikan izin penggunaan spektrum frekuensi radio (ISR) yang masih berlaku;</li> \n<li>Dalam hal menggunakan slot multipleksing, wajib menyampaikan dokumen kerjasama dengan penyelenggara layanan multipleksing sesuai dengan peraturan perundangndangan; dan</li> \n<li>Membayar biaya Izin penyelenggaraan Penyiaran.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "fe2ba243-0dbf-5804-a206-48ce08317241",
+       "localization": {
+        "id": {
+         "uraian": "<p>Pernyataan:</p> \n<ol> \n<li>Sanggup membayar biaya izin penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan</li> \n<li>Sanggup memenuhi dokumen kerjasama dengan penyelenggara layanan multipleksing.</li> \n<li>Sanggup memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio sesuai dengan ketentuan peraturan perundang- undangan;</li> \n<li>Sanggup memenuhi ketentuan penyelenggaraan penyiaran sesuai dengan ketentuan peraturan perundang-undangan;&nbsp;</li> \n<li>Sanggup memenuhi ketentuan terkait isi siaran sesuai dengan ketentuan peraturan perundang-undangan;</li> \n<li>Sanggup membangun dan/atau menyediakan sarana dan prasarana penyiaran berdasarkan ketentuan perundang- undangan sebelum mengajukan permohonan Uji Laik Operasi penyiaran; dan</li> \n<li>Sanggup menyampaikan dokumen yang valid dan benar.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "adcbdfcc-4a8b-598c-8ac6-bef5874532f5",
+       "localization": {
+        "id": {
+         "uraian": "<p>Rencana penyelenggaraan penyiaran yang memuat:</p> \n<ol> \n<li>Latar belakang, maksud, dan tujuan pendirian, serta mencantumkan nama, visi, misi, dan format siaran yang akan diselenggarakan;</li> \n<li>Peraturan Daerah pembentukan badan hukum untuk Lembaga Penyiaran Publik Lokal;</li> \n<li>Susunan pengurus untuk membuktikan bahwa Direksi, Pengurus, dan/atau Badan Hukum Pelaku Usaha tidak ditetapkan dalam Daftar Hitam Penyelenggara;</li> \n<li>Stasiun pemancar dan peta lokasi stasiun pemancar, serta gambar peta wilayah jangkauan siaran dan wilayah layanan siarannya; dan</li> \n<li>Spesifikasi teknik dan sistem peralatan yang akan digunakan beserta diagram blok sistem konfigurasinya.</li> \n</ol>",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fcec19e9-4e12-5515-bd56-2ab69b9a3b51",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal penyelenggaraan layanan program siaran jasa penyiaran televisi digital dengan media terestrial, wajib melampirkan dokumen kerjasama dengan penyelenggara layanan multipleksing;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 1,
+       "SatuanJangkaWaktu": {
+        "id": "b6e7b15f-d205-48d1-87df-7649e0266a67",
+        "localization": {
+         "id": {
+          "uraian": "Tahun",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7879f622-c8c4-5430-8033-04d44b58391d",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan satelit asing, wajib memperoleh hak labuh satelit asing.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7e325ffa-5703-5cc1-a640-e5ed483dfb19",
+       "localization": {
+        "id": {
+         "uraian": "Dalam hal menggunakan spektrum frekuensi radio, wajib memperoleh izin penggunaan spektrum frekuensi radio (ISR);",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c06407af-5628-51d2-a79b-f6d7abe96647",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 2,
+       "SatuanJangkaWaktu": {
+        "id": "853e04cc-0343-4e1e-9934-a1572eecdfe6",
+        "localization": {
+         "id": {
+          "uraian": "Bulan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c7a393fa-46c6-5b8b-8301-f52789224693",
+       "localization": {
+        "id": {
+         "uraian": "Memperoleh surat keterangan laik operasi Penyiaran berdasarkan pelaksanaan Uji Laik Operasi Penyiaran;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "6e572929-7ef5-5f35-b71f-436651ad71bb",
+       "localization": {
+        "id": {
+         "uraian": "Membayar biaya izin penyelenggaraan penyiaran dalam jangka waktu 15 hari kerja sejak surat perintah pembayaran ditetapkan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "8c1060fb-76f8-5a7b-b6f9-c485af2cf255",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ace72cd0-d02f-4cc4-8e46-7e652750b060",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Penyelenggaraan Penyiaran Radio Komunitas"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "787ed249-e47e-5a1a-9d20-570e2e93bfa8",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3adefac6-0c8f-5fad-9f5b-7863f3cddd80",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d98a00ea-13b2-4b2f-b138-9298c95fbee3",
+    "kode": "059",
+    "localization": {
+     "id": {
+      "uraian": "Komunikasi dan Informatika",
+      "deskripsi": "Kementerian Komunikasi dan Informatika"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": []
+}

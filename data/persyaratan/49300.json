@@ -1,0 +1,1581 @@
+{
+ "kode": "49300",
+ "judul": "Transportasi Melalui Saluran Pipa",
+ "sumber": "https://oss.go.id/id/kbli/detail/df687b76-9a27-51f7-b3c1-e2dada1b3d2f",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "ccb0cc54-177a-53ba-ab6e-79519920bf05",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan Usaha Pengangkutan Minyak dan Gas Bumi Melalui Pipa",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "df687b76-9a27-51f7-b3c1-e2dada1b3d2f",
+    "localization": {
+     "id": {
+      "judul": "Transportasi Melalui Saluran Pipa",
+      "uraian": "Kelompok ini mencakup\n- transportasi minyak dan gas bumi (minyak bumi, bahan bakar minyak, hasil olahan dan gas bumi), cairan, air, lumpur, karbon dioksida (CO2), dan komoditas lainnya melalui saluran pipa;\n- transportasi gas alam melalui pipa dari produsen, kontraktor kontrak kerja sama, atau kilang pengolahan ke sistem distribusi lokal;\n- transportasi karbon melalui pipa untuk kegiatan injeksi karbon di formasi geologi.\nKelompok ini juga mencakup\n- distribusi bahan bakar tanpa karbon sebagai pembawa energi, seperti hidrogen, amonia, dan senyawa lainnya, menggunakan saluran pipa;\n- pengoperasian gardu pompa untuk transportasi melalui saluran pipa.\nKelompok ini tidak mencakup\n- penyaluran/distribusi bahan bakar gas alam atau olahan pabrik, uap, atau air yang dilakukan produsen sendiri ke lokasi pengguna akhir melalui saluran pipa lokal atau regional, lihat subgolongan 3520, 3530, dan 3600;\n- penyaluran/distribusi air menggunakan truk, lihat subgolongan 3600;\n- transportasi cairan dan lain-lain menggunakan truk, lihat subgolongan 4923."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "5f79fe10-284f-5e8c-9085-696971140efd",
+     "kode": "49300-02-01",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "8b2a14fa-d123-5eab-a9c1-58c535555b1d",
+       "localization": {
+        "id": {
+         "uraian": "A. Kegiatan Usaha Pengangkutan Gas Bumi Melalui Pipa",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0ec39b17-4370-5ac9-8723-5187b3172711",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan administratif Izin Usaha Sementara/ Izin Usaha/ Perpanjangan/ Penyesuaian Izin Usaha: a. Surat Permohonan b. Daftar Penerima Manfaat (Beneficial Ownership) c. Identitas dan Surat Kuasa Narahubung d. Surat Pernyataan tertulis diatas materai mengenai: 1) Kesanggupan Badan Usaha memenuhi aspek keselamatan, kesehatan kerja dan pengelolaan lingkungan hidup 2) Kesanggupan memenuhi kewajiban Badan Usaha 3) Kesanggupan Badan Usaha memenuhi ketentuan peraturan perundang undangan 4) Kesediaan dilakukan audit kepatuhan terhadap ketentuan peraturan perundang undangan 5) Kesanggupan Badan Usaha menjamin dan bertanggung jawab bahwa sarana dan fasilitas yang dimiliki/ dikuasai layak beroperasi dan mampu dijalankan sesuai dengan kaidah keteknikan yang baik selama masa operasi 6) Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain 7) Dokumen persyaratan dan ketera-ngan/ pernyataan yang diberikan adalah benar adanya dan apabila dikemudian hari terbukti tidak benar akan dicabut izin usahanya sesuai dengan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7e602a7d-199a-56c5-8f3d-45ec7cd82397",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan teknis Izin Usaha Sementara/ Perpanjangan Izin Usaha Sementara / Penyesuaian Izin Usaha Sementara a. Studi Kelayakan b. Surat Penetapan Pemenang Lelang Ruas Transmisi /WJD oleh BPH Migas (jika ada) c. Dokumen Penunjukan pembangunan dan/atau surat penugasan dari Pemerintah atas ruas pada wilayah (Kepmen) atas ruas pipa transmisi pada suatu wilayah (jika ada) d. Hak Khusus dari Badan Pengatur Hilir Migas e. Kesepakatan awal pengangkutan gas bumi dengan calon shipper (dapat berupa HoA/MoU / Gas Transport Agreement (GTA)) f. Rencana pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Gas Bumi, yang meliputi antara lain teknologi yang digunakan, jalur, dimensi, kapasitas, right of way pipa serta sarana dan fasilitas selain pipa dan data titik koordinat berupa Data Georeference Standard Datum WGS84 g. SK Izin Usaha Sementara awal untuk permohonan perpanjangan Izin Usaha Sementara (apabila ada) h. Jaminan kecukupan pendanaan, yang dibuktikan dengan : 1) Laporan keuangan 3 (tiga) tahun terakhir 2) Dokumen kesepakatan dengan pihak lain untuk nominal tertentu atau 3) Surat keterangan dari bank umum yang berkedudukan di Indonesia, yang menerangkan bahwa Badan Usaha memiliki kemampuan pendanaan dengan nominal tertentu",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c0bb9ffd-8be1-5bfc-83b0-4fdba2108cda",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan teknis Izin Usaha/Perpanjangan/Penye-suaian Izin Usaha: a. Studi Kelayakan b. Berita Acara Pemeriksaan Keselamatan Instalasi dan Peralatan terkait Fasilitas dan/atau Sarana yang ditandatangani oleh Petugas Direktorat Teknik dan Lingkungan Migas/ PLO/ COI yang masih berlaku/ sesuai ketentuan peraturan perundang undangan c. Dokumen Perjanjian antara transporter dengan shipper/ Gas Transport Agreement (GTA) d. Bukti kepemilikan pipa Dalam hal pembangunan pipa dilakukan melalui APBN maka persyaratan kepemilikan dapat diganti dengan dokumen surat penugasan untuk pembangunan dan/atau pengoperasian pipa dimaksud dan/atau kontrak kerjasama penunjukan mitra dari Badan Usaha atau lembaga yang mendapat penugasan, Berita Acara Serah Terima Barang Negara e. Surat Penetapan Pemenang Lelang Ruas Transmisi /WJD oleh BPH Migas (jika ada) f. Dokumen Penunjukan pembangunan dan/ atau surat penugasan dari Pemerintah atas ruas pada wilayah (Kepmen) (jika ada) g. Hak Khusus dari Badan Pengatur Hilir Migas B. Kegiatan Usaha Pengangkutan Minyak Bumi/BBM/ Hasil Olahan Melalui Pipa",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "59af6944-e241-5230-be49-54824b357a8d",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Administratif a. Surat Permohonan b. Daftar Penerima Manfaat (Beneficial Ownership) c. Identitas dan Surat Kuasa Narahubung d. Surat Pernyataan tertulis diatas materai mengenai: 1) Kesanggupan Badan Usaha memenuhi aspek keselamatan, kesehatan kerja dan pengelolaan lingkungan hidup 2) Kesanggupan memenuhi kewajiban Badan Usaha 3) Kesanggupan Badan Usaha memenuhi ketentuan peraturan perundang undangan 4) Kesediaan dilakukan audit kepatuhan terhadap ketentuan peraturan perundang undangan 5) Kesanggupan Badan Usaha menjamin dan bertanggung jawab bahwa sarana dan fasilitas yang dimiliki/ dikuasai layak beroperasi dan mampu dijalankan sesuai dengan kaidah keteknikan yang baik selama masa operasi 6) Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain 7) Dokumen persyaratan dan ketera-ngan/ pernyataan yang diberikan adalah benar adanya dan apabila dikemudian hari terbukti tidak benar akan dicabut Izin Usahanya sesuai dengan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "275f3f0b-1862-517c-a9df-fad2b95c379b",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Teknis (Izin Usaha Sementara) a. Studi Kelayakan b. Kesepakatan awal (MoU atau HoA) atas pengangkutan Minyak Bumi/BBM/Hasil Olahan c. Rencana pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Minyak Bumi/BBM/Hasil Olahan, yang meliputi antara lain dimensi (panjang, diameter, kapasitas), jenis komoditas yang diangkut, dan data titik koordinat berupa Data Georeference Standard Datum WGS84 d. SK Izin Usaha Sementara dan/atau Izin Usaha/ Penyesuaian/ Perpanjangan (apabila ada) e. Jaminan kecukupan pendanaan, yang dibuktikan dengan: 1) Laporan keuangan 3 (tiga) tahun terakhir yang sudah diaudit 2) Dokumen kesepakatan dengan pihak lain untuk pendanaan (men-cantum-kan nominal tertentu) atau 3) Surat keterangan dari bank umum yang berkedudukan di Indo-nesia, yang menerangkan bahwa Badan Usaha memiliki kemampuan pendanaan dengan nominal tertentu",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fdcf35dc-37df-5b08-b42e-f33bc91d3e07",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Teknis (Izin Usaha/ Perpanjangan/ Penyesuaian) a. Studi Kelayakan b. Persetujuan Kesesuaian Kegiatan Pemanfaatan Ruang atau Persetujuan Pemerintah/ instansi yang berwenang sesuai ketentuan yang berlaku atau pengelola kawasan yang berwenang mengenai lokasi untuk pembangunan fasilitas dan sarana c. Pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Minyak Bumi/ BBM/Hasil Olahan yang meliputi antara lain dimensi (panjang, diameter, kapasitas), jenis komoditas yang diangkut, dan data titik koordinat berupa Data Georeference Standard Datum WGS84 d. Persetujuan Lingkungan e. Berita Acara Pemeriksaan Keselamatan Instalasi dan Peralatan terkait Fasilitas dan/atau Sarana yang ditandatangani oleh Petugas Direktorat Teknik dan Lingkungan Migas/ PLO yang masih berlaku/ sesuai ketentuan peraturan perundang undangan f. Dokumen Perjanjian antara transporter dengan shipper g. SK Izin Usaha Sementara dan/atau Izin Usaha/ Penyesuai-an/Perpanjangan (apabila ada)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "af750fe7-33e9-59fe-9ea7-c47150261be8",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kepada Menteri melalui Direktur Jenderal Minyak dan Gas Bumi mengenai kegiatannya setiap 1 (satu) bulan sekali atau sewaktu - waktu apabila diperlukan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b2f6c0eb-16ba-5b42-912d-d61cecfcc2ff",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi perizinan yang ditetapkan oleh Instansi terkait sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "dc802134-2871-5f20-a2ef-3706823ce0b0",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kewajiban yang tercantum dalam Izin Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0b885cbd-7016-5c6a-bce4-4b56af451d4b",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan instalasi dan peralatan sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "599a497f-9f67-5f18-938e-334306b74c9b",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin dan bertanggung jawab atas penggunaan instalasi peralatan dan keakuratan sistem alat ukur yang digunakan yang memenuhi standar sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f128c39a-dc11-53cd-b8d2-025c69166173",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu produk atau komoditas sesuai dengan standar yang ditetapkan oleh Direktur Jenderal",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e08e9a93-70f0-5b77-9acb-7973beda979a",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan dan kesehatan kerja, pengelolaan lingkungan hidup serta pengembangan masyarakat setempat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "86e5acfb-ee82-5407-a3df-aa9f6948ff14",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penugasan Menteri dalam rangka penyediaan cadangan Bahan Bakar Minyak dan Bahan Bakar Gas Nasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "92620dfe-3343-54c9-aeb1-d90141d5ba45",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan dan/atau menyampaikan permohonan penyesuaian Izin apabila terdapat perubahan data administratif dan teknis kepada Direktur Jenderal Minyak dan Gas Bumi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "73f01da5-8d97-5ec8-8ded-35073593b22d",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c4e1290b-221b-5718-a94a-8212e6267a1f",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Pengangkutan Migas"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "eee9d405-9a48-5388-b59f-7016588fd518",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "5afc96f9-e5aa-5d84-8ba9-613cd8473a12",
+     "kode": "49300-03-02",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "0c9f27e5-124a-54ef-9c58-d92cdc72a6c4",
+       "localization": {
+        "id": {
+         "uraian": "A. Kegiatan Usaha Pengangkutan Gas Bumi Melalui Pipa",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9f5d0896-bbb6-5206-9711-0eff8722a5db",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan administratif Izin Usaha Sementara/ Izin Usaha/ Perpanjangan/ Penyesuaian Izin Usaha: a. Surat Permohonan b. Daftar Penerima Manfaat (Beneficial Ownership) c. Identitas dan Surat Kuasa Narahubung d. Surat Pernyataan tertulis diatas materai mengenai: 1) Kesanggupan Badan Usaha memenuhi aspek keselamatan, kesehatan kerja dan pengelolaan lingkungan hidup 2) Kesanggupan memenuhi kewajiban Badan Usaha 3) Kesanggupan Badan Usaha memenuhi ketentuan peraturan perundang undangan 4) Kesediaan dilakukan audit kepatuhan terhadap ketentuan peraturan perundang undangan 5) Kesanggupan Badan Usaha menjamin dan bertanggung jawab bahwa sarana dan fasilitas yang dimiliki/ dikuasai layak beroperasi dan mampu dijalankan sesuai dengan kaidah keteknikan yang baik selama masa operasi 6) Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain 7) Dokumen persyaratan dan ketera-ngan/ pernyataan yang diberikan adalah benar adanya dan apabila dikemudian hari terbukti tidak benar akan dicabut izin usahanya sesuai dengan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c955289c-d592-5d5f-bf45-acd629c048df",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan teknis Izin Usaha Sementara/ Perpanjangan Izin Usaha Sementara / Penyesuaian Izin Usaha Sementara a. Studi Kelayakan b. Surat Penetapan Pemenang Lelang Ruas Transmisi /WJD oleh BPH Migas (jika ada) c. Dokumen Penunjukan pembangunan dan/atau surat penugasan dari Pemerintah atas ruas pada wilayah (Kepmen) atas ruas pipa transmisi pada suatu wilayah (jika ada) d. Hak Khusus dari Badan Pengatur Hilir Migas e. Kesepakatan awal pengangkutan gas bumi dengan calon shipper (dapat berupa HoA/MoU / Gas Transport Agreement (GTA)) f. Rencana pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Gas Bumi, yang meliputi antara lain teknologi yang digunakan, jalur, dimensi, kapasitas, right of way pipa serta sarana dan fasilitas selain pipa dan data titik koordinat berupa Data Georeference Standard Datum WGS84 g. SK Izin Usaha Sementara awal untuk permohonan perpanjangan Izin Usaha Sementara (apabila ada) h. Jaminan kecukupan pendanaan, yang dibuktikan dengan : 1) Laporan keuangan 3 (tiga) tahun terakhir 2) Dokumen kesepakatan dengan pihak lain untuk nominal tertentu atau 3) Surat keterangan dari bank umum yang berkedudukan di Indonesia, yang menerangkan bahwa Badan Usaha memiliki kemampuan pendanaan dengan nominal tertentu",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "38e15f30-6258-5a72-b387-1f1f9d305307",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan teknis Izin Usaha/Perpanjangan/Penye-suaian Izin Usaha: a. Studi Kelayakan b. Berita Acara Pemeriksaan Keselamatan Instalasi dan Peralatan terkait Fasilitas dan/atau Sarana yang ditandatangani oleh Petugas Direktorat Teknik dan Lingkungan Migas/ PLO/ COI yang masih berlaku/ sesuai ketentuan peraturan perundang undangan c. Dokumen Perjanjian antara transporter dengan shipper/ Gas Transport Agreement (GTA) d. Bukti kepemilikan pipa Dalam hal pembangunan pipa dilakukan melalui APBN maka persyaratan kepemilikan dapat diganti dengan dokumen surat penugasan untuk pembangunan dan/atau pengoperasian pipa dimaksud dan/atau kontrak kerjasama penunjukan mitra dari Badan Usaha atau lembaga yang mendapat penugasan, Berita Acara Serah Terima Barang Negara e. Surat Penetapan Pemenang Lelang Ruas Transmisi /WJD oleh BPH Migas (jika ada) f. Dokumen Penunjukan pembangunan dan/ atau surat penugasan dari Pemerintah atas ruas pada wilayah (Kepmen) (jika ada) g. Hak Khusus dari Badan Pengatur Hilir Migas B. Kegiatan Usaha Pengangkutan Minyak Bumi/BBM/ Hasil Olahan Melalui Pipa",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "dc40d1cc-a0e2-5f18-9b96-78e6aaf7b217",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Administratif a. Surat Permohonan b. Daftar Penerima Manfaat (Beneficial Ownership) c. Identitas dan Surat Kuasa Narahubung d. Surat Pernyataan tertulis diatas materai mengenai: 1) Kesanggupan Badan Usaha memenuhi aspek keselamatan, kesehatan kerja dan pengelolaan lingkungan hidup 2) Kesanggupan memenuhi kewajiban Badan Usaha 3) Kesanggupan Badan Usaha memenuhi ketentuan peraturan perundang undangan 4) Kesediaan dilakukan audit kepatuhan terhadap ketentuan peraturan perundang undangan 5) Kesanggupan Badan Usaha menjamin dan bertanggung jawab bahwa sarana dan fasilitas yang dimiliki/ dikuasai layak beroperasi dan mampu dijalankan sesuai dengan kaidah keteknikan yang baik selama masa operasi 6) Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain 7) Dokumen persyaratan dan ketera-ngan/ pernyataan yang diberikan adalah benar adanya dan apabila dikemudian hari terbukti tidak benar akan dicabut Izin Usahanya sesuai dengan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3df7ad20-c981-5807-a606-ba60566b7fe8",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Teknis (Izin Usaha Sementara) a. Studi Kelayakan b. Kesepakatan awal (MoU atau HoA) atas pengangkutan Minyak Bumi/BBM/Hasil Olahan c. Rencana pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Minyak Bumi/BBM/Hasil Olahan, yang meliputi antara lain dimensi (panjang, diameter, kapasitas), jenis komoditas yang diangkut, dan data titik koordinat berupa Data Georeference Standard Datum WGS84 d. SK Izin Usaha Sementara dan/atau Izin Usaha/ Penyesuaian/ Perpanjangan (apabila ada) e. Jaminan kecukupan pendanaan, yang dibuktikan dengan: 1) Laporan keuangan 3 (tiga) tahun terakhir yang sudah diaudit 2) Dokumen kesepakatan dengan pihak lain untuk pendanaan (men-cantum-kan nominal tertentu) atau 3) Surat keterangan dari bank umum yang berkedudukan di Indo-nesia, yang menerangkan bahwa Badan Usaha memiliki kemampuan pendanaan dengan nominal tertentu",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3d3c6fc6-747a-5002-960c-36c84ff2ea78",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Teknis (Izin Usaha/ Perpanjangan/ Penyesuaian) a. Studi Kelayakan b. Persetujuan Kesesuaian Kegiatan Pemanfaatan Ruang atau Persetujuan Pemerintah/ instansi yang berwenang sesuai ketentuan yang berlaku atau pengelola kawasan yang berwenang mengenai lokasi untuk pembangunan fasilitas dan sarana c. Pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Minyak Bumi/ BBM/Hasil Olahan yang meliputi antara lain dimensi (panjang, diameter, kapasitas), jenis komoditas yang diangkut, dan data titik koordinat berupa Data Georeference Standard Datum WGS84 d. Persetujuan Lingkungan e. Berita Acara Pemeriksaan Keselamatan Instalasi dan Peralatan terkait Fasilitas dan/atau Sarana yang ditandatangani oleh Petugas Direktorat Teknik dan Lingkungan Migas/ PLO yang masih berlaku/ sesuai ketentuan peraturan perundang undangan f. Dokumen Perjanjian antara transporter dengan shipper g. SK Izin Usaha Sementara dan/atau Izin Usaha/ Penyesuai-an/Perpanjangan (apabila ada)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "03e4b77c-2610-5ee9-9aa7-2fe1f7e0b6eb",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penugasan Menteri dalam rangka penyediaan cadangan Bahan Bakar Minyak dan Bahan Bakar Gas Nasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fbfaf23c-f3d2-532d-bbe4-aa1c00d87609",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin dan bertanggung jawab atas penggunaan instalasi peralatan dan keakuratan sistem alat ukur yang digunakan yang memenuhi standar sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9113ab7a-5edc-532e-b9b1-5b5ca604a9c2",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu produk atau komoditas sesuai dengan standar yang ditetapkan oleh Direktur Jenderal",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d8b2b50b-09be-59de-9995-ae5740f5dca6",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan dan kesehatan kerja, pengelolaan lingkungan hidup serta pengembangan masyarakat setempat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4693ddab-9bf3-58c2-bd04-93faf4823208",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan dan/atau menyampaikan permohonan penyesuaian Izin apabila terdapat perubahan data administratif dan teknis kepada Direktur Jenderal Minyak dan Gas Bumi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fa2e1403-0e5a-5d84-86e5-77aabd02a8ab",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kepada Menteri melalui Direktur Jenderal Minyak dan Gas Bumi mengenai kegiatannya setiap 1 (satu) bulan sekali atau sewaktu - waktu apabila diperlukan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "925d3e42-8f6d-5aec-bad8-cee5d81d0b2e",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi perizinan yang ditetapkan oleh Instansi terkait sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c3d2b2a2-8726-5258-8253-6cfccea1a50a",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kewajiban yang tercantum dalam Izin Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c99b5ace-273b-57bc-9f60-0fd859df0e3f",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan instalasi dan peralatan sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "bc83ad2b-54d3-5c5e-ab9b-319459d8a166",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c4e1290b-221b-5718-a94a-8212e6267a1f",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Pengangkutan Migas"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "5fcf3a9d-3710-5520-bcd5-6ed34d35f8e0",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "8c7d8b8d-8756-5e76-bf1d-1ab52715a741",
+     "kode": "49300-04-03",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "1ae1ecf3-9d95-57d4-9432-e82ffe5d4227",
+       "localization": {
+        "id": {
+         "uraian": "A. Kegiatan Usaha Pengangkutan Gas Bumi Melalui Pipa",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9533399b-d419-5b09-8506-bef3456f3e18",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan administratif Izin Usaha Sementara/ Izin Usaha/ Perpanjangan/ Penyesuaian Izin Usaha: a. Surat Permohonan b. Daftar Penerima Manfaat (Beneficial Ownership) c. Identitas dan Surat Kuasa Narahubung d. Surat Pernyataan tertulis diatas materai mengenai: 1) Kesanggupan Badan Usaha memenuhi aspek keselamatan, kesehatan kerja dan pengelolaan lingkungan hidup 2) Kesanggupan memenuhi kewajiban Badan Usaha 3) Kesanggupan Badan Usaha memenuhi ketentuan peraturan perundang undangan 4) Kesediaan dilakukan audit kepatuhan terhadap ketentuan peraturan perundang undangan 5) Kesanggupan Badan Usaha menjamin dan bertanggung jawab bahwa sarana dan fasilitas yang dimiliki/ dikuasai layak beroperasi dan mampu dijalankan sesuai dengan kaidah keteknikan yang baik selama masa operasi 6) Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain 7) Dokumen persyaratan dan ketera-ngan/ pernyataan yang diberikan adalah benar adanya dan apabila dikemudian hari terbukti tidak benar akan dicabut izin usahanya sesuai dengan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "da5310d2-a573-530b-a589-59f3c607cae9",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan teknis Izin Usaha Sementara/ Perpanjangan Izin Usaha Sementara / Penyesuaian Izin Usaha Sementara a. Studi Kelayakan b. Surat Penetapan Pemenang Lelang Ruas Transmisi /WJD oleh BPH Migas (jika ada) c. Dokumen Penunjukan pembangunan dan/atau surat penugasan dari Pemerintah atas ruas pada wilayah (Kepmen) atas ruas pipa transmisi pada suatu wilayah (jika ada) d. Hak Khusus dari Badan Pengatur Hilir Migas e. Kesepakatan awal pengangkutan gas bumi dengan calon shipper (dapat berupa HoA/MoU / Gas Transport Agreement (GTA)) f. Rencana pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Gas Bumi, yang meliputi antara lain teknologi yang digunakan, jalur, dimensi, kapasitas, right of way pipa serta sarana dan fasilitas selain pipa dan data titik koordinat berupa Data Georeference Standard Datum WGS84 g. SK Izin Usaha Sementara awal untuk permohonan perpanjangan Izin Usaha Sementara (apabila ada) h. Jaminan kecukupan pendanaan, yang dibuktikan dengan : 1) Laporan keuangan 3 (tiga) tahun terakhir 2) Dokumen kesepakatan dengan pihak lain untuk nominal tertentu atau 3) Surat keterangan dari bank umum yang berkedudukan di Indonesia, yang menerangkan bahwa Badan Usaha memiliki kemampuan pendanaan dengan nominal tertentu",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8671c322-9da1-592f-bf83-0c300af1936f",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan teknis Izin Usaha/Perpanjangan/Penye-suaian Izin Usaha: a. Studi Kelayakan b. Berita Acara Pemeriksaan Keselamatan Instalasi dan Peralatan terkait Fasilitas dan/atau Sarana yang ditandatangani oleh Petugas Direktorat Teknik dan Lingkungan Migas/ PLO/ COI yang masih berlaku/ sesuai ketentuan peraturan perundang undangan c. Dokumen Perjanjian antara transporter dengan shipper/ Gas Transport Agreement (GTA) d. Bukti kepemilikan pipa Dalam hal pembangunan pipa dilakukan melalui APBN maka persyaratan kepemilikan dapat diganti dengan dokumen surat penugasan untuk pembangunan dan/atau pengoperasian pipa dimaksud dan/atau kontrak kerjasama penunjukan mitra dari Badan Usaha atau lembaga yang mendapat penugasan, Berita Acara Serah Terima Barang Negara e. Surat Penetapan Pemenang Lelang Ruas Transmisi /WJD oleh BPH Migas (jika ada) f. Dokumen Penunjukan pembangunan dan/ atau surat penugasan dari Pemerintah atas ruas pada wilayah (Kepmen) (jika ada) g. Hak Khusus dari Badan Pengatur Hilir Migas B. Kegiatan Usaha Pengangkutan Minyak Bumi/BBM/ Hasil Olahan Melalui Pipa",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8a24b473-37bd-5354-9b81-b8c1a8779fd5",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Administratif a. Surat Permohonan b. Daftar Penerima Manfaat (Beneficial Ownership) c. Identitas dan Surat Kuasa Narahubung d. Surat Pernyataan tertulis diatas materai mengenai: 1) Kesanggupan Badan Usaha memenuhi aspek keselamatan, kesehatan kerja dan pengelolaan lingkungan hidup 2) Kesanggupan memenuhi kewajiban Badan Usaha 3) Kesanggupan Badan Usaha memenuhi ketentuan peraturan perundang undangan 4) Kesediaan dilakukan audit kepatuhan terhadap ketentuan peraturan perundang undangan 5) Kesanggupan Badan Usaha menjamin dan bertanggung jawab bahwa sarana dan fasilitas yang dimiliki/ dikuasai layak beroperasi dan mampu dijalankan sesuai dengan kaidah keteknikan yang baik selama masa operasi 6) Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain 7) Dokumen persyaratan dan ketera-ngan/ pernyataan yang diberikan adalah benar adanya dan apabila dikemudian hari terbukti tidak benar akan dicabut Izin Usahanya sesuai dengan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0cd0c651-1435-5045-a5b6-96dac8a4c77a",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Teknis (Izin Usaha Sementara) a. Studi Kelayakan b. Kesepakatan awal (MoU atau HoA) atas pengangkutan Minyak Bumi/BBM/Hasil Olahan c. Rencana pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Minyak Bumi/BBM/Hasil Olahan, yang meliputi antara lain dimensi (panjang, diameter, kapasitas), jenis komoditas yang diangkut, dan data titik koordinat berupa Data Georeference Standard Datum WGS84 d. SK Izin Usaha Sementara dan/atau Izin Usaha/ Penyesuaian/ Perpanjangan (apabila ada) e. Jaminan kecukupan pendanaan, yang dibuktikan dengan: 1) Laporan keuangan 3 (tiga) tahun terakhir yang sudah diaudit 2) Dokumen kesepakatan dengan pihak lain untuk pendanaan (men-cantum-kan nominal tertentu) atau 3) Surat keterangan dari bank umum yang berkedudukan di Indo-nesia, yang menerangkan bahwa Badan Usaha memiliki kemampuan pendanaan dengan nominal tertentu",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f8f63fd6-8a83-5265-bdb6-4cdb231a7faf",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan Teknis (Izin Usaha/ Perpanjangan/ Penyesuaian) a. Studi Kelayakan b. Persetujuan Kesesuaian Kegiatan Pemanfaatan Ruang atau Persetujuan Pemerintah/ instansi yang berwenang sesuai ketentuan yang berlaku atau pengelola kawasan yang berwenang mengenai lokasi untuk pembangunan fasilitas dan sarana c. Pemanfaatan atau pembangunan sarana dan fasilitas Pengangkutan Minyak Bumi/ BBM/Hasil Olahan yang meliputi antara lain dimensi (panjang, diameter, kapasitas), jenis komoditas yang diangkut, dan data titik koordinat berupa Data Georeference Standard Datum WGS84 d. Persetujuan Lingkungan e. Berita Acara Pemeriksaan Keselamatan Instalasi dan Peralatan terkait Fasilitas dan/atau Sarana yang ditandatangani oleh Petugas Direktorat Teknik dan Lingkungan Migas/ PLO yang masih berlaku/ sesuai ketentuan peraturan perundang undangan f. Dokumen Perjanjian antara transporter dengan shipper g. SK Izin Usaha Sementara dan/atau Izin Usaha/ Penyesuai-an/Perpanjangan (apabila ada)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "3cb80e4a-a8ac-5999-9b3d-ab805ea378d4",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin dan bertanggung jawab atas penggunaan instalasi peralatan dan keakuratan sistem alat ukur yang digunakan yang memenuhi standar sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e0dc658d-6ce6-57ff-98a9-23d7a502eb58",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu produk atau komoditas sesuai dengan standar yang ditetapkan oleh Direktur Jenderal",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2029d7e9-3535-51e8-8e4f-02b52e9a8cfd",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan dan kesehatan kerja, pengelolaan lingkungan hidup serta pengembangan masyarakat setempat",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "bb66d89c-43c1-51ff-986a-7f9bc9748160",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan penugasan Menteri dalam rangka penyediaan cadangan Bahan Bakar Minyak dan Bahan Bakar Gas Nasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "87cb9982-2568-5aa8-9ae5-5c220c52f941",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan dan/atau menyampaikan permohonan penyesuaian Izin apabila terdapat perubahan data administratif dan teknis kepada Direktur Jenderal Minyak dan Gas Bumi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a7f27114-523a-582c-90e1-f0df7beb3779",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kepada Menteri melalui Direktur Jenderal Minyak dan Gas Bumi mengenai kegiatannya setiap 1 (satu) bulan sekali atau sewaktu - waktu apabila diperlukan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7d6926ed-b03d-5b0f-abc9-fb365c1e450a",
+       "localization": {
+        "id": {
+         "uraian": "Memenuhi perizinan yang ditetapkan oleh Instansi terkait sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e66ae241-d9b0-535b-b2e5-b0fcabe496b5",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kewajiban yang tercantum dalam Izin Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8821e2b6-6907-5690-8abb-6968f5b959c3",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan instalasi dan peralatan sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "0b6cc126-c4d5-589c-a585-4a3334dbba8d",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "c4e1290b-221b-5718-a94a-8212e6267a1f",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Pengangkutan Migas"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "48a151f6-7448-5153-a2f5-b9937ea51d36",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cb01058a-35b0-50b4-8f56-27ed614ba80a",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "89e00198-abb8-56fb-9df5-d0b1d915c88e",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan Usaha Pengangkutan Karbon melalui Pipa",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "df687b76-9a27-51f7-b3c1-e2dada1b3d2f",
+    "localization": {
+     "id": {
+      "judul": "Transportasi Melalui Saluran Pipa",
+      "uraian": "Kelompok ini mencakup\n- transportasi minyak dan gas bumi (minyak bumi, bahan bakar minyak, hasil olahan dan gas bumi), cairan, air, lumpur, karbon dioksida (CO2), dan komoditas lainnya melalui saluran pipa;\n- transportasi gas alam melalui pipa dari produsen, kontraktor kontrak kerja sama, atau kilang pengolahan ke sistem distribusi lokal;\n- transportasi karbon melalui pipa untuk kegiatan injeksi karbon di formasi geologi.\nKelompok ini juga mencakup\n- distribusi bahan bakar tanpa karbon sebagai pembawa energi, seperti hidrogen, amonia, dan senyawa lainnya, menggunakan saluran pipa;\n- pengoperasian gardu pompa untuk transportasi melalui saluran pipa.\nKelompok ini tidak mencakup\n- penyaluran/distribusi bahan bakar gas alam atau olahan pabrik, uap, atau air yang dilakukan produsen sendiri ke lokasi pengguna akhir melalui saluran pipa lokal atau regional, lihat subgolongan 3520, 3530, dan 3600;\n- penyaluran/distribusi air menggunakan truk, lihat subgolongan 3600;\n- transportasi cairan dan lain-lain menggunakan truk, lihat subgolongan 4923."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "bb3afa97-1f6f-58ef-8c21-1822749b2068",
+     "kode": "49300-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "aa0a7747-9314-5e82-9ffe-4e3364d8f9be",
+       "localization": {
+        "id": {
+         "uraian": "Persyaratan administratif berupa Pemilik Manfaat (Beneficial Ownership)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "b4a3c7f5-d788-5f0f-9c1f-b6e2763b29e9",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin dan bertanggung jawab atas penggunaan instalasi dan peralatan serta keakuratan sistem alat ukur yang digunakan yang memenuhi standar sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8dc2d631-040f-5754-ba57-395ba8e4cb03",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin mutu produk atau komoditas sesuai dengan standar yang ditetapkan oleh Direktur Jenderal Minyak dan Gas Bumi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "60e58664-d4e8-5542-9225-a502d4bcaa7c",
+       "localization": {
+        "id": {
+         "uraian": "Menjamin keselamatan dan kesehatan kerja, serta pengelolaan lingkungan hidup",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "90aaf96d-0a79-55ea-8b44-8eca09673303",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan kepada Menteri melalui Direktur Jenderal Minyak dan Gas Bumi mengenai kegiatannya setiap 1 (satu) bulan sekali atau sewaktu waktu apabila diperlukan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a7174a8a-28a3-5999-8304-2c9daf1b2481",
+       "localization": {
+        "id": {
+         "uraian": "Menyediakan asuransi yang minimal meliputi perlindungan atas kerusakan fasilitas, pekerja, kerusakan lingkungan, pembongkaran akibat kecelakaan dengan coverage yang wajar berdasarkan paparan risiko dan biaya",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fc5d29e0-ce0c-56d1-b89e-92656c537214",
+       "localization": {
+        "id": {
+         "uraian": "Mengutamakan pemanfaatan barang dan jasa yang diproduksi di Indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "71b80672-3af1-5aa4-bd40-4bfb472fedde",
+       "localization": {
+        "id": {
+         "uraian": "Melaksanakan kewajiban penanganan kebocoran dalam transportasi Karbon sesuai dengan ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0698ffb3-3399-5a73-862c-dadcc3a8e0ac",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan dan/atau menyampaikan permohonan penyesuaian izin apabila terdapat perubahan data dan teknis",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "381576cf-5550-550b-82fe-bc3d7398aa27",
+       "localization": {
+        "id": {
+         "uraian": "Mematuhi ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "7a9a10dd-ac62-5213-9bbb-061b93d5fc5d",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "67d574a2-55e0-4b2d-9324-4d688fe3433d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Transportasi Karbon Melalui Pipa"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d65a7845-fc1b-5aad-9387-710261eaeb79",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4fdafbb3-17bf-54c8-8839-fdb60fa876ff",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "9bfbdb9f-4636-4d4b-a9a0-f35bba416511",
+   "kode": "020000000050",
+   "nama": "Persetujuan Layak Operasi"
+  }
+ ]
+}

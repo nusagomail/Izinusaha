@@ -1,0 +1,2177 @@
+{
+ "kode": "52226",
+ "judul": "Aktivitas Aktivitas Penyelamatan Kapal dan Muatannya",
+ "sumber": "https://oss.go.id/id/kbli/detail/16a46d11-a6fd-512b-9992-cc12b6322223",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "7d4db066-fc8e-5097-a9fe-f7a8a52772e1",
+   "localization": {
+    "id": {
+     "uraian": "Salvage",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "16a46d11-a6fd-512b-9992-cc12b6322223",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Aktivitas Penyelamatan Kapal dan Muatannya",
+      "uraian": "Kelompok ini mencakup\naktivitas pencarian, penyelamatan, penyelaman, pemindahan, atau pengangkatan kapal/muatan yang mengalami kecelakaan atau dalam kondisi bahaya diperairan,, baik yang memiliki status cagar budaya, objek diduga cagar budaya, maupun benda selain objek diduga cagar budaya.\nKelompok ini tidak mencakup\n- konstruksi dan pengerukan jalur perairan, lihat subgolongan 4291;\n- konstruksi kabel dalam air atau pipa dalam air, lihat golongan 422, 429;\n- penanganan bongkar muat barang, lihat kelompok 52240."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "a0c5e8d9-18e0-468b-84f7-cf6c61704c09",
+      "localization": {
+       "id": {
+        "uraian": "<p>Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, berlaku ketentuan kegiatan dilakukan oleh Badan Usaha yang didirikan khusus (single purpose). Hal ini berdasarkan Peraturan Pemerintah Nomor 31 Tahun 2021 tentang Penyelenggaraan Bidang Pelayaran dan Peraturan Menteri Perhubungan Nomor PM 12 Tahun 2021 tentang Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "897d878e-f74d-5f67-936c-a02db6b0ea71",
+     "kode": "52226-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "9ea107dc-2d81-5375-9794-0e2fee0da1c7",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki 1 (satu) orang tenaga ahli yang memiliki kemampuan merencanakan dan melaksanakan salvage dan/ atau pekerjaan bawah air",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ff75a25b-241a-5b83-92de-7106288eea0c",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki paling sedikit 1 (satu) tim penyelam yang terdiri atas 4 (empat) orang tenaga penyelam yang memiliki kompetensi dan sertifikat yang relevan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3327f366-1c2e-5539-93ca-86d6e971683b",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki peralatan kerja yang terdiri atas: a. 1 (satu) set alat las dan potong bawah air b. 1 (satu) set pompa salvage dan/ atau pekerjaan bawah air c. 1 (satu) set alat survei d. 1 (satu) set kompresor selam tekanan rendah dan e. 1 (satu) set kompresor selam tekanan tinggi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c4f04edf-518d-5c79-ae0b-df5b888bfde6",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki 4 (empat) set alat selam self contained underwater breathing apparatus (scuba) atau 1 (satu) set alat selam surface supplied breathing apparatus (ssba)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "10c045da-dc92-5bd5-81af-184405fd0f5c",
+       "localization": {
+        "id": {
+         "uraian": "Untuk kegiatan salvage memiliki paling sedikit 1 (satu) unit kapal kerja jenis crane barge atau tugboat berbendera Indonesia dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "4fa32af6-5572-5e59-bd6c-c9578dd186c3",
+       "localization": {
+        "id": {
+         "uraian": "Untuk kegiatan pekerjaan bawah air memiliki paling sedikit 1 (satu) unit kapal kerja jenis pipe cable laying barge vessel atau tug boat berbendera indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "6fedd01a-a4c6-5a24-84ba-93b417160a89",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan kegiatan operasional secara terusmenerus sesuai standar usaha salvage dan pekerjaan bawah air",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "457d8ea2-081b-5c1e-8404-04cde9e2363f",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan hasil kegiatan kepada direktur jenderal",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "09e86830-b1e4-5649-901a-4bf52cd74be6",
+       "localization": {
+        "id": {
+         "uraian": "Mematuhi seluruh peraturan perundangundangan di sektor perhubungan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ace2f6b9-6180-561a-856f-6350a4fb8f69",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan dan persetujuan kegiatan kepada direktur jenderal setiap akan melaksanakan kegiatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c993e1a8-b0f6-56af-9de3-bee76691a128",
+       "localization": {
+        "id": {
+         "uraian": "Bertanggung jawab atas kerugian kepada pihak ke 3 (tiga) akibat yang di timbulkan dalam pelaksanaan kegiatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2651e910-bbd1-5a2f-b324-48f72b466841",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan secara tertulis kepada direktur jenderal setiap kali terjadi perubahan yang berkaitan dengan kegiatan dimaksud",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "16b420bf-915e-544d-9c50-b3aa63695eb7",
+       "localization": {
+        "id": {
+         "uraian": "Membayar penerimaan negara bukan pajak (pnbp) sesuai peraturan perundangundangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "7257cd8a-79a1-5abb-8470-0b5608e5082a",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a0f45519-ede9-4d29-8025-a30884f027ef",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "8af83a34-0d31-522b-9521-4380fc902c08",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "ad657815-c16e-5615-84d5-5f013ae4612a",
+        "local": {
+         "id": {
+          "uraian": "Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "5baafb12-5986-5b26-b6bf-80698847dcf5",
+     "kode": "52226-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "7dbcfc77-c856-5802-815c-277f67c3f15a",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki 1 (satu) orang tenaga ahli yang memiliki kemampuan merencanakan dan melaksanakan salvage dan/ atau pekerjaan bawah air",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "041c53af-859f-5e86-8648-04103067153b",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki paling sedikit 1 (satu) tim penyelam yang terdiri atas 4 (empat) orang tenaga penyelam yang memiliki kompetensi dan sertifikat yang relevan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3e40e4ac-6a33-5f65-a89e-43f2a742d7d2",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki peralatan kerja yang terdiri atas: a. 1 (satu) set alat las dan potong bawah air b. 1 (satu) set pompa salvage dan/ atau pekerjaan bawah air c. 1 (satu) set alat survei d. 1 (satu) set kompresor selam tekanan rendah dan e. 1 (satu) set kompresor selam tekanan tinggi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "78c892d5-e7f4-53e9-a28c-8909243cca78",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki 4 (empat) set alat selam self contained underwater breathing apparatus (scuba) atau 1 (satu) set alat selam surface supplied breathing apparatus (ssba)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0346da1e-75db-51e7-aae1-31f8fc18e544",
+       "localization": {
+        "id": {
+         "uraian": "Untuk kegiatan salvage memiliki paling sedikit 1 (satu) unit kapal kerja jenis crane barge atau tugboat berbendera Indonesia dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8851be06-8028-5034-86d8-7a40aff14dc4",
+       "localization": {
+        "id": {
+         "uraian": "Untuk kegiatan pekerjaan bawah air memiliki paling sedikit 1 (satu) unit kapal kerja jenis pipe cable laying barge vessel atau tug boat berbendera indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "aec5be7a-e4b7-5beb-8541-0b5b360caefc",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan kegiatan operasional secara terusmenerus sesuai standar usaha salvage dan pekerjaan bawah air",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c6d797f0-9729-5203-a4bb-9938f24b12eb",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan hasil kegiatan kepada direktur jenderal",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "edee4450-5bd5-5802-9054-18208b4ea4d5",
+       "localization": {
+        "id": {
+         "uraian": "Mematuhi seluruh peraturan perundangundangan di sektor perhubungan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "825faecb-a3d8-5613-9f4b-e64950a89ad4",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan dan persetujuan kegiatan kepada direktur jenderal setiap akan melaksanakan kegiatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2901be07-81de-5a4b-a6c6-74ca9653f5db",
+       "localization": {
+        "id": {
+         "uraian": "Bertanggung jawab atas kerugian kepada pihak ke 3 (tiga) akibat yang di timbulkan dalam pelaksanaan kegiatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7f350f06-9959-579b-94a0-2c3198560d81",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan secara tertulis kepada direktur jenderal setiap kali terjadi perubahan yang berkaitan dengan kegiatan dimaksud",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d1700b53-d262-502f-83e2-fc73da338354",
+       "localization": {
+        "id": {
+         "uraian": "Membayar penerimaan negara bukan pajak (pnbp) sesuai peraturan perundangundangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "d0ad2b9b-80b5-5185-8074-c0fc9fa8b9f6",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a0f45519-ede9-4d29-8025-a30884f027ef",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "04c78b0f-1dd1-57b3-aaaa-3cbc8163e5ae",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "ad657815-c16e-5615-84d5-5f013ae4612a",
+        "local": {
+         "id": {
+          "uraian": "Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "09730ca9-df46-5932-a921-32f0dab86140",
+     "kode": "52226-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "04b0acdb-a15e-59c9-a2ca-b3f0866fde0b",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki 1 (satu) orang tenaga ahli yang memiliki kemampuan merencanakan dan melaksanakan salvage dan/ atau pekerjaan bawah air",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "df897df9-8fbf-52b4-815b-2822e396bc5b",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki paling sedikit 1 (satu) tim penyelam yang terdiri atas 4 (empat) orang tenaga penyelam yang memiliki kompetensi dan sertifikat yang relevan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "378d7312-b8f7-54e1-9efd-91c171cd0458",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki peralatan kerja yang terdiri atas: a. 1 (satu) set alat las dan potong bawah air b. 1 (satu) set pompa salvage dan/ atau pekerjaan bawah air c. 1 (satu) set alat survei d. 1 (satu) set kompresor selam tekanan rendah dan e. 1 (satu) set kompresor selam tekanan tinggi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b8b6e2ac-e886-5e17-9aa9-072829c96cfa",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki 4 (empat) set alat selam self contained underwater breathing apparatus (scuba) atau 1 (satu) set alat selam surface supplied breathing apparatus (ssba)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "068da9dd-2471-5f46-ae2f-c0cf93d0915f",
+       "localization": {
+        "id": {
+         "uraian": "Untuk kegiatan salvage memiliki paling sedikit 1 (satu) unit kapal kerja jenis crane barge atau tugboat berbendera Indonesia dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c7155430-e1b5-5460-b6e0-9ca4913fa1a8",
+       "localization": {
+        "id": {
+         "uraian": "Untuk kegiatan pekerjaan bawah air memiliki paling sedikit 1 (satu) unit kapal kerja jenis pipe cable laying barge vessel atau tug boat berbendera indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "9a203562-c57e-5c0d-ac0a-2101c0b6f80f",
+       "localization": {
+        "id": {
+         "uraian": "Bertanggung jawab atas kerugian kepada pihak ke 3 (tiga) akibat yang di timbulkan dalam pelaksanaan kegiatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7e2d5651-0157-5260-9a6a-96df4cec873b",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan kegiatan operasional secara terusmenerus sesuai standar usaha salvage dan pekerjaan bawah air",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f93c286f-f443-55d5-847a-4ecc9f0d8e17",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan hasil kegiatan kepada direktur jenderal",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "906b4769-8187-532c-aa26-344a90adee2f",
+       "localization": {
+        "id": {
+         "uraian": "Mematuhi seluruh peraturan perundangundangan di sektor perhubungan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "33b32b1b-9be3-581b-9ac5-906582ea691c",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan dan persetujuan kegiatan kepada direktur jenderal setiap akan melaksanakan kegiatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "aa0b85ad-2e1b-5d90-9830-c2efdae7b836",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan secara tertulis kepada direktur jenderal setiap kali terjadi perubahan yang berkaitan dengan kegiatan dimaksud",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "83ffbd22-497f-50c5-9054-2945292b269f",
+       "localization": {
+        "id": {
+         "uraian": "Membayar penerimaan negara bukan pajak (pnbp) sesuai peraturan perundangundangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "2146c93e-3a0e-595a-847a-3b579bc0c8ac",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a0f45519-ede9-4d29-8025-a30884f027ef",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "5a2ff8eb-7800-52a2-a989-5d256f15fe0f",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "ad657815-c16e-5615-84d5-5f013ae4612a",
+        "local": {
+         "id": {
+          "uraian": "Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "54e80d23-3912-585b-8fb1-951eb0500779",
+     "kode": "52226-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "5",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "1e7fb1b8-a215-5d5a-9400-aad9e8551cbf",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki 1 (satu) orang tenaga ahli yang memiliki kemampuan merencanakan dan melaksanakan salvage dan/ atau pekerjaan bawah air",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d58404a9-d076-5719-9c67-74c70aa1a7ef",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki paling sedikit 1 (satu) tim penyelam yang terdiri atas 4 (empat) orang tenaga penyelam yang memiliki kompetensi dan sertifikat yang relevan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ec4aff9a-b509-53b5-b20f-8430bd30714e",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki peralatan kerja yang terdiri atas: a. 1 (satu) set alat las dan potong bawah air b. 1 (satu) set pompa salvage dan/ atau pekerjaan bawah air c. 1 (satu) set alat survei d. 1 (satu) set kompresor selam tekanan rendah dan e. 1 (satu) set kompresor selam tekanan tinggi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3cb4a6fa-a1de-539a-bb48-39d0a220e9f3",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki 4 (empat) set alat selam self contained underwater breathing apparatus (scuba) atau 1 (satu) set alat selam surface supplied breathing apparatus (ssba)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "67789d42-86cb-517a-86e1-e19f0cc4d4f1",
+       "localization": {
+        "id": {
+         "uraian": "Untuk kegiatan salvage memiliki paling sedikit 1 (satu) unit kapal kerja jenis crane barge atau tugboat berbendera Indonesia dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c8a01837-ddd3-593b-a3ea-4facd0662d23",
+       "localization": {
+        "id": {
+         "uraian": "Untuk kegiatan pekerjaan bawah air memiliki paling sedikit 1 (satu) unit kapal kerja jenis pipe cable laying barge vessel atau tug boat berbendera indonesia",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "273ba368-6f40-5e00-b7a8-476f2a954485",
+       "localization": {
+        "id": {
+         "uraian": "Melakukan kegiatan operasional secara terusmenerus sesuai standar usaha salvage dan pekerjaan bawah air",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "23513e0c-08da-5091-8635-3439cdab1389",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan laporan hasil kegiatan kepada direktur jenderal",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "83365d54-1fdb-5836-a253-bb55380d278f",
+       "localization": {
+        "id": {
+         "uraian": "Mematuhi seluruh peraturan perundangundangan di sektor perhubungan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cad99d4f-adef-53c8-9633-f23d3aa5a176",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan permohonan dan persetujuan kegiatan kepada direktur jenderal setiap akan melaksanakan kegiatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8e454715-6c86-52dd-8201-6e4d7a869b79",
+       "localization": {
+        "id": {
+         "uraian": "Bertanggung jawab atas kerugian kepada pihak ke 3 (tiga) akibat yang di timbulkan dalam pelaksanaan kegiatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ac06689f-d6e5-58d4-9390-8e073deda4b5",
+       "localization": {
+        "id": {
+         "uraian": "Melaporkan secara tertulis kepada direktur jenderal setiap kali terjadi perubahan yang berkaitan dengan kegiatan dimaksud",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "de5b73ab-55fe-5314-8c6e-2e3c06efcfaa",
+       "localization": {
+        "id": {
+         "uraian": "Membayar penerimaan negara bukan pajak (pnbp) sesuai peraturan perundangundangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 5,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "61a2c78f-c182-51dc-b1d3-fe5a1a34c4b1",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a0f45519-ede9-4d29-8025-a30884f027ef",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "cfd148f9-8730-557c-aedc-33f56e366529",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "ad657815-c16e-5615-84d5-5f013ae4612a",
+        "local": {
+         "id": {
+          "uraian": "Nasional",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7563caed-750c-5fbb-83db-4a3bc55329fc",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+    "kode": "022",
+    "localization": {
+     "id": {
+      "uraian": "Perhubungan",
+      "deskripsi": "Kementerian Perhubungan"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "68730f79-e0c7-5faa-b957-5dc15c4a2123",
+   "localization": {
+    "id": {
+     "uraian": "Kelompok ini mencakup kegiatan profesional, ilmiah dan Teknik lainnnya yang tidak diklasifikasikan di tempat lain, yaitu jasa penyelaman dan pengangkatan benda muatan kapal tenggelam di kapal tenggelam (kapal dan benda yang telah tenggelam ≥ 50 tahun, baik yang memiliki status cagar budaya, objek diduga cagar budaya maupun benda selain objek diduga cagar budaya/ cagar budaya)",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "16a46d11-a6fd-512b-9992-cc12b6322223",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Aktivitas Penyelamatan Kapal dan Muatannya",
+      "uraian": "Kelompok ini mencakup\naktivitas pencarian, penyelamatan, penyelaman, pemindahan, atau pengangkatan kapal/muatan yang mengalami kecelakaan atau dalam kondisi bahaya diperairan,, baik yang memiliki status cagar budaya, objek diduga cagar budaya, maupun benda selain objek diduga cagar budaya.\nKelompok ini tidak mencakup\n- konstruksi dan pengerukan jalur perairan, lihat subgolongan 4291;\n- konstruksi kabel dalam air atau pipa dalam air, lihat golongan 422, 429;\n- penanganan bongkar muat barang, lihat kelompok 52240."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "a0c5e8d9-18e0-468b-84f7-cf6c61704c09",
+      "localization": {
+       "id": {
+        "uraian": "<p>Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini, berlaku ketentuan kegiatan dilakukan oleh Badan Usaha yang didirikan khusus (single purpose). Hal ini berdasarkan Peraturan Pemerintah Nomor 31 Tahun 2021 tentang Penyelenggaraan Bidang Pelayaran dan Peraturan Menteri Perhubungan Nomor PM 12 Tahun 2021 tentang Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi.</p>"
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "300a7373-d2c5-52ba-834c-c13570a3b34c",
+     "kode": "52226-01-08",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "d37e77af-f19b-54bb-b181-eaa3888cbf11",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki dokumen berupa: a) daftar peralatan prasarana pendukung dan b) foto peralatan prasarana pendukung",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 7,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "be961a72-a7c0-5895-99a4-5ff8a164f54a",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki sertifikat pelatihan kompetensi SDM penyedia jasa",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 7,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "42929f5d-8242-5fa0-a68c-daf58b48db40",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "3d2a50d6-99d8-46b8-9a8f-13225dc67839",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Pengangkatan Benda Muatan Kapal Tenggelam (BMKT)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "2979da0b-65fe-55f1-97eb-ea654e1c5ff7",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "83c29f6e-c362-50bc-be27-1afeb893b0bb",
+        "local": {
+         "id": {
+          "uraian": "Lokasi industrinya berada dalam satu hamparan lintas antar Kab./Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f22682e2-6c2c-5110-ac33-c96e2d7aff05",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "cc4d2566-fe47-51b2-9031-219fc3048559",
+        "local": {
+         "id": {
+          "uraian": "Lokasi industrinya berada pada Kab./Kota bersangkutan",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "dd619044-7368-5137-9f1b-974a2ee26e57",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "535425b3-6598-5f62-ac10-7418f0217e0c",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "50662b5e-23fb-50f6-ad42-6b66cefcbf66",
+        "local": {
+         "id": {
+          "uraian": "Lokasi industrinya berada dalam satu hamparan lintas antar Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "8e811b58-3d3a-50b1-b974-0b01adea739a",
+     "kode": "52226-02-09",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "d82b827a-7d48-54b2-bf08-a17f38861822",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen rencana pengangkatan Benda Muatan Kapal Tenggelam",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "67d13415-10dc-58b7-9328-a19786959f4b",
+       "localization": {
+        "id": {
+         "uraian": "Bukti pembayaran Penerimaan Negara Bukan Pajak",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "1d106390-0b90-528b-bfb2-91401ba68d1d",
+       "localization": {
+        "id": {
+         "uraian": "Laporan pelaksanaan usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "313c6ed5-8d59-549e-b6a2-db694d3203c3",
+       "localization": {
+        "id": {
+         "uraian": "Pembagian hasil penjualan/ pembagian benda muatan kapal tenggelam antara pemerintah dan pelaku usaha sesuai dengan ketentuan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "34541d7a-66ea-5080-9afe-5538f71f16dc",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "3d2a50d6-99d8-46b8-9a8f-13225dc67839",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Pengangkatan Benda Muatan Kapal Tenggelam (BMKT)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "611f3c5b-7e79-5a3f-9217-57374a868297",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "ddc843d3-51f4-5228-bdf2-9b44211c0aa1",
+     "kode": "52226-03-10",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "ad9f690f-2762-5c7a-8a0d-365f127e3b6a",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen rencana pengangkatan Benda Muatan Kapal Tenggelam",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a8cfbc5c-b506-5960-9a48-c266e50d7cb6",
+       "localization": {
+        "id": {
+         "uraian": "Bukti pembayaran Penerimaan Negara Bukan Pajak",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "c560384b-2049-5531-b2eb-04124ba58c00",
+       "localization": {
+        "id": {
+         "uraian": "Laporan pelaksanaan usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9960b12f-52b9-59da-81a8-57d31d0af64d",
+       "localization": {
+        "id": {
+         "uraian": "Pembagian hasil penjualan/ pembagian benda muatan kapal tenggelam antara pemerintah dan pelaku usaha sesuai dengan ketentuan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "26324fb5-9768-5d91-8f84-ba0c0820b081",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "3d2a50d6-99d8-46b8-9a8f-13225dc67839",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Pengangkatan Benda Muatan Kapal Tenggelam (BMKT)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d25f982c-0ffa-5058-9aa6-5a90627a7861",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "af1fba1d-95c6-5eab-958c-921701504552",
+     "kode": "52226-04-11",
+     "luas_lahan": null,
+     "jangka_waktu": "14",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "eaee7f20-253e-5f3d-a32c-b00d885aa81c",
+       "localization": {
+        "id": {
+         "uraian": "Dokumen rencana pengangkatan Benda Muatan Kapal Tenggelam",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "285b91c7-58b8-52f5-b5ec-7baf9b8cd58a",
+       "localization": {
+        "id": {
+         "uraian": "Bukti pembayaran Penerimaan Negara Bukan Pajak",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "3e08952b-20fd-56bc-976f-3acb5dd2a6c9",
+       "localization": {
+        "id": {
+         "uraian": "Laporan pelaksanaan usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b3746962-e62b-544b-8cc8-68b16890c9a4",
+       "localization": {
+        "id": {
+         "uraian": "Pembagian hasil penjualan/ pembagian benda muatan kapal tenggelam antara pemerintah dan pelaku usaha sesuai dengan ketentuan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 14,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "aa2a7398-2d1e-58b5-990b-1bdee410eae0",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "3d2a50d6-99d8-46b8-9a8f-13225dc67839",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Izin Pengangkatan Benda Muatan Kapal Tenggelam (BMKT)"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "73ae2b18-1663-51d8-a20a-30d9f9be5cd1",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7c0ef2a0-38ea-5557-a574-343f46747f1e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d63f36d7-15b1-4d8f-8f95-f0149e9f1e9a",
+    "kode": "032",
+    "localization": {
+     "id": {
+      "uraian": "Kelautan dan Perikanan",
+      "deskripsi": "Kementerian Kelautan dan Perikanan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "abff1c4a-6e6b-46f7-b0f7-e14cedf345df",
+   "kode": "012000000005",
+   "nama": "Izin Produksi Alat Peralatan Pertahanan dan Keamanan"
+  },
+  {
+   "id": "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+   "kode": "012000000006",
+   "nama": "Izin Pemasaran"
+  },
+  {
+   "id": "28af211b-022c-498e-8ac5-788de3e51286",
+   "kode": "012000000018",
+   "nama": "Izin Penetapan Industri Pertahanan"
+  },
+  {
+   "id": "bc31533a-d24b-4838-8d2f-9b2bb66dd4fa",
+   "kode": "022000000145",
+   "nama": "Sertifikat Lembaga Inspeksi Keselamatan Bandar Udara, Heliport Dan Waterbase Beregister"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "f3a5ece3-7453-448b-9928-4ebc9f189b77",
+ "kode": "024000000128",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat keterangan pendukung ekspor impor - surat keterangan kuasa impor"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "49e98a29-9d80-4d29-8e24-f6b1f1526a28",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Edar produk yang diterbitkan Kementerian Kesehatan dan masih berlaku"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Informasi produk meliputi nama pemberi dan penerima kuasa impor, nama produk, nomor izin edar, jumlah produk dan nomor invoice"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat persetujuan memberikan kuasa pelaksanaan impor dari pemilik Izin Edar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bermeterai cukup bahwa produk tidak akan diperjualbelikan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bermeterai cukup yang menyatakan kesediaan untuk memberikan laporan distribusi produk"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan kemanfaatan produk"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan kemanfaatan produk"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,170 @@
+{
+ "id": "d8b2d928-8b2a-45e0-a106-9c044deadb58",
+ "kode": "022000000090",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat/Register Bandar Udara"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "1b7c4cd4-f864-5040-949f-4887768b3385",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Buku pedoman pengoperasian bandar udara / heliport / waterbase (Aerodrome / Heliport / Water Aerodrome Manual)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Tahun"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program keamanan bandar udara yang mengacu kepada program keamanan penerbangan nasional"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Tahun"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Maklumat pelayanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Tahun"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Buku pedoman pengoperasian bandar udara / heliport / waterbase (Aerodrome / Heliport / Water Aerodrome Manual)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Tahun"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki bukti pemenuhan ketentuan keamanan penerbangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki bukti pemenuhan ketentuan keselamatan penerbangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program keamanan bandar udara yang mengacu kepada program keamanan penerbangan nasional"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Tahun"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Mengisi formulir data teknis Sertifikat/register bandar udara"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hanya untuk pelaku usaha berbentuk Badan Hukum Indonesia yang menyelenggarakan Bandar Udara Umum"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Maklumat pelayanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Tahun"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki bukti pemenuhan ketentuan pelayanan jasa kebandarudaraan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi standar keamanan, keselamatan dan pelayanan penerbangan dalam pengoperasian bandar udara"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi standar keamanan, keselamatan dan pelayanan penerbangan dalam pengoperasian bandar udara"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "2d1cf9d7-a26f-410a-a7d7-f70e68f1f88b",
+  "kode": "022",
+  "localization": {
+   "id": {
+    "uraian": "Perhubungan",
+    "deskripsi": "Kementerian Perhubungan"
+   }
+  }
+ },
+ "version": "2025"
+}
