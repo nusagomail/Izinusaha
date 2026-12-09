@@ -1,0 +1,124 @@
+{
+ "id": "8450e74b-5b8f-4277-a80d-247f3cfa6e29",
+ "kode": "094000000102",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Penerapan Penanganan yang Baik Pangan Segar Asal Tumbuhan (SPPB-PSAT)-(pengalihan kepemilikan)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "00201ceb-cab5-4092-be86-378af7bdaa21",
+   "parameter": "Penanganan produk produksi dalam negeri",
+   "kewenangan": "Gubernur"
+  },
+  {
+   "id": "01cce003-9ffc-58f8-ac0a-d947e4159b8e",
+   "parameter": "Penanganan produk produksi luar negeri",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Fotocopy SPPB-PSAT yang masih berlaku (minimal 3 bulan sebelum berakhirnya masa berlaku)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan pengalihan kepemilikan SPPB-PSAT"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat perjanjian sewa untuk unit penanganan PSAT dengan status sewa"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Mengisi formulir keterangan pengalihan kepemilikan SPPB-PSAT sebagai persyaratan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Mengisi formulir keterangan pengalihan kepemilikan SPPB-PSAT sebagai persyaratan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat perjanjian sewa untuk unit penanganan PSAT dengan status sewa"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Fotocopy SPPB-PSAT yang masih berlaku (minimal 3 bulan sebelum berakhirnya masa berlaku)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Pernyataan pengalihan kepemilikan SPPB-PSAT"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Komitmen menerapkan standar penanganan yang baik PSAT"
+    },
+    "id": {
+     "syarat_perizinan": "Komitmen menerapkan standar penanganan yang baik PSAT"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Komitmen menerapkan standar penanganan yang baik PSAT"
+    },
+    "id": {
+     "syarat_perizinan": "Komitmen menerapkan standar penanganan yang baik PSAT"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

@@ -1,0 +1,97 @@
+{
+ "id": "b9b0291d-4d16-42c2-b18f-b8eb6669a78f",
+ "kode": "063000000038",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Persetujuan Variasi Mayor Pangan Olahan Wajib SNI"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "00b09fec-b36e-5a5f-8a0b-79fc32e47381",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "03ab7d54-d043-4b17-9e54-defd319d3f55",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar persetujuan variasi mayor pangan olahan wajib SNI"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar persetujuan variasi mayor pangan olahan wajib SNI"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat persetujuan."
+    },
+    "id": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat persetujuan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat persetujuan."
+    },
+    "id": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat persetujuan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

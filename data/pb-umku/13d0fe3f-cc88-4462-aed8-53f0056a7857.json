@@ -1,0 +1,178 @@
+{
+ "id": "13d0fe3f-cc88-4462-aed8-53f0056a7857",
+ "kode": "024000000155",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Tanda Daftar Penyelenggara Sistem Elektronik Farmasi (PSEF) Distribusi"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0e0b6542-bdee-55f8-938b-6bd3f045f4da",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "83da9250-1da2-4eca-88b7-81d8ccac9123",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha  bidang perdagangan melalui sistem elektronik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Tanda Daftar Penyelenggara Sistem Elektronik (TD PSE)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Data apoteker penanggung jawab"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis PSEF Distribusi (termasuk proses bisnis dan SDM)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti pembayaran Penerimaan Negara Bukan Pajak (PNBP)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti pembayaran Penerimaan Negara Bukan Pajak (PNBP)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Tanda Daftar Penyelenggara Sistem Elektronik (TD PSE)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha  bidang perdagangan melalui sistem elektronik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis PSEF Distribusi (termasuk proses bisnis dan SDM)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Data apoteker penanggung jawab"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan ketentuan Cara Distribusi Obat yang Baik (CDOB)"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan ketentuan Cara Distribusi Obat yang Baik (CDOB)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan penyelenggaraan sistem elektronik farmasi distribusi"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan penyelenggaraan sistem elektronik farmasi distribusi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan penyelenggaraan sistem elektronik farmasi distribusi"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan penyelenggaraan sistem elektronik farmasi distribusi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan ketentuan Cara Distribusi Obat yang Baik (CDOB)"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan ketentuan Cara Distribusi Obat yang Baik (CDOB)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menerapkan ketentuan Cara Distribusi Obat yang Baik (CDOB)</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan kegiatan penyelenggaraan sistem elektronik farmasi distribusi</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menerapkan ketentuan Cara Distribusi Obat yang Baik (CDOB)</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan kegiatan penyelenggaraan sistem elektronik farmasi distribusi</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "14 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

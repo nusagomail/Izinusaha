@@ -1,0 +1,133 @@
+{
+ "id": "4f38a84f-f8cb-4fab-b8ec-1a633b368753",
+ "kode": "063000000073",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Standar Notifikasi Perubahan/Variasi Perusahaan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0054a893-71de-5d5c-adea-86a98b7d356c",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "1b6dddcd-76b0-49f0-871a-86b9e8f7704b",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar, Persyaratan dan Tata Cara Pengajuan Notifikasi Kosmetika;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Keamanan dan Mutu Kosmetik; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kodeks Kosmetika Indonesia dan/atau kompendial dan/atau metode analisis, standar dan/atau persyaratan lainnya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kodeks Kosmetika Indonesia dan/atau kompendial dan/atau metode analisis, standar dan/atau persyaratan lainnya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Keamanan dan Mutu Kosmetik; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar, Persyaratan dan Tata Cara Pengajuan Notifikasi Kosmetika;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, kemanfaatan, mutu dan informasi kosmetika"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, kemanfaatan, mutu dan informasi kosmetika"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjamin keamanan, kemanfaatan, mutu dan informasi kosmetika"
+    },
+    "id": {
+     "syarat_perizinan": "Menjamin keamanan, kemanfaatan, mutu dan informasi kosmetika"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

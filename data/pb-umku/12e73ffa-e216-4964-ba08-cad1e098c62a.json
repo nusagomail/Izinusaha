@@ -1,0 +1,79 @@
+{
+ "id": "12e73ffa-e216-4964-ba08-cad1e098c62a",
+ "kode": "063000000033",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Pemenuhan Komitmen Pangan Olahan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "00b4b0be-73eb-5e54-a4c9-f9cfc6c8cfa2",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "00c280c1-6a06-4c1c-bc79-771210ca16ee",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar pemenuhan komitmen pangan olahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar pemenuhan komitmen pangan olahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin keamanan, mutu, gizi dan label pangan olahan dengan memenuhi:</p>\n<ol>\n<li>Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;</li>\n<li>Standar Tata Laksana Pendaftaran Pangan Olahan; dan</li>\n<li>Standar keamanan, mutu, dan label pangan olahan.</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin keamanan, mutu, gizi dan label pangan olahan dengan memenuhi:</p>\n<ol>\n<li>Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;</li>\n<li>Standar Tata Laksana Pendaftaran Pangan Olahan; dan</li>\n<li>Standar keamanan, mutu, dan label pangan olahan.</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin keamanan, mutu, gizi dan label pangan olahan dengan memenuhi:</p>\n<ol>\n<li>Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;</li>\n<li>Standar Tata Laksana Pendaftaran Pangan Olahan; dan</li>\n<li>Standar keamanan, mutu, dan label pangan olahan.</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin keamanan, mutu, gizi dan label pangan olahan dengan memenuhi:</p>\n<ol>\n<li>Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;</li>\n<li>Standar Tata Laksana Pendaftaran Pangan Olahan; dan</li>\n<li>Standar keamanan, mutu, dan label pangan olahan.</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

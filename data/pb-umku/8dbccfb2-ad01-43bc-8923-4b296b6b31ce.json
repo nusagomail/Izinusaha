@@ -1,0 +1,145 @@
+{
+ "id": "8dbccfb2-ad01-43bc-8923-4b296b6b31ce",
+ "kode": "063000000037",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Pemenuhan Komitmen Variasi Mayor Pangan Olahan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "003616e1-344d-4301-a588-d68127bcd236",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "009227c9-8789-56eb-9925-4c784430df02",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis keamanan, mutu, gizi, dan label sesuai dengan perubahan yang diajukan mengacu pada Standar dan/atau Persyaratan Penerbitan Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar pemenuhan komitmen variasi mayor pangan olahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis keamanan, mutu, gizi, dan label sesuai dengan perubahan yang diajukan mengacu pada Standar dan/atau Persyaratan Penerbitan Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar pemenuhan komitmen variasi mayor pangan olahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat pemenuhan komitmen."
+    },
+    "id": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat pemenuhan komitmen."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat pemenuhan komitmen."
+    },
+    "id": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat pemenuhan komitmen."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

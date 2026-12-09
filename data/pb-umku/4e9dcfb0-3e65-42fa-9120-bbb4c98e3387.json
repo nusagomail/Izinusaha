@@ -1,0 +1,215 @@
+{
+ "id": "4e9dcfb0-3e65-42fa-9120-bbb4c98e3387",
+ "kode": "024000000100",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Penyelenggara Sistem Elektronik Farmasi"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "01f28943-3bc7-52ed-9630-10a5e7798417",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis PSEF (termasuk proses bisnis dan SDM)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti pembayaran Penerimaan Negara Bukan Pajak (PNBP)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perizinan berusaha bidang perdagangan melalui sistem elektronik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Tanda Daftar Penyelenggara Sistem Elektronik (TD PSE)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen apoteker penanggung jawab"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Standar PSEF"
+    },
+    "id": {
+     "syarat_perizinan": "Standar PSEF"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bermitra dengan Apotek "
+    },
+    "id": {
+     "syarat_perizinan": "Bermitra dengan Apotek "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pelaporan"
+    },
+    "id": {
+     "syarat_perizinan": "Pelaporan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Standar PSEF"
+    },
+    "id": {
+     "syarat_perizinan": "Standar PSEF"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan penyelenggaraan sistem elektronik farmasi"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan penyelenggaraan sistem elektronik farmasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "14 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Bermitra dengan Apotek "
+    },
+    "id": {
+     "syarat_perizinan": "Bermitra dengan Apotek "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pelaporan"
+    },
+    "id": {
+     "syarat_perizinan": "Pelaporan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}

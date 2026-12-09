@@ -1,0 +1,163 @@
+{
+ "id": "4a5edb4a-f158-446c-8ef2-b322e502eca8",
+ "kode": "012000000006",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Pemasaran"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0025963b-03df-5df9-961f-aed98d9bf3f2",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "014f9023-4e82-40c9-bce8-e1f21966e264",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Memiliki:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Surat Penetapan Industri Pertahanan;</li><li>Izin Produksi;</li>\r\n<li>Business plan;</li>\r\n<li>Sertifikat kelaikan yang diterbitkan oleh Kementerian Pertahanan;</li>\r\n<li>Dokumen materiil serta gambar produk Alat Peralatan Pertahanan dan Keamanan;</li>\r\n<li>Certificate of Origin yang diterbitkan oleh Industri Pertahanan; dan</li>\r\n<li>Invoice dan/atau packing list dari Industri Pertahanan dan/atau forwarder.</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Produksi Alat Peralatan Pertahanan dan Keamanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Certificate of Origin yang diterbitkan oleh Industri Pertahanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Memiliki:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Surat Penetapan Industri Pertahanan;</li><li>Izin Produksi;</li>\r\n<li>Business plan;</li>\r\n<li>Sertifikat kelaikan yang diterbitkan oleh Kementerian Pertahanan;</li>\r\n<li>Dokumen materiil serta gambar produk Alat Peralatan Pertahanan dan Keamanan;</li>\r\n<li>Certificate of Origin yang diterbitkan oleh Industri Pertahanan; dan</li>\r\n<li>Invoice dan/atau packing list dari Industri Pertahanan dan/atau forwarder.</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen materiil serta gambar produk Alat Peralatan Pertahanan dan Keamanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat Persetujuan Kelaikan Fasilitas Produksi dan/atau Fasilitas Pemeliharaan Pertahanan (Certificate of Approval Facility Worthiness of Defence Production and/or Maintenance): Moda Darat, Moda Laut atau Moda Udara"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Invoice dan/atau packing list dari Industri Pertahanan dan/atau forwarder"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Memiliki:</p>\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Surat Penetapan Industri Pertahanan;</li><li>Izin Produksi;</li>\r\n<li>Business plan;</li>\r\n<li>Sertifikat kelaikan yang diterbitkan oleh Kementerian Pertahanan;</li>\r\n<li>Dokumen materiil serta gambar produk Alat Peralatan Pertahanan dan Keamanan;</li>\r\n<li>Certificate of Origin yang diterbitkan oleh Industri Pertahanan; dan</li>\r\n<li>Invoice dan/atau packing list dari Industri Pertahanan dan/atau forwarder.</li>\r\n</ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "2 Tahun"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9673a665-ce83-4e28-ba94-cd5e1654fd06",
+  "kode": "012",
+  "localization": {
+   "id": {
+    "uraian": "Kementerian Pertahanan",
+    "deskripsi": " Pertahanan"
+   }
+  }
+ },
+ "version": "2025"
+}

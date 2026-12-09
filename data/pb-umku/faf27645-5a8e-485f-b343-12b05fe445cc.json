@@ -1,0 +1,245 @@
+{
+ "id": "faf27645-5a8e-485f-b343-12b05fe445cc",
+ "kode": "094000000111",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Rumah Pengemasan (permohonan baru/perpanjangan)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "00c927fe-971d-5a2d-b403-520586a0c5d2",
+   "parameter": "Seluruh",
+   "kewenangan": "Gubernur"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Mengisi formulir informasi rumah pengemasan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat perjanjian sewa untuk unit penanganan PSAT dengan status sewa"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan tentang komitmen penerapan SPPB-PSAT"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar Pemasok yang memenuhi persyaratan penerapan Good Agricultural Practices"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "SPPB-PSAT dengan ruang lingkup sesuai ruang lingkup Izin Rumah Pengemasan yang diajukan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Desain kemasan dan label sesuai ketentuan peraturan perundang-undangan atau persyaratan negara tujuan apabila dipersyaratkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan Hasil Uji Keamanan PSAT sesuai persyaratan negara tujuan atau standar nasional Indonesia"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan tentang komitmen penerapan SPPB-PSAT"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat perjanjian sewa untuk unit penanganan PSAT dengan status sewa"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "SPPB-PSAT dengan ruang lingkup sesuai ruang lingkup Izin Rumah Pengemasan yang diajukan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Desain kemasan dan label sesuai ketentuan peraturan perundang-undangan atau persyaratan negara tujuan apabila dipersyaratkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Mengisi formulir informasi rumah pengemasan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan Hasil Uji Keamanan PSAT sesuai persyaratan negara tujuan atau standar nasional Indonesia"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar Pemasok yang memenuhi persyaratan penerapan Good Agricultural Practices"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Komitmen untuk konsisten memenuhi persyaratan Izin Rumah Pengemasan dan standar penanganan yang baik PSAT"
+    },
+    "id": {
+     "syarat_perizinan": "Komitmen untuk konsisten memenuhi persyaratan Izin Rumah Pengemasan dan standar penanganan yang baik PSAT"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Komitmen memenuhi persyaratan keamanan PSAT"
+    },
+    "id": {
+     "syarat_perizinan": "Komitmen memenuhi persyaratan keamanan PSAT"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan ekspor"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan ekspor"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan kasus ekspor apabila ada"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan kasus ekspor apabila ada"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan kasus ekspor apabila ada"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan kasus ekspor apabila ada"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Komitmen memenuhi persyaratan keamanan PSAT"
+    },
+    "id": {
+     "syarat_perizinan": "Komitmen memenuhi persyaratan keamanan PSAT"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Komitmen untuk konsisten memenuhi persyaratan Izin Rumah Pengemasan dan standar penanganan yang baik PSAT"
+    },
+    "id": {
+     "syarat_perizinan": "Komitmen untuk konsisten memenuhi persyaratan Izin Rumah Pengemasan dan standar penanganan yang baik PSAT"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan ekspor"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan ekspor"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

@@ -1,0 +1,598 @@
+{
+ "id": "aa9da3e9-3826-4b85-935e-a833859580db",
+ "kode": "063000000001",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Edar Pangan Olahan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "000f31c8-fe34-52ce-b60c-18c471fb502b",
+   "parameter": "Non-Maklon",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "001f10e0-c2c4-5461-9a04-774460fb7f37",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0026479f-1cdb-40f0-94bf-41bb43ee6563",
+   "parameter": "Maklon ",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "013fd520-34d2-5f79-8c60-e15e74d6a083",
+   "parameter": "Maklon",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0252465a-7831-4e6c-a388-e4f48ae443e9",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar izin edar pangan olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Tata Laksana Pendaftaran Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kategori Pangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Batas Maksimum Cemaran Logam Berat dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Batas Maksimal Cemaran Mikroba dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Batas Maksimum Cemaran Kimia dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Bahan Baku yang Dilarang dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Bahan Tambahan Pangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Bahan Tambahan Pangan Campuran (berlaku untuk Bahan Tambahan Pangan);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Bahan Tambahan Pangan Perisa;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Bahan Penolong dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pengawasan Klaim Pada Label dan Iklan Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pengawasan Pangan Olahan Untuk Keperluan Gizi Khusus (berlaku hanya untuk PKGK);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pangan Iradiasi (berlaku untuk pangan iradiasi);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pengawasan Produk Rekayasa Genetik (berlaku untuk pangan produk rekayasa genetik (PRG));"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Pangan Steril Komersial (berlaku untuk pangan yang diproses dengan sterilisasi komersial);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kodeks Makanan Indonesia (berlaku untuk Bahan Tambahan Pangan);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Batas Maksimum Melamin dalam Pangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kemasan Pangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Keamanan dan Mutu Minuman Beralkohol;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Label Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Informasi Nilai Gizi pada Label Pangan Olahan (Dikecualikan untuk Minuman Beralkohol);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Acuan Label Gizi (Dikecualikan untuk Minuman Beralkohol);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Penambahan Zat Gizi dan Zat Non gizi dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pencantuman Informasi Nilai Gizi untuk Pangan Olahan yang Diproduksi Oleh Usaha Mikro dan Usaha Kecil (Dikecualikan untuk Minuman Beralkohol);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Penerapan 2D Barcode dalam Pengawasan Obat dan Makanan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pengkajian Keamanan, Mutu, Gizi, Manfaat dan Label Pangan Olahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Batas Maksimal Cemaran Mikroba dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Acuan Label Gizi (Dikecualikan untuk Minuman Beralkohol);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pangan Iradiasi (berlaku untuk pangan iradiasi);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Batas Maksimum Melamin dalam Pangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pengawasan Produk Rekayasa Genetik (berlaku untuk pangan produk rekayasa genetik (PRG));"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Pangan Steril Komersial (berlaku untuk pangan yang diproses dengan sterilisasi komersial);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pencantuman Informasi Nilai Gizi untuk Pangan Olahan yang Diproduksi Oleh Usaha Mikro dan Usaha Kecil (Dikecualikan untuk Minuman Beralkohol);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Penerapan 2D Barcode dalam Pengawasan Obat dan Makanan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kodeks Makanan Indonesia (berlaku untuk Bahan Tambahan Pangan);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pengkajian Keamanan, Mutu, Gizi, Manfaat dan Label Pangan Olahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kategori Pangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Bahan Baku yang Dilarang dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Informasi Nilai Gizi pada Label Pangan Olahan (Dikecualikan untuk Minuman Beralkohol);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Bahan Tambahan Pangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Batas Maksimum Cemaran Logam Berat dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Batas Maksimum Cemaran Kimia dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Penambahan Zat Gizi dan Zat Non gizi dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Keamanan dan Mutu Minuman Beralkohol;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Bahan Tambahan Pangan Perisa;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pengawasan Pangan Olahan Untuk Keperluan Gizi Khusus (berlaku hanya untuk PKGK);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persyaratan Bahan Tambahan Pangan Campuran (berlaku untuk Bahan Tambahan Pangan);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Label Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Pengawasan Klaim Pada Label dan Iklan Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Bahan Penolong dalam Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar izin edar pangan olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Kemasan Pangan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Tata Laksana Pendaftaran Pangan Olahan;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin keamanan, mutu, gizi dan label pangan olahan dengan memenuhi :</p>\n<ol>\n<li>Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;</li>\n<li>Standar Tata Laksana Pendaftaran Pangan Olahan;</li>\n<li>Standar Kategori Pangan;</li>\n<li>Standar Batas Maksimum Cemaran Logam Berat dalam Pangan Olahan;</li>\n<li>Standar Batas Maksimal Cemaran Mikroba dalam Pangan Olahan;</li>\n<li>Standar Batas Maksimum Cemaran Kimia dalam Pangan Olahan;</li>\n<li>Standar Bahan Baku yang Dilarang dalam Pangan Olahan;</li>\n<li>Standar Bahan Tambahan Pangan;&nbsp;</li>\n<li>Standar Persyaratan Bahan Tambahan Pangan Campuran (berlaku untuk Bahan Tambahan Pangan);</li>\n<li>Standar Bahan Tambahan Pangan Perisa;</li>\n<li>Standar Bahan Penolong dalam Pangan Olahan;</li>\n<li>Standar Pengawasan Klaim Pada Label dan Iklan Pangan Olahan;</li>\n<li>Standar Pengawasan Pangan Olahan Untuk Keperluan Gizi Khusus (berlaku hanya untuk PKGK);</li>\n<li>Standar Pangan Iradiasi (berlaku untuk pangan iradiasi);</li>\n<li>Standar Pengawasan Produk Rekayasa Genetik (berlaku untuk pangan Produk Rekayasa Genetik (PRG));</li>\n<li>Standar Persyaratan Pangan Steril Komersial (berlaku untuk pangan yang diproses dengan sterilisasi komersial);</li>\n<li>Standar Kodeks Makanan Indonesia (berlaku untuk Bahan Tambahan Pangan);</li>\n<li>Standar Batas Maksimum Melamin dalam Pangan;</li>\n<li>Standar Kemasan Pangan;</li>\n<li>Standar Keamanan dan Mutu Minuman Beralkohol;</li>\n<li>Standar Label Pangan Olahan;</li>\n<li>Standar Informasi Nilai Gizi pada Label Pangan Olahan (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Acuan Label Gizi (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Persyaratan Penambahan Zat Gizi dan Zat Nongizi dalam Pangan Olahan;</li>\n<li>Standar Pencantuman Informasi Nilai Gizi untuk Pangan Olahan yang Diproduksi Oleh Usaha Mikro dan Usaha Kecil (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Penerapan 2D Barcode dalam Pengawasan Obat dan Makanan; dan</li>\n<li>Standar Pengkajian Keamanan, Mutu, Gizi, Manfaat dan Label Pangan Olahan.</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin keamanan, mutu, gizi dan label pangan olahan dengan memenuhi :</p>\n<ol>\n<li>Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;</li>\n<li>Standar Tata Laksana Pendaftaran Pangan Olahan;</li>\n<li>Standar Kategori Pangan;</li>\n<li>Standar Batas Maksimum Cemaran Logam Berat dalam Pangan Olahan;</li>\n<li>Standar Batas Maksimal Cemaran Mikroba dalam Pangan Olahan;</li>\n<li>Standar Batas Maksimum Cemaran Kimia dalam Pangan Olahan;</li>\n<li>Standar Bahan Baku yang Dilarang dalam Pangan Olahan;</li>\n<li>Standar Bahan Tambahan Pangan;&nbsp;</li>\n<li>Standar Persyaratan Bahan Tambahan Pangan Campuran (berlaku untuk Bahan Tambahan Pangan);</li>\n<li>Standar Bahan Tambahan Pangan Perisa;</li>\n<li>Standar Bahan Penolong dalam Pangan Olahan;</li>\n<li>Standar Pengawasan Klaim Pada Label dan Iklan Pangan Olahan;</li>\n<li>Standar Pengawasan Pangan Olahan Untuk Keperluan Gizi Khusus (berlaku hanya untuk PKGK);</li>\n<li>Standar Pangan Iradiasi (berlaku untuk pangan iradiasi);</li>\n<li>Standar Pengawasan Produk Rekayasa Genetik (berlaku untuk pangan Produk Rekayasa Genetik (PRG));</li>\n<li>Standar Persyaratan Pangan Steril Komersial (berlaku untuk pangan yang diproses dengan sterilisasi komersial);</li>\n<li>Standar Kodeks Makanan Indonesia (berlaku untuk Bahan Tambahan Pangan);</li>\n<li>Standar Batas Maksimum Melamin dalam Pangan;</li>\n<li>Standar Kemasan Pangan;</li>\n<li>Standar Keamanan dan Mutu Minuman Beralkohol;</li>\n<li>Standar Label Pangan Olahan;</li>\n<li>Standar Informasi Nilai Gizi pada Label Pangan Olahan (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Acuan Label Gizi (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Persyaratan Penambahan Zat Gizi dan Zat Nongizi dalam Pangan Olahan;</li>\n<li>Standar Pencantuman Informasi Nilai Gizi untuk Pangan Olahan yang Diproduksi Oleh Usaha Mikro dan Usaha Kecil (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Penerapan 2D Barcode dalam Pengawasan Obat dan Makanan; dan</li>\n<li>Standar Pengkajian Keamanan, Mutu, Gizi, Manfaat dan Label Pangan Olahan.</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjamin keamanan, mutu, gizi dan label pangan olahan dengan memenuhi :</p>\n<ol>\n<li>Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;</li>\n<li>Standar Tata Laksana Pendaftaran Pangan Olahan;</li>\n<li>Standar Kategori Pangan;</li>\n<li>Standar Batas Maksimum Cemaran Logam Berat dalam Pangan Olahan;</li>\n<li>Standar Batas Maksimal Cemaran Mikroba dalam Pangan Olahan;</li>\n<li>Standar Batas Maksimum Cemaran Kimia dalam Pangan Olahan;</li>\n<li>Standar Bahan Baku yang Dilarang dalam Pangan Olahan;</li>\n<li>Standar Bahan Tambahan Pangan;&nbsp;</li>\n<li>Standar Persyaratan Bahan Tambahan Pangan Campuran (berlaku untuk Bahan Tambahan Pangan);</li>\n<li>Standar Bahan Tambahan Pangan Perisa;</li>\n<li>Standar Bahan Penolong dalam Pangan Olahan;</li>\n<li>Standar Pengawasan Klaim Pada Label dan Iklan Pangan Olahan;</li>\n<li>Standar Pengawasan Pangan Olahan Untuk Keperluan Gizi Khusus (berlaku hanya untuk PKGK);</li>\n<li>Standar Pangan Iradiasi (berlaku untuk pangan iradiasi);</li>\n<li>Standar Pengawasan Produk Rekayasa Genetik (berlaku untuk pangan Produk Rekayasa Genetik (PRG));</li>\n<li>Standar Persyaratan Pangan Steril Komersial (berlaku untuk pangan yang diproses dengan sterilisasi komersial);</li>\n<li>Standar Kodeks Makanan Indonesia (berlaku untuk Bahan Tambahan Pangan);</li>\n<li>Standar Batas Maksimum Melamin dalam Pangan;</li>\n<li>Standar Kemasan Pangan;</li>\n<li>Standar Keamanan dan Mutu Minuman Beralkohol;</li>\n<li>Standar Label Pangan Olahan;</li>\n<li>Standar Informasi Nilai Gizi pada Label Pangan Olahan (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Acuan Label Gizi (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Persyaratan Penambahan Zat Gizi dan Zat Nongizi dalam Pangan Olahan;</li>\n<li>Standar Pencantuman Informasi Nilai Gizi untuk Pangan Olahan yang Diproduksi Oleh Usaha Mikro dan Usaha Kecil (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Penerapan 2D Barcode dalam Pengawasan Obat dan Makanan; dan</li>\n<li>Standar Pengkajian Keamanan, Mutu, Gizi, Manfaat dan Label Pangan Olahan.</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjamin keamanan, mutu, gizi dan label pangan olahan dengan memenuhi :</p>\n<ol>\n<li>Standar Cara Produksi dan/atau Distribusi Pangan Olahan yang Baik;</li>\n<li>Standar Tata Laksana Pendaftaran Pangan Olahan;</li>\n<li>Standar Kategori Pangan;</li>\n<li>Standar Batas Maksimum Cemaran Logam Berat dalam Pangan Olahan;</li>\n<li>Standar Batas Maksimal Cemaran Mikroba dalam Pangan Olahan;</li>\n<li>Standar Batas Maksimum Cemaran Kimia dalam Pangan Olahan;</li>\n<li>Standar Bahan Baku yang Dilarang dalam Pangan Olahan;</li>\n<li>Standar Bahan Tambahan Pangan;&nbsp;</li>\n<li>Standar Persyaratan Bahan Tambahan Pangan Campuran (berlaku untuk Bahan Tambahan Pangan);</li>\n<li>Standar Bahan Tambahan Pangan Perisa;</li>\n<li>Standar Bahan Penolong dalam Pangan Olahan;</li>\n<li>Standar Pengawasan Klaim Pada Label dan Iklan Pangan Olahan;</li>\n<li>Standar Pengawasan Pangan Olahan Untuk Keperluan Gizi Khusus (berlaku hanya untuk PKGK);</li>\n<li>Standar Pangan Iradiasi (berlaku untuk pangan iradiasi);</li>\n<li>Standar Pengawasan Produk Rekayasa Genetik (berlaku untuk pangan Produk Rekayasa Genetik (PRG));</li>\n<li>Standar Persyaratan Pangan Steril Komersial (berlaku untuk pangan yang diproses dengan sterilisasi komersial);</li>\n<li>Standar Kodeks Makanan Indonesia (berlaku untuk Bahan Tambahan Pangan);</li>\n<li>Standar Batas Maksimum Melamin dalam Pangan;</li>\n<li>Standar Kemasan Pangan;</li>\n<li>Standar Keamanan dan Mutu Minuman Beralkohol;</li>\n<li>Standar Label Pangan Olahan;</li>\n<li>Standar Informasi Nilai Gizi pada Label Pangan Olahan (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Acuan Label Gizi (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Persyaratan Penambahan Zat Gizi dan Zat Nongizi dalam Pangan Olahan;</li>\n<li>Standar Pencantuman Informasi Nilai Gizi untuk Pangan Olahan yang Diproduksi Oleh Usaha Mikro dan Usaha Kecil (Dikecualikan untuk Minuman Beralkohol);</li>\n<li>Standar Penerapan 2D Barcode dalam Pengawasan Obat dan Makanan; dan</li>\n<li>Standar Pengkajian Keamanan, Mutu, Gizi, Manfaat dan Label Pangan Olahan.</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,232 @@
+{
+ "id": "e0d27aab-7b75-44f0-99d6-304fe84f6322",
+ "kode": "090000000086",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Keterangan Penjual Langsung Minuman Beralkohol Golongan A (SKPL-A)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "08b7d154-e769-5c98-9a7e-9fc537313558",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "099d2b21-6638-4fbb-be0d-858735baa7ab",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki Perizinan Berusaha di sektor pariwisata;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat penunjukan dari Distributor atau sub Distributor sebagai Penjual Langsung."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki Perizinan Berusaha di Sektor Pariwisata sebagai Restoran, Bar, Hotel atau tempat lain yang ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki Perizinan Berusaha di sektor pariwisata;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat penunjukan dari Distributor atau sub Distributor sebagai Penjual Langsung."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Berita Acara Penelitian Lapangan dari Dinas Kabupaten/Kota atau Provinsi untuk Daerah Khusus Jakarta sesuai tempat lokasi usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Penunjukan sebagai Penjual Langsung Minuman Beralkohol Golongan A dari Distributor atau Sub Distributor terdaftar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Hanya menjual Minuman Beralkohol yang memenuhi standar keamanan dan mutu minuman beralkohol yang ditetapkan oleh instansi teknis;"
+    },
+    "id": {
+     "syarat_perizinan": "Hanya menjual Minuman Beralkohol yang memenuhi standar keamanan dan mutu minuman beralkohol yang ditetapkan oleh instansi teknis;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjual di tempat-tempat yang telah ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah;"
+    },
+    "id": {
+     "syarat_perizinan": "Menjual di tempat-tempat yang telah ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melayani penjualan kepada konsumen yang telah berusia 21 (dua puluh satu) tahun ke atas."
+    },
+    "id": {
+     "syarat_perizinan": "Melayani penjualan kepada konsumen yang telah berusia 21 (dua puluh satu) tahun ke atas."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjual minuman beralkohol di tempat-tempat yang telah ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah"
+    },
+    "id": {
+     "syarat_perizinan": "Menjual minuman beralkohol di tempat-tempat yang telah ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjual Minuman Beralkohol yang memenuhi standar keamanan dan mutu minuman beralkohol yang ditetapkan oleh instansi teknis"
+    },
+    "id": {
+     "syarat_perizinan": "Menjual Minuman Beralkohol yang memenuhi standar keamanan dan mutu minuman beralkohol yang ditetapkan oleh instansi teknis"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Hanya menjual Minuman Beralkohol yang memenuhi standar keamanan dan mutu minuman beralkohol yang ditetapkan oleh instansi teknis;"
+    },
+    "id": {
+     "syarat_perizinan": "Hanya menjual Minuman Beralkohol yang memenuhi standar keamanan dan mutu minuman beralkohol yang ditetapkan oleh instansi teknis;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melayani penjualan minuman beralkohol untuk diminum langsung di tempat kepada konsumen yang telah berusia 21 (dua puluh satu) tahun ke atas"
+    },
+    "id": {
+     "syarat_perizinan": "Melayani penjualan minuman beralkohol untuk diminum langsung di tempat kepada konsumen yang telah berusia 21 (dua puluh satu) tahun ke atas"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melayani penjualan kepada konsumen yang telah berusia 21 (dua puluh satu) tahun ke atas."
+    },
+    "id": {
+     "syarat_perizinan": "Melayani penjualan kepada konsumen yang telah berusia 21 (dua puluh satu) tahun ke atas."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menjual di tempat-tempat yang telah ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah;"
+    },
+    "id": {
+     "syarat_perizinan": "Menjual di tempat-tempat yang telah ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengajukan perubahan SKPL-A apabila terdapat perubahan data atau informasi pada SKPL-A"
+    },
+    "id": {
+     "syarat_perizinan": "Mengajukan perubahan SKPL-A apabila terdapat perubahan data atau informasi pada SKPL-A"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menjual Minuman Beralkohol yang memenuhi standar keamanan dan mutu minuman beralkohol yang ditetapkan oleh instansi teknis</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjual minuman beralkohol di tempat-tempat yang telah ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah</li><li>Melayani penjualan minuman beralkohol untuk diminum langsung di tempat kepada konsumen yang telah berusia 21 (dua puluh satu) tahun ke atas</li><li>Mengajukan perubahan SKPL-A apabila terdapat perubahan data atau informasi pada SKPL-A</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menjual Minuman Beralkohol yang memenuhi standar keamanan dan mutu minuman beralkohol yang ditetapkan oleh instansi teknis</p><ol style=\"list-style-type: lower-alpha;\"><li>Menjual minuman beralkohol di tempat-tempat yang telah ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah</li><li>Melayani penjualan minuman beralkohol untuk diminum langsung di tempat kepada konsumen yang telah berusia 21 (dua puluh satu) tahun ke atas</li><li>Mengajukan perubahan SKPL-A apabila terdapat perubahan data atau informasi pada SKPL-A</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+  "kode": "090",
+  "localization": {
+   "id": {
+    "uraian": "Perdagangan",
+    "deskripsi": "Kementerian Perdagangan"
+   }
+  }
+ },
+ "version": "2025"
+}

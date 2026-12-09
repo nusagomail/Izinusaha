@@ -1,0 +1,158 @@
+{
+ "id": "8a0d10a7-be6f-4130-a81a-e36b151b3f50",
+ "kode": "063000000036",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Pemenuhan Komitmen Variasi Minor Pangan Olahan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "01bc6947-6cad-4780-90bd-1f51e89ea5aa",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP (untuk pangan risiko Menengah Tinggi dan Tinggi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis keamanan, mutu, gizi, dan label sesuai dengan perubahan yang diajukan mengacu pada Standar dan/atau Persyaratan Penerbitan Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar pemenuhan komitmen variasi minor pangan olahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar pemenuhan komitmen variasi minor pangan olahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen teknis keamanan, mutu, gizi, dan label sesuai dengan perubahan yang diajukan mengacu pada Standar dan/atau Persyaratan Penerbitan Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP (untuk pangan risiko Menengah Tinggi dan Tinggi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat pemenuhan komitmen, sertifikat persetujuan, atau izin edar."
+    },
+    "id": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat pemenuhan komitmen, sertifikat persetujuan, atau izin edar."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat pemenuhan komitmen, sertifikat persetujuan, atau izin edar."
+    },
+    "id": {
+     "syarat_perizinan": "Sesuai dengan kewajiban sertifikat pemenuhan komitmen, sertifikat persetujuan, atau izin edar."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Pangan Olahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

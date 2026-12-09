@@ -1,0 +1,70 @@
+{
+ "id": "132cda2e-6078-44a2-a57a-e3bfa69bb8f0",
+ "kode": "019000000107",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Persetujuan Penilaian Tkdn Penggunaan Mesin Produksi Dalam Negeri"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "000cbb82-33a2-50cc-96bb-3b3c1333b939",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0022c76f-ba90-4885-9776-b38af46e6100",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar mesin yang dilengkapi dengan jumlah, jenis, spesifikasi dan harga mesin"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar mesin yang dilengkapi dengan jumlah, jenis, spesifikasi dan harga mesin"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

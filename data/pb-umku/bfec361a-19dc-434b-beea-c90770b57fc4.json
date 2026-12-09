@@ -1,0 +1,88 @@
+{
+ "id": "bfec361a-19dc-434b-beea-c90770b57fc4",
+ "kode": "019000000106",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Pertimbangan Teknis Pembebasan Bea Masuk Dalam Rangka Penelitian Dan Pengembangan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "001c1c29-39e4-4b5f-882c-ce51577cbba7",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "003b119b-03e1-5375-8fa5-ce2b1621a152",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perolehan Barang untuk Keperluan Penelitian dan Pengembangan Ilmu Pengetahuan berupa:<br>Surat keterangan dari pemberi hibah/ bantuan (gift certificate) atau surat perjanjian kerjasama, dalam hal Barang untuk Keperluan Penelitian dan Pengembangan Ilmu Pengetahuan berasal dari hibah/bantuan atau kerjasama; atau"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pembelian, dalam hal Barang untuk Keperluan Penelitian dan Pengernbangan ilmu Pengetahuan berasal dari pembelian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen pembelian, dalam hal Barang untuk Keperluan Penelitian dan Pengernbangan ilmu Pengetahuan berasal dari pembelian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen perolehan Barang untuk Keperluan Penelitian dan Pengembangan Ilmu Pengetahuan berupa:\nSurat keterangan dari pemberi hibah/ bantuan (gift certificate) atau surat perjanjian kerjasama, dalam hal Barang untuk Keperluan Penelitian dan Pengembangan Ilmu Pengetahuan berasal dari hibah/bantuan atau kerjasama; atau"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

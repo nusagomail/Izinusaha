@@ -1,0 +1,121 @@
+{
+ "id": "6ff68521-b421-4484-8bad-747facb2cd2e",
+ "kode": "063000000028",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan Pelaksanaan Uji Praklinik Obat Tradisional"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "002443f1-bb12-57c8-a770-549defcff09c",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "a619c19f-e2d1-4b02-afbc-45a58c76e6da",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persetujuan Pelaksanaan Uji Praklinik Obat Tradisional, Obat Kuasi, Suplemen Kesehatan dan Kosmetik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Persetujuan Pelaksanaan Uji Praklinik Obat Tradisional, Obat Kuasi, Suplemen Kesehatan dan Kosmetik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan uji praklinik sesuai protokol yang disetujui dan standar GLP."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan uji praklinik sesuai protokol yang disetujui dan standar GLP."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan jika terdapat perubahan/ amandemen protokol uji praklinik."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan jika terdapat perubahan/ amandemen protokol uji praklinik."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan jika terdapat perubahan/ amandemen protokol uji praklinik."
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan jika terdapat perubahan/ amandemen protokol uji praklinik."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan uji praklinik sesuai protokol yang disetujui dan standar GLP."
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan uji praklinik sesuai protokol yang disetujui dan standar GLP."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

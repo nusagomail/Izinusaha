@@ -1,0 +1,97 @@
+{
+ "id": "4a4fa1ff-5a5f-4935-bc47-0f65d7e0d576",
+ "kode": "063000000045",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan Pelaksanaan Uji Klinik Pangan Olahan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "001edaf8-9dc3-546a-aaa3-a4c5d10ab787",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "01ee7f7d-62e0-471d-b93a-9fd21ab3e7d1",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Persetujuan Pelaksanaan Uji Klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti bayar PNBP"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar dan Persyaratan Persetujuan Pelaksanaan Uji Klinik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Uji Klinik sesuai dengan metodologi dalam protokol yang disetujui dan standar Cara Uji Klinik yang Baik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Uji Klinik sesuai dengan metodologi dalam protokol yang disetujui dan standar Cara Uji Klinik yang Baik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan Uji Klinik sesuai dengan metodologi dalam protokol yang disetujui dan standar Cara Uji Klinik yang Baik"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan Uji Klinik sesuai dengan metodologi dalam protokol yang disetujui dan standar Cara Uji Klinik yang Baik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

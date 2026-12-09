@@ -1,0 +1,151 @@
+{
+ "id": "c217de09-1e4f-4e8f-a2ec-f20b4835064c",
+ "kode": "012000020025",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Persetujuan Kelaikan Fasilitas Produksi Pertahanan (Certificate of Approval Facility Worthiness of Defence Production): Moda Darat, Moda Laut dan/atau Moda Udara"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0011a001-65f4-56c9-b24d-b5471acf2512",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0055282a-9de3-4741-a61f-97387a0aa880",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Penetapan Industri Pertahanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Quality Manual"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Kesehatan dan Keselamatan Kerja Serta Lingkungan Hidup"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Daftar List Produk"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Daftar Personel kunci"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen List buku petunjuk teknis pelaksanaan kerja"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar sarana dan prasarana sesuai kemampuan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Daftar Tools/ Special Tools/ Peralatan Kerja Lainnya Sesuai Kemampuan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen daftar Approved Vendor List"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen materiil serta gambar produk alat peralatan pertahanan dan Keamanan atau Type Certificate atau Design Approval"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Training Manual (*hanya dipersyaratkan bagi fasilitas yang melaksanakan In House Training)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

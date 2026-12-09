@@ -1,0 +1,79 @@
+{
+ "id": "affd4343-3859-46b5-9cb1-aaa5e971e89d",
+ "kode": "063000000050",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Pemenuhan Komitmen Sistem Manajemen Keamanan Pangan Olahan di Sarana Peredaran"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "006ee2f6-ce91-4bfa-9b59-eda101e1e07c",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "01a32e46-60fc-5b0c-a492-0ac0748bf5b8",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan Pemenuhan Komitmen Sistem Manajemen Keamanan Pangan Olahan di Sarana peredaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Pernyataan Pemenuhan Komitmen Sistem Manajemen Keamanan Pangan Olahan di Sarana peredaran"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan sistem manajemen keamanan pangan olahan sesuai pedoman Cara Ritel Pangan yang Baik, Cara Ritel Pangan yang Baik di Pasar Tradisonal, atau Cara Distribusi Pangan Olahan yang Baik"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan sistem manajemen keamanan pangan olahan sesuai pedoman Cara Ritel Pangan yang Baik, Cara Ritel Pangan yang Baik di Pasar Tradisonal, atau Cara Distribusi Pangan Olahan yang Baik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan sistem manajemen keamanan pangan olahan sesuai pedoman Cara Ritel Pangan yang Baik, Cara Ritel Pangan yang Baik di Pasar Tradisonal, atau Cara Distribusi Pangan Olahan yang Baik"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan sistem manajemen keamanan pangan olahan sesuai pedoman Cara Ritel Pangan yang Baik, Cara Ritel Pangan yang Baik di Pasar Tradisonal, atau Cara Distribusi Pangan Olahan yang Baik"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}

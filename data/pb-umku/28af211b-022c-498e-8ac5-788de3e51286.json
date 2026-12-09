@@ -1,0 +1,391 @@
+{
+ "id": "28af211b-022c-498e-8ac5-788de3e51286",
+ "kode": "012000000018",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin Penetapan Industri Pertahanan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "00165370-c749-523b-9354-8c0a0b7eb46f",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "02abe5ad-9039-4f7c-ba38-9e09ec02b33a",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat Keterangan Tanggungan Pajak (SKTP), Surat Pemberitahuan Penghasilan Kena Pajak (SPPKP), Surat Pajak Terhutang (SPT), Surat Setoran Pajak (SSP) dan bukti penyelesaian pajak 3 (tiga) tahun terakhir kecuali badan usaha yang baru berdiri (sudah ada);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat keterangan tidak sedang menjalani proses hukum dari pengadilan negeri dan/atau masuk dalam daftar hitam;  "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat keterangan tidak terdaftar sebagai pihak dalam register kepailitan dari Pengadilan Negeri atau Pengadilan Niaga setempat; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat pernyataan kemampuan modal; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat pernyataan kemampuan penyediaan Bahan Baku Utama Produksi; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat pernyataan tidak melakukan pembuatan dan/atau produksi alat peralatan pertahanan dan keamanan yang dilarang sesuai dengan ketentuan peraturan perundang-undangan; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat pernyataan keabsahan dokumen;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat Keterangan Catatan Kepolisian (SKCK);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Memiliki:\n1. fasilitas produksi, infrastruktur, sarana dan prasarana sesuai dengan bidangnya;\n2. bukti adanya ketersediaan Bahan Baku; \n3. persyaratan teknis sesuai bidang dan sub bidangnya, serta personel yang terdidik dan/atau terlatih dan bersertifikat untuk bidang dan/atau subbidangnya; dan\n4. standar mutu yang ditetapkan oleh Instansi yang berwenang."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti kepemilikan/penguasaan lahan (Sertifikat/PN, sewa lahan/pinjam pakai (Notaris), KSO untuk lahan pemerintah/negara (Notaris/Blanko Instansi),"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen penjelasan Core Competency Alpalhankam; Dokumen Alat Quality Control Test; Dokumen Fasilitas pengawasan suhu dan kelembaban;  Dokumen Fasilitas keamanan Informasi teknologi pertahanan; Businessplan 5 tahun kedepan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat keterangan tidak terdaftar sebagai pihak dalam register kepailitan dari Pengadilan Negeri atau Pengadilan Niaga setempat; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat keterangan tidak terdaftar sebagai pihak dalam register kepailitan dari Pengadilan Negeri atau Pengadilan Niaga setempat"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat keterangan tidak sedang menjalani proses hukum dari pengadilan negeri dan/atau masuk dalam daftar hitam"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen penjelasan Core Competency Alpalhankam; Dokumen Alat Quality Control Test; Dokumen Fasilitas pengawasan suhu dan kelembaban; Dokumen Fasilitas keamanan Informasi teknologi pertahanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Bukti kepemilikan/penguasaan lahan (Sertifikat/PN, sewa lahan/pinjam pakai (Notaris), KSO untuk lahan pemerintah/negara (Notaris/Blanko Instansi),"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen penjelasan Core Competency Alpalhankam; Dokumen Alat Quality Control Test; Dokumen Fasilitas pengawasan suhu dan kelembaban;  Dokumen Fasilitas keamanan Informasi teknologi pertahanan; Businessplan 5 tahun kedepan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat keterangan tidak sedang menjalani proses hukum dari pengadilan negeri dan/atau masuk dalam daftar hitam;  "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki: 1 fasilitas produksi/operasi, infrastruktur, sarana dan prasarana sesuai dengan bidangnya; 2 bukti adanya ketersediaan Bahan Baku; 3 persyaratan teknis sesuai bidang dan sub bidangnya, serta personel yang terdidik dan/atau terlatih dan bersertifikat untuk bidang dan/atau sub bidangnya; dan 4 standar mutu yang ditetapkan oleh Instansi yang berwenang"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Memiliki:\n1. fasilitas produksi, infrastruktur, sarana dan prasarana sesuai dengan bidangnya;\n2. bukti adanya ketersediaan Bahan Baku; \n3. persyaratan teknis sesuai bidang dan sub bidangnya, serta personel yang terdidik dan/atau terlatih dan bersertifikat untuk bidang dan/atau subbidangnya; dan\n4. standar mutu yang ditetapkan oleh Instansi yang berwenang."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Pendirian Pabrik Alat Peralatan Pertahanan dan Keamanan (*hanya untuk Industri Alat Utama: Industri Senjata dan Amunisi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan kemampuan penyediaan Bahan Baku Utama Produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rekomendasi Penanaman Modal Asing (*hanya untuk Industri Alat Utama: selain Industri Senjata dan Amunisi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat pernyataan kemampuan modal; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Keterangan Tanggungan Pajak (SKTP), Surat Pemberitahuan Penghasilan Kena Pajak (SPPKP), Surat Pajak Terhutang (SPT), Surat Setoran Pajak (SSP) dan bukti penyelesaian pajak 3 (tiga) tahun terakhir kecuali badan usaha yang baru berdiri (sudah ada)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat pernyataan tidak melakukan pembuatan dan/atau produksi alat peralatan pertahanan dan keamanan yang dilarang sesuai dengan ketentuan peraturan perundang-undangan; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat Keterangan Tanggungan Pajak (SKTP), Surat Pemberitahuan Penghasilan Kena Pajak (SPPKP), Surat Pajak Terhutang (SPT), Surat Setoran Pajak (SSP) dan bukti penyelesaian pajak 3 (tiga) tahun terakhir kecuali badan usaha yang baru berdiri (sudah ada);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat pernyataan kemampuan penyediaan Bahan Baku Utama Produksi; "
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat Keterangan Catatan Kepolisian (SKCK);"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": " Surat pernyataan keabsahan dokumen;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan bulanan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan dengan tembusan satuan kerja dilingkungannya yang mempunyai tugas dan fungsi dalam bidang pembinaan Industri Pertahanan; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan bulanan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan dengan tembusan satuan kerja dilingkungannya yang mempunyai tugas dan fungsi dalam bidang pembinaan Industri Pertahanan; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan dengan tembusan satuan kerja dilingkungannya yang mempunyai tugas dan fungsi dalam bidang pembinaan Industri Pertahanan. "
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan dengan tembusan satuan kerja dilingkungannya yang mempunyai tugas dan fungsi dalam bidang pembinaan Industri Pertahanan. "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan bulanan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan dengan tembusan satuan kerja dilingkungannya yang mempunyai tugas dan fungsi dalam bidang pembinaan Industri Pertahanan; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan bulanan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan dengan tembusan satuan kerja dilingkungannya yang mempunyai tugas dan fungsi dalam bidang pembinaan Industri Pertahanan; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan dengan tembusan satuan kerja dilingkungannya yang mempunyai tugas dan fungsi dalam bidang pembinaan Industri Pertahanan. "
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan dengan tembusan satuan kerja dilingkungannya yang mempunyai tugas dan fungsi dalam bidang pembinaan Industri Pertahanan. "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan setiap 6 bulan terkait dengan kegiatan usaha Industri Pertahanan kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan kejadian insidentil di lingkungan Industri Pertahanan yang karena kesalahan dan/atau kelalaian manusia atau karena bencana alam yang mengakibatkan kerugian korban jiwa manusia atau materiil dan/atau kerusakan lingkungan, paling lama dalam waktu 2 x 24 jam kepada Menteri Pertahanan melalui Direktur Jenderal Industri Pertahanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "21 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9673a665-ce83-4e28-ba94-cd5e1654fd06",
+  "kode": "012",
+  "localization": {
+   "id": {
+    "uraian": "Kementerian Pertahanan",
+    "deskripsi": " Pertahanan"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "7735c155-4c0a-4dec-8d1c-9cf33bc59401",
+ "kode": "019000000105",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Tingkat Komponen Dalam Negeri"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "001791c6-91b3-437d-8aac-2e437ccaf889",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "002def98-5f18-5363-889c-2a3f473e353b",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil penghitungan sendiri nilai TKDN (self assessment)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "22 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Khusus untuk produk farmasi, telepon seluler, komputer genggam, dan modul surya harus melampirkan surat persetujuan penilaian TKDN"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "22 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Apabila pelaku usaha melakukan kerja sama, permohonan juga melampirkan:</p><ol style=\"list-style-type: lower-alpha;\"><li>Perjanjian kerja sama antara Perusahaan Industri dan pelaksana kerja sama</li><li>Perizinan berusaha dari pelaksana kerja sama</li><li>Profil pelaksana kerja sama</li><li>Terkait aspek produksi terhadap produk yang akan dinilai</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "22 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Alur proses produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "22 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Alur proses produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "22 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil penghitungan sendiri nilai TKDN (self assessment)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "22 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Apabila pelaku usaha melakukan kerja sama, permohonan juga melampirkan:</p><ol style=\"list-style-type: lower-alpha;\"><li>Perjanjian kerja sama antara Perusahaan Industri dan pelaksana kerja sama</li><li>Perizinan berusaha dari pelaksana kerja sama</li><li>Profil pelaksana kerja sama</li><li>Terkait aspek produksi terhadap produk yang akan dinilai</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "22 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Khusus untuk produk farmasi, telepon seluler, komputer genggam, dan modul surya harus melampirkan surat persetujuan penilaian TKDN"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "22 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "22 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "22 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

@@ -1,0 +1,487 @@
+{
+ "id": "6d36baa9-1609-4469-83db-1b71ca55a47b",
+ "kode": "018000000207",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Registrasi produk hewan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "028471da-8188-401b-b27b-49ec13f38cf0",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "07a1109c-6b6b-4202-b904-9e1e7c16cece",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan Umum :\r\n<ol style=\"list-style-type: lower-alpha;\">\r\n<li>Registrasi dilakukan terhadap Produk Hewan berupa pangan segar asal hewan yang dikemas untuk diedarkan sebagaimana dalam tabel lampiran 4 ketentuan ini</li>\r\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan Khusus :\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Persyaratan administrasi Produk Hewan yang diproduksi di dalam negeri melampirkan</li>\n<li>Nomor kontrol veteriner</li>\n<li>Persyaratan keamanan dan mutu Produk Hewan yang dibuktikan dengan hasil laboratorium veteriner yang terakreditasi</li>\n<li>Rancangan label yang menyertai Produk Hewan yang dikemas</li>\n<li>Contoh jenis dan kemasan Produk Hewan</li>\n<li>Sertifikat halal bagi yang dipersyarat-kan dari otoritas halal yang berwenang</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan administrasi Produk Hewan yang diproduksi di luar negeri:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Berasal dari negara dan unit usaha yang sudah disetujui pemasukkan-nya oleh Pemerintah Indonesia dan tercantum dalam laman Direktorat Kesmavet dengan melampirkan fotokopi surat rekomendasi pemasukan Produk Hewan</li>\n<li>Memenuhi persyaratan keamanan dan mutu Produk Hewan yang dibuktikan dengan fotokopi sertifikat kesehatan Produk Hewan (Certificate of Health), fotokopi sertifikat asal Produk Hewan (Certificate of Origin), fotokopi sertifikat analisa (Certificate of Analysis), dan fotokopi sertifikat halal (Certificate Halal) bagi yang dipersyaratkan</li>\n<li>Memenuhi persyaratan keamanan dan mutu produk hewan yang dibuktikan dengan hasil uji yang diterbitkan oleh laboratorium veteriner yang terakreditasi</li>\n<li>Melampirkan rancangan label yang menyertai produk hewan yang dikemas di tulis dalam Bahasa Inggris dan Bahasa Indonesia</li>\n<li>Mencantum-kan nomor registrasi unit usaha dari Negara asal di dalam label kemasan</li>\n<li>Melampirkan contoh jenis dan kemasan produk hewan</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan Khusus :\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Persyaratan administrasi Produk Hewan yang diproduksi di dalam negeri melampirkan</li>\n<li>Nomor kontrol veteriner</li>\n<li>Persyaratan keamanan dan mutu Produk Hewan yang dibuktikan dengan hasil laboratorium veteriner yang terakreditasi</li>\n<li>Rancangan label yang menyertai Produk Hewan yang dikemas</li>\n<li>Contoh jenis dan kemasan Produk Hewan</li>\n<li>Sertifikat halal bagi yang dipersyarat-kan dari otoritas halal yang berwenang</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat perjanjian kerja sama jika produk diproduksi oleh pihak lain (toll manufacturing)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Informasi sistem ketertelusuran produk (jika tidak memiliki harus membuat surat komitmen pemenuhan persyaratan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bahwa dokumen yang disampaikan benar."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat sistem manajemen keamanan produk hewan seperti HACCP/ISO 22OOOIBRC atau yang sejenis yang dimiliki oleh unit usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan administrasi Produk Hewan yang diproduksi di luar negeri:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Berasal dari negara dan unit usaha yang sudah disetujui pemasukkan-nya oleh Pemerintah Indonesia dan tercantum dalam laman Direktorat Kesmavet dengan melampirkan fotokopi surat rekomendasi pemasukan Produk Hewan</li>\n<li>Memenuhi persyaratan keamanan dan mutu Produk Hewan yang dibuktikan dengan fotokopi sertifikat kesehatan Produk Hewan (Certificate of Health), fotokopi sertifikat asal Produk Hewan (Certificate of Origin), fotokopi sertifikat analisa (Certificate of Analysis), dan fotokopi sertifikat halal (Certificate Halal) bagi yang dipersyaratkan</li>\n<li>Memenuhi persyaratan keamanan dan mutu produk hewan yang dibuktikan dengan hasil uji yang diterbitkan oleh laboratorium veteriner yang terakreditasi</li>\n<li>Melampirkan rancangan label yang menyertai produk hewan yang dikemas di tulis dalam Bahasa Inggris dan Bahasa Indonesia</li>\n<li>Mencantum-kan nomor registrasi unit usaha dari Negara asal di dalam label kemasan</li>\n<li>Melampirkan contoh jenis dan kemasan produk hewan</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Produk hewan yang diproduksi di luar negeri:\nProfil perusahaan pengimpor"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki sertifikat halal sesuai ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat sistem manajemen keamanan produk hewan seperti HACCP/ISO 22OOOIBRC atau yang sejenis yang dimiliki oleh unit usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat sistem manajemen keamanan produk hewan seperti"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat kompartemen (untuk unit usaha peternakan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "HACCP/ISO 22000/BRC atau yang sejenis yang dimiliki oleh unit usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Alur proses"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat rekomendasi pemasukan Produk Hewan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<ol>Persyaratan Umum :\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Registrasi dilakukan terhadap Produk Hewan berupa pangan segar asal hewan yang dikemas untuk diedarkan sebagaimana dalam tabel lampiran 4 ketentuan ini</li>\n</ol></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat kompartemen (untuk unit usaha peternakan) atau"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memenuhi persyaratan keamanan dan mutu produk Hewan yang dibuktikan dengan sertifikat hasil uji yang diterbitkan oleh laboratorium veteriner yang terakreditasi atau yang ditunjuk oleh Menteri Pertanian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Administrasi Produk hewan yang diproduksi di dalam negeri\nProfil perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bahwa dokumen yang disampaikan benar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Contoh jenis dan kemasan Produk Hewan.</p><ol style=\"list-style-type: lower-alpha;\"><li>Produk hewan yang dimasukkan ke dalam Wilayah Negara Republik Indonesia:</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rancangan label pada kemasan Produk Hewan yang memuat paling sedikit nomor Registrasi dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rancangan label pada kemasan produk Hewan yang memuat paling sedikit nomor Registrasi dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Informasi sistem ketertelusuran produk (jika tidak memiliki harus membuat surat komitmen pemenuhan persyaratan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Contoh jenis dan kemasan Produk Hewan.</p><ol style=\"list-style-type: lower-alpha;\"><li>Produk hewan yang dikeluarkan dari Wilayah Negara Republik Indonesia harus memenuhi persyaratan teknis negara tujuan.</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan bahwa dokumen yang disampaikan benar."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Berasal dari Negara dan Unit Usaha yang sudah disetujui pemasukannya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi persyaratan keamanan dan mutu Produk Hewan dari negara asal yang dibuktikan dengan dokumen:</p><ol style=\"list-style-type: lower-alpha;\"><li>Sertifikat kesehatan Produk Hewan (Certificate of Health)</li><li>Fotokopi sertifikat asal Produk Hewan (Certificate of Origin)</li><li>Fotokopi sertifikat analisis (Certificate of Analysis), dan</li><li>Fotokopi sertifikat halal (Certificate of Halal) bagi yang dipersyaratkan.</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen Informasi sistem ketertelusuran produk (jika tidak memiliki harus membuat surat komitmen pemenuhan persyaratan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Alur proses produksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan Teknis\nPelaku usaha harus memenuhi persyaratan teknis untuk:\na. Produk hewan yang diproduksi di dalam negeri:\nBerasal dari unit usaha yang memiliki NKV sesuai ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Produk hewan yang dikeluarkan dari Wilayah Negara Republik\nIndonesia:\nProfil perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "jumlah produksi atau diimpor per jenis produk"
+    },
+    "id": {
+     "syarat_perizinan": "jumlah produksi atau diimpor per jenis produk"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pencantuman nomor Registrasi pada label dan kemasan harus mudah dibaca dan menggunakan bahan yang tidak mudah lepas, tidak mudah luntur, serta tidak mudah rusak"
+    },
+    "id": {
+     "syarat_perizinan": "Pencantuman nomor Registrasi pada label dan kemasan harus mudah dibaca dan menggunakan bahan yang tidak mudah lepas, tidak mudah luntur, serta tidak mudah rusak"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Menteri melalui Direktur Jenderal Peternakan dan Kesehatan Hewan untuk Produk Hewan yang dimasukan ke dalam wilayah negara Republik Indonesia secara berkala setiap 6 (enam bulan)."
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Menteri melalui Direktur Jenderal Peternakan dan Kesehatan Hewan untuk Produk Hewan yang dimasukan ke dalam wilayah negara Republik Indonesia secara berkala setiap 6 (enam bulan)."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mencantumkan nomor registrasi Produk Hewan pada label dan kemasan"
+    },
+    "id": {
+     "syarat_perizinan": "Mencantumkan nomor registrasi Produk Hewan pada label dan kemasan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Menteri melalui Direktur Jenderal Peternakan dan Kesehatan Hewan untuk Produk Hewan yang dikeluarkan dari wilayah negara Republik Indonesia secara berkala setiap 6 (enam bulan)."
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Menteri melalui Direktur Jenderal Peternakan dan Kesehatan Hewan untuk Produk Hewan yang dikeluarkan dari wilayah negara Republik Indonesia secara berkala setiap 6 (enam bulan)."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan kegiatan usaha dan kelayakan produknya sebagaimana dimaksud pada angka 3,4 dan 5 terdiri atas:"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan kegiatan usaha dan kelayakan produknya sebagaimana dimaksud pada angka 3,4 dan 5 terdiri atas:"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "jumlah dan peredaran"
+    },
+    "id": {
+     "syarat_perizinan": "jumlah dan peredaran"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Laporan kegiatan usaha dan kelayakan produknya sebagaimana dimaksud pada angka 3,4 dan 5 terdiri atas:\njumlah produksi atau diimpor per jenis produk</p><ol style=\"list-style-type: lower-alpha;\"><li>jumlah dan peredaran</li><li>informasi penarikan produk dan</li><li>hasil uji fisik, biologi dan kimia dari laboratorium terakreditasi</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Laporan kegiatan usaha dan kelayakan produknya sebagaimana dimaksud pada angka 3,4 dan 5 terdiri atas:\njumlah produksi atau diimpor per jenis produk</p><ol style=\"list-style-type: lower-alpha;\"><li>jumlah dan peredaran</li><li>informasi penarikan produk dan</li><li>hasil uji fisik, biologi dan kimia dari laboratorium terakreditasi</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mencantumkan nomor registrasi Produk Hewan pada label dan kemasan</p><ol style=\"list-style-type: lower-alpha;\"><li>Pencantuman nomor Registrasi pada label dan kemasan harus mudah dibaca dan menggunakan bahan yang tidak mudah lepas, tidak mudah luntur, serta tidak mudah rusak</li><li>Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Gubernur atau Bupati/walikota melalui Dinas Provinsi atau Kabupaten/Kota untuk Produk Hewan yang berasal dari produksi dalam negeri secara berkala setiap 6 (enam) bulan</li><li>Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Menteri melalui Direktur Jenderal Peternakan dan Kesehatan Hewan untuk Produk Hewan yang dikeluarkan dari wilayah negara Republik Indonesia secara berkala setiap 6 (enam bulan).</li><li>Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Menteri melalui Direktur Jenderal Peternakan dan Kesehatan Hewan untuk Produk Hewan yang dimasukan ke dalam wilayah negara Republik Indonesia secara berkala setiap 6 (enam bulan).</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mencantumkan nomor registrasi Produk Hewan pada label dan kemasan</p><ol style=\"list-style-type: lower-alpha;\"><li>Pencantuman nomor Registrasi pada label dan kemasan harus mudah dibaca dan menggunakan bahan yang tidak mudah lepas, tidak mudah luntur, serta tidak mudah rusak</li><li>Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Gubernur atau Bupati/walikota melalui Dinas Provinsi atau Kabupaten/Kota untuk Produk Hewan yang berasal dari produksi dalam negeri secara berkala setiap 6 (enam) bulan</li><li>Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Menteri melalui Direktur Jenderal Peternakan dan Kesehatan Hewan untuk Produk Hewan yang dikeluarkan dari wilayah negara Republik Indonesia secara berkala setiap 6 (enam bulan).</li><li>Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Menteri melalui Direktur Jenderal Peternakan dan Kesehatan Hewan untuk Produk Hewan yang dimasukan ke dalam wilayah negara Republik Indonesia secara berkala setiap 6 (enam bulan).</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "informasi penarikan produk dan"
+    },
+    "id": {
+     "syarat_perizinan": "informasi penarikan produk dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Gubernur atau Bupati/walikota melalui Dinas Provinsi atau Kabupaten/Kota untuk Produk Hewan yang berasal dari produksi dalam negeri secara berkala setiap 6 (enam) bulan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha dan kelayakan produknya kepada Gubernur atau Bupati/walikota melalui Dinas Provinsi atau Kabupaten/Kota untuk Produk Hewan yang berasal dari produksi dalam negeri secara berkala setiap 6 (enam) bulan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "hasil uji fisik, biologi dan kimia dari laboratorium terakreditasi"
+    },
+    "id": {
+     "syarat_perizinan": "hasil uji fisik, biologi dan kimia dari laboratorium terakreditasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "3c0da883-1b8f-4753-8ece-147eb2de9647",
+  "kode": "018",
+  "localization": {
+   "id": {
+    "uraian": "Pertanian",
+    "deskripsi": "Kementerian Pertanian"
+   }
+  }
+ },
+ "version": "2025"
+}

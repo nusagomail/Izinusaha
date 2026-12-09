@@ -1,0 +1,130 @@
+{
+ "id": "ce0f2f0f-8a0f-4a38-81a5-9dec498cdf15",
+ "kode": "063000000110",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Pemenuhan Komitmen Variasi Promosi Pangan Olahan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "008efeeb-4ddf-575f-a69b-e6817a5dee67",
+   "parameter": "Maklon",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "00e904c5-87d4-50d7-a5a9-4d27c6d09cbb",
+   "parameter": "Non-Maklon",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan atau keterangan dari perusahaan yang menjelaskan tujuan dan batas waktu untuk promosi;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rancangan label promosi; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen administratif dan/atau dokumen teknis terkait keamanan, mutu, gizi, dan label, sesuai dengan Standar dan/atau Persyaratan Penerbitan Sertifikat Pemenuhan Komitmen Variasi Promosi Pangan Olahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen administratif dan/atau dokumen teknis terkait keamanan, mutu, gizi, dan label, sesuai dengan Standar dan/atau Persyaratan Penerbitan Sertifikat Pemenuhan Komitmen Variasi Promosi Pangan Olahan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rancangan label promosi; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan atau keterangan dari perusahaan yang menjelaskan tujuan dan batas waktu untuk promosi;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Variasi Promosi Pangan Olahan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Variasi Promosi Pangan Olahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kriteria keamanan, mutu, gizi, dan label sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Variasi Promosi Pangan Olahan."
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi Standar Sertifikat Pemenuhan Komitmen Variasi Promosi Pangan Olahan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

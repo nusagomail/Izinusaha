@@ -1,0 +1,239 @@
+{
+ "id": "19a3810f-c415-416c-a7a5-35ef9b8f7ed4",
+ "kode": "024000000092",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Label pengawasan/pembinaan tempat pengelolaan pangan di pelabuhan/bandar udara/pos lintas batas darat negara"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "006012b6-dfd0-517f-a5e7-624c766e0bda",
+   "parameter": "Tempat Pengelolaan Pangan (TPP) berlokasi di wilayah bandar udara, pelabuhan, dan pos lintas batas negara",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0166808b-44a8-57ac-a3ee-07ccc9b766d2",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0189f9c1-e698-5fd2-b7a3-2396dd88c267",
+   "parameter": "TPP berlokasi di wilayah Kabupaten/Kota.",
+   "kewenangan": "Bupati/Walikota"
+  },
+  {
+   "id": "0b9fa022-43a1-4d5a-9505-283027ff836e",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Unggah foto stiker"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan administrasi yang meliputi terdaftar di dinas kesehatan kabupaten/kota/puskesmas"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan teknis yang meliputi:\n        a. Tempat Pengelolaan Pangan (TPP) memenuhi persyaratan kesehatan sesuai formulir Inspeksi Kesehatan Lingkungan (IKL)\n        b. Pengelola/penanggung jawab dan penjamah pangan mendapatkan penyuluhan keamanan pangan siap saji."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan teknis yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Tempat Pengelolaan Pangan (TPP) memenuhi persyaratan kesehatan sesuai formulir Inspeksi Kesehatan Lingkungan (IKL)</li><li>Pengelola/penanggung jawab dan penjamah pangan mendapatkan penyuluhan keamanan pangan siap saji.</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Persyaratan teknis yang meliputi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Tempat Pengelolaan Pangan (TPP) memenuhi persyaratan kesehatan sesuai formulir Inspeksi Kesehatan Lingkungan (IKL)</li><li>Pengelola/penanggung jawab dan penjamah pangan mendapatkan penyuluhan keamanan pangan siap saji.</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Unggah foto stiker"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan administrasi yang meliputi terdaftar di dinas kesehatan kabupaten/kota/puskesmas."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persyaratan administrasi yang meliputi terdaftar di dinas kesehatan kabupaten/kota/puskesmas."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "15 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Label pengawasan/pembi-naan"
+    },
+    "id": {
+     "syarat_perizinan": "Label pengawasan/pembi-naan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sertifikat pengelola/pemilik/penanggung jawab TPP"
+    },
+    "id": {
+     "syarat_perizinan": "Sertifikat pengelola/pemilik/penanggung jawab TPP"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sertifikat penjamah pangan "
+    },
+    "id": {
+     "syarat_perizinan": "Sertifikat penjamah pangan "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan self assessment/ penilaian mandiri dengan  rapor  yang sesuai dengan jenis TPP nya."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan self assessment/ penilaian mandiri dengan  rapor  yang sesuai dengan jenis TPP nya."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Label pengawasan/pembi-naan"
+    },
+    "id": {
+     "syarat_perizinan": "Label pengawasan/pembi-naan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memasang Label HSP di Tempat Pengelolaan Pangan"
+    },
+    "id": {
+     "syarat_perizinan": "Memasang Label HSP di Tempat Pengelolaan Pangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memasang Label HSP di Tempat Pengelolaan Pangan"
+    },
+    "id": {
+     "syarat_perizinan": "Memasang Label HSP di Tempat Pengelolaan Pangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "15 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sertifikat pengelola/pemilik/penanggung jawab TPP"
+    },
+    "id": {
+     "syarat_perizinan": "Sertifikat pengelola/pemilik/penanggung jawab TPP"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan self assessment/ penilaian mandiri dengan  rapor  yang sesuai dengan jenis TPP nya."
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan self assessment/ penilaian mandiri dengan  rapor  yang sesuai dengan jenis TPP nya."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Sertifikat penjamah pangan "
+    },
+    "id": {
+     "syarat_perizinan": "Sertifikat penjamah pangan "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "0cdb43de-248e-4cec-91ee-2c54e215c7d4",
+  "kode": "024",
+  "localization": {
+   "id": {
+    "uraian": "Kesehatan",
+    "deskripsi": "Kementerian Kesehatan"
+   }
+  }
+ },
+ "version": "2025"
+}
