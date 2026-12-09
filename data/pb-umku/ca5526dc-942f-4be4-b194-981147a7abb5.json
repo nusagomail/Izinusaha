@@ -1,0 +1,661 @@
+{
+ "id": "ca5526dc-942f-4be4-b194-981147a7abb5",
+ "kode": "018000000237",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Persetujuan Penyaluran Benih Kelapa Sawit (SP2BKS) untuk perusahaan kelapa sawit"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "35f90549-e0db-5886-b182-f8b568933566",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "5e67152a-0054-4f12-a86e-ea6316117026",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat permohonan penyediaan benih kelapa sawit  kepada Direktur Jenderal Perkebunan c.q Direktur Perbenihan Perkebunan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Akte pendirian perusahaan termasuk perubahannya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan untuk kebutuhan sendiri dan / atau kemitraan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana pembangunan kebun atau rencana peremajaan kebun atau rencana kerja tahunan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi perusahaan perkebunan yang baru mengajukan)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "IUP dan/atau HGU perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Perusahaan Kelapa Sawit</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "IUP (dapat ditambahkan dengan HGU)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan untuk kebutuhan sendiri dan tidak diperjualbelikan kepada pihak lain."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana penanaman kebun."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi perusahaan perkebunan yang baru mengajukan)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Produsen Pembesaran</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha Produksi Benih/ Sertifikat Standar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen legalitas lahan kebun pembenihan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Kerjasama dengan pemilik varietas dan/atau produsen benih yang memproduksi benih dalam bentuk kecambah kelapa sawit."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana Pembesaran Benih"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi produsen benih yang baru mengajukan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Pekebun (Perorangan / Kelompok Tani)</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Keputusan Penetapan Kebun Benih Sumber"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha Produksi Benih/Sertifikat Standar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi produsen benih yang baru mengajukan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Penelitian / Riset</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Proposal penelitian/riset (bagi permohonan baru) atau laporan perkembangan penelitian (bagi permohonan yang sudah pernah)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rekomendasi pembangunan kebun induk kelapa sawit dari Direktur Jenderal Perkebunan (jika akan membangun kebun induk)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha Perkebunan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hak Guna Usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan tentang penggunaan benih kelapa sawit untuk kebutuhan sendiri"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi perusahaan perkebunan yang baru mengajukan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Pengecambahan di Seed Processing Unit</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Keputusan Penetapan Kebun Benih Sumber"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha Produksi Benih/Sertifikat Standar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi produsen benih yang baru mengajukan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Proposal penelitian/riset (bagi permohonan baru) atau laporan perkembangan penelitian (bagi permohonan yang sudah pernah)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha Perkebunan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Keputusan Penetapan Kebun Benih Sumber"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha Produksi Benih/Sertifikat Standar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat permohonan penyediaan benih kelapa sawit  kepada Direktur Jenderal Perkebunan c.q Direktur Perbenihan Perkebunan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi perusahaan perkebunan yang baru mengajukan)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana pembangunan kebun atau rencana peremajaan kebun atau rencana kerja tahunan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Produsen Pembesaran</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Penelitian / Riset</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Pengecambahan di Seed Processing Unit</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rekomendasi pembangunan kebun induk kelapa sawit dari Direktur Jenderal Perkebunan (jika akan membangun kebun induk)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan untuk kebutuhan sendiri dan / atau kemitraan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi produsen benih yang baru mengajukan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "IUP dan/atau HGU perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha Produksi Benih/ Sertifikat Standar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "IUP (dapat ditambahkan dengan HGU)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hak Guna Usaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Perusahaan Kelapa Sawit</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Keputusan Penetapan Kebun Benih Sumber"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan untuk kebutuhan sendiri dan tidak diperjualbelikan kepada pihak lain."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana penanaman kebun."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen legalitas lahan kebun pembenihan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat Kerjasama dengan pemilik varietas dan/atau produsen benih yang memproduksi benih dalam bentuk kecambah kelapa sawit."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi perusahaan perkebunan yang baru mengajukan)."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan tentang penggunaan benih kelapa sawit untuk kebutuhan sendiri"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Akte pendirian perusahaan termasuk perubahannya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana Pembesaran Benih"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi produsen benih yang baru mengajukan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<b>Untuk Pekebun (Perorangan / Kelompok Tani)</b><br>Surat permohonan SP3BKS"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha Produksi Benih/Sertifikat Standar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi perusahaan perkebunan yang baru mengajukan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan realisasi SP2BKS sebelumnya (dikecualikan bagi produsen benih yang baru mengajukan)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan realisasi SP2BKS secara berkala"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan realisasi SP2BKS secara berkala"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyertakan sertifikat benih bila benih akan beredar ke kebun plasma atau dijual ke masyarakat"
+    },
+    "id": {
+     "syarat_perizinan": "Menyertakan sertifikat benih bila benih akan beredar ke kebun plasma atau dijual ke masyarakat"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyertakan sertifikat benih bila benih akan beredar ke kebun plasma atau dijual ke masyarakat"
+    },
+    "id": {
+     "syarat_perizinan": "Menyertakan sertifikat benih bila benih akan beredar ke kebun plasma atau dijual ke masyarakat"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan realisasi SP2BKS secara berkala"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan realisasi SP2BKS secara berkala"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "3c0da883-1b8f-4753-8ece-147eb2de9647",
+  "kode": "018",
+  "localization": {
+   "id": {
+    "uraian": "Pertanian",
+    "deskripsi": "Kementerian Pertanian"
+   }
+  }
+ },
+ "version": "2025"
+}
