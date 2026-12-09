@@ -1,7 +1,7 @@
 ---
 id: f4ccd816af1e
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 9
@@ -12,4 +12,8 @@ Memiliki dokumen perjanjian kerja antara perusahaan dengan tenaga kerja kompeten
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Perjanjian kerja dengan tenaga kerja kompeten**, berstatus pegawai tetap atau pegawai kontrak minimal 1 tahun. Jumlahnya paling sedikit:
 
+- 2 orang level manajer;
+- 2 orang level profesional/supervisor;
+- 4 orang level teknis/operasional/staf.

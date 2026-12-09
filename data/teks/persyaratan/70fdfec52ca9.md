@@ -1,7 +1,7 @@
 ---
 id: 70fdfec52ca9
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 22
@@ -12,4 +12,4 @@ Dalam hal sistem elektronik berbentuk aplikasi mobile, wajib menyediakan sistem 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Versi web wajib ada.** Bila sistem elektronik Anda berupa aplikasi mobile, sediakan juga sistem berbasis situs/web yang identik (mirroring) dengan aplikasi tersebut.

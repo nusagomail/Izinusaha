@@ -1,7 +1,7 @@
 ---
 id: 6c7d916afffd
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Memiliki perjanjian kerja sama dengan penyelenggara lain dan/atau Perizinan Beru
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Perjanjian kerja sama dengan penyelenggara lain** dan/atau perizinan berusaha penyelenggaraan jaringan sesuai peraturan, termasuk untuk penggunaan satelit asing yang sudah memiliki hak labuh.

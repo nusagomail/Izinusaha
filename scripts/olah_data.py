@@ -156,8 +156,10 @@ def olah_kbli(k: dict, mentah, pustaka: Pustaka) -> dict:
                 "kewenangan": [{"instansi": id_(w["Kewenangan"]),
                                 "parameter": id_(w["ParameterKewenangan"])}
                                for w in r.get("KbliResikoKewenangans") or []],
-                "persyaratan": [item(p, "persyaratan", pustaka, kode) for p in r.get("KbliPersyaratans") or []],
-                "kewajiban": [item(w, "kewajiban", pustaka, kode) for w in r.get("KbliKewajibans") or []],
+                "persyaratan": [item(p, "persyaratan", pustaka, kode) for p in r.get("KbliPersyaratans") or []
+                                if (id_(p) or "").strip()],
+                "kewajiban": [item(w, "kewajiban", pustaka, kode) for w in r.get("KbliKewajibans") or []
+                              if (id_(w) or "").strip()],  # butir kosong di OSS dilewati
             })
         baris.sort(key=lambda b: URUT_SKALA.index(b["skala"]))
         hasil["ruangLingkup"].append({"nama": id_(rl), "baris": baris})

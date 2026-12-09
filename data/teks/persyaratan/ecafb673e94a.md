@@ -1,7 +1,7 @@
 ---
 id: ecafb673e94a
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,13 @@ Studi Kelayakan usaha penyediaan tenaga listrik, dengan ketentuan dokumen (berba
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Studi kelayakan usaha penyediaan tenaga listrik**, berbahasa Indonesia dan disusun oleh badan usaha yang tersertifikasi. Isinya:
 
+- kajian kelayakan finansial;
+- kajian kelayakan operasional;
+- studi interkoneksi jaringan;
+- lokasi instalasi;
+- diagram satu garis;
+- jenis dan kapasitas usaha yang akan dilakukan;
+- jadwal pembangunan;
+- jadwal pengoperasian.

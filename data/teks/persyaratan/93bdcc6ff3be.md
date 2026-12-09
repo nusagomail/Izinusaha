@@ -1,0 +1,15 @@
+---
+id: 93bdcc6ff3be
+jenis: persyaratan
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Neraca awal perseroan terbatas yang telah diaudit oleh Akuntan Publik dengan Modal disetor Bursa Berjangka paling sedikit berjumlah Rp100.000.000.000,00 (seratus miliar rupiah);
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

@@ -1,0 +1,16 @@
+---
+id: feefa97d26fe
+jenis: persyaratan
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Formulir Nomor I.WPB.1 (Permohonan Izin Sebagai Wakil Pialang Berjangka Untuk Penempatan di Kantor Pusat/Cabang* 
+(*pilih salah satu) (Dibuat di atas kop perusahaan)
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+
