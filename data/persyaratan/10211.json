@@ -1,0 +1,656 @@
+{
+ "kode": "10211",
+ "judul": "Pengolahan dan Pengawetan Ikan dengan Penggaraman atau Pengeringan",
+ "sumber": "https://oss.go.id/id/kbli/detail/79c571a2-ae77-5f40-93c9-3154f23f19ed",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "a4f56cea-ab9d-52cb-8704-b7e8821a3125",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "79c571a2-ae77-5f40-93c9-3154f23f19ed",
+    "localization": {
+     "id": {
+      "judul": "Pengolahan dan Pengawetan Ikan dengan Penggaraman atau Pengeringan",
+      "uraian": "Kelompok ini mencakup kegiatan pengolahan dan pengawetan ikan bersirip melalui proses penggaraman atau pengeringan yang menghasilkan produk seperti ikan tembang asin, ikan teri asin, dan ikan kering tawar. Kelompok ini juga mencakup kegiatan pengolahan dan pengawetan telur ikan salmon/roes, kaviar, dan pengganti kaviar."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "7687aa7d-5191-438b-a297-25e5aa05ac16",
+      "localization": {
+       "id": {
+        "uraian": "Seluruh Bidang Usaha dalam Ruang Lingkup Kegiatan KBLI ini diwajibkan untuk bermitra dengan Koperasi dan Usaha Mikro, Kecil, dan Menengah (UMKM), sebagaimana diatur di dalam Peraturan Presiden No. 49 Tahun 2021 tentang Perubahan Atas Peraturan Presiden No. 10 Tahun 2021 tentang Bidang Usaha Penanaman Modal."
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "9479ff97-ef79-593e-bd94-ff4d3e0173a3",
+     "kode": "10211-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [
+      {
+       "id": "09835c7c-9ac7-537e-8354-c6336937b36a",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a3280530-1f86-4b60-9a3d-7a920b9d402b",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "236d3450-0e36-52d1-a1e0-d8c7e143a18d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki SKP paling lama 2 (dua) tahun setelah perizinan berusaha terbit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "89a0afea-ed0a-50e1-bd0b-9c68ebc9ab6b",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat Penerapan PMMT/ HACCP untuk tujuan ekspor dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "bfbc5320-c205-52b5-94f5-a9e7e42e0589",
+       "localization": {
+        "id": {
+         "uraian": "Laporan kegiatan usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "d9edde22-d031-53ad-abc2-cc6ffcb0cfe9",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "97c6c785-0db9-5b58-862b-eb8d395776e0",
+     "kode": "10211-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [
+      {
+       "id": "28e36f05-800c-528f-9488-c54b3a0994be",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a3280530-1f86-4b60-9a3d-7a920b9d402b",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "601c3696-3eac-56de-bb1b-9d7141091d7f",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki SKP paling lama 2 (dua) tahun setelah perizinan berusaha terbit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "61078f8b-1db4-5f6f-ad28-c51edcb9a8dc",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat Penerapan PMMT/ HACCP untuk tujuan ekspor dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "0238e1fd-f354-5be7-bf3b-fef128ae458e",
+       "localization": {
+        "id": {
+         "uraian": "Laporan kegiatan usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "00149e40-9d2f-55a0-8edf-a84ccf044c6e",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "19db60d5-7d61-502a-b7c0-d756f81fe3f8",
+     "kode": "10211-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [
+      {
+       "id": "000acb25-3248-515e-ad56-12ebc64c9433",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a3280530-1f86-4b60-9a3d-7a920b9d402b",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "ed81a142-f3c1-5729-8ef6-853c6e3cdb60",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat Penerapan PMMT/",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "c65e1783-a9af-5565-8565-c59f565bb063",
+       "localization": {
+        "id": {
+         "uraian": "HACCP untuk tujuan ekspor dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "ed58fefb-664a-50ca-8107-0ff23c76d500",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki SKP paling lama 3 (tiga) bulan setelah perizinan berusaha terbit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "bd357c37-23a7-5c76-825b-abba21a979d6",
+       "localization": {
+        "id": {
+         "uraian": "Laporan kegiatan usaha paling sedikit memuat: a. Jenis dan kapasitas sarana dan prasarana b. Perkembangan omzet dan aset c. Penggunaan tenaga kerja yang meliputi asal tenaga kerja, status tenaga kerja, dan jenis kelamin tenaga kerja serta jumlah hari kerja tenaga kerja d. Asal bahan baku, wilayah distribusi dan mitra usaha e. Jenis dan volume bahan baku dan f. Jenis dan volume produk yang dihasilkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "96f340bc-5287-5aaa-837c-6f6dc99f721f",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "da49899d-51ac-581c-9f95-05aa9ef04729",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "576e09d4-3205-5501-b1ed-21d9c5eb31b0",
+        "local": {
+         "id": {
+          "uraian": "Seluruh PMDN",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "1bfdaf3e-e0c4-5055-96ad-9373b316fdff",
+     "kode": "10211-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "6c4340aa-7814-4cff-8ea1-c6b50cc29680",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliIzins": [
+      {
+       "id": "763c46ef-f7be-5b50-a1a1-96142342a9b5",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "a3280530-1f86-4b60-9a3d-7a920b9d402b",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "982bc3a5-ca23-5283-a7ba-54624f31e90d",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki SKP paling lama 3 (tiga) bulan setelah perizinan berusaha terbit",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "eb64ca15-7067-5ddc-9d16-cb1adc5d4e85",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki Sertifikat Penerapan PMMT/",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "3abc96a4-3cb8-554b-bfad-5315732ec0b6",
+       "localization": {
+        "id": {
+         "uraian": "HACCP untuk tujuan ekspor dan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "d8fdea2b-450d-5b32-9002-7aaa024eb7d3",
+       "localization": {
+        "id": {
+         "uraian": "Laporan kegiatan usaha paling sedikit memuat: a. Jenis dan kapasitas sarana dan prasarana b. Perkembangan omzet dan aset c. Penggunaan tenaga kerja yang meliputi asal tenaga kerja, status tenaga kerja, dan jenis kelamin tenaga kerja serta jumlah hari kerja tenaga kerja d. Asal bahan baku, wilayah distribusi dan mitra usaha e. Jenis dan volume bahan baku dan f. Jenis dan volume produk yang dihasilkan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "878220b5-ed58-5a13-943f-4b9e7f2fc61e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "662455fd-9676-5443-8d0d-5124025a0101",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "23557b66-86f9-50a4-8ed4-4c257cb4f8c1",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "576e09d4-3205-5501-b1ed-21d9c5eb31b0",
+        "local": {
+         "id": {
+          "uraian": "Seluruh PMDN",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "d63f36d7-15b1-4d8f-8f95-f0149e9f1e9a",
+    "kode": "032",
+    "localization": {
+     "id": {
+      "uraian": "Kelautan dan Perikanan",
+      "deskripsi": "Kementerian Kelautan dan Perikanan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "7735c155-4c0a-4dec-8d1c-9cf33bc59401",
+   "kode": "019000000105",
+   "nama": "Sertifikat Tingkat Komponen Dalam Negeri"
+  },
+  {
+   "id": "bfec361a-19dc-434b-beea-c90770b57fc4",
+   "kode": "019000000106",
+   "nama": "Pertimbangan Teknis Pembebasan Bea Masuk Dalam Rangka Penelitian Dan Pengembangan"
+  },
+  {
+   "id": "132cda2e-6078-44a2-a57a-e3bfa69bb8f0",
+   "kode": "019000000107",
+   "nama": "Surat Persetujuan Penilaian Tkdn Penggunaan Mesin Produksi Dalam Negeri"
+  },
+  {
+   "id": "6986f766-0686-442a-a6d6-72a315e3a922",
+   "kode": "032000000023",
+   "nama": "Sertifikat Kelayakan Pengolahan (SKP)"
+  },
+  {
+   "id": "582a522e-5a99-49eb-8716-50b83c7ee09e",
+   "kode": "032000000072",
+   "nama": "Sertifikat Penerapan Program Manajemen Mutu Terpadu/ Hazard Analysis and Critical Control Point"
+  },
+  {
+   "id": "aa9da3e9-3826-4b85-935e-a833859580db",
+   "kode": "063000000001",
+   "nama": "Izin Edar Pangan Olahan"
+  },
+  {
+   "id": "12e73ffa-e216-4964-ba08-cad1e098c62a",
+   "kode": "063000000033",
+   "nama": "Sertifikat Pemenuhan Komitmen Pangan Olahan"
+  },
+  {
+   "id": "9833c6ac-5424-4e57-af92-8fc8cdd06019",
+   "kode": "063000000034",
+   "nama": "Sertifikat Persetujuan Pangan Olahan Wajib SNI"
+  },
+  {
+   "id": "8dbccfb2-ad01-43bc-8923-4b296b6b31ce",
+   "kode": "063000000037",
+   "nama": "Sertifikat Pemenuhan Komitmen Variasi Mayor Pangan Olahan"
+  },
+  {
+   "id": "b9b0291d-4d16-42c2-b18f-b8eb6669a78f",
+   "kode": "063000000038",
+   "nama": "Sertifikat Persetujuan Variasi Mayor Pangan Olahan Wajib SNI"
+  },
+  {
+   "id": "7a65876c-f91a-4dab-87e4-e8e9b6830df2",
+   "kode": "063000000039",
+   "nama": "Izin Variasi Nama Produsen Pangan Olahan"
+  },
+  {
+   "id": "4a4fa1ff-5a5f-4935-bc47-0f65d7e0d576",
+   "kode": "063000000045",
+   "nama": "Persetujuan Pelaksanaan Uji Klinik Pangan Olahan"
+  },
+  {
+   "id": "2dd1cacc-b224-42da-9d5b-9b14296101a7",
+   "kode": "063000000048",
+   "nama": "Izin Penerapan Cara Produksi Pangan Olahan yang Baik"
+  },
+  {
+   "id": "bc314d37-4e33-44b9-ac5f-14ecd5224687",
+   "kode": "063000000049",
+   "nama": "IZIN PENERAPAN PROGRAM MANAJEMEN RISIKO (PMR) SARANA PRODUKSI PANGAN OLAHAN"
+  },
+  {
+   "id": "3293eb9f-2c5e-4535-a2d2-e697b9c4f52c",
+   "kode": "063000000098",
+   "nama": "Sertifikat Persetujuan Variasi Minor Pangan Olahan"
+  }
+ ]
+}

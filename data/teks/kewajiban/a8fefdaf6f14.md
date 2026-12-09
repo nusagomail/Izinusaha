@@ -1,0 +1,15 @@
+---
+id: a8fefdaf6f14
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 3
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Menerapkan cara pembenihan ikan yang baik dan
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

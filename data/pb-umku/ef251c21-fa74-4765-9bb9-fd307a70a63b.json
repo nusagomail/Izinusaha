@@ -1,0 +1,523 @@
+{
+ "id": "ef251c21-fa74-4765-9bb9-fd307a70a63b",
+ "kode": "032000000081",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Izin Penangkapan Ikan"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "00ee2f62-9f60-5510-a46c-e9e846958460",
+   "parameter": "1. Kapal penangkap ikan berukuran di atas 5 (lima) gross tonnage sampai dengan 30 (tiga puluh) gross tonnage (khusus Provinsi Aceh ukuran kapal penangkap ikan sesuai dengan ketentuan peraturan perundang-undangan mengenai Pemerintahan Aceh) dan 2. Daerah penangkapan ikan di WPPNRI paling jauh 12 (dua belas) mil laut di wilayah administrasi provinsi yang bersangkutan",
+   "kewenangan": "Gubernur"
+  },
+  {
+   "id": "0cc06b58-2b8d-5511-8a0b-addbb8345b3d",
+   "parameter": "1. Kapal penangkap ikan berukuran di atas 5 (lima) gross tonnage dan 2. Daerah penangkapan ikan pada WPPNRI di atas 12 (dua belas) mil laut dan/atau laut lepas",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "0de47388-e89f-542e-884f-f9dfd3519c42",
+   "parameter": "1. Kapal penangkap ikan berukuran di atas 5 (lima) gross tonnage sampai dengan 30 (tiga puluh) gross tonnage\n (khusus Provinsi Aceh ukuran kapal penangkap ikan sesuai dengan ketentuan peraturan perundang-undangan mengenai Pemerintahan Aceh) dan \n 2. Daerah penangkapan ikan di WPPNRI paling jauh 12 (dua belas) mil laut di wilayah administrasi provinsi yang bersangkutan",
+   "kewenangan": "Gubernur"
+  },
+  {
+   "id": "0e145d9d-858e-5897-9aea-d9ba861f39b9",
+   "parameter": "1. Kapal penangkap ikan berukuran di atas 5 (lima) gross tonnage dan\n 2. Daerah penangkapan ikan pada WPPNRI di atas 12 (dua belas mil laut dan/atau laut lepas",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "39fb73e1-4720-4932-b787-7f17a098e5f7",
+   "parameter": "1. Kapal penangkap ikan berukuran di atas 5 (lima) gross tonnage sampai dengan 30 (tiga puluh) gross tonnage\n (khusus Provinsi Aceh ukuran kapal penangkap ikan sesuai dengan ketentuan peraturan perundang-undangan mengenai Pemerintahan Aceh) dan \n 2. Daera",
+   "kewenangan": "Gubernur"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki alokasi usaha kapal penangkap ikan yang tercantum dalam perizinan berusaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki Buku Kapal Perikanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan permohonan paling sedikit memuat informasi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Daerah penangkapan ikan</li><li>Pelabuhan Pangkalan dan</li><li>Nama kapal pengangkut ikan mitra, untuk yang diperbolehkan melakukan alih muatan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan sebelum mendapatkan perizinan berusaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki alokasi usaha kapal penangkap ikan yang tercantum dalam perizinan berusaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki Buku Kapal Perikanan dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan permohonan yang paling sedikit memuat informasi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Daerah penangkapan ikan</li><li>Pelabuhan Pangkalan dan</li><li>Nama kapal pengangkut ikan mitra, untuk yang diperbolehkan melakukan alih muatan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan sebelum mendapatkan perizinan berusaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki alokasi usaha kapal penangkap ikan yang tercantum dalam perizinan berusaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan sebelum mendapatkan perizinan berusaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki alokasi usaha kapal penangkap ikan yang tercantum dalam perizinan berusaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki Buku Kapal Perikanan dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan permohonan yang paling sedikit memuat informasi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Daerah penangkapan ikan</li><li>Pelabuhan Pangkalan dan</li><li>Nama kapal pengangkut ikan mitra, untuk yang diperbolehkan melakukan alih muatan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan permohonan paling sedikit memuat informasi:</p><ol style=\"list-style-type: lower-alpha;\"><li>Daerah penangkapan ikan</li><li>Pelabuhan Pangkalan dan</li><li>Nama kapal pengangkut ikan mitra, untuk yang diperbolehkan melakukan alih muatan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memiliki Buku Kapal Perikanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan sebelum mendapatkan perizinan berusaha"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Memiliki Persetujuan Berlayar, setiap kali akan berlayar</li><li>Mengisi Log Book Penangkapan Ikan dan melaporkannya setiap kali mendaratkan ikan</li><li>Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan</li><li>Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan</li><li>Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha</li><li>Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan</li><li>Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan</li><li>Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Memiliki Persetujuan Berlayar, setiap kali akan berlayar</li><li>Mengisi Log Book Penangkapan Ikan dan melaporkannya setiap kali mendaratkan ikan</li><li>Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan</li><li>Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan</li><li>Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha</li><li>Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan</li><li>Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan</li><li>Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Memiliki Persetujuan Berlayar, setiap kali akan berlayar</li><li>Mengisi log book penangkapan ikan dan melaporkannya setiap kali mendaratkan ikan</li><li>Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan</li><li>Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan</li><li>Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha</li><li>Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan</li><li>Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan</li><li>Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Memiliki Persetujuan Berlayar, setiap kali akan berlayar</li><li>Mengisi log book penangkapan ikan dan melaporkannya setiap kali mendaratkan ikan</li><li>Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan</li><li>Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan</li><li>Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha</li><li>Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan</li><li>Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan</li><li>Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memiliki Persetujuan Berlayar, setiap kali akan berlayar"
+    },
+    "id": {
+     "syarat_perizinan": "Memiliki Persetujuan Berlayar, setiap kali akan berlayar"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengisi Log Book Penangkapan Ikan dan melaporkannya setiap kali mendaratkan ikan"
+    },
+    "id": {
+     "syarat_perizinan": "Mengisi Log Book Penangkapan Ikan dan melaporkannya setiap kali mendaratkan ikan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan"
+    },
+    "id": {
+     "syarat_perizinan": "Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha"
+    },
+    "id": {
+     "syarat_perizinan": "Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan"
+    },
+    "id": {
+     "syarat_perizinan": "Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan"
+    },
+    "id": {
+     "syarat_perizinan": "Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memiliki Surat Izin Penempatan Rumpon, bagi yang menempatkan rumpon dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memiliki Surat Izin Penempatan Rumpon, bagi yang menempatkan rumpon dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi ketentuan terkait alih muatan, bagi yang diperbolehkan melakukan alih muatan sesuai ketentuan peraturan perundang-undangan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi ketentuan terkait alih muatan, bagi yang diperbolehkan melakukan alih muatan sesuai ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan"
+    },
+    "id": {
+     "syarat_perizinan": "Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha"
+    },
+    "id": {
+     "syarat_perizinan": "Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memiliki Persetujuan Berlayar, setiap kali akan berlayar"
+    },
+    "id": {
+     "syarat_perizinan": "Memiliki Persetujuan Berlayar, setiap kali akan berlayar"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan"
+    },
+    "id": {
+     "syarat_perizinan": "Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Memiliki Persetujuan Berlayar, setiap kali akan berlayar</li><li>Mengisi Log Book Penangkapan Ikan dan melaporkannya setiap kali mendaratkan ikan</li><li>Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan</li><li>Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan</li><li>Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha</li><li>Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan</li><li>Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan</li><li>Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Memiliki Persetujuan Berlayar, setiap kali akan berlayar</li><li>Mengisi Log Book Penangkapan Ikan dan melaporkannya setiap kali mendaratkan ikan</li><li>Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan</li><li>Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan</li><li>Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha</li><li>Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan</li><li>Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan</li><li>Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi ketentuan terkait alih muatan, bagi yang diperbolehkan melakukan alih muatan sesuai ketentuan peraturan perundang-undangan"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi ketentuan terkait alih muatan, bagi yang diperbolehkan melakukan alih muatan sesuai ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Memiliki Persetujuan Berlayar, setiap kali akan berlayar</li><li>Mengisi log book penangkapan ikan dan melaporkannya setiap kali mendaratkan ikan</li><li>Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan</li><li>Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan</li><li>Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha</li><li>Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan</li><li>Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan</li><li>Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi kelaikan kapal perikanan yang dibuktikan dengan Sertifikat Kelaikan Kapal Perikanan</p><ol style=\"list-style-type: lower-alpha;\"><li>Memiliki Persetujuan Berlayar, setiap kali akan berlayar</li><li>Mengisi log book penangkapan ikan dan melaporkannya setiap kali mendaratkan ikan</li><li>Memiliki Surat Tanda Bukti Lapor Kedatangan Kapal Perikanan, setiap kali kapal tiba di Pelabuhan Pangkalan</li><li>Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan</li><li>Membayar Penerimaan Negara Bukan Pajak atas pemanfaatan sumber daya alam perikanan sesuai ketentuan peraturan perundang-undangan, jika Penerimaan Negara Bukan Pajak dikenakan setelah mendapatkan perizinan berusaha</li><li>Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan</li><li>Memenuhi ketentuan terkait pengawakan kapal perikanan sesuai ketentuan peraturan perundang-undangan</li><li>Mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan sesuai ketentuan peraturan perundang-undangan</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaporkan hasil penghitungan sendiri jenis dan berat ikan hasil tangkapan, setiap kali mendaratkan ikan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan"
+    },
+    "id": {
+     "syarat_perizinan": "Mengaktifkan transmitter Sistem Pemantauan Kapal Perikanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memiliki Surat Izin Penempatan Rumpon, bagi yang menempatkan rumpon dan"
+    },
+    "id": {
+     "syarat_perizinan": "Memiliki Surat Izin Penempatan Rumpon, bagi yang menempatkan rumpon dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengisi Log Book Penangkapan Ikan dan melaporkannya setiap kali mendaratkan ikan"
+    },
+    "id": {
+     "syarat_perizinan": "Mengisi Log Book Penangkapan Ikan dan melaporkannya setiap kali mendaratkan ikan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "7 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

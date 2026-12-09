@@ -1,0 +1,94 @@
+{
+ "id": "6b27e652-17e3-4aab-820f-a3a153ed50e0",
+ "kode": "032000000089",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0af03cd5-ff28-4db2-b65a-621598c98cf4",
+   "parameter": "Kawasan Konservasi Daerah",
+   "kewenangan": "Gubernur"
+  },
+  {
+   "id": "0b3b1f23-3805-54a2-a84c-47dc5b7e06c1",
+   "parameter": "Kawasan Konservasi Nasional",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standar Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi standar Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi standar Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi standar Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi standar Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "30 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

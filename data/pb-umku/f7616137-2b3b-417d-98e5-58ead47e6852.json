@@ -1,0 +1,169 @@
+{
+ "id": "f7616137-2b3b-417d-98e5-58ead47e6852",
+ "kode": "032000000033",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Cara Penanganan Ikan yang Baik"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "03798b6e-a974-5cf7-95a1-b9690c65b691",
+   "parameter": "Seluruh ukuran kapal; Seluruh Wilayah Pengelolaan Perikanan Negara Republik Indonesia; Laut lepas",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "63d09cd5-449a-44bd-a833-6a96bb8e3aaf",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perizinan Berusaha subsektor Penangkapan Ikan atau subsektor Pengangkutan Ikan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat pelatihan cara penanganan ikan yang baik untuk kegiatan usaha penangkapan dan pengangkutan ikan di laut"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil Inspeksi Pengendalian Mutu terakhir yang dikeluarkan oleh petugas yang ditunjuk oleh pemerintah daerah atau kepala pelabuhan perikanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat pelatihan cara penanganan ikan yang baik untuk kegiatan usaha penangkapan dan pengangkutan ikan di laut"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Perizinan Berusaha subsektor Penangkapan Ikan atau subsektor Pengangkutan Ikan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil Inspeksi Pengendalian Mutu terakhir yang dikeluarkan oleh petugas yang ditunjuk oleh pemerintah daerah atau kepala pelabuhan perikanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat pelatihan cara penanganan ikan yang baik untuk kegiatan usaha penangkapan dan pengangkutan ikan di laut"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat Kelaikan Kapal Perikanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan persyaratan Pengendalian Mutu pada kegiatan Penangkapan Ikan atau pengangkutan ikan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan persyaratan Pengendalian Mutu pada kegiatan Penangkapan Ikan atau pengangkutan ikan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan cara penanganan ikan yang baik secara konsisten dan"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan cara penanganan ikan yang baik secara konsisten dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menerapkan cara penanganan ikan yang baik secara konsisten dan</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan kegiatan usaha</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menerapkan cara penanganan ikan yang baik secara konsisten dan</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan laporan kegiatan usaha</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melaksanakan persyaratan Pengendalian Mutu pada kegiatan Penangkapan Ikan atau pengangkutan ikan"
+    },
+    "id": {
+     "syarat_perizinan": "Melaksanakan persyaratan Pengendalian Mutu pada kegiatan Penangkapan Ikan atau pengangkutan ikan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "d63f36d7-15b1-4d8f-8f95-f0149e9f1e9a",
+  "kode": "032",
+  "localization": {
+   "id": {
+    "uraian": "Kelautan dan Perikanan",
+    "deskripsi": "Kementerian Kelautan dan Perikanan"
+   }
+  }
+ },
+ "version": "2025"
+}

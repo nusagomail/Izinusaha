@@ -1,0 +1,703 @@
+{
+ "kode": "06201",
+ "judul": "Pertambangan Gas Alam",
+ "sumber": "https://oss.go.id/id/kbli/detail/8e28d948-5704-5494-ad2a-351916ad9469",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "aaed426b-f538-59ef-a6cf-68b4b2fe9313",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan Eksplorasi Gas Bumi, Kegiatan Eksploitasi Gas Bumi, Kegiatan Penangkapan, Penyimpanan, Pemanfaatan Karbon di Wilayah Kerja Migas",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "8e28d948-5704-5494-ad2a-351916ad9469",
+    "localization": {
+     "id": {
+      "judul": "Pertambangan Gas Alam",
+      "uraian": "Kelompok ini mencakup kegiatan pencarian kandungan, pengeboran, penambangan, pemisahan serta penampungan gas alam, meliputi gas hidrogen alami dan gas alam lainnya, yang dilakukan sebagai satu rangkaian kegiatan. Kelompok ini juga mencakup kegiatan pertambangan coalbed methane (CBM).\nKelompok ini tidak mencakup\n- pembuatan gas industri, lihat kelompok 20112;\n- pembuatan hidrogen sintetis, seperti elektrolisis dan steam methane reformer, lihat kelompok 35201."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "41020b38-0786-55a8-ad72-136e5e31d9e4",
+     "kode": "06201-04-01",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "3b2d2ed7-4e5a-59c4-a983-330641471750",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib mematuhi ketentuan peraturan perundang undangan dan melaksanakan ketentuan Kontrak kerjasama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "f585caf8-a775-5eef-91a7-f664d4b60cde",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri mengenai Penetapan Kontraktor Kontrak kerjasama atau Keputusan Menteri mengenai Persetujuan Perpanjangan/Alih Kelola/ Pengelolaan Bersama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8a4dcee4-7242-585d-9a49-b38279865540",
+       "localization": {
+        "id": {
+         "uraian": "Salinan Kontrak kerjasama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ed81708a-5d1d-5d27-908e-28ed91fd3598",
+       "localization": {
+        "id": {
+         "uraian": "Pemilik Manfaat (Beneficial Ownership)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "35398b32-bf48-5ede-8b15-d05e6c128736",
+       "localization": {
+        "id": {
+         "uraian": "Salinan Jaminan Pelaksanaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "443906fd-baba-504a-9828-560779131c3d",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "2198fbb2-2d8c-5e4a-a8b9-98f6eb98f9a2",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e438f03f-aab1-5239-ad20-1f495c285549",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "b8b9abc0-6bad-52a1-989a-cffc861877b0",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan Survei Seismik 2D/3D/Lainnya Gas Bumi yang dilakukan secara tidak menetap selama kurang dari 30 hari",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "8e28d948-5704-5494-ad2a-351916ad9469",
+    "localization": {
+     "id": {
+      "judul": "Pertambangan Gas Alam",
+      "uraian": "Kelompok ini mencakup kegiatan pencarian kandungan, pengeboran, penambangan, pemisahan serta penampungan gas alam, meliputi gas hidrogen alami dan gas alam lainnya, yang dilakukan sebagai satu rangkaian kegiatan. Kelompok ini juga mencakup kegiatan pertambangan coalbed methane (CBM).\nKelompok ini tidak mencakup\n- pembuatan gas industri, lihat kelompok 20112;\n- pembuatan hidrogen sintetis, seperti elektrolisis dan steam methane reformer, lihat kelompok 35201."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "53955d38-0d4f-5473-b3ad-33ffaa447ee4",
+     "kode": "06201-01-02",
+     "luas_lahan": null,
+     "jangka_waktu": "-",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [],
+     "KbliPersyaratans": [],
+     "KbliIzins": [
+      {
+       "id": "8ddd8fb1-cc4d-53a8-a721-e0fcfd49bf28",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "57b7a825-6c2d-50fb-8fbd-47681b595493",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "02ac21c2-14d2-587f-8e44-a2559003c162",
+     "kode": "06201-02-03",
+     "luas_lahan": null,
+     "jangka_waktu": "-",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [],
+     "KbliPersyaratans": [],
+     "KbliIzins": [
+      {
+       "id": "c3cd66c3-47d8-59b7-a4f9-24cf30b4bc00",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "adfa8470-5a66-5181-8a0b-d85a338c9e0b",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "c1dd5870-a5a4-566e-b9a2-43dae9b299bb",
+     "kode": "06201-03-04",
+     "luas_lahan": null,
+     "jangka_waktu": "-",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [],
+     "KbliPersyaratans": [],
+     "KbliIzins": [
+      {
+       "id": "b8875bc4-2411-5f50-a666-dda2bd071936",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "6432c35a-3549-5d99-bd83-ce4c5f79bd04",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "e8a1ac57-1f4a-5004-877e-ef46f5698b8c",
+     "kode": "06201-04-05",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "923aaa1d-141c-559d-9bd3-cccd653a7284",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib mematuhi ketentuan peraturan perundang undangan dan melaksanakan ketentuan Kontrak kerjasama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [
+      {
+       "id": "8d83bd34-f6dc-526c-aa9b-cea75033a336",
+       "localization": {
+        "id": {
+         "uraian": "Salinan Kontrak kerjasama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "8af9c779-e3ea-5a9d-99d5-7015ac30eb6b",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri mengenai Penetapan Kontraktor Kontrak kerjasama atau Keputusan Menteri mengenai Persetujuan Perpanjangan/Alih Kelola/ Pengelolaan Bersama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a18b036a-7f2a-5d82-a84a-7835b9de82d6",
+       "localization": {
+        "id": {
+         "uraian": "Pemilik Manfaat (Beneficial Ownership)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "0c585dba-ebe6-57cd-b1b7-c6258c8bf083",
+       "localization": {
+        "id": {
+         "uraian": "Salinan Jaminan Pelaksanaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "beecf29d-c427-5983-978c-39da75bce1ed",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "59df6fac-e48e-50f0-b163-b22f3248edb7",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7b3a0fe9-53ee-5cbd-8a10-394dd9ea0cc1",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "22925aa4-fb80-41bd-b5da-d9e568a69bc3",
+   "kode": "020000000079",
+   "nama": "Izin Gudang Bahan Peledak                                   "
+  },
+  {
+   "id": "b5286299-ceee-48d3-a15c-9c7b0530056c",
+   "kode": "085000000219",
+   "nama": "Penyimpanan Mineral Ikutan Radioaktif"
+  },
+  {
+   "id": "407aa19f-e84e-44ad-83ca-9c9ee81e8dbf",
+   "kode": "020000000056",
+   "nama": "Izin gudang bahan peledak"
+  },
+  {
+   "id": "9bfbdb9f-4636-4d4b-a9a0-f35bba416511",
+   "kode": "020000000050",
+   "nama": "Persetujuan Layak Operasi"
+  },
+  {
+   "id": "cd3a7f98-045b-49ba-b728-4f7bb3163f2c",
+   "kode": "020000000049",
+   "nama": "Persetujuan Pengalihan Sisa Komitmen Pasti Ke Wilayah Terbuka"
+  }
+ ]
+}

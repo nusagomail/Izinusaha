@@ -1,0 +1,320 @@
+{
+ "id": "407aa19f-e84e-44ad-83ca-9c9ee81e8dbf",
+ "kode": "020000000056",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Izin gudang bahan peledak"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "121e5aba-7673-5acb-9129-a80dfda50d31",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Salinan Izin Usaha Panas Bumi</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Salinan pengesahan pengangkatan Kepala Teknik Panas Bumi</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Gambar konstruksi Gudang bahan peledak dengan skala 1:100</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Gambar situasi Gudang bahan peledak dengan skala 1:5000</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Rekomendasi penggunaan Gudang Bahan Peledak dari Kepolisian.</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kesanggupan Kontraktor memenuhi aspek keselamatan, kesehatan kerja dan pengelolaan lingkungan hidup"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kesanggupan Kontraktor memenuhi ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Kesediaan dilakukan pemeriksaan keselamatan terhadap ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen persyaratan dan keterangan/pernyataan yang diberikan adalah benar <br>adanya dan apabila dikemudian hari terbukti tidak benar akan dicabut Izinnya sesuai dengan ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Identitas dan Surat Kuasa Narahubung"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Gambar konstruksi Gudang Bahan Peledak"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Layout Gudang Bahan Peledak"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Peta Situasi yang menggambarkan posisi dan jarak gudang dengan sarana dan fasilitas di sekitarnya"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rekomendasi Kepolisian Daerah (Polda untuk Gudang Permanen dan Gudang sementara di darat Untuk Kontainer penyimpanan bahan peledak sementara diatas perairan tidak memerlukan rekomendasi Polda)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Struktur Organisasi Tim Pengelola Bahan Peledak"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Standard Operating Procedure (SOP) Pengelolaan Bahan Peledak"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Berita Acara Inspeksi Lapangan/Verifikasi Dokumen Teknis oleh Inspektur Migas"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Untuk gudang sementara pemakaian bersama atau sewa dilengkapi dengan perjanjian kerja sama atau sewa antara pemilik gudang dan pemakai gudang (Kontraktor), dengan menyebutkan nama lokasi (onshore) atau instalasi (offshore) <br>termasuk masa berlaku perjanjian"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memenuhi ketentuan dalam Standar Nasional Indonesia tentang penanganan bahan peledak yang aman di Indonesia atau Standar lain yang diacu"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Gambar situasi Gudang bahan peledak dengan skala 1:5000</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Salinan pengesahan pengangkatan Kepala Teknik Panas Bumi</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Salinan Izin Usaha Panas Bumi</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Gambar konstruksi Gudang bahan peledak dengan skala 1:100</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Rekomendasi penggunaan Gudang Bahan Peledak dari Kepolisian.</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan triwulan tentang penggunaan dan persediaan bahan peledak"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan triwulan tentang penggunaan dan persediaan bahan peledak"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Kepala Teknik bertanggung jawab sepenuhnya atas keselamatan dan keamanan gudang bahan peledak dan bahan peledak yang disimpan"
+    },
+    "id": {
+     "syarat_perizinan": "Kepala Teknik bertanggung jawab sepenuhnya atas keselamatan dan keamanan gudang bahan peledak dan bahan peledak yang disimpan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Kepala Teknik wajib menaati segala peraturan umum penyimpanan, pengeluaran, pengangkutan, dan pemakaian bahan peledak sesuai ketentuan peraturan perundang-undangan dan Standar Nasional Indonesia"
+    },
+    "id": {
+     "syarat_perizinan": "Kepala Teknik wajib menaati segala peraturan umum penyimpanan, pengeluaran, pengangkutan, dan pemakaian bahan peledak sesuai ketentuan peraturan perundang-undangan dan Standar Nasional Indonesia"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Kepala Teknik menunjuk tim pengelola bahan peledak yang dilengkapi personel <br>yang memiliki sertifikat kualifikasi pengelola bahan peledak dan/ atau juru tembak yang memiliki surat persetujuan juru tembak bahan peledak dari Direktorat Jenderal <br>Minyak dan Gas Bumi"
+    },
+    "id": {
+     "syarat_perizinan": "Kepala Teknik menunjuk tim pengelola bahan peledak yang dilengkapi personel <br>yang memiliki sertifikat kualifikasi pengelola bahan peledak dan/ atau juru tembak yang memiliki surat persetujuan juru tembak bahan peledak dari Direktorat Jenderal <br>Minyak dan Gas Bumi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Kepala Teknik menyampaikan pelaporan pengelolaan bahan peledak kepada Direktorat Jenderal Minyak dan Gas Bumi setiap 1 (satu) bulan sekali atau sewaktu-waktu apabila diperlukan"
+    },
+    "id": {
+     "syarat_perizinan": "Kepala Teknik menyampaikan pelaporan pengelolaan bahan peledak kepada Direktorat Jenderal Minyak dan Gas Bumi setiap 1 (satu) bulan sekali atau sewaktu-waktu apabila diperlukan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan triwulan tentang penggunaan dan persediaan bahan peledak"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan triwulan tentang penggunaan dan persediaan bahan peledak"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+  "kode": "020",
+  "localization": {
+   "id": {
+    "uraian": "Energi dan Sumber Daya Mineral",
+    "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+   }
+  }
+ },
+ "version": "2025"
+}

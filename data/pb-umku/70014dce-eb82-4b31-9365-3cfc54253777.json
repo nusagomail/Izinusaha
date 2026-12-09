@@ -1,0 +1,373 @@
+{
+ "id": "70014dce-eb82-4b31-9365-3cfc54253777",
+ "kode": "020000000055",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Registrasi usaha penunjang panas bumi (RUP)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "23d7295e-7efb-42f3-ac82-67e7eefd79f8",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "8a6c6c6b-7da8-5d52-a91c-d31ac96e9cdb",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat Pernyataan Kewajiban Perusahaan</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat Sewa/Kepemilikan Peralatan</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat Pernyataan Tenaga Ahli</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Salinan Izin Prinsip aau Izin Usaha Tetap (untuk PMA)</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Company Profile</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Salinan Surat Izin sesuai dengan sub bidang usaha yang diajukan</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Laporan Keuangan 2 tahun terakhir yang telah diaudit oleh auditor independent.</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Salinan Izin Prinsip aau Izin Usaha Tetap (untuk PMA)</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat sewa/kepemilikan peralatan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat Pernyataan Kewajiban Perusahaan</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan kewajiban perusahaan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Salinan Surat Izin sesuai dengan sub bidang usaha yang diajukan</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat Sewa/Kepemilikan Peralatan</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Surat Pernyataan Tenaga Ahli</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Laporan Keuangan 2 tahun terakhir yang telah diaudit oleh auditor independent.</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan tenaga ahli"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Company Profile"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Salinan surat izin sesuai dengan sub bidang usaha yang diajukan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan keuangan 2 tahun terakhir yang telah diaudit oleh auditor independen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Company Profile</p>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengikuti ketentuan peraturan perundang-undangan yang berlaku</p>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengikuti ketentuan peraturan perundang-undangan yang berlaku</p>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Semaksimal mungkin menggunakan barang dan jasa produksi dalam negeri</p>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Semaksimal mungkin menggunakan barang dan jasa produksi dalam negeri</p>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengutamakan penggunaan tenaga kerja Indonesia dan melaksanakan program pengembangan tenaga kerja Indonesia</p>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengutamakan penggunaan tenaga kerja Indonesia dan melaksanakan program pengembangan tenaga kerja Indonesia</p>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menyampaikan laporan kegiatan usaha perusahaan secara berkala setiap 6 (enam) bulan sekali kepada Direktorat Panas Bumi untuk dilakukan evaluasi dan verifikasi.</p>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan laporan kegiatan usaha perusahaan secara berkala setiap 6 (enam) bulan sekali kepada Direktorat Panas Bumi untuk dilakukan evaluasi dan verifikasi.</p>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengutamakan penggunaan tenaga kerja Indonesia dan melaksanakan program pengembangan tenaga kerja Indonesia</p>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengutamakan penggunaan tenaga kerja Indonesia dan melaksanakan program pengembangan tenaga kerja Indonesia</p>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Semaksimal mungkin menggunakan barang dan jasa produksi dalam negeri</p>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Semaksimal mungkin menggunakan barang dan jasa produksi dalam negeri</p>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengikuti ketentuan peraturan perundang-undangan yang berlaku</p><ol style=\"list-style-type: lower-alpha;\"><li>Semaksimal mungkin menggunakan barang dan jasa produksi dalam negeri</li><li>Mengutamakan penggunaan tenaga kerja Indonesia dan melaksanakan program pengem-bangan tenaga kerja Indonesia</li><li>Menyampaikan laporan kegiatan usaha perusahaan secara berkala setiap 6 bulan sekali kepada Direk-torat Panas Bumi untuk dilakukan evaluasi dan verifikasi</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengikuti ketentuan peraturan perundang-undangan yang berlaku</p><ol style=\"list-style-type: lower-alpha;\"><li>Semaksimal mungkin menggunakan barang dan jasa produksi dalam negeri</li><li>Mengutamakan penggunaan tenaga kerja Indonesia dan melaksanakan program pengem-bangan tenaga kerja Indonesia</li><li>Menyampaikan laporan kegiatan usaha perusahaan secara berkala setiap 6 bulan sekali kepada Direk-torat Panas Bumi untuk dilakukan evaluasi dan verifikasi</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha perusahaan secara berkala setiap 6 bulan sekali kepada Direk-torat Panas Bumi untuk dilakukan evaluasi dan verifikasi"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan laporan kegiatan usaha perusahaan secara berkala setiap 6 bulan sekali kepada Direk-torat Panas Bumi untuk dilakukan evaluasi dan verifikasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengikuti ketentuan peraturan perundang-undangan yang berlaku"
+    },
+    "id": {
+     "syarat_perizinan": "Mengikuti ketentuan peraturan perundang-undangan yang berlaku"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mengutamakan penggunaan tenaga kerja Indonesia dan melaksanakan program pengem-bangan tenaga kerja Indonesia"
+    },
+    "id": {
+     "syarat_perizinan": "Mengutamakan penggunaan tenaga kerja Indonesia dan melaksanakan program pengem-bangan tenaga kerja Indonesia"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Mengikuti ketentuan peraturan perundang-undangan yang berlaku</p>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Mengikuti ketentuan peraturan perundang-undangan yang berlaku</p>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Semaksimal mungkin menggunakan barang dan jasa produksi dalam negeri"
+    },
+    "id": {
+     "syarat_perizinan": "Semaksimal mungkin menggunakan barang dan jasa produksi dalam negeri"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "4 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menyampaikan laporan kegiatan usaha perusahaan secara berkala setiap 6 (enam) bulan sekali kepada Direktorat Panas Bumi untuk dilakukan evaluasi dan verifikasi.</p>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menyampaikan laporan kegiatan usaha perusahaan secara berkala setiap 6 (enam) bulan sekali kepada Direktorat Panas Bumi untuk dilakukan evaluasi dan verifikasi.</p>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+  "kode": "020",
+  "localization": {
+   "id": {
+    "uraian": "Energi dan Sumber Daya Mineral",
+    "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+   }
+  }
+ },
+ "version": "2025"
+}

@@ -1,0 +1,15 @@
+---
+id: 56faa0efe3f3
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 5
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Melakukan budidaya sesuai pedoman budidaya yang baik (GAP).
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

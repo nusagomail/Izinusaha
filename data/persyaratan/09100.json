@@ -1,0 +1,738 @@
+{
+ "kode": "09100",
+ "judul": "Aktivitas Penunjang Pertambangan Minyak Bumi dan Gas Alam",
+ "sumber": "https://oss.go.id/id/kbli/detail/43d23323-f205-511a-bd7f-46a05f652805",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "7b126220-e118-5e09-9df1-27ba6324f168",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan usaha jasa penunjang pertambangan minyak dan gas bumi yang dilakukan atas dasar balas jasa (fee) atau kontrak Kegiatan ini mencakup jasa penunjang eksplorasi dan eksploitasi minyak dan gas bumi yang berkaitan dengan kegiatan pemboran/drilling, pemboran inti/coring, pemboran berarah/ directional drilling, pemboran unconventional UBD & MPD, pekerjaan ulang sumur/ workover, perawatan sumur/ well service, penyemenan sumur/ cementing, pelayanan mud logging, rekayasa lumpur pemboran, pelayanan electrical logging dan perforasi sumur, penanganan casing dan tubing, pengujian kandungan lapisan/ drill stem testing, pelayanan slickline dan penyelesaian sumur/ well completion, stimulasi sumur/ well stimulation serta perekahan hidrolik dan coil tubing, fishing, perawatan alat produksi sampai kepala sumur, monitoring sumur minyak dan gas, pengelolaan limbah di area pemboran, penanganan gas beracun, pelayanan top drive, pelayanan MWD dan LWD, penutupan sumur dan pekerjaan pasca operasi pemboran, penanganan semburan liar, serta data acquisition, processing, interpretation, opera-tion, dan technical analysis",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "43d23323-f205-511a-bd7f-46a05f652805",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Penunjang Pertambangan Minyak Bumi dan Gas Alam",
+      "uraian": "Kelompok ini mencakup\n- kegiatan jasa pengambilan minyak dan gas atas dasar balas jasa atau kontrak, seperti:\n* jasa eksplorasi dalam hubungannya dengan pengambilan minyak atau gas dengan cara tradisional, contohnya membuat observasi geologi pada area tambang berprospek;\n* pengeboran dan pengeboran ulang; pemasangan alat pengeboran di lokasi pertambangan; perbaikan dan pembongkaran; penyemenan sumur minyak dan sumur gas; pembuatan saluran sumur; penyumbatan dan penutupan sumur;\n* pencairan dan regasifikasi gas alami untuk kebutuhan transportasi, dikerjakan di lokasi pertambangan;\n* jasa pemompaan dan penyaluran tambang atas dasar balas jasa atau kontrak;\n* uji Pengeboran percobaan dalam hubungannya dengan penyulingan minyak bumi dan gas.\nKelompok ini juga mencakup\n- jasa pemadam kebakaran ladang minyak dan gas.\nSubgolongan ini tidak mencakup\n- jasa operator pada ladang minyak bumi dan gas, lihat subgolongan 0610, 0620;\n- jasa perbaikan dan perawatan khusus mesin dan peralatan pengeboran dan pertambangan, lihat subgolongan 3312;\n- instalasi khusus lepas pantai, perbaikan dan perawatan peralatan yang menjadi bagian penting dari platform terapung, lihat golongan pokok 43;\n- pencairan dan regasifikasi gas alam untuk tujuan pengangkutan, dikerjakan di luar lokasi pertambangan, lihat subgolongan 5221;\n- jasa survei geofisika atas dasar balas jasa atau kontrak, lihat subgolongan 7110."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "f1d5df90-03bf-528e-a81a-6dc6eb2aced9",
+     "kode": "09100-02-01",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "b4b7df09-35a5-566a-85d8-3ab6fb437ad1",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pemberitahuan Tahunan (SPT) untuk perusahaan yang telah berdiri minimal 1 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "71611b3d-b797-518e-8f60-1e17dc5f9fdc",
+       "localization": {
+        "id": {
+         "uraian": "Laporan keuangan tahun terakhir untuk perusahaan yang telah berdiri minimal 1 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b9b4c22e-1fe8-5c0d-94a3-e669b9c8a4fb",
+       "localization": {
+        "id": {
+         "uraian": "Akta perusahaan yang mencantumkan maksud dan tujuan sesuai ruang lingkup KBLI 09100",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0b322d26-37be-5fe9-bbb9-b770b1da37f9",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pernyataan diatas materai mengenai komitmen kemampuan/kapasitas produk/jasa meliputi: a. Daftar Peralatan b. Daftar Tenaga kerja c. Daftar Pengalaman perusahaan (kecuali untuk perusahaan baru) dan pengalaman personil",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "2d514f6f-e8dd-57b7-862f-850ff0420f4c",
+       "localization": {
+        "id": {
+         "uraian": "Analisis manajemen risiko keselamatan Minyak dan Gas Bumi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "05444ead-1af1-581c-a025-48839a38563d",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pernyataan diatas materai mengenai: a. Kesanggupan Badan Usaha terhadap pemenuhan: 1) Aspek keselamatan, kesehatan kerja dan pengelolaan perlindungan lingkungan hidup 2) Ketentuan peraturan perundang undangan b. Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain c. Kebenaran atas dokumen persyaratan dan keterangan/pernyataan yang disampaikan Badan Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "93f6ba77-ef57-5115-88bb-896c7e117d16",
+       "localization": {
+        "id": {
+         "uraian": "Wajib mengikuti standar internasional, Standar Nasional Indonesia, dan standar lain sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "25028103-5356-5985-8e55-bad0aa490eb7",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ddd1aef6-5fc0-4115-b756-25f86644f6c3",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "75776e8d-cc0f-52a4-8e55-3b7bf4919a04",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "d928d235-6637-5ba3-b03a-2d64f4d63335",
+     "kode": "09100-03-02",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "7ba387e8-6dcd-5eea-8ec4-fdbcd711007e",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pemberitahuan Tahunan (SPT) untuk perusahaan yang telah berdiri minimal 1 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "fdff7aca-b503-5f4d-b97b-a006adb301ee",
+       "localization": {
+        "id": {
+         "uraian": "Laporan keuangan tahun terakhir untuk perusahaan yang telah berdiri minimal 1 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e4c8c252-b663-55fa-b1ca-210ced83376f",
+       "localization": {
+        "id": {
+         "uraian": "Akta perusahaan yang mencantumkan maksud dan tujuan sesuai ruang lingkup KBLI 09100",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b1edba40-bb57-5122-8b2d-e5d452ee1b32",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pernyataan diatas materai mengenai komitmen kemampuan/kapasitas produk/jasa meliputi: a. Daftar Peralatan b. Daftar Tenaga kerja c. Daftar Pengalaman perusahaan (kecuali untuk perusahaan baru) dan pengalaman personil",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6df5adb3-0acb-5c5c-9060-9fb91bc76780",
+       "localization": {
+        "id": {
+         "uraian": "Analisis manajemen risiko keselamatan Minyak dan Gas Bumi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "99b040b6-d138-5c5e-af93-c6ffa40c83bf",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pernyataan diatas materai mengenai: a. Kesanggupan Badan Usaha terhadap pemenuhan: 1) Aspek keselamatan, kesehatan kerja dan pengelolaan perlindungan lingkungan hidup 2) Ketentuan peraturan perundang undangan b. Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain c. Kebenaran atas dokumen persyaratan dan keterangan/pernyataan yang disampaikan Badan Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "2c353178-ec25-5e51-bb44-bcf1795eadb7",
+       "localization": {
+        "id": {
+         "uraian": "Wajib mengikuti standar internasional, Standar Nasional Indonesia, dan standar lain sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "e0c4e57c-2501-547f-a241-41f322f1f8b8",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ddd1aef6-5fc0-4115-b756-25f86644f6c3",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "a0710c8a-842d-558c-92e0-cee6dbaab8cb",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "74dcbea5-f071-55f0-837a-87705340bfae",
+     "kode": "09100-04-03",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "329b552b-7a1f-5c88-b7ef-aa87738e9dc5",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pemberitahuan Tahunan (SPT) untuk perusahaan yang telah berdiri minimal 1 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "db241c9e-e307-5f92-b159-ef4090d9b5db",
+       "localization": {
+        "id": {
+         "uraian": "Laporan keuangan tahun terakhir untuk perusahaan yang telah berdiri minimal 1 tahun",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "442756ab-0d73-5501-bc9a-c4fd40cb6781",
+       "localization": {
+        "id": {
+         "uraian": "Akta perusahaan yang mencantumkan maksud dan tujuan sesuai ruang lingkup KBLI 09100",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "41a8a1f1-16ce-5216-8970-346a53ceb155",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pernyataan diatas materai mengenai komitmen kemampuan/kapasitas produk/jasa meliputi: a. Daftar Peralatan b. Daftar Tenaga kerja c. Daftar Pengalaman perusahaan (kecuali untuk perusahaan baru) dan pengalaman personil",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ffefea18-adea-5b10-98d6-795fa6bca3da",
+       "localization": {
+        "id": {
+         "uraian": "Analisis manajemen risiko keselamatan Minyak dan Gas Bumi",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cb71750c-7a13-5b9c-be71-a8e19f90ec0f",
+       "localization": {
+        "id": {
+         "uraian": "Surat Pernyataan diatas materai mengenai: a. Kesanggupan Badan Usaha terhadap pemenuhan: 1) Aspek keselamatan, kesehatan kerja dan pengelolaan perlindungan lingkungan hidup 2) Ketentuan peraturan perundang undangan b. Badan Usaha bebas dari konflik atau permasalahan hukum lainnya dengan pihak lain c. Kebenaran atas dokumen persyaratan dan keterangan/pernyataan yang disampaikan Badan Usaha",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "6912cf2c-fe33-5295-89ca-b2409db94ed3",
+       "localization": {
+        "id": {
+         "uraian": "Wajib mengikuti standar internasional, Standar Nasional Indonesia, dan standar lain sesuai ketentuan peraturan perundang undangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "76f35114-11df-5bae-b1e2-a7ed581c1510",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "ddd1aef6-5fc0-4115-b756-25f86644f6c3",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "3c2869cb-cced-5171-96f3-a81c52cfe03b",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "c112dfe9-90c5-5cd7-b9b1-cbfba15dfdce",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "c9cd3dd2-ef1d-4bc5-9825-91493436543e",
+   "kode": "085000000092",
+   "nama": "Izin Penanda dan/atau Perunut"
+  },
+  {
+   "id": "9bfbdb9f-4636-4d4b-a9a0-f35bba416511",
+   "kode": "020000000050",
+   "nama": "Persetujuan Layak Operasi"
+  }
+ ]
+}

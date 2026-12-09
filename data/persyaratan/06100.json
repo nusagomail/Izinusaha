@@ -1,0 +1,1121 @@
+{
+ "kode": "06100",
+ "judul": "Pertambangan Minyak Bumi",
+ "sumber": "https://oss.go.id/id/kbli/detail/117ea0e9-c96b-5edc-a835-6162cd8003e2",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "e310d746-b789-599f-84f0-157f099d9710",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan Eksplorasi Minyak Bumi, Kegiatan Eksploitasi Minyak Bumi, Kegiatan Penangkapan, Penyimpanan, Pemanfaatan Karbon di Wilayah Kerja Migas",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "117ea0e9-c96b-5edc-a835-6162cd8003e2",
+    "localization": {
+     "id": {
+      "judul": "Pertambangan Minyak Bumi",
+      "uraian": "Kelompok ini mencakup kegiatan pertambangan minyak bumi mentah, termasuk kegiatan pencarian kandungan minyak bumi, pengeboran, penambangan, pemisahan serta penampungan, produksi minyak bumi mentah kondensat, pemrosesan untuk menghasilkan minyak mentah dengan cara penampungan, penyaringan, pengeringan, stabilisasi, dan lain-lain. Hasil pertambangan minyak bumi antara lain minyak mentah/crude oil dan kondensat. Kelompok ini juga mencakup operasi penambangan pasir bituminus atau serpihan minyak (oil shale) dan pasir aspal. Kegiatan pertambangan tersebut meliputi penggalian, pengeboran, penghancuran, pencucian, penyaringan dan pencampuran serta penampungan, termasuk kegiatan produksi minyak bumi mentah dari serpihan minyak dan pasir bituminus jika terkait dengan pertambangannya.\nKelompok ini mencakup\n- pertambangan minyak bumi mentah.\nKelompok ini juga mencakup\n- pertambangan bituminus atau serpihan minyak (oil shale) dan pasir tar;\n- produksi minyak bumi mentah dari serpihan dan pasir bituminus;\n- proses untuk menghasilkan minyak mentah, seperti penampungan, penyaringan, pengeringan, dan stabilisasi;\n- produksi kondensat (minyak bumi dengan kadar karbon tinggi);\n- aktivitas jual beli karbon yang dilakukan oleh perusahaan pertambangan minyak bumi.\nKelompok ini tidak mencakup\n- jasa penunjang pertambangan minyak dan gas, lihat subgolongan 0910;\n- jasa eksplorasi minyak dan gas, lihat subgolongan 0910;\n- penyulingan minyak bumi, lihat subgolongan 1920;\n- produksi gas minyak cair/liquid petroleum gas (LPG) dari hasil penyulingan minyak bumi, lihat subgolongan 1920;\n- pengoperasian saluran pipa, lihat subgolongan 4930;\n- penambangan kondensat atau natural gas liquids (NGL), lihat subgolongan 0620;"
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "6c6fb6f3-c700-5190-b412-2bf814fde6cc",
+     "kode": "06100-04-01",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "cf03e28f-4389-5ca0-8538-ceac23aa4008",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri mengenai Penetapan Kontraktor Kontrak kerjasama atau Keputusan Menteri mengenai Persetujuan Perpanjangan/ Alih Kelola/ Pengelolaan Bersama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "49e016e9-7a0a-5cde-b551-481aa568dc7d",
+       "localization": {
+        "id": {
+         "uraian": "Salinan Kontrak kerjasama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "265a8756-00e3-52c1-bf8d-094725e3bfe9",
+       "localization": {
+        "id": {
+         "uraian": "Pemilik Manfaat (Beneficial Ownership)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b91b270d-7644-54bb-8ef5-440e50f56c0b",
+       "localization": {
+        "id": {
+         "uraian": "Salinan Jaminan Pelaksanaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "744cb003-8bbd-51a7-9433-8474034e836b",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib mematuhi ketentuan peraturan perundang undangan dan melaksanakan ketentuan Kontrak kerjasama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 30,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "b7edc11b-f5e7-564d-9b10-0f03cafe8a85",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "ac852db0-0a26-5a98-b0fc-0901696f9cb5",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "45caa7ae-3c2a-5ad7-a1e8-3841865a22a5",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  },
+  {
+   "id": "2e6236ed-a475-5393-a8cf-073b78b69d36",
+   "localization": {
+    "id": {
+     "uraian": "Kegiatan Survei Seismik 2D/3D/Lainnya Minyak Bumi yang dilakukan secara tidak menetap selama kurang dari 30 hari",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "117ea0e9-c96b-5edc-a835-6162cd8003e2",
+    "localization": {
+     "id": {
+      "judul": "Pertambangan Minyak Bumi",
+      "uraian": "Kelompok ini mencakup kegiatan pertambangan minyak bumi mentah, termasuk kegiatan pencarian kandungan minyak bumi, pengeboran, penambangan, pemisahan serta penampungan, produksi minyak bumi mentah kondensat, pemrosesan untuk menghasilkan minyak mentah dengan cara penampungan, penyaringan, pengeringan, stabilisasi, dan lain-lain. Hasil pertambangan minyak bumi antara lain minyak mentah/crude oil dan kondensat. Kelompok ini juga mencakup operasi penambangan pasir bituminus atau serpihan minyak (oil shale) dan pasir aspal. Kegiatan pertambangan tersebut meliputi penggalian, pengeboran, penghancuran, pencucian, penyaringan dan pencampuran serta penampungan, termasuk kegiatan produksi minyak bumi mentah dari serpihan minyak dan pasir bituminus jika terkait dengan pertambangannya.\nKelompok ini mencakup\n- pertambangan minyak bumi mentah.\nKelompok ini juga mencakup\n- pertambangan bituminus atau serpihan minyak (oil shale) dan pasir tar;\n- produksi minyak bumi mentah dari serpihan dan pasir bituminus;\n- proses untuk menghasilkan minyak mentah, seperti penampungan, penyaringan, pengeringan, dan stabilisasi;\n- produksi kondensat (minyak bumi dengan kadar karbon tinggi);\n- aktivitas jual beli karbon yang dilakukan oleh perusahaan pertambangan minyak bumi.\nKelompok ini tidak mencakup\n- jasa penunjang pertambangan minyak dan gas, lihat subgolongan 0910;\n- jasa eksplorasi minyak dan gas, lihat subgolongan 0910;\n- penyulingan minyak bumi, lihat subgolongan 1920;\n- produksi gas minyak cair/liquid petroleum gas (LPG) dari hasil penyulingan minyak bumi, lihat subgolongan 1920;\n- pengoperasian saluran pipa, lihat subgolongan 4930;\n- penambangan kondensat atau natural gas liquids (NGL), lihat subgolongan 0620;"
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "44255a77-96f6-58f3-a7e0-cadbee14d849",
+     "kode": "06100-01-02",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "8532570a-a03d-5545-9ad8-dbf40f35f00e",
+       "localization": {
+        "id": {
+         "uraian": "Nama penandatangan Kontrak Kerja Sama dan jabatannya;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "9e83be58-e431-52b3-8e2b-8914626019ca",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri Tentang Penetapan Kontraktor Kontrak Kerjasama WK Baru Migas;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "d8985183-5fc7-5d6c-9341-b0941fde876f",
+       "localization": {
+        "id": {
+         "uraian": "Bukti penyetoran Signature Bonus;             ",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "0180948c-600f-5abd-8c12-841954cc190b",
+       "localization": {
+        "id": {
+         "uraian": "Menyerahkan Jaminan Pelaksanaan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "1185b7a0-e6b6-52b5-9ad6-14e125b00939",
+       "localization": {
+        "id": {
+         "uraian": "Nama penandatangan Kontrak Kerja Sama dan jabatannya;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "9ba997b4-3f05-550a-9e56-ae224e8ceefe",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri Tentang Penetapan Kontraktor Kontrak Kerjasama WK Baru Migas;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "283234e3-8633-53d5-b4e4-abefec04816d",
+       "localization": {
+        "id": {
+         "uraian": "Bukti penyetoran Signature Bonus;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "74badd16-6b56-57c5-a860-e2596012fcb3",
+       "localization": {
+        "id": {
+         "uraian": "Menyerahkan Jaminan Pelaksanaan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "ad5603f0-ed05-5cd3-b390-d22b4630af2b",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib memenuhi semua yang tercantum dalam Kontrak Kerja Sama yang telah di tandatangani",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f2059861-41af-5519-80ca-99ba7968440a",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib memenuhi semua yang tercantum dalam Kontrak Kerja Sama yang telah di tandatangani",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "bf689609-984c-5d2e-9935-1972f9b79d41",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "fff7bc07-613b-5633-91f9-ab452d7fc0b1",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "b58d8529-58a5-56c4-9607-250a2dc34e0a",
+     "kode": "06100-02-03",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "2e052178-409b-5780-a7bc-5b6e658cfbd3",
+       "localization": {
+        "id": {
+         "uraian": "Nama penandatangan Kontrak Kerja Sama dan jabatannya;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e166bf0f-59c2-5de2-8941-4eb38b0df325",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri Tentang Penetapan Kontraktor Kontrak Kerjasama WK Baru Migas;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "963a6ae8-1402-5f94-9674-5fc1bf193ae2",
+       "localization": {
+        "id": {
+         "uraian": "Bukti penyetoran Signature Bonus;             ",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "6b8cb199-4351-53a8-868c-0e80e05067aa",
+       "localization": {
+        "id": {
+         "uraian": "Menyerahkan Jaminan Pelaksanaan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e359ada1-65dc-5a60-a1da-05b20c7c7edf",
+       "localization": {
+        "id": {
+         "uraian": "Nama penandatangan Kontrak Kerja Sama dan jabatannya;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "dfb67046-5bcb-5f94-96b3-ed4189e22b57",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri Tentang Penetapan Kontraktor Kontrak Kerjasama WK Baru Migas;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "3b63f103-2770-55f5-ae2b-862389ec29d1",
+       "localization": {
+        "id": {
+         "uraian": "Bukti penyetoran Signature Bonus;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "cb9399ba-9f22-5595-a37b-f37c501c50fd",
+       "localization": {
+        "id": {
+         "uraian": "Menyerahkan Jaminan Pelaksanaan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "b51ad58b-83dc-5a00-aaf5-bc8624856e7f",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib memenuhi semua yang tercantum dalam Kontrak Kerja Sama yang telah di tandatangani",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "91c6393c-3a4d-5954-84f4-68300541f8cb",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib memenuhi semua yang tercantum dalam Kontrak Kerja Sama yang telah di tandatangani",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "f131ab59-0e07-5669-a40c-71d67ef31ffa",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "a17c9bf3-72c1-5d0d-9e62-d75e73c4e5fc",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "7c58c6f9-fb26-5011-8193-576f426ac787",
+     "kode": "06100-03-04",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "ac2d8ca9-8215-506a-9eb6-a599aabea4dc",
+       "localization": {
+        "id": {
+         "uraian": "Nama penandatangan Kontrak Kerja Sama dan jabatannya;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f50bfcae-2461-585e-a42b-f03f427f0c28",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri Tentang Penetapan Kontraktor Kontrak Kerjasama WK Baru Migas;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "03db50ef-3ad5-5d77-9be1-31c3f40e0cd4",
+       "localization": {
+        "id": {
+         "uraian": "Bukti penyetoran Signature Bonus;             ",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "b74a1f56-4327-5673-9093-ecaae5d1086a",
+       "localization": {
+        "id": {
+         "uraian": "Menyerahkan Jaminan Pelaksanaan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "39bdce9b-24d6-562c-9d88-74d14aab799f",
+       "localization": {
+        "id": {
+         "uraian": "Nama penandatangan Kontrak Kerja Sama dan jabatannya;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "01610203-92aa-53be-a91b-642b0c65accf",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri Tentang Penetapan Kontraktor Kontrak Kerjasama WK Baru Migas;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "fbd090c7-9609-5567-829b-bcd9a0eb336a",
+       "localization": {
+        "id": {
+         "uraian": "Bukti penyetoran Signature Bonus;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "b3d497c9-3e9a-5706-a809-d46d6d1ca632",
+       "localization": {
+        "id": {
+         "uraian": "Menyerahkan Jaminan Pelaksanaan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "ab125bc6-7005-575d-95e3-1e9706cf4153",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib memenuhi semua yang tercantum dalam Kontrak Kerja Sama yang telah di tandatangani",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e9e8d619-5708-54f9-b410-80fd0e1490b5",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib memenuhi semua yang tercantum dalam Kontrak Kerja Sama yang telah di tandatangani",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "a3728e4a-64ba-5e52-b481-4b2c5bdb3752",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "277f8ba7-c31f-5dc3-897f-8b8143e7d21d",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "96309d44-2a37-5f67-8c93-110da31fd670",
+     "kode": "06100-04-05",
+     "luas_lahan": null,
+     "jangka_waktu": "30",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "463ed677-f8f7-4a3c-bfdb-4dae2a7ba981",
+      "localization": {
+       "id": {
+        "uraian": "Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "b62409bb-03f0-55cc-b303-13be8e9c08c3",
+       "localization": {
+        "id": {
+         "uraian": "Nama penandatangan Kontrak Kerja Sama dan jabatannya;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "41fe0727-c785-5de2-ba25-0a8aee860c9d",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri Tentang Penetapan Kontraktor Kontrak Kerjasama WK Baru Migas;",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "1402b5d6-9173-5eb7-95b2-59ee42cdad02",
+       "localization": {
+        "id": {
+         "uraian": "Bukti penyetoran Signature Bonus;             ",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "57eadaed-69c0-5287-9117-4da7698927c0",
+       "localization": {
+        "id": {
+         "uraian": "Menyerahkan Jaminan Pelaksanaan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "91610513-2d0f-57a7-a2a1-4814aaa9f58b",
+       "localization": {
+        "id": {
+         "uraian": "Salinan Kontrak kerjasama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "1b78f89a-d2cc-546f-aed3-b57374491396",
+       "localization": {
+        "id": {
+         "uraian": "Keputusan Menteri mengenai Penetapan Kontraktor Kontrak kerjasama atau Keputusan Menteri mengenai Persetujuan Perpanjangan/ Alih Kelola/ Pengelolaan Bersama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "52e65de0-7180-5b29-a11c-8732dfb2979b",
+       "localization": {
+        "id": {
+         "uraian": "Pemilik Manfaat (Beneficial Ownership)",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "5c3c5248-df10-5e84-9088-3b7d0e34174c",
+       "localization": {
+        "id": {
+         "uraian": "Salinan Jaminan Pelaksanaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "6cd19edb-ac6d-51e6-8622-72a96a1763ae",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib memenuhi semua yang tercantum dalam Kontrak Kerja Sama yang telah di tandatangani",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e496148e-bb47-5c32-a3f9-c71f80f66e7c",
+       "localization": {
+        "id": {
+         "uraian": "BU/ BUT wajib mematuhi ketentuan peraturan perundang undangan dan melaksanakan ketentuan Kontrak kerjasama",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "3e4abf7d-9c3f-59bb-a111-6efa495ce92b",
+       "JenisPerizinan": {
+        "id": "c93fe360-7b0d-4549-ab24-8a33c7824661",
+        "localization": {
+         "id": {
+          "uraian": "Izin",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "407ae1b2-b129-43b0-bfc8-510534adcc2d",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Kontrak Kerja Sama"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "151e8595-16d3-56fd-9970-722f5888112e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d9ca2574-2a91-5bfd-b89c-614bf7d68084",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+    "kode": "020",
+    "localization": {
+     "id": {
+      "uraian": "Energi dan Sumber Daya Mineral",
+      "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "22925aa4-fb80-41bd-b5da-d9e568a69bc3",
+   "kode": "020000000079",
+   "nama": "Izin Gudang Bahan Peledak                                   "
+  },
+  {
+   "id": "b5286299-ceee-48d3-a15c-9c7b0530056c",
+   "kode": "085000000219",
+   "nama": "Penyimpanan Mineral Ikutan Radioaktif"
+  },
+  {
+   "id": "407aa19f-e84e-44ad-83ca-9c9ee81e8dbf",
+   "kode": "020000000056",
+   "nama": "Izin gudang bahan peledak"
+  },
+  {
+   "id": "9bfbdb9f-4636-4d4b-a9a0-f35bba416511",
+   "kode": "020000000050",
+   "nama": "Persetujuan Layak Operasi"
+  },
+  {
+   "id": "cd3a7f98-045b-49ba-b728-4f7bb3163f2c",
+   "kode": "020000000049",
+   "nama": "Persetujuan Pengalihan Sisa Komitmen Pasti Ke Wilayah Terbuka"
+  }
+ ]
+}

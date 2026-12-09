@@ -1,0 +1,49 @@
+# izinusaha: aturan kerja untuk Claude Code
+
+Situs gratis yang **menyederhanakan** informasi perizinan berusaha per KBLI 2025 agar mudah dipahami pelaku usaha.
+Situs ini tidak menggantikan sumber resmi: setiap informasi selalu ditautkan ke sumbernya (OSS, JDIH, dan lainnya).
+Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber resmi untuk mengunduhnya.
+
+## Keputusan pemilik
+
+- Gratis dulu, tanpa akun dan pembayaran. Struktur data disiapkan agar bisa dikembangkan nanti.
+- Tanpa token AI berbayar. Asisten perizinan nanti disusun dari data terstruktur (pencarian dan template), bukan
+  dari LLM yang mengarang jawaban.
+- Situs statis (Astro + Cloudflare), sama seperti repo Coverbanserep, Multitangki, dan Samatva.
+- Alur perizinan:
+  - Persyaratan dasar sama untuk semua KBLI: PKKPR/KKPR (ada beberapa jenis) dan penapisan persetujuan lingkungan.
+  - Kasus lokasi khusus: kawasan hutan (PPKH), laut (KKPRL).
+  - PBG dan SLF selalu diurus terpisah; cukup dicatat, tidak masuk alur.
+  - Pemenuhan persyaratan berbeda per KBLI. Bagian ini yang paling banyak ditanyakan pelaku usaha.
+- Halaman KBLI memakai URL pendek `/kbli/<kode>/`. Semua ruang lingkup dan skala ditampilkan sekaligus, dengan
+  tabel ringkasan di atasnya.
+- Yang disederhanakan lebih dulu adalah persyaratan (dan kewajiban). Uraian KBLI tampil apa adanya.
+
+## Data
+
+| File | Isi | Dibuat oleh |
+|---|---|---|
+| `data/kbli-2025.json`, `.csv` | Daftar lengkap KBLI 2025 (2–5 digit) dari OSS | `scripts/ambil_kbli.py` |
+| `data/persyaratan/<kode>.json` | Data mentah OSS per kelompok (5 digit) | `scripts/ambil_persyaratan.py` |
+| `data/pb-umku/<id>.json` | Data mentah PB UMKU, dipakai bersama oleh banyak KBLI | `scripts/ambil_persyaratan.py` |
+| `data/olahan/kbli.json` | Model data situs (ruang lingkup → skala → risiko → persyaratan/kewajiban) | `scripts/olah_data.py` |
+| `data/teks/<jenis>/<id>.md` | Pustaka teks unik: teks asli OSS + versi sederhana | `scripts/olah_data.py` + manusia |
+
+- Data mentah OSS jangan diedit tangan. Ambil ulang dengan skripnya. Kode dengan data kosong di OSS (misalnya 64110)
+  memang kosong di sumbernya.
+- Pengambilan dari OSS harus sopan: satu permintaan per kode, dengan jeda.
+- Kategori (huruf A, B, dst.) tidak ada di data OSS. Jangan ditebak; ambil dari publikasi resmi BPS.
+
+## Pustaka teks dan penyederhanaan
+
+- Teks OSS yang sama dipakai banyak KBLI, jadi penyederhanaan dikerjakan sekali per file di `data/teks/`.
+- Tulis versi sederhana di bawah penanda `SEDERHANA`. Jangan mengubah blok `ASLI`.
+- `status`: `asli` (belum disederhanakan) → `draf` → `ditinjau`. Situs hanya menampilkan versi sederhana bila
+  statusnya `ditinjau`. Selain itu yang tampil teks asli OSS dengan label "belum disederhanakan".
+- Versi sederhana tidak boleh menambah syarat, angka, atau klaim yang tidak ada di teks asli.
+- `scripts/olah_data.py` aman dijalankan berulang: status, versi sederhana, dan data tinjauan tidak ditimpa.
+
+## Git
+
+Commit kecil dengan pesan berbahasa Indonesia yang menjelaskan perubahan untuk pemilik. Jangan membuat dokumen
+rencana atau catatan sesi baru di repo; keputusan baru dicatat di file ini.

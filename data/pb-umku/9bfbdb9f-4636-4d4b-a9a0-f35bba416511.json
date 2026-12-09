@@ -1,0 +1,380 @@
+{
+ "id": "9bfbdb9f-4636-4d4b-a9a0-f35bba416511",
+ "kode": "020000000050",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Persetujuan Layak Operasi"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "01865be5-de21-5026-be6c-ccbd484f2faf",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat permohonan dari Kepala Teknik BU/BUT atau Direksi Perusahaan Usaha Penunjang Migas setelah dilakukan Inspeksi dan Pemeriksaan Keselamatan Instalasi yang ditujukan ke: Direktur Teknik dan Lingkungan Migas selaku Kepala Inspeksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen peralatan dan instalasi;</p>\r\n<ul>\r\n<li>Berita acara hasil Inspeksi</li>\r\n<li>Laporan hasil Inspeksi.</li>\r\n</ul>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Keterangan Hasil Inspeksi atau Sertifikat Inspeksi Peralatan dan Instalasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Kelengkapan Administrasi:</p>\r\n<ul>\r\n<li>Berita Acara Hasil Pemeriksaan Keselamatan Instalasi</li>\r\n<li>Tindak lanjut Berita Acara Hasil Pemeriksaan Keselamatan Instalasi (jika ada)</li>\r\n<li>Rencana Inspeksi atau Inspection and Test Plan (ITP) yang telah disepakati oleh pihak yang terkait</li>\r\n<li>Izin Usaha atau Izin Usaha Sementara (khusus untuk kegiatan usaha hilir Minyak dan Gas Bumi)</li>\r\n<li>Hasil Penelaahan Desain dari Kepala Teknik atau Direksi Perusahaan Penunjang atau Lembaga Enjiniring yang ditunjuk (untuk Instalasi baru)</li>\r\n<li>Daftar Instalasi dan/atau peralatan</li>\r\n<li>Process Flow Diagram (PFD) dan Piping and Instrument Diagram (P&amp;ID)</li>\r\n<li>Sertifikat Kelayakan Penggunaan Instalasi atau Persetujuan Layak Operasi sebelumnya (untuk Instalasi eksisting)</li>\r\n<li>Hasil Analisis Risiko (bila ada)</li>\r\n<li>Hasil Penilaian Perpanjangan Umur Layan (untuk peralatan yang telah melewati batas umur layan desain)</li>\r\n<li>Data lokasi dan Kapasitas.</li>\r\n</ul>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Apabila dokumen yang disampaikan tidak lengkap dan benar DMT akan membuat surat penolakan permohonan penerbitan Persetujuan Layak Operasi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat permohonan dari Kepala Teknik pada Kontraktor, Kepala Teknik pada Pemegang Izin Usaha atau Direksi Perusahaan Usaha Penunjang Minyak dan Gas Bumi setelah dilakukan Inspeksi dan Pemeriksaan Keselamatan Instalasi yang ditujukan ke Direktur Teknik dan Lingkungan Minyak dan Gas Bumi selaku Kepala Inspeksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Izin Usaha atau Izin Usaha Sementara (khusus untuk kegiatan usaha hilir Minyak dan Gas Bumi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Laporan hasil Inspeksi Teknis Instalasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Berita Acara Hasil Inspeksi Teknis dan Pemeriksaan Keselamatan Instalasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Tindak lanjut Berita Acara Hasil Inspeksi Teknis dan Pemeriksaan Keselamatan Instalasi, apabila ada"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Keterangan Hasil Inspeksi atau Sertifikat Inspeksi Peralatan dan Instalasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil Penelaahan Desain dari Kepala Teknik atau Direksi Perusahaan Penunjang atau Lembaga Enjiniring yang ditunjuk (untuk Instalasi baru atau Instalasi Eksisting yang mengalami perubahan/modifikasi)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Persetujuan Layak Operasi sebelumnya (untuk Instalasi eksisting)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil Analisis Risiko, apabila disyaratkan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Hasil Penilaian Perpanjangan Umur Layan (untuk peralatan dan instalasi yang telah melewati batas umur layan desain)"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Keterangan Hasil Inspeksi atau Sertifikat Inspeksi Peralatan dan Instalasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Kelengkapan Administrasi:</p>\r\n<ul>\r\n<li>Berita Acara Hasil Pemeriksaan Keselamatan Instalasi</li>\r\n<li>Tindak lanjut Berita Acara Hasil Pemeriksaan Keselamatan Instalasi (jika ada)</li>\r\n<li>Rencana Inspeksi atau Inspection and Test Plan (ITP) yang telah disepakati oleh pihak yang terkait</li>\r\n<li>Izin Usaha atau Izin Usaha Sementara (khusus untuk kegiatan usaha hilir Minyak dan Gas Bumi)</li>\r\n<li>Hasil Penelaahan Desain dari Kepala Teknik atau Direksi Perusahaan Penunjang atau Lembaga Enjiniring yang ditunjuk (untuk Instalasi baru)</li>\r\n<li>Daftar Instalasi dan/atau peralatan</li>\r\n<li>Process Flow Diagram (PFD) dan Piping and Instrument Diagram (P&amp;ID)</li>\r\n<li>Sertifikat Kelayakan Penggunaan Instalasi atau Persetujuan Layak Operasi sebelumnya (untuk Instalasi eksisting)</li>\r\n<li>Hasil Analisis Risiko (bila ada)</li>\r\n<li>Hasil Penilaian Perpanjangan Umur Layan (untuk peralatan yang telah melewati batas umur layan desain)</li>\r\n<li>Data lokasi dan Kapasitas.</li>\r\n</ul>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat permohonan dari Kepala Teknik BU/BUT atau Direksi Perusahaan Usaha Penunjang Migas setelah dilakukan Inspeksi dan Pemeriksaan Keselamatan Instalasi yang ditujukan ke: Direktur Teknik dan Lingkungan Migas selaku Kepala Inspeksi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Apabila dokumen yang disampaikan tidak lengkap dan benar DMT akan membuat surat penolakan permohonan penerbitan Persetujuan Layak Operasi."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen peralatan dan instalasi;</p>\r\n<ul>\r\n<li>Berita acara hasil Inspeksi</li>\r\n<li>Laporan hasil Inspeksi.</li>\r\n</ul>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "             "
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Setiap perubahan instalasi wajib dilaporkan kepada Kepala Inspeksi Migas serta dapat dilakukan pemeriksaan keselamatan terhadap instalasi tersebut"
+    },
+    "id": {
+     "syarat_perizinan": "Setiap perubahan instalasi wajib dilaporkan kepada Kepala Inspeksi Migas serta dapat dilakukan pemeriksaan keselamatan terhadap instalasi tersebut"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemeriksaan Keselamatan dilakukan kembali selambat-lambatnya 3 bulan sebelum berakhir masa berlaku Persetujuan; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Pemeriksaan Keselamatan dilakukan kembali selambat-lambatnya 3 bulan sebelum berakhir masa berlaku Persetujuan; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila terjadi hal-hal yang menyebabkan Instalasi tersebut tidak layak dan tidak aman untuk dioperasikan serta terdapat dokumen yang tidak benar maka Persetujuan dapat ditinjau kembali"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila terjadi hal-hal yang menyebabkan Instalasi tersebut tidak layak dan tidak aman untuk dioperasikan serta terdapat dokumen yang tidak benar maka Persetujuan dapat ditinjau kembali"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Untuk keperluan dokumentasi data peralatan Kepala Teknik atau Perusahaan Inspeksi wajib menyampaikan antara lain:</p>\r\n<ul>\r\n<li>Berita acara hasil Inspeksi</li>\r\n<li>Laporan hasil Inspeksi</li>\r\n<li>Keterangan hasil Inspeksi atau Sertifikat Inspeksi.</li>\r\n</ul>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Untuk keperluan dokumentasi data peralatan Kepala Teknik atau Perusahaan Inspeksi wajib menyampaikan antara lain:</p>\r\n<ul>\r\n<li>Berita acara hasil Inspeksi</li>\r\n<li>Laporan hasil Inspeksi</li>\r\n<li>Keterangan hasil Inspeksi atau Sertifikat Inspeksi.</li>\r\n</ul>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang Izin Usaha, Kontraktor Kontrak Kerja Sama, Badan Usaha Persetujuan  pembangunan dan pengoperasian pipa gas bumi untuk kepentingan sendiri, atau Badan Usaha Penunjang bertanggung jawab sepenuhnya atas keselamatan instalasi tersebut"
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang Izin Usaha, Kontraktor Kontrak Kerja Sama, Badan Usaha Persetujuan  pembangunan dan pengoperasian pipa gas bumi untuk kepentingan sendiri, atau Badan Usaha Penunjang bertanggung jawab sepenuhnya atas keselamatan instalasi tersebut"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Setiap perubahan instalasi wajib dilaporkan kepada Kepala Inspeksi Migas serta dapat dilakukan pemeriksaan keselamatan terhadap instalasi tersebut"
+    },
+    "id": {
+     "syarat_perizinan": "Setiap perubahan instalasi wajib dilaporkan kepada Kepala Inspeksi Migas serta dapat dilakukan pemeriksaan keselamatan terhadap instalasi tersebut"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemeriksaan Keselamatan dilakukan kembali selambat-lambatnya 3 bulan sebelum berakhir masa berlaku Persetujuan; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Pemeriksaan Keselamatan dilakukan kembali selambat-lambatnya 3 bulan sebelum berakhir masa berlaku Persetujuan; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Untuk keperluan dokumentasi data peralatan Kepala Teknik atau Perusahaan Inspeksi wajib menyampaikan antara lain:</p>\n\n<ul>\n\n<li>Berita acara hasil Inspeksi</li>\n\n<li>Laporan hasil Inspeksi</li>\n\n<li>Keterangan hasil Inspeksi atau Sertifikat Inspeksi.</li>\n\n</ul>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Untuk keperluan dokumentasi data peralatan Kepala Teknik atau Perusahaan Inspeksi wajib menyampaikan antara lain:</p>\n\n<ul>\n\n<li>Berita acara hasil Inspeksi</li>\n\n<li>Laporan hasil Inspeksi</li>\n\n<li>Keterangan hasil Inspeksi atau Sertifikat Inspeksi.</li>\n\n</ul>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang Izin Usaha, Kontraktor Kontrak Kerja Sama, Badan Usaha Pemegang Izin Pembangunan dan Pengoperasian Pipa Gas Bumi serta Fasilitas dan Sarana Pendukung untuk Kepentingan Sendiri, atau Badan Usaha Penunjang bertanggung jawab sepenuhnya atas keselamatan instalasi"
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang Izin Usaha, Kontraktor Kontrak Kerja Sama, Badan Usaha Pemegang Izin Pembangunan dan Pengoperasian Pipa Gas Bumi serta Fasilitas dan Sarana Pendukung untuk Kepentingan Sendiri, atau Badan Usaha Penunjang bertanggung jawab sepenuhnya atas keselamatan instalasi"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Setiap perubahan instalasi wajib dilaporkan kepada Kepala Inspeksi Migas serta dapat dilakukan pemeriksaan keselamatan terhadap instalasi tersebut"
+    },
+    "id": {
+     "syarat_perizinan": "Setiap perubahan instalasi wajib dilaporkan kepada Kepala Inspeksi Migas serta dapat dilakukan pemeriksaan keselamatan terhadap instalasi tersebut"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang Izin Usaha, Kontraktor Kontrak Kerja Sama, Badan Usaha Persetujuan  pembangunan dan pengoperasian pipa gas bumi untuk kepentingan sendiri, atau Badan Usaha Penunjang bertanggung jawab sepenuhnya atas keselamatan instalasi tersebut"
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang Izin Usaha, Kontraktor Kontrak Kerja Sama, Badan Usaha Persetujuan  pembangunan dan pengoperasian pipa gas bumi untuk kepentingan sendiri, atau Badan Usaha Penunjang bertanggung jawab sepenuhnya atas keselamatan instalasi tersebut"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila terjadi hal-hal yang menyebabkan Instalasi tersebut tidak layak dan tidak aman untuk dioperasikan serta terdapat dokumen yang tidak benar maka Persetujuan dapat ditinjau kembali"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila terjadi hal-hal yang menyebabkan Instalasi tersebut tidak layak dan tidak aman untuk dioperasikan serta terdapat dokumen yang tidak benar maka Persetujuan dapat ditinjau kembali"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Untuk keperluan dokumentasi data peralatan Kepala Teknik atau Perusahaan Inspeksi wajib menyampaikan antara lain:</p>\r\n<ul>\r\n<li>Berita acara hasil Inspeksi</li>\r\n<li>Laporan hasil Inspeksi</li>\r\n<li>Keterangan hasil Inspeksi atau Sertifikat Inspeksi.</li>\r\n</ul>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Untuk keperluan dokumentasi data peralatan Kepala Teknik atau Perusahaan Inspeksi wajib menyampaikan antara lain:</p>\r\n<ul>\r\n<li>Berita acara hasil Inspeksi</li>\r\n<li>Laporan hasil Inspeksi</li>\r\n<li>Keterangan hasil Inspeksi atau Sertifikat Inspeksi.</li>\r\n</ul>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemeriksaan Keselamatan dilakukan kembali selambat-lambatnya 3 bulan sebelum berakhir masa berlaku Persetujuan; dan"
+    },
+    "id": {
+     "syarat_perizinan": "Pemeriksaan Keselamatan dilakukan kembali selambat-lambatnya 3 bulan sebelum berakhir masa berlaku Persetujuan; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "             "
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "377eec6d-07f2-4f0b-9233-d4c68e54bbc7",
+  "kode": "020",
+  "localization": {
+   "id": {
+    "uraian": "Energi dan Sumber Daya Mineral",
+    "deskripsi": "Kementerian Energi dan Sumber Daya Mineral"
+   }
+  }
+ },
+ "version": "2025"
+}

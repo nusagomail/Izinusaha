@@ -1,0 +1,1131 @@
+{
+ "kode": "10112",
+ "judul": "Kegiatan Rumah Potong Babi",
+ "sumber": "https://oss.go.id/id/kbli/detail/81c13738-9a05-5f7e-ba3e-5a8af813a8ff",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "e1bd43a9-3e32-5426-9e93-167007681ec2",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "81c13738-9a05-5f7e-ba3e-5a8af813a8ff",
+    "localization": {
+     "id": {
+      "judul": "Kegiatan Rumah Potong Babi",
+      "uraian": "Kelompok ini mencakup kegiatan rumah potong babi, termasuk babi hutan, yang mencakup kegiatan pemotongan, pengulitan, pembersihan, dan pengepakan daging. Kelompok ini juga mencakup kegiatan pengurusan hasil sampingan, seperti produksi kulit dan jangat dari tempat pemotongan hewan dan peternakan/fellmongery, penjemuran tulang, pengolahan sisaan atau kotoran hewan, dan pembersihan lemak. Pemotongan babi yang dilakukan oleh pedagang dimasukkan dalam golongan 462 dan 472."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "548d1142-3640-5522-89d2-671b4e7a47b5",
+     "kode": "10112-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "5b35d181-7f8c-53df-9b60-455263cddf33",
+       "localization": {
+        "id": {
+         "uraian": "Surat rekomendasi dari Dinas Kabupaten/ Kota yang membidangi fungsi peternakan dan kesehatan hewan terkait dengan persyaratan teknis lokasi, sarana pendukung, konstruksi dasar dan desain bangunan, peralatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f778187d-458a-56e6-93f6-10bde87cc760",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan akan memiliki prasarana dan sarana yang memenuhi persyaratan higiene dan sanitasi, biosekuriti dan kesejahteraan hewan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "83b75d0a-47d8-57ef-bbbc-9b1491628ede",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan akan mempekerjakan: a. Dokter hewan sebagai pelaksana dan penanggung jawab teknis pengawasan kesehatan masyarakat veteriner b. Tenaga pemeriksa daging (keurmeester) dibawah pengawasan dokter hewan penanggung jawab teknis c. Animal Welfare Officer (AWO) dibawah pengawasan dokter hewan penanggung jawab teknis d. Paling kurang dua orang juru sembelih halal bagi komoditas yang dipersyaratkan sesuai dengan ketentuan peraturan perundangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "5a46198a-95cd-50d0-993e-b3546b5a1d8f",
+       "localization": {
+        "id": {
+         "uraian": "Pemenuhan komitmen untuk izin usaha RPH sebelum operasional berupa pernyataan memiliki tenaga: a. Dokter hewan sebagai pelaksana dan penanggung jawab teknis kesehatan masyarakat veteriner b. tenaga pemeriksa daging (keurmaster) dibawah pengawasan dokter hewan penanggung jawab teknis c. Animal Welfare Officer (AWO) dibawah pengawasan dokter hewan penanggung jawab teknis dan d. Paling kurang 2 orang Juru Sembelih Halal.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "9d58a692-d0a3-55b5-b7f4-22d6e7f3f4ab",
+       "localization": {
+        "id": {
+         "uraian": "Pemenuhan komitmen memiliki prasarana dan sarana yang memenuhi persyaratan higiene dan sanitasi, biosekuriti dan kesejahteraan hewan, sebelum RPH operasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "48d3fd69-a528-538a-828a-d4731cd978db",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan surveilans secara berkala sesuai tingkat NKV",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "a3d036b6-8be3-5940-9a26-3e38c66c38fd",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki rekomendasi sistem pengelolaan limbah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "80a93835-4f7b-5873-9306-0c8676b1dd81",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d6dc2bab-95d4-4629-9920-bf677596d82e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "31c4c6e2-e7f9-532e-94eb-a69b2a72626b",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "3dc85624-7649-5a2a-8f90-57213ca9affa",
+        "local": {
+         "id": {
+          "uraian": "Lahan usaha berada di wilayah lintas Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0fbc91f8-1ff2-586b-80e0-5ac3d412780b",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2a5ab558-9036-5f22-a3f8-5c592c83b45c",
+        "local": {
+         "id": {
+          "uraian": "Lahan usaha berada di wilayah lintas Kabupaten/ Kota dalam satu Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "7bbdbf15-ab2c-5349-b8e6-172503c9d315",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "8876bd10-a5c8-54fc-897f-b6eb8fad2683",
+        "local": {
+         "id": {
+          "uraian": "Lokasi usaha berada di wilayah Kabupaten/ kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "4f9ef5e6-272d-5457-ad13-39568df3c53a",
+     "kode": "10112-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "11808268-bca6-52c0-8b74-01005ed7b2bf",
+       "localization": {
+        "id": {
+         "uraian": "Surat rekomendasi dari Dinas Kabupaten/ Kota yang membidangi fungsi peternakan dan kesehatan hewan terkait dengan persyaratan teknis lokasi, sarana pendukung, konstruksi dasar dan desain bangunan, peralatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "028d883a-d21a-5ced-ae79-3328b988a869",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan akan memiliki prasarana dan sarana yang memenuhi persyaratan higiene dan sanitasi, biosekuriti dan kesejahteraan hewan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "3bf2d4d8-db88-5a89-a925-539673ec24d0",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan akan mempekerjakan: a. Dokter hewan sebagai pelaksana dan penanggung jawab teknis pengawasan kesehatan masyarakat veteriner b. Tenaga pemeriksa daging (keurmeester) dibawah pengawasan dokter hewan penanggung jawab teknis c. Animal Welfare Officer (AWO) dibawah pengawasan dokter hewan penanggung jawab teknis d. Paling kurang dua orang juru sembelih halal bagi komoditas yang dipersyaratkan sesuai dengan ketentuan peraturan perundangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "fd7cf66a-9d7b-58e2-b7f3-47fab44973ce",
+       "localization": {
+        "id": {
+         "uraian": "Pemenuhan komitmen untuk izin usaha RPH sebelum operasional berupa pernyataan memiliki tenaga: a. Dokter hewan sebagai pelaksana dan penanggung jawab teknis kesehatan masyarakat veteriner b. tenaga pemeriksa daging (keurmaster) dibawah pengawasan dokter hewan penanggung jawab teknis c. Animal Welfare Officer (AWO) dibawah pengawasan dokter hewan penanggung jawab teknis dan d. Paling kurang 2 orang Juru Sembelih Halal.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "abf09746-ee77-5a77-aee6-5593c4972d42",
+       "localization": {
+        "id": {
+         "uraian": "Pemenuhan komitmen memiliki prasarana dan sarana yang memenuhi persyaratan higiene dan sanitasi, biosekuriti dan kesejahteraan hewan, sebelum RPH operasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "0eb43428-51b4-5023-8321-7e7891ef13b7",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan surveilans secara berkala sesuai tingkat NKV",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "20df0f17-a170-56c9-844b-b1546a7ae229",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki rekomendasi sistem pengelolaan limbah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "d2f6c24b-c7d5-53d6-9939-a4cb1b21285c",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d6dc2bab-95d4-4629-9920-bf677596d82e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "eca76612-c366-5c97-ac41-df61d7964aaf",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2a5ab558-9036-5f22-a3f8-5c592c83b45c",
+        "local": {
+         "id": {
+          "uraian": "Lahan usaha berada di wilayah lintas Kabupaten/ Kota dalam satu Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8e950fd8-a4d2-5f11-a597-da57e88ba607",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "8876bd10-a5c8-54fc-897f-b6eb8fad2683",
+        "local": {
+         "id": {
+          "uraian": "Lokasi usaha berada di wilayah Kabupaten/ kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "8f1bd486-b426-5545-a2da-8b5bda5c3b64",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "3dc85624-7649-5a2a-8f90-57213ca9affa",
+        "local": {
+         "id": {
+          "uraian": "Lahan usaha berada di wilayah lintas Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "52ff2974-fb61-5165-a648-36b724788795",
+     "kode": "10112-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "8c62b0e4-19f5-513c-a9b8-db336a5a0429",
+       "localization": {
+        "id": {
+         "uraian": "Surat rekomendasi dari Dinas Kabupaten/ Kota yang membidangi fungsi peternakan dan kesehatan hewan terkait dengan persyaratan teknis lokasi, sarana pendukung, konstruksi dasar dan desain bangunan, peralatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "61f70ba9-bf8c-55e7-98fd-621e3c97476d",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan akan memiliki prasarana dan sarana yang memenuhi persyaratan higiene dan sanitasi, biosekuriti dan kesejahteraan hewan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "652d2573-c4d0-56b8-84e9-ba12cfc1d1c2",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan akan mempekerjakan: a. Dokter hewan sebagai pelaksana dan penanggung jawab teknis pengawasan kesehatan masyarakat veteriner b. Tenaga pemeriksa daging (keurmeester) dibawah pengawasan dokter hewan penanggung jawab teknis c. Animal Welfare Officer (AWO) dibawah pengawasan dokter hewan penanggung jawab teknis d. Paling kurang dua orang juru sembelih halal bagi komoditas yang dipersyaratkan sesuai dengan ketentuan peraturan perundangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "2a6f0561-23c2-516c-9896-9bb107e52236",
+       "localization": {
+        "id": {
+         "uraian": "Pemenuhan komitmen memiliki prasarana dan sarana yang memenuhi persyaratan higiene dan sanitasi, biosekuriti dan kesejahteraan hewan, sebelum RPH operasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "1412cfaa-48b6-5fd7-a423-d9f452fb3bec",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan surveilans secara berkala sesuai tingkat NKV",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6a5ede9a-93dd-5b41-be25-9163179814f9",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki rekomendasi sistem pengelolaan limbah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "ab49b025-7687-5cac-b15c-796e0c9f2516",
+       "localization": {
+        "id": {
+         "uraian": "Pemenuhan komitmen untuk izin usaha RPH sebelum operasional berupa pernyataan memiliki tenaga: a. Dokter hewan sebagai pelaksana dan penanggung jawab teknis kesehatan masyarakat veteriner b. tenaga pemeriksa daging (keurmaster) dibawah pengawasan dokter hewan penanggung jawab teknis c. Animal Welfare Officer (AWO) dibawah pengawasan dokter hewan penanggung jawab teknis dan d. Paling kurang 2 orang Juru Sembelih Halal.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "4064d9dd-3b2e-5f4e-a481-66672030f624",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d6dc2bab-95d4-4629-9920-bf677596d82e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "a37981f2-ea49-58c5-a794-0963487415c3",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "3dc85624-7649-5a2a-8f90-57213ca9affa",
+        "local": {
+         "id": {
+          "uraian": "Lahan usaha berada di wilayah lintas Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "52f6ed13-16a4-56a1-bbfd-5d5e0e10273d",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2a5ab558-9036-5f22-a3f8-5c592c83b45c",
+        "local": {
+         "id": {
+          "uraian": "Lahan usaha berada di wilayah lintas Kabupaten/ Kota dalam satu Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "f4fd2e48-59e1-579f-a1f3-3ae1ddb34d89",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "8876bd10-a5c8-54fc-897f-b6eb8fad2683",
+        "local": {
+         "id": {
+          "uraian": "Lokasi usaha berada di wilayah Kabupaten/ kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "4c204a8a-c289-52c3-8f87-bd8a8e2899e0",
+     "kode": "10112-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "15",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "d00745fa-c5e4-414f-806c-3551a21733ee",
+      "localization": {
+       "id": {
+        "uraian": "Menengah Tinggi",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": {
+      "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Hari",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [
+      {
+       "id": "e95e81a5-b480-52fe-8d5b-66b526c34aa0",
+       "localization": {
+        "id": {
+         "uraian": "Surat rekomendasi dari Dinas Kabupaten/ Kota yang membidangi fungsi peternakan dan kesehatan hewan terkait dengan persyaratan teknis lokasi, sarana pendukung, konstruksi dasar dan desain bangunan, peralatan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "e3a8c4a3-3465-59c0-b6c5-80340a93f2c8",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan akan memiliki prasarana dan sarana yang memenuhi persyaratan higiene dan sanitasi, biosekuriti dan kesejahteraan hewan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b59acd36-a960-5738-bb87-dc544ed15547",
+       "localization": {
+        "id": {
+         "uraian": "Surat pernyataan akan mempekerjakan: a. Dokter hewan sebagai pelaksana dan penanggung jawab teknis pengawasan kesehatan masyarakat veteriner b. Tenaga pemeriksa daging (keurmeester) dibawah pengawasan dokter hewan penanggung jawab teknis c. Animal Welfare Officer (AWO) dibawah pengawasan dokter hewan penanggung jawab teknis d. Paling kurang dua orang juru sembelih halal bagi komoditas yang dipersyaratkan sesuai dengan ketentuan peraturan perundangan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliKewajibans": [
+      {
+       "id": "6a64df31-9419-592d-bb32-c308111f841d",
+       "localization": {
+        "id": {
+         "uraian": "Pemenuhan komitmen untuk izin usaha RPH sebelum operasional berupa pernyataan memiliki tenaga: a. Dokter hewan sebagai pelaksana dan penanggung jawab teknis kesehatan masyarakat veteriner b. tenaga pemeriksa daging (keurmaster) dibawah pengawasan dokter hewan penanggung jawab teknis c. Animal Welfare Officer (AWO) dibawah pengawasan dokter hewan penanggung jawab teknis dan d. Paling kurang 2 orang Juru Sembelih Halal.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "dcc04fea-a34e-5c0b-a183-4795ee874a29",
+       "localization": {
+        "id": {
+         "uraian": "Pemenuhan komitmen memiliki prasarana dan sarana yang memenuhi persyaratan higiene dan sanitasi, biosekuriti dan kesejahteraan hewan, sebelum RPH operasional",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "b2867cc6-8260-57cf-a425-704414e3f0f6",
+       "localization": {
+        "id": {
+         "uraian": "Mengajukan surveilans secara berkala sesuai tingkat NKV",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "df637036-7149-5bfe-8d75-b3f74a1a952c",
+       "localization": {
+        "id": {
+         "uraian": "Memiliki rekomendasi sistem pengelolaan limbah.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": 15,
+       "SatuanJangkaWaktu": {
+        "id": "b85a1d01-9203-4556-b145-06876c971bf8",
+        "localization": {
+         "id": {
+          "uraian": "Hari",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ],
+     "KbliIzins": [
+      {
+       "id": "72b6b23b-4f14-520f-bbff-718e914d095b",
+       "JenisPerizinan": {
+        "id": "543fcd15-3675-4e01-9357-73bfd429b0ef",
+        "localization": {
+         "id": {
+          "uraian": "Sertifikat Standar",
+          "deskripsi": null
+         }
+        }
+       },
+       "Izin": {
+        "id": "d6dc2bab-95d4-4629-9920-bf677596d82e",
+        "localization": {
+         "id": {
+          "nama_dokumen": "Sertifikat Standar"
+         }
+        }
+       }
+      }
+     ],
+     "KbliResikoKewenangans": [
+      {
+       "id": "eb7fff4f-5b49-511b-9bb9-3e2a1c598a6e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "6c0f636e-8ea6-5e14-9c1b-f195b58723a4",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "3dc85624-7649-5a2a-8f90-57213ca9affa",
+        "local": {
+         "id": {
+          "uraian": "Lahan usaha berada di wilayah lintas Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "982816b2-60c2-5cde-8096-42155671b1db",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "2a5ab558-9036-5f22-a3f8-5c592c83b45c",
+        "local": {
+         "id": {
+          "uraian": "Lahan usaha berada di wilayah lintas Kabupaten/ Kota dalam satu Provinsi",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "51313952-2ed0-58b3-9f97-6f0f02c8b3a1",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "8876bd10-a5c8-54fc-897f-b6eb8fad2683",
+        "local": {
+         "id": {
+          "uraian": "Lokasi usaha berada di wilayah Kabupaten/ kota",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "3c0da883-1b8f-4753-8ece-147eb2de9647",
+    "kode": "018",
+    "localization": {
+     "id": {
+      "uraian": "Pertanian",
+      "deskripsi": "Kementerian Pertanian"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "71884297-71f9-4c5d-a475-b0a37b7fbfe6",
+   "kode": "018000000204",
+   "nama": "Sertifikasi nomor kontrol veteriner"
+  },
+  {
+   "id": "6d36baa9-1609-4469-83db-1b71ca55a47b",
+   "kode": "018000000207",
+   "nama": "Registrasi produk hewan"
+  },
+  {
+   "id": "782a9baa-31d4-4c0e-a369-b4adceebfd95",
+   "kode": "019000000113",
+   "nama": "Surat Pendaftaran Bahan Berbahaya"
+  }
+ ]
+}

@@ -1,0 +1,764 @@
+{
+ "id": "b5286299-ceee-48d3-a15c-9c7b0530056c",
+ "kode": "085000000219",
+ "localization": {
+  "en": {
+   "nama_dokumen": "Penyimpanan Mineral Ikutan Radio Aktif"
+  },
+  "id": {
+   "nama_dokumen": "Penyimpanan Mineral Ikutan Radioaktif"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "016e1312-b11c-5a19-8f24-7259cfd3f63a",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen spesifikasi mineral ikutan radioaktif;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program proteksi dan keselamatan radiasi; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana proteksi fisik dan sistem garda-aman."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen spesifikasi mineral ikutan radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana proteksi fisik dan sistem garda-aman"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen spesifikasi mineral ikutan radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen safeguards"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program proteksi dan keselamatan radiasi; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen spesifikasi mineral ikutan radioaktif;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana proteksi fisik"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana tempat pembuangan permanen"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen spesifikasi mineral ikutan radioaktif"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana proteksi fisik dan sistem garda-aman."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Dokumen rencana proteksi fisik dan sistem garda-aman"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Program proteksi dan keselamatan radiasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "10 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi aspek:<br>\n<ol type='a'>\n<li>Teknis keselamatan</li>\n<li>Teknis keamanan</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi aspek:<br>\n<ol type='a'>\n<li>Teknis keselamatan</li>\n<li>Teknis keamanan</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memutakhirkan dokumen yang disyaratkan sebagai persyaratan teknis."
+    },
+    "id": {
+     "syarat_perizinan": "Memutakhirkan dokumen yang disyaratkan sebagai persyaratan teknis."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan budaya keselamatan dan keamanan."
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan budaya keselamatan dan keamanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang Izin Penyimpanan Mineral Ikutan Radioaktif (MIR) dapat melakukan:<br>\n<ol type='a'>\n<li>pengolahan;</li>\n<li>pemanfaatan; dan/atau</li> \n<li>pengalihan.</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang Izin Penyimpanan Mineral Ikutan Radioaktif (MIR) dapat melakukan:<br>\n<ol type='a'>\n<li>pengolahan;</li>\n<li>pemanfaatan; dan/atau</li> \n<li>pengalihan.</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang Izin Penyimpanan MIR dapat memilih untuk: <br>\n<ol type='a'>\n<li>mengolah MIR untuk diambil uranium dan thoriumnya; atau</li>\n<li>mengolah MIR untuk diambil unsur selain uranium dan thoriumnya.</li> \n</ol>\nDalam melakukan pengolahan, Pemegang Izin Penyimpanan MIR wajib memiliki perizinan berusaha."
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang Izin Penyimpanan MIR dapat memilih untuk: <br>\n<ol type='a'>\n<li>mengolah MIR untuk diambil uranium dan thoriumnya; atau</li>\n<li>mengolah MIR untuk diambil unsur selain uranium dan thoriumnya.</li> \n</ol>\nDalam melakukan pengolahan, Pemegang Izin Penyimpanan MIR wajib memiliki perizinan berusaha."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila MIR akan dimanfaatkan untuk kegiatan lain, Pemegang Izin Penyimpanan MIR wajib mengajukan persetujuan kepada Badan Pengawas."
+    },
+    "id": {
+     "syarat_perizinan": "Apabila MIR akan dimanfaatkan untuk kegiatan lain, Pemegang Izin Penyimpanan MIR wajib mengajukan persetujuan kepada Badan Pengawas."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila:<br>\n<ol type='a'>\n<li>PB KBLI kegiatan utama habis masa berlakunya; </li>\n<li>badan hukum/usaha pemegang Izin bubar, </li>\n<li>badan hukum/usaha pemegang Izin pailit berdasar putusan pengadilan yang telah in kracht ; atau</li>\n<li>fasilitas penyimpanan sudah tidak dapat menampung MIR, Pemegang Izin tanpa menunggu izin penyimpanan MIR berakhir, harus: </li>\n<li>mengalihkan MIR ke pihak lain untuk pengolahan, pemanfaatan, atau penyimpanan; atau </li>\n</li>mengalihkan MIR ke pihak lain untuk pembuangan permanen. Pengalihan mineral ikutan radioaktif ke pihak lain wajib memperoleh persetujuan Badan Pengawas.\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila:<br>\n<ol type='a'>\n<li>PB KBLI kegiatan utama habis masa berlakunya; </li>\n<li>badan hukum/usaha pemegang Izin bubar, </li>\n<li>badan hukum/usaha pemegang Izin pailit berdasar putusan pengadilan yang telah in kracht ; atau</li>\n<li>fasilitas penyimpanan sudah tidak dapat menampung MIR, Pemegang Izin tanpa menunggu izin penyimpanan MIR berakhir, harus: </li>\n<li>mengalihkan MIR ke pihak lain untuk pengolahan, pemanfaatan, atau penyimpanan; atau </li>\n</li>mengalihkan MIR ke pihak lain untuk pembuangan permanen. Pengalihan mineral ikutan radioaktif ke pihak lain wajib memperoleh persetujuan Badan Pengawas.\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam hal Pemegang Izin Penyimpanan MIR akan membuat pembuangan permanen, Pemegang Izin Penyimpanan MIR wajib memiliki perizinan berusaha."
+    },
+    "id": {
+     "syarat_perizinan": "Dalam hal Pemegang Izin Penyimpanan MIR akan membuat pembuangan permanen, Pemegang Izin Penyimpanan MIR wajib memiliki perizinan berusaha."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi aspek:</br><br><ol type = a><br>    <li>teknis keselamatan; dan</li><br>    <li>teknis keamanan</li><br></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi aspek:</br><br><ol type = a><br>    <li>teknis keselamatan; dan</li><br>    <li>teknis keamanan</li><br></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memutakhirkan dokumen yang disyaratkan sebagai persyaratan teknis"
+    },
+    "id": {
+     "syarat_perizinan": "Memutakhirkan dokumen yang disyaratkan sebagai persyaratan teknis"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan budaya keselamatan dan keamanan"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan budaya keselamatan dan keamanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat melakukan:</br><br><ol type = a><br>    <li>pengolahan;</li><br>    <li>pemanfaatan; dan/atau</li><br>    <li>pengalihan</li><br></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat melakukan:</br><br><ol type = a><br>    <li>pengolahan;</li><br>    <li>pemanfaatan; dan/atau</li><br>    <li>pengalihan</li><br></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat memilih untuk:</br><br><ol type = a><br>    <li>mengolah mineral ikutan radioaktif untuk diambil uranium dan toriumnya; atau</li><br>    <li>mengolah mineral ikutan radioaktif untuk diambil unsur selain uranium dan toriumnya</li><br></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat memilih untuk:</br><br><ol type = a><br>    <li>mengolah mineral ikutan radioaktif untuk diambil uranium dan toriumnya; atau</li><br>    <li>mengolah mineral ikutan radioaktif untuk diambil unsur selain uranium dan toriumnya</li><br></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam melakukan pengolahan mineral ikutan radioaktif, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib memiliki PB Pengolahan Mineral Ikutan Radioaktif di Luar Wilayah Penugasan Penambangan Mineral Radioaktif (WPPMR)"
+    },
+    "id": {
+     "syarat_perizinan": "Dalam melakukan pengolahan mineral ikutan radioaktif, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib memiliki PB Pengolahan Mineral Ikutan Radioaktif di Luar Wilayah Penugasan Penambangan Mineral Radioaktif (WPPMR)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila mineral ikutan radioaktif akan dimanfaatkan untuk kegiatan lain, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib mengajukan persetujuan kepada BAPETEN"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila mineral ikutan radioaktif akan dimanfaatkan untuk kegiatan lain, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib mengajukan persetujuan kepada BAPETEN"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila:</br><br><ol type = a><br>    <li>PB kegiatan utama habis masa berlakunya;</li><br>    <li>badan hukum/usaha pemegang PB bubar;</li><br>    <li>badan hukum/usaha pemegang PB pailit berdasar putusan pengadilan yang telah in kracht; atau</li><br>    <li>fasilitas penyimpanan sudah tidak dapat menampung mineral ikutan radioaktif,</li><br></ol><br> pemegang PB UMKU tanpa menunggu PB UMKU Penyimpanan Mineral Ikutan Radioaktif berakhir, harus:</br><br><ol type = a><br>    <li>mengalihkan mineral ikutan radioaktif ke pihak lain untuk pengolahan, pemanfaatan, atau penyimpanan; atau</li><br>    <li>mengalihkan mineral ikutan radioaktif ke pihak lain untuk pembuangan permanen, pengalihan mineral ikutan radioaktif ke pihak lain wajib memperoleh persetujuan BAPETEN</li><br></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila:</br><br><ol type = a><br>    <li>PB kegiatan utama habis masa berlakunya;</li><br>    <li>badan hukum/usaha pemegang PB bubar;</li><br>    <li>badan hukum/usaha pemegang PB pailit berdasar putusan pengadilan yang telah in kracht; atau</li><br>    <li>fasilitas penyimpanan sudah tidak dapat menampung mineral ikutan radioaktif,</li><br></ol><br> pemegang PB UMKU tanpa menunggu PB UMKU Penyimpanan Mineral Ikutan Radioaktif berakhir, harus:</br><br><ol type = a><br>    <li>mengalihkan mineral ikutan radioaktif ke pihak lain untuk pengolahan, pemanfaatan, atau penyimpanan; atau</li><br>    <li>mengalihkan mineral ikutan radioaktif ke pihak lain untuk pembuangan permanen, pengalihan mineral ikutan radioaktif ke pihak lain wajib memperoleh persetujuan BAPETEN</li><br></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam hal pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif akan membuat pembuangan permanen, pemegang PB UMKU Penyimpanan mineral ikutan radioaktif wajib memiliki PB Penyimpanan Mineral Ikutan Radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Dalam hal pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif akan membuat pembuangan permanen, pemegang PB UMKU Penyimpanan mineral ikutan radioaktif wajib memiliki PB Penyimpanan Mineral Ikutan Radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila:"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila:"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat memilih untuk:"
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat memilih untuk:"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "badan hukum/usaha pemegang PB bubar;"
+    },
+    "id": {
+     "syarat_perizinan": "badan hukum/usaha pemegang PB bubar;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "mengolah mineral ikutan radioaktif untuk diambil unsur selain uranium dan toriumnya"
+    },
+    "id": {
+     "syarat_perizinan": "mengolah mineral ikutan radioaktif untuk diambil unsur selain uranium dan toriumnya"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "pemanfaatan; dan/atau"
+    },
+    "id": {
+     "syarat_perizinan": "pemanfaatan; dan/atau"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memperoleh persetujuan untuk melakukan pembuangan\npermanen kepada pihak ketiga."
+    },
+    "id": {
+     "syarat_perizinan": "Memperoleh persetujuan untuk melakukan pembuangan\npermanen kepada pihak ketiga."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "pengolahan;"
+    },
+    "id": {
+     "syarat_perizinan": "pengolahan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila mineral ikutan radioaktif akan dimanfaatkan untuk kegiatan lain, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib mengajukan persetujuan kepada BAPETEN"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila mineral ikutan radioaktif akan dimanfaatkan untuk kegiatan lain, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib mengajukan persetujuan kepada BAPETEN"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "mengalihkan mineral ikutan radioaktif ke pihak lain untuk pembuangan permanen,"
+    },
+    "id": {
+     "syarat_perizinan": "mengalihkan mineral ikutan radioaktif ke pihak lain untuk pembuangan permanen,"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi aspek:<br>\n<ol type='a'>\n<li>Teknis keselamatan</li>\n<li>Teknis keamanan</li>\n<li>Manajemen keselamatan dan keamanan</li>\n</ol>"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi aspek:<br>\n<ol type='a'>\n<li>Teknis keselamatan</li>\n<li>Teknis keamanan</li>\n<li>Manajemen keselamatan dan keamanan</li>\n</ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "fasilitas penyimpanan sudah tidak dapat menampung mineral ikutan radioaktif,"
+    },
+    "id": {
+     "syarat_perizinan": "fasilitas penyimpanan sudah tidak dapat menampung mineral ikutan radioaktif,"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memutakhirkan dokumen yang disyaratkan sebagai Persyaratan\nteknis keselamatan dan keamanan."
+    },
+    "id": {
+     "syarat_perizinan": "Memutakhirkan dokumen yang disyaratkan sebagai Persyaratan\nteknis keselamatan dan keamanan."
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memutakhirkan dokumen yang disyaratkan sebagai persyaratan teknis"
+    },
+    "id": {
+     "syarat_perizinan": "Memutakhirkan dokumen yang disyaratkan sebagai persyaratan teknis"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "teknis keselamatan; dan"
+    },
+    "id": {
+     "syarat_perizinan": "teknis keselamatan; dan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "mengalihkan mineral ikutan radioaktif ke pihak lain untuk pengolahan, pemanfaatan, atau penyimpanan; atau"
+    },
+    "id": {
+     "syarat_perizinan": "mengalihkan mineral ikutan radioaktif ke pihak lain untuk pengolahan, pemanfaatan, atau penyimpanan; atau"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Apabila mineral ikutan radioaktif yang disimpan akan\ndimanfaatkan, penghasil mineral ikutan radioaktif wajib\nmengajukan izin pemanfaatan bahan nuklir"
+    },
+    "id": {
+     "syarat_perizinan": "Apabila mineral ikutan radioaktif yang disimpan akan\ndimanfaatkan, penghasil mineral ikutan radioaktif wajib\nmengajukan izin pemanfaatan bahan nuklir"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "pemegang PB UMKU tanpa menunggu PB UMKU Penyimpanan Mineral Ikutan Radioaktif berakhir, harus:\na. mengalihkan mineral ikutan radioaktif ke pihak lain untuk pengolahan, pemanfaatan, atau penyimpanan; atau\nb. mengalihkan mineral ikutan radioaktif ke pihak lain untuk pembuangan permanen,\npengalihan mineral ikutan radioaktif ke pihak lain wajib memperoleh persetujuan BAPETEN\nDalam hal pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif akan membuat pembuangan permanen, pemegang PB UMKU Penyimpanan mineral ikutan radioaktif wajib memiliki PB Penyimpanan Mineral Ikutan Radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "pemegang PB UMKU tanpa menunggu PB UMKU Penyimpanan Mineral Ikutan Radioaktif berakhir, harus:\na. mengalihkan mineral ikutan radioaktif ke pihak lain untuk pengolahan, pemanfaatan, atau penyimpanan; atau\nb. mengalihkan mineral ikutan radioaktif ke pihak lain untuk pembuangan permanen,\npengalihan mineral ikutan radioaktif ke pihak lain wajib memperoleh persetujuan BAPETEN\nDalam hal pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif akan membuat pembuangan permanen, pemegang PB UMKU Penyimpanan mineral ikutan radioaktif wajib memiliki PB Penyimpanan Mineral Ikutan Radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan budaya keselamatan dan keamanan"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan budaya keselamatan dan keamanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menerapkan budaya keselamatan dan keamanan"
+    },
+    "id": {
+     "syarat_perizinan": "Menerapkan budaya keselamatan dan keamanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "PB kegiatan utama habis masa berlakunya;"
+    },
+    "id": {
+     "syarat_perizinan": "PB kegiatan utama habis masa berlakunya;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam melakukan pengolahan mineral ikutan radioaktif, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib memiliki PB Pengolahan Mineral Ikutan Radioaktif di Luar Wilayah Penugasan Penambangan Mineral Radioaktif (WPPMR)"
+    },
+    "id": {
+     "syarat_perizinan": "Dalam melakukan pengolahan mineral ikutan radioaktif, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib memiliki PB Pengolahan Mineral Ikutan Radioaktif di Luar Wilayah Penugasan Penambangan Mineral Radioaktif (WPPMR)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat melakukan:"
+    },
+    "id": {
+     "syarat_perizinan": "Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat melakukan:"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Dalam hal pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif akan membuat pembuangan permanen, pemegang PB UMKU Penyimpanan mineral ikutan radioaktif wajib memiliki PB Penyimpanan Mineral Ikutan Radioaktif"
+    },
+    "id": {
+     "syarat_perizinan": "Dalam hal pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif akan membuat pembuangan permanen, pemegang PB UMKU Penyimpanan mineral ikutan radioaktif wajib memiliki PB Penyimpanan Mineral Ikutan Radioaktif"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "badan hukum/usaha pemegang PB pailit berdasar putusan pengadilan yang telah in kracht; atau"
+    },
+    "id": {
+     "syarat_perizinan": "badan hukum/usaha pemegang PB pailit berdasar putusan pengadilan yang telah in kracht; atau"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "pemegang PB UMKU tanpa menunggu PB UMKU Penyimpanan Mineral Ikutan Radioaktif berakhir, harus:"
+    },
+    "id": {
+     "syarat_perizinan": "pemegang PB UMKU tanpa menunggu PB UMKU Penyimpanan Mineral Ikutan Radioaktif berakhir, harus:"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "pengalihan"
+    },
+    "id": {
+     "syarat_perizinan": "pengalihan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memenuhi aspek:"
+    },
+    "id": {
+     "syarat_perizinan": "Memenuhi aspek:"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "pengalihan mineral ikutan radioaktif ke pihak lain wajib memperoleh persetujuan BAPETEN"
+    },
+    "id": {
+     "syarat_perizinan": "pengalihan mineral ikutan radioaktif ke pihak lain wajib memperoleh persetujuan BAPETEN"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "teknis keamanan"
+    },
+    "id": {
+     "syarat_perizinan": "teknis keamanan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "mengolah mineral ikutan radioaktif untuk diambil uranium dan toriumnya; atau"
+    },
+    "id": {
+     "syarat_perizinan": "mengolah mineral ikutan radioaktif untuk diambil uranium dan toriumnya; atau"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Memenuhi aspek:</p><ol style=\"list-style-type: lower-alpha;\"><li>teknis keselamatan; dan</li><li>teknis keamanan</li><li>Memutakhirkan dokumen yang disyaratkan sebagai persyaratan teknis</li><li>Menerapkan budaya keselamatan dan keamanan</li><li>Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat melakukan:</li><li>pengolahan;</li><li>pemanfaatan; dan/atau</li><li>pengalihan</li><li>Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat memilih untuk:</li><li>mengolah mineral ikutan radioaktif untuk diambil uranium dan toriumnya; atau</li><li>mengolah mineral ikutan radioaktif untuk diambil unsur selain uranium dan toriumnya</li><li>Dalam melakukan pengolahan mineral ikutan radioaktif, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib memiliki PB Pengolahan Mineral Ikutan Radioaktif di Luar Wilayah Penugasan Penambangan Mineral Radioaktif (WPPMR)</li><li>Apabila mineral ikutan radioaktif akan dimanfaatkan untuk kegiatan lain, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib mengajukan persetujuan kepada BAPETEN</li><li>Apabila:</li><li>PB kegiatan utama habis masa berlakunya;</li><li>badan hukum/usaha pemegang PB bubar;</li><li>badan hukum/usaha pemegang PB pailit berdasar putusan pengadilan yang telah in kracht; atau</li><li>fasilitas penyimpanan sudah tidak dapat menampung mineral ikutan radioaktif,</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Memenuhi aspek:</p><ol style=\"list-style-type: lower-alpha;\"><li>teknis keselamatan; dan</li><li>teknis keamanan</li><li>Memutakhirkan dokumen yang disyaratkan sebagai persyaratan teknis</li><li>Menerapkan budaya keselamatan dan keamanan</li><li>Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat melakukan:</li><li>pengolahan;</li><li>pemanfaatan; dan/atau</li><li>pengalihan</li><li>Pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif dapat memilih untuk:</li><li>mengolah mineral ikutan radioaktif untuk diambil uranium dan toriumnya; atau</li><li>mengolah mineral ikutan radioaktif untuk diambil unsur selain uranium dan toriumnya</li><li>Dalam melakukan pengolahan mineral ikutan radioaktif, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib memiliki PB Pengolahan Mineral Ikutan Radioaktif di Luar Wilayah Penugasan Penambangan Mineral Radioaktif (WPPMR)</li><li>Apabila mineral ikutan radioaktif akan dimanfaatkan untuk kegiatan lain, pemegang PB UMKU Penyimpanan Mineral Ikutan Radioaktif wajib mengajukan persetujuan kepada BAPETEN</li><li>Apabila:</li><li>PB kegiatan utama habis masa berlakunya;</li><li>badan hukum/usaha pemegang PB bubar;</li><li>badan hukum/usaha pemegang PB pailit berdasar putusan pengadilan yang telah in kracht; atau</li><li>fasilitas penyimpanan sudah tidak dapat menampung mineral ikutan radioaktif,</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "10 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "50ca7482-d92f-4450-8719-bb4629a2b33f",
+  "kode": "085",
+  "localization": {
+   "id": {
+    "uraian": "Badan Pengawas Tenaga Nuklir",
+    "deskripsi": "Ketenaganukliran"
+   }
+  }
+ },
+ "version": "2025"
+}

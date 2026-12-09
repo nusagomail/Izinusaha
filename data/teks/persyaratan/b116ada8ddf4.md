@@ -1,0 +1,20 @@
+---
+id: b116ada8ddf4
+jenis: persyaratan
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+<p>Memiliki sarana dan prasarana perbenihan berupa:</p>
+<ol type="a">
+    <li>Pengunduhan Benih, yang dibuktikan dengan foto dan detail rincian spesifikasi alat pengunduhan</li>
+    <li>Penanganan Benih, yang dibuktikan dengan foto proses penanganan benih berikut penjelasan metode (tata cara, alat dan bahan)</li>
+    <li>Penyimpanan Benih, yang dibuktikan dengan foto dan disain penyimpanan benih dalam kaitannya dengan perlindungan benih (seed protection)</li>
+</ol>
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

@@ -1,0 +1,15 @@
+---
+id: e7beea4e1c54
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Menyelenggarakan Kegiatan Pemanfaatan Jasa Lingkungan Angin tahap Pemanfaatan dengan menerapkan kaidah konservasi, kelestarian sumber daya alam hayati, konservasi tanah dan air sesuai dengan Persetujuan Lingkungan dan ketentuan peraturan perundang - undangan di bidang konservasi sumber daya alam dan ekosistem;
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

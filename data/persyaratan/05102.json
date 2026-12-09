@@ -1,0 +1,314 @@
+{
+ "kode": "05102",
+ "judul": "Benefisiasi atau Peningkatan Kualitas Batu Bara",
+ "sumber": "https://oss.go.id/id/kbli/detail/d32e7f96-c913-5941-9bcd-fead1175bfe5",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "bb2d802b-63e2-5ddc-9dbb-11f714b4d777",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-11-11T03:50:36.971Z",
+   "Kbli": {
+    "id": "d32e7f96-c913-5941-9bcd-fead1175bfe5",
+    "localization": {
+     "id": {
+      "judul": "Benefisiasi atau Peningkatan Kualitas Batu Bara",
+      "uraian": "Kelompok ini mencakup benefisiasi atau peningkatan kualitas batu bara berupa pembersihan, pengukuran, pengelompokan, penghancuran, pemadatan batu bara untuk mengklasifikasikan, meningkatkan kualitas atau kalori batu bara, memudahkan pengangkutan atau penyimpanan yang dilakukan secara terpisah dari proses pertambangan batu bara.\nKelompok ini tidak mencakup aktivitas pertambangan batu bara, baik yang disertai peningkatan kualitas atau tidak, lihat kelompok 05101."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "56c0d992-9016-5daa-834d-548dbbabe1da",
+     "kode": "05102-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "fd83caca-f729-5681-a959-c94cc35eb106",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan LKPM melalui Sistem OSS per triwulan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "b6cee157-4838-510d-b93e-02cbd7eab34c",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "950441e6-200a-57cd-ad5c-7c08b014e18b",
+     "kode": "05102-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "4b7b29d7-b6ab-5165-93d0-d8747275d023",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan LKPM melalui Sistem OSS per triwulan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "b863de3e-91af-5bda-9eb4-05e3c049a50d",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "b3b8e260-2ca6-5255-a463-fd3f66bd9cdf",
+     "kode": "05102-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "78cfd014-4dc3-57eb-bf00-35a263c5f734",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan LKPM melalui Sistem OSS per triwulan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "e6a144dc-9e4a-5a6b-9364-6aa5fe6dc90d",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "968502e2-7898-5df2-a652-55a9d4ebd98a",
+     "kode": "05102-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "385bcecf-40fa-5584-95ac-ff7daa5421ae",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan LKPM melalui Sistem OSS per triwulan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "a6c2f6ba-15f7-594b-a915-1ab52a89444d",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "85525098-6ce2-4244-8dc5-eccc916cc230",
+    "kode": "065",
+    "localization": {
+     "id": {
+      "uraian": "BKPM",
+      "deskripsi": "Kementerian Investasi/BKPM"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": []
+}

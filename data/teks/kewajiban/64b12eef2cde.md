@@ -1,0 +1,15 @@
+---
+id: 64b12eef2cde
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 1
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Melaksanakan penanaman dan pemeliharaan sampai berumur 5 (lima) tahun pada areal kegiatan eksplorasi yang sudah tidak dipergunakan sesuai dengan ketentuan peraturan perundang undangan
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

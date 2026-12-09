@@ -1,0 +1,120 @@
+{
+ "id": "602b4431-2bba-4679-8a04-dca79ec26b32",
+ "kode": "063000000047",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Pemenuhan Komitmen Produksi Pangan Olahan Industri Rumah Tangga (SPP-IRT)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0031f321-e176-4f38-97eb-f772b9a68212",
+   "parameter": "Pangan olahan tertentu yang diproduksi oleh industri rumah tangga",
+   "kewenangan": "Bupati/Walikota"
+  },
+  {
+   "id": "2f7afc9b-3696-5294-9a50-89041229a822",
+   "parameter": "Produk Minuman Serbuk",
+   "kewenangan": "Bupati/Walikota"
+  },
+  {
+   "id": "3350d9d1-cc21-50de-a0b1-2a2c60d2b7fa",
+   "parameter": "Produk Minuman Ringan",
+   "kewenangan": "Bupati/Walikota"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Mengikuti Penyuluhan Keamanan Pangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memenuhi persyaratan Cara Produksi Pangan yang Baik untuk Industri rumah Tangga (CPPB-IRT) atau higiene, sanitasi dan dokumentasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memenuhi persyaratan keamanan, mutu, label dan iklan pangan olahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memenuhi persyaratan Cara Produksi Pangan yang Baik untuk Industri rumah Tangga (CPPB-IRT) atau higiene, sanitasi dan dokumentasi"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Mengikuti Penyuluhan Keamanan Pangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Memenuhi persyaratan keamanan, mutu, label dan iklan pangan olahan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "9011ff2d-05de-4ecf-937a-42366e3ddeae",
+  "kode": "063",
+  "localization": {
+   "id": {
+    "uraian": "Obat dan Makanan",
+    "deskripsi": "Badan Pengawas Obat dan Makanan"
+   }
+  }
+ },
+ "version": "2025"
+}
