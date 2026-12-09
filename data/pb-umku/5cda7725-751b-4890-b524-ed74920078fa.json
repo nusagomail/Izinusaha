@@ -1,0 +1,106 @@
+{
+ "id": "5cda7725-751b-4890-b524-ed74920078fa",
+ "kode": "019000000104",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Sertifikat Akreditasi Kawasan Industri"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "0773023f-aa8b-48f9-86e8-9255358128aa",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "a84ac019-c894-58bf-8e16-496aadd618bd",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Melakukan pengisian penilaian mandiri dalam form survei yang paling sedikit berupa data dan/atau informasi aspek Standar Kawasan Industri yang terdiri atas:<br>Aspek infrastruktur dasar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "13 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Aspek pengelolaan lingkungan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "13 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Aspek manajemen dan layanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "13 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Aspek manajemen dan layanan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "13 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Melakukan pengisian penilaian mandiri dalam form survei yang paling sedikit berupa data dan/atau informasi aspek Standar Kawasan Industri yang terdiri atas:\nAspek infrastruktur dasar"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "13 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Aspek pengelolaan lingkungan; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "13 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "13 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "-"
+    },
+    "id": {
+     "syarat_perizinan": "-"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "13 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}

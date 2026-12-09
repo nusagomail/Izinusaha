@@ -1,0 +1,15 @@
+---
+id: 6d29d9af9fec
+jenis: kewajiban
+status: asli
+ditinjau_oleh: 
+ditinjau_tanggal: 
+dipakai: 4
+---
+
+<!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->
+Advokat yang bekerja pada Kantor Advokat wajib mendapatkan Surat Keputusan Pengangkatan Advokat dari Organisasi Advokat, yang salinannya disampaikan kepada Mahkamah Agung dan Kementerian Hukum dan HAM, serta berkegiatan sesuai ketentuan perundang undangan
+<!-- /ASLI -->
+
+<!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+

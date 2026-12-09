@@ -4,7 +4,7 @@ jenis: ketentuan
 status: asli
 ditinjau_oleh: 
 ditinjau_tanggal: 
-dipakai: 22
+dipakai: 23
 ---
 
 <!-- ASLI OSS: jangan diubah, dibuat ulang oleh scripts/olah_data.py -->

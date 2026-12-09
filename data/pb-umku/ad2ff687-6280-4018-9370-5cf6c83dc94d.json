@@ -1,0 +1,302 @@
+{
+ "id": "ad2ff687-6280-4018-9370-5cf6c83dc94d",
+ "kode": "090000000013",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Pendaftaran Lembaga Penilaian Kesesuaian (LPK)"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "44465569-fb77-5aac-b05f-23a97d7a8ad6",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat akreditasi atau surat penunjukan beserta ruang lingkupnya;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan untuk menyimpan dokumen teknis sesuai waktu yang disepakati dalam perjanjian bilateral dan/atau regional di bidang standardisasi yang telah diratifikasi, dalam bentuk dokumen elektronik untuk barang yang telah diatur dalam perjanjian dimaksud, sejak tanggal berlaku perjanjian sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan untuk menyimpan dokumen teknis dalam bentuk dokumen elektronik sesuai waktu yang disepakati untuk barang yang telah diatur dalam perjanjian bilateral dan/atau regional di bidang standardisasi sejak tanggal berlaku perjanjian sesuai dengan ketentuan peraturan perundang-undangan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Surat pernyataan untuk menyimpan dokumen teknis sesuai waktu yang disepakati dalam perjanjian bilateral dan/atau regional di bidang standardisasi yang telah diratifikasi, dalam bentuk dokumen elektronik untuk barang yang telah diatur dalam perjanjian dimaksud, sejak tanggal berlaku perjanjian sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat akreditasi atau surat penunjukan beserta ruang lingkupnya;"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": ""
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Sertifikat akreditasi atau surat penunjukan untuk LPK yang ditunjuk kementerian atau lembaga pemerintah non kementerian dalam rangka pelaksanaan pemberlakukan SNI dan/atau Persyaratan Teknis secara wajib"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "3 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Terhadap sertifikasi barang yang telah diatur sesuai perjanjian bilateral dan/atau regional di bidang standardisasi wajib menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai perjanjian;"
+    },
+    "id": {
+     "syarat_perizinan": "Terhadap sertifikasi barang yang telah diatur sesuai perjanjian bilateral dan/atau regional di bidang standardisasi wajib menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai perjanjian;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan dokumen penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI dan/atau sertifikat kesesuaian;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan dokumen penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI dan/atau sertifikat kesesuaian;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Jika tidak melakukan penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI dan/atau sertifikat kesesuaian, LPK wajib menyampaikan laporan nihil;"
+    },
+    "id": {
+     "syarat_perizinan": "Jika tidak melakukan penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI dan/atau sertifikat kesesuaian, LPK wajib menyampaikan laporan nihil;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pembekuan SPPT SNI dan/atau Sertifikat Kesesuaian Produk, audit khusus atau pengawasan sewaktu-waktu berdasarkan informasi barang yang telah disertifikasi oleh LPK dimaksud tidak memenuhi persyaratan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pembekuan SPPT SNI dan/atau Sertifikat Kesesuaian Produk, audit khusus atau pengawasan sewaktu-waktu berdasarkan informasi barang yang telah disertifikasi oleh LPK dimaksud tidak memenuhi persyaratan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mencabut SPPT SNI jika pelaku usaha tidak melakukan tindakan perbaikan. "
+    },
+    "id": {
+     "syarat_perizinan": "Mencabut SPPT SNI jika pelaku usaha tidak melakukan tindakan perbaikan. "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mencabut SPPT SNI jika pelaku usaha tidak melakukan tindakan perbaikan. "
+    },
+    "id": {
+     "syarat_perizinan": "Mencabut SPPT SNI jika pelaku usaha tidak melakukan tindakan perbaikan. "
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai ketentuan dalam perjanjian (khusus untuk barang yang telah diatur dalam perjanjian dimaksud)"
+    },
+    "id": {
+     "syarat_perizinan": "Menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai ketentuan dalam perjanjian (khusus untuk barang yang telah diatur dalam perjanjian dimaksud)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan kliennya menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai ketentuan dalam perjanjian (khusus untuk barang yang telah diatur dalam perjanjian dimaksud)"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan kliennya menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai ketentuan dalam perjanjian (khusus untuk barang yang telah diatur dalam perjanjian dimaksud)"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Mencabut SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya jika pelaku usaha tidak melakukan tindakan perbaikan"
+    },
+    "id": {
+     "syarat_perizinan": "Mencabut SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya jika pelaku usaha tidak melakukan tindakan perbaikan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "<p>Menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai ketentuan dalam perjanjian (khusus untuk barang yang telah diatur dalam perjanjian dimaksud)</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan dokumen penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI, surat persetujuan penggunaan tanda SNI atau tanda kesesuaian, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya</li><li>Jika tidak melakukan penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya, LPK wajib menyampaikan laporan nihil</li><li>Melakukan pembekuan SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya, audit khusus atau pengawasan sewaktu-waktu setelah memperoleh informasi bahwa barang yang telah disertifikasi oleh LPK dimaksud tidak memenuhi persyaratan</li><li>Mencabut SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya jika pelaku usaha tidak melakukan tindakan perbaikan</li><li>Memastikan kliennya mencantumkan NPB atau nomor Registrasi Barang Terkait K3L pada barang dan/atau kemasan sebelum diperdagangkan</li><li>Memastikan kliennya menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai ketentuan dalam perjanjian (khusus untuk barang yang telah diatur dalam perjanjian dimaksud)</li></ol>"
+    },
+    "id": {
+     "syarat_perizinan": "<p>Menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai ketentuan dalam perjanjian (khusus untuk barang yang telah diatur dalam perjanjian dimaksud)</p><ol style=\"list-style-type: lower-alpha;\"><li>Menyampaikan dokumen penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI, surat persetujuan penggunaan tanda SNI atau tanda kesesuaian, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya</li><li>Jika tidak melakukan penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya, LPK wajib menyampaikan laporan nihil</li><li>Melakukan pembekuan SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya, audit khusus atau pengawasan sewaktu-waktu setelah memperoleh informasi bahwa barang yang telah disertifikasi oleh LPK dimaksud tidak memenuhi persyaratan</li><li>Mencabut SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya jika pelaku usaha tidak melakukan tindakan perbaikan</li><li>Memastikan kliennya mencantumkan NPB atau nomor Registrasi Barang Terkait K3L pada barang dan/atau kemasan sebelum diperdagangkan</li><li>Memastikan kliennya menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai ketentuan dalam perjanjian (khusus untuk barang yang telah diatur dalam perjanjian dimaksud)</li></ol>"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan dokumen penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI, surat persetujuan penggunaan tanda SNI atau tanda kesesuaian, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan dokumen penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI, surat persetujuan penggunaan tanda SNI atau tanda kesesuaian, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pembekuan SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya, audit khusus atau pengawasan sewaktu-waktu setelah memperoleh informasi bahwa barang yang telah disertifikasi oleh LPK dimaksud tidak memenuhi persyaratan"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pembekuan SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya, audit khusus atau pengawasan sewaktu-waktu setelah memperoleh informasi bahwa barang yang telah disertifikasi oleh LPK dimaksud tidak memenuhi persyaratan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Melakukan pembekuan SPPT SNI dan/atau Sertifikat Kesesuaian Produk, audit khusus atau pengawasan sewaktu-waktu berdasarkan informasi barang yang telah disertifikasi oleh LPK dimaksud tidak memenuhi persyaratan;"
+    },
+    "id": {
+     "syarat_perizinan": "Melakukan pembekuan SPPT SNI dan/atau Sertifikat Kesesuaian Produk, audit khusus atau pengawasan sewaktu-waktu berdasarkan informasi barang yang telah disertifikasi oleh LPK dimaksud tidak memenuhi persyaratan;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Terhadap sertifikasi barang yang telah diatur sesuai perjanjian bilateral dan/atau regional di bidang standardisasi wajib menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai perjanjian;"
+    },
+    "id": {
+     "syarat_perizinan": "Terhadap sertifikasi barang yang telah diatur sesuai perjanjian bilateral dan/atau regional di bidang standardisasi wajib menyimpan salinan dokumen teknis dalam bentuk cetak dan/atau digital dengan waktu penyimpanan sesuai perjanjian;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Memastikan kliennya mencantumkan NPB atau nomor Registrasi Barang Terkait K3L pada barang dan/atau kemasan sebelum diperdagangkan"
+    },
+    "id": {
+     "syarat_perizinan": "Memastikan kliennya mencantumkan NPB atau nomor Registrasi Barang Terkait K3L pada barang dan/atau kemasan sebelum diperdagangkan"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Menyampaikan dokumen penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI dan/atau sertifikat kesesuaian;"
+    },
+    "id": {
+     "syarat_perizinan": "Menyampaikan dokumen penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI dan/atau sertifikat kesesuaian;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Jika tidak melakukan penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya, LPK wajib menyampaikan laporan nihil"
+    },
+    "id": {
+     "syarat_perizinan": "Jika tidak melakukan penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI, sertifikat SNI, laporan hasil uji, dan/atau Sertifikat Kesesuaian lainnya, LPK wajib menyampaikan laporan nihil"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "3 Hari"
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Jika tidak melakukan penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI dan/atau sertifikat kesesuaian, LPK wajib menyampaikan laporan nihil;"
+    },
+    "id": {
+     "syarat_perizinan": "Jika tidak melakukan penerbitan, perpanjangan, perubahan, pembekuan, pengaktifan, dan/atau pencabutan SPPT SNI dan/atau sertifikat kesesuaian, LPK wajib menyampaikan laporan nihil;"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": ""
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": {
+  "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+  "kode": "090",
+  "localization": {
+   "id": {
+    "uraian": "Perdagangan",
+    "deskripsi": "Kementerian Perdagangan"
+   }
+  }
+ },
+ "version": "2025"
+}

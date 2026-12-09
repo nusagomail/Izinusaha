@@ -1,0 +1,530 @@
+{
+ "kode": "68125",
+ "judul": "Pengelolaan Pusat Perbelanjaan",
+ "sumber": "https://oss.go.id/id/kbli/detail/0c9e392a-400d-50ec-9a07-2c680df1f784",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "5855bf18-0ea5-5664-8388-720148e237dd",
+   "localization": {
+    "id": {
+     "uraian": "Pengembangan, pembelian, penjualan, penyewaan, dan pengoperasian area tertentu untuk kegiatan perdagangan barang atau jasa, seperti mal, plaza, rest area, dan pusat jajanan serba ada",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-11-30T09:17:55.426Z",
+   "Kbli": {
+    "id": "0c9e392a-400d-50ec-9a07-2c680df1f784",
+    "localization": {
+     "id": {
+      "judul": "Pengelolaan Pusat Perbelanjaan",
+      "uraian": "Kelompok ini mencakup kegiatan pengembangan, pembelian, penjualan, penyewaan, dan pengoperasian area tertentu untuk kegiatan perdagangan barang atau jasa, seperti mal, plaza, rest area, dan pusat jajanan serbaada."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": []
+   },
+   "KbliResikos": [
+    {
+     "id": "1f2ff109-7e1b-50bf-bafa-926f51aeb18f",
+     "kode": "68125-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "f7c17c77-f94f-565b-829a-cbcf7ab91587",
+       "localization": {
+        "id": {
+         "uraian": "Pendirian sesuai dengan ketentuan peraturan perundang-undangan di bidang Pusat Perbelanjaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a4d76464-a2f9-5c8b-9290-ca045ce4d365",
+       "localization": {
+        "id": {
+         "uraian": "Penyediaan:\na. areal parkir;\nb. fasilitas yang menjamin Pusat Perbelanjaan bersih, sehat (higienis), aman, dan tertib; dan\nc. ruang publik yang nyaman.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f11196a0-80a2-5570-97ab-91c4c56570c9",
+       "localization": {
+        "id": {
+         "uraian": "Penyediaan/penawaran paling sedikit 30% dari luas areal Pusat Perbelanjaan sebagai:\na. ruang usaha yang strategis dan proporsional dalam rangka kemitraan dengan harga jual atau biaya sewa sesuai kemampuan kepada UMK; dan/atau\nb. ruang promosi dan/atau ruang usaha yang strategis dan proporsional untuk pencitraan dan/atau pemasaran produk dalam negeri dengan merek dalam negeri.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "e8aedf2d-e6c9-5af6-a41c-0534ece443ff",
+       "localization": {
+        "id": {
+         "uraian": "Penyampaian laporan kegiatan usaha tahunan kepada Menteri Perdagangan paling lambat pada tanggal 30 Juni tahun berikutnya, yang memuat:\na. Jumlah gerai/tenant;\nb. Jumlah dan luas areal ruang usaha untuk UMK;\nc. Jumlah dan luas areal ruang promosi dan/atau ruang usaha untuk pemasaran produk dalam negeri dengan merek dalam negeri;\nd. Jumlah tenaga kerja pengelola Pusat Perbelanjaan;\ne. Jumlah tenaga kerja seluruh gerai/tenant.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "b20d01c9-9aba-5c48-8a47-1e907ef26668",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "287e6b2d-220c-56e1-9282-6d8069a51e0a",
+        "local": {
+         "id": {
+          "uraian": "Dalam Satu Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "d54e1b20-4305-5909-9622-16488174c46e",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "806fa565-9eb6-5fb0-90aa-12932bac620c",
+        "local": {
+         "id": {
+          "uraian": "Lintas Kabupaten/Kota atau di DKI Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "e9aff62b-ff74-514a-9d13-bf4cc2e44f46",
+     "kode": "68125-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "6dccb95d-e2e0-5966-8a15-900451c189de",
+       "localization": {
+        "id": {
+         "uraian": "Pendirian sesuai dengan ketentuan peraturan perundang-undangan di bidang Pusat Perbelanjaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "86ed315f-5594-5899-89cd-08f09f9378a9",
+       "localization": {
+        "id": {
+         "uraian": "Penyediaan:\na. areal parkir;\nb. fasilitas yang menjamin Pusat Perbelanjaan bersih, sehat (higienis), aman, dan tertib; dan\nc. ruang publik yang nyaman.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "99938eba-f6c2-5dcd-800e-581ae010d10d",
+       "localization": {
+        "id": {
+         "uraian": "Penyediaan/penawaran paling sedikit 30% dari luas areal Pusat Perbelanjaan sebagai:\na. ruang usaha yang strategis dan proporsional dalam rangka kemitraan dengan harga jual atau biaya sewa sesuai kemampuan kepada UMK; dan/atau\nb. ruang promosi dan/atau ruang usaha yang strategis dan proporsional untuk pencitraan dan/atau pemasaran produk dalam negeri dengan merek dalam negeri.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "feec040c-5d44-5e25-b133-82eaec3d9d77",
+       "localization": {
+        "id": {
+         "uraian": "Penyampaian laporan kegiatan usaha tahunan kepada Menteri Perdagangan paling lambat pada tanggal 30 Juni tahun berikutnya, yang memuat:\na. Jumlah gerai/tenant;\nb. Jumlah dan luas areal ruang usaha untuk UMK;\nc. Jumlah dan luas areal ruang promosi dan/atau ruang usaha untuk pemasaran produk dalam negeri dengan merek dalam negeri;\nd. Jumlah tenaga kerja pengelola Pusat Perbelanjaan;\ne. Jumlah tenaga kerja seluruh gerai/tenant.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "460d98db-7d41-51e5-93a8-8d8978e00f41",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "287e6b2d-220c-56e1-9282-6d8069a51e0a",
+        "local": {
+         "id": {
+          "uraian": "Dalam Satu Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "82317f0c-25ce-5147-8bd0-7bf65e329e64",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "806fa565-9eb6-5fb0-90aa-12932bac620c",
+        "local": {
+         "id": {
+          "uraian": "Lintas Kabupaten/Kota atau di DKI Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "2e9c97a0-c117-5199-a38e-54b684afd1e7",
+     "kode": "68125-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "efd57af0-5ac4-58eb-a500-2a2702854e2c",
+       "localization": {
+        "id": {
+         "uraian": "Pendirian sesuai dengan ketentuan peraturan perundang-undangan di bidang Pusat Perbelanjaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "f74f2c61-39d1-5d90-b6c8-e7d5d0f43841",
+       "localization": {
+        "id": {
+         "uraian": "Penyediaan:\na. areal parkir;\nb. fasilitas yang menjamin Pusat Perbelanjaan bersih, sehat (higienis), aman, dan tertib; dan\nc. ruang publik yang nyaman.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "303edd80-4858-59a0-a6b7-d50282d99c2e",
+       "localization": {
+        "id": {
+         "uraian": "Penyediaan/penawaran paling sedikit 30% dari luas areal Pusat Perbelanjaan sebagai:\na. ruang usaha yang strategis dan proporsional dalam rangka kemitraan dengan harga jual atau biaya sewa sesuai kemampuan kepada UMK; dan/atau\nb. ruang promosi dan/atau ruang usaha yang strategis dan proporsional untuk pencitraan dan/atau pemasaran produk dalam negeri dengan merek dalam negeri.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "a2ab402a-6c21-5d5e-8b20-d568bd5f9919",
+       "localization": {
+        "id": {
+         "uraian": "Penyampaian laporan kegiatan usaha tahunan kepada Menteri Perdagangan paling lambat pada tanggal 30 Juni tahun berikutnya, yang memuat:\na. Jumlah gerai/tenant;\nb. Jumlah dan luas areal ruang usaha untuk UMK;\nc. Jumlah dan luas areal ruang promosi dan/atau ruang usaha untuk pemasaran produk dalam negeri dengan merek dalam negeri;\nd. Jumlah tenaga kerja pengelola Pusat Perbelanjaan;\ne. Jumlah tenaga kerja seluruh gerai/tenant.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "1e9c246b-5eae-530d-8d43-378d56de3710",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "287e6b2d-220c-56e1-9282-6d8069a51e0a",
+        "local": {
+         "id": {
+          "uraian": "Dalam Satu Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "cd0746f5-413b-5750-aa94-0a54a938c552",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "806fa565-9eb6-5fb0-90aa-12932bac620c",
+        "local": {
+         "id": {
+          "uraian": "Lintas Kabupaten/Kota atau di DKI Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "e83b991a-30d1-51cc-83ce-116ee9dda5e9",
+     "kode": "68125-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": null,
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliPersyaratans": [],
+     "KbliKewajibans": [
+      {
+       "id": "466f41c2-c481-5c6e-b288-10ef394b6709",
+       "localization": {
+        "id": {
+         "uraian": "Pendirian sesuai dengan ketentuan peraturan perundang-undangan di bidang Pusat Perbelanjaan",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "c84f7306-1cff-5378-a3da-5e89482240eb",
+       "localization": {
+        "id": {
+         "uraian": "Penyediaan:\na. areal parkir;\nb. fasilitas yang menjamin Pusat Perbelanjaan bersih, sehat (higienis), aman, dan tertib; dan\nc. ruang publik yang nyaman.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "5fb628b4-45a3-536a-b6db-c96152c7b4a4",
+       "localization": {
+        "id": {
+         "uraian": "Penyediaan/penawaran paling sedikit 30% dari luas areal Pusat Perbelanjaan sebagai:\na. ruang usaha yang strategis dan proporsional dalam rangka kemitraan dengan harga jual atau biaya sewa sesuai kemampuan kepada UMK; dan/atau\nb. ruang promosi dan/atau ruang usaha yang strategis dan proporsional untuk pencitraan dan/atau pemasaran produk dalam negeri dengan merek dalam negeri.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      },
+      {
+       "id": "d6c6f377-da23-5f51-a403-012fa9e6f726",
+       "localization": {
+        "id": {
+         "uraian": "Penyampaian laporan kegiatan usaha tahunan kepada Menteri Perdagangan paling lambat pada tanggal 30 Juni tahun berikutnya, yang memuat:\na. Jumlah gerai/tenant;\nb. Jumlah dan luas areal ruang usaha untuk UMK;\nc. Jumlah dan luas areal ruang promosi dan/atau ruang usaha untuk pemasaran produk dalam negeri dengan merek dalam negeri;\nd. Jumlah tenaga kerja pengelola Pusat Perbelanjaan;\ne. Jumlah tenaga kerja seluruh gerai/tenant.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "6fd348e1-c69d-54f8-8c69-9c07d2ad3596",
+       "Kewenangan": {
+        "id": "aa719620-6d08-4603-b1f6-72c76426bc5d",
+        "localization": {
+         "id": {
+          "uraian": "Bupati/Walikota",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "287e6b2d-220c-56e1-9282-6d8069a51e0a",
+        "local": {
+         "id": {
+          "uraian": "Dalam Satu Kabupaten/Kota",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "09597786-388b-577f-9cdf-6ff4352c1c42",
+       "Kewenangan": {
+        "id": "dc727953-288f-4b68-b102-16727ecaeb02",
+        "localization": {
+         "id": {
+          "uraian": "Gubernur",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "806fa565-9eb6-5fb0-90aa-12932bac620c",
+        "local": {
+         "id": {
+          "uraian": "Lintas Kabupaten/Kota atau di DKI Jakarta",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "8452cc8c-89ba-4d1d-956e-7b45b938e43f",
+    "kode": "090",
+    "localization": {
+     "id": {
+      "uraian": "Perdagangan",
+      "deskripsi": "Kementerian Perdagangan"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": []
+}

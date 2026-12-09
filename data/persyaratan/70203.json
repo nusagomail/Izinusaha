@@ -1,0 +1,350 @@
+{
+ "kode": "70203",
+ "judul": "Aktivitas Konsultansi Manajemen dan Bisnis Perdagangan",
+ "sumber": "https://oss.go.id/id/kbli/detail/a2ace0a6-d180-5955-b3f8-f1583ed58851",
+ "diambil": "2026-12-09",
+ "ruang_lingkup": [
+  {
+   "id": "940d1c18-c0d1-5482-bf6a-5436c86fa2a8",
+   "localization": {
+    "id": {
+     "uraian": "Seluruh",
+     "deskripsi": null
+    }
+   },
+   "created_at": "2026-08-24T14:25:14.680Z",
+   "Kbli": {
+    "id": "a2ace0a6-d180-5955-b3f8-f1583ed58851",
+    "localization": {
+     "id": {
+      "judul": "Aktivitas Konsultansi Manajemen dan Bisnis Perdagangan",
+      "uraian": "Kelompok ini mencakup kegiatan penyedia konsultansi pemasaran, antara lain penyampaian pandangan, saran, dan atau kajian terkait pembangunan startegi pemasaran, menganalisis strategi pemasaran, membangun dan mengembangkan merek, memberikan layanan dan meningkatkan nilai penjulan dan fungsi manajeman lainnya di bidang pemasaran."
+     }
+    },
+    "KbliVersion": {
+     "version": "2025"
+    },
+    "KkSyarats": [
+     {
+      "id": "b4a3bdea-d529-4f2a-af2e-8694c93acbf0",
+      "localization": {
+       "id": {
+        "uraian": "Pelaku Usaha yang menjalankan kegiatan usaha sektor PUPR berupa Jasa Pelayanan Studi Investasi Infrastruktur (Kode Subklasifikasi: RT001) agar mengajukan Perizinan Berusaha dengan KBLI 71102."
+       }
+      }
+     }
+    ]
+   },
+   "KbliResikos": [
+    {
+     "id": "8ef09562-f1ec-5271-a2bb-51465e115af7",
+     "kode": "70203-01-01",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "c810a7d2-03e8-4a45-9e17-02b1b5441d46",
+      "kode": "01",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Mikro",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "a5e7e8dd-8749-5491-a2ac-45e6d80dd3c1",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan Laporan Kegiatan Penanaman Modal (LKPM) melalui Sistem OSS per triwulan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "188970a3-29ac-58a3-b66a-1c7cfdabe5ef",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "6d9b89bd-d826-5651-8afd-03d70e9353e9",
+     "kode": "70203-02-02",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "d5f31eb4-3c2f-4693-a77a-2c75395393ec",
+      "kode": "02",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Kecil",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "0334318f-7cc4-5db6-8f1e-f4715915342d",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan Laporan Kegiatan Penanaman Modal (LKPM) melalui Sistem OSS per triwulan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "cfa59ec2-ed6e-572c-bc61-4b6aea06eb84",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "9c8cf6d0-4460-560e-be59-38adb341a60b",
+     "kode": "70203-03-03",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "8730f61d-80e5-456e-aca6-10bae1c53e5c",
+      "kode": "03",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Menengah",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "42f7ffdb-1981-57cb-8c94-66c0149af473",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan Laporan Kegiatan Penanaman Modal (LKPM) melalui Sistem OSS per triwulan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "a206772e-a9be-500a-b5cd-24acdc404bdf",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "540c1e28-7e7e-5543-a905-b68e3d1c819c",
+     "kode": "70203-04-04",
+     "luas_lahan": null,
+     "jangka_waktu": "",
+     "masa_berlaku": null,
+     "SkalaUsaha": {
+      "id": "bd009c71-a9a4-4318-9bb1-44097765f783",
+      "kode": "04",
+      "localization": {
+       "id": {
+        "uraian": "Usaha Besar",
+        "deskripsi": null
+       }
+      }
+     },
+     "Resiko": {
+      "id": "5e18839b-18dd-4a5c-9b7b-375873aab601",
+      "localization": {
+       "id": {
+        "uraian": "Rendah",
+        "deskripsi": null
+       }
+      }
+     },
+     "SatuanLuasTanah": null,
+     "SatuanJangkaWaktu": null,
+     "SatuanMasaBerlaku": null,
+     "KbliKewajibans": [
+      {
+       "id": "5935ae27-7fe3-5700-bd0a-111064a47dad",
+       "localization": {
+        "id": {
+         "uraian": "Menyampaikan Laporan Kegiatan Penanaman Modal (LKPM) melalui Sistem OSS per triwulan.",
+         "deskripsi": null
+        }
+       },
+       "jangka_waktu": null,
+       "SatuanJangkaWaktu": null
+      }
+     ],
+     "KbliPersyaratans": [],
+     "KbliIzins": [],
+     "KbliResikoKewenangans": [
+      {
+       "id": "2cbe80a7-8ca2-5cca-a907-89c98546d39e",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "66518565-ddf3-576c-96ec-9554debb6eac",
+        "local": {
+         "id": {
+          "uraian": "PMA",
+          "deskripsi": null
+         }
+        }
+       }
+      },
+      {
+       "id": "5045c87c-e6a6-54a1-a736-7c9d4a9944d6",
+       "Kewenangan": {
+        "id": "d907fb15-7305-476c-bf44-37f7a5904426",
+        "localization": {
+         "id": {
+          "uraian": "Menteri/Kepala Badan",
+          "deskripsi": null
+         }
+        }
+       },
+       "ParameterKewenangan": {
+        "id": "0c9fafb2-e6b8-50f2-b1e8-fbd54e658e5c",
+        "local": {
+         "id": {
+          "uraian": "Seluruh",
+          "deskripsi": null
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "ReferensiPeraturans": [],
+   "Sektor": {
+    "id": "85525098-6ce2-4244-8dc5-eccc916cc230",
+    "kode": "065",
+    "localization": {
+     "id": {
+      "uraian": "BKPM",
+      "deskripsi": "Kementerian Investasi/BKPM"
+     }
+    }
+   },
+   "version": "2025"
+  }
+ ],
+ "pb_umku": [
+  {
+   "id": "bc31533a-d24b-4838-8d2f-9b2bb66dd4fa",
+   "kode": "022000000145",
+   "nama": "Sertifikat Lembaga Inspeksi Keselamatan Bandar Udara, Heliport Dan Waterbase Beregister"
+  }
+ ]
+}

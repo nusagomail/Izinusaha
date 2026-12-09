@@ -1,0 +1,88 @@
+{
+ "id": "e86496e1-82ca-4282-9132-3f3e0cb71b7f",
+ "kode": "019000000101",
+ "localization": {
+  "id": {
+   "nama_dokumen": "Surat Keterangan Kawasan Industri Halal"
+  }
+ },
+ "parameter_kewenangan": [
+  {
+   "id": "02d5e240-3b14-5941-b673-3f7f492e7a79",
+   "parameter": "Seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  },
+  {
+   "id": "4fb58985-e97d-4368-ace1-45ad4874ccfc",
+   "parameter": "seluruh",
+   "kewenangan": "Menteri/Kepala Badan"
+  }
+ ],
+ "persyaratan": [
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana induk/masterplan Kawasan Industri halal; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen berupa:</p><ol style=\"list-style-type: lower-alpha;\"><li>Bagan struktur dan sertifikat kompetensi tim manajemen halal</li><li>Dokumentasi, dokumen kerja sama dan/atau sertifikat akreditasi laboratorium</li><li>Dokumentasi dan/atau dokumen kerja sama dengan Lembaga Pemeriksa Halal</li><li>Dokumentasi, dokumen kerja sama dan/atau sertifikat halal instalasi pengolahan air baku</li><li>Dokumentasi dan gambar teknik kantor pengelola</li><li>Dokumentasi pembatas; dan</li><li>Dokumen sistem manajemen halal</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "<p>Dokumen berupa:</p><ol style=\"list-style-type: lower-alpha;\"><li>Bagan struktur dan sertifikat kompetensi tim manajemen halal</li><li>Dokumentasi, dokumen kerja sama dan/atau sertifikat akreditasi laboratorium</li><li>Dokumentasi dan/atau dokumen kerja sama dengan Lembaga Pemeriksa Halal</li><li>Dokumentasi, dokumen kerja sama dan/atau sertifikat halal instalasi pengolahan air baku</li><li>Dokumentasi dan gambar teknik kantor pengelola</li><li>Dokumentasi pembatas; dan</li><li>Dokumen sistem manajemen halal</li></ol>"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  },
+  {
+   "persyaratan": {
+    "id": {
+     "syarat_perizinan": "Rencana induk/masterplan Kawasan Industri halal; dan"
+    }
+   },
+   "kode": "01",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "kewajiban": [
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan perkembangan kawasan industri halal"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan perkembangan kawasan industri halal"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 "
+  },
+  {
+   "kewajiban": {
+    "en": {
+     "syarat_perizinan": "Laporan perkembangan kawasan industri halal"
+    },
+    "id": {
+     "syarat_perizinan": "Laporan perkembangan kawasan industri halal"
+    }
+   },
+   "kode": "02",
+   "jangkaWaktu": "5 Hari"
+  }
+ ],
+ "referensi_peraturan": [],
+ "sektor": null,
+ "version": "2025"
+}
