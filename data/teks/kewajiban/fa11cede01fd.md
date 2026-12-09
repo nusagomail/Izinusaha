@@ -1,7 +1,7 @@
 ---
 id: fa11cede01fd
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 8
@@ -12,4 +12,4 @@ Produk yang dihasilkan memenuhi standar mutu dan persyaratan keamanan pangan.
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Produk memenuhi standar mutu** dan persyaratan keamanan pangan.

@@ -1,7 +1,7 @@
 ---
 id: 37ed1f1ebaff
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 7
@@ -12,4 +12,4 @@ Memenuhi kewajiban Kontribusi Kewajiban Pelayanan Universal/ Universal Service O
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bayar kontribusi USO** (Universal Service Obligation / Kewajiban Pelayanan Universal), berupa dana sebesar persentase tertentu dari pendapatan kotor penyelenggaraan telekomunikasi, sesuai peraturan yang berlaku.

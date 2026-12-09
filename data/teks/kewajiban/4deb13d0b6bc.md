@@ -1,7 +1,7 @@
 ---
 id: 4deb13d0b6bc
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 7
@@ -12,4 +12,4 @@ Mematuhi ketentuan tarif
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Patuhi ketentuan tarif.**

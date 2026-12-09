@@ -1,7 +1,7 @@
 ---
 id: cdeda346ef7d
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 7
@@ -12,4 +12,4 @@ Rencana usaha.
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rencana usaha.**

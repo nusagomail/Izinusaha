@@ -1,7 +1,7 @@
 ---
 id: d1ab67d08aaf
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 7
@@ -12,4 +12,4 @@ Kebun/Lahan usaha teregistrasi dalam penerapan GAP/sudah memiliki sertifikat GAP
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Kebun/lahan terdaftar GAP**: sudah teregistrasi penerapan GAP atau sudah punya sertifikat GAP.

@@ -1,7 +1,7 @@
 ---
 id: fdeb2326beb1
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 6
@@ -12,4 +12,4 @@ Melaporkan kegiatan usahanya setiap tahun kepada direktur jenderal perkeretaapia
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan kegiatan usaha tahunan**, disampaikan kepada Direktur Jenderal Perkeretaapian.

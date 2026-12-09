@@ -1,7 +1,7 @@
 ---
 id: bbffd4dd9ddf
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 8
@@ -12,4 +12,4 @@ Memenuhi ketentuan registrasi pelanggan jasa telekomunikasi
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Patuhi ketentuan registrasi pelanggan** jasa telekomunikasi.

@@ -1,7 +1,7 @@
 ---
 id: 4ebfb20eb28d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 7
@@ -12,4 +12,4 @@ Melakukan pemutakhiran sistem manajemen mutu sesuai dengan ketentuan atau sistem
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Perbarui sistem manajemen mutu** (atau sistem manajemen usaha) setiap 2 tahun.
