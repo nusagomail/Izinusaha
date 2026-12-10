@@ -83,6 +83,9 @@ npm run build    # astro check + tes unit + build
 - Field opsional `kbli` di daftar membatasi peraturan sektor ke KBLI tertentu (mis. UU Perbankan hanya untuk bank,
   UU Perasuransian hanya untuk asuransi). Pemetaan harus didukung judul/uraian KBLI; yang tidak pasti tidak dipetakan.
 - Sektor OJK memakai UU OJK dan UU P2SK untuk semua KBLI-nya; Pariwisata memakai UU Kepariwisataan dan perubahannya.
+- UU Perkoperasian 25/1992 tidak dimuat: JDIH mencatatnya "dicabut oleh UU 17/2012", padahal UU 17/2012 dibatalkan MK,
+  sehingga situs akan salah menandainya sudah dicabut. Sektor Kepolisian dan BIG, serta sebagian KBLI sektor BKPM,
+  belum punya UU sektor karena kaitannya tidak pasti dari uraian KBLI.
 
 ## Sinonim pencarian
 
