@@ -31,6 +31,7 @@ export function isiLlms(lengkap: boolean): string {
     `- [Padanan KBLI 2020 ke KBLI 2025](${u('/padanan-kbli-2020/')}): kode lama (misalnya di NIB lama) dan kode KBLI 2025 padanannya, menurut Tabel Konversi BPS.`,
     `- [Alur perizinan berbasis risiko](${u('/alur-perizinan/')}): persyaratan dasar yang berlaku untuk semua KBLI.`,
     `- [Jenis pelaku usaha dan badan usaha](${u('/badan-usaha/')})`,
+    `- [Istilah perizinan berusaha (KKPR, PKKPR, NIB, PBG, SLF, dan lainnya) dengan pasalnya](${u('/istilah/')})`,
     `- [Peraturan dan sumber resminya](${u('/peraturan/')})`,
     `- [Tentang situs dan sumber data](${u('/tentang/')})`,
     '',

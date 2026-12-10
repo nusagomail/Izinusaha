@@ -38,6 +38,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 | `data/persyaratan-dasar.json` | Rincian persyaratan dasar (KKPR, KKPRL, kawasan hutan, persetujuan lingkungan, PBG/SLF) per butir dengan pasal PP 28/2025 | manusia, dari teks PP |
 | `data/badan-usaha.json` | Jenis pelaku usaha dan badan usaha, per butir dengan pasal dan id peraturannya | manusia, dari teks peraturan |
 | `data/panduan.json` | Isi panduan bertahap (bentuk usaha, NIB, persyaratan dasar per kondisi), per butir dengan pasal | manusia, dari teks peraturan |
+| `data/istilah.json` | Kamus istilah perizinan (KKPR, PKKPR, NIB, PBG, ...): arti singkat per istilah dengan pasalnya | manusia, dari teks peraturan |
 | `data/sinonim.json` | Istilah sehari-hari → kode KBLI untuk pencarian | manusia |
 | `data/kbli-2020-2025.json` | Padanan kode kelompok KBLI 2020 → KBLI 2025 (Tabel Konversi BPS, Lampiran 5 dan 10) | `scripts/olah_konversi.py` |
 
@@ -70,6 +71,13 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 - SEO panduan: alamat memuat kode dan judul KBLI (`urlPanduan()`); judul halaman memakai istilah sehari-hari dari
   `data/sinonim.json` bila ada ("Izin Usaha Warung Makan, Rumah Makan, dan Restoran (KBLI 56101)"). Teks tautan harus
   menjelaskan tujuannya ("Rincian KKPR darat", "Baca dan unduh PP 28/2025 di ..."), bukan "Rinciannya" atau "di sini".
+- Kamus istilah (permintaan pemilik, 2026-12-10): `data/istilah.json` ditulis dari pasal definisi (PP 28/2025 Pasal 1,
+  PP 21/2021, PP 22/2021, PP 16/2021, PP 7/2021 Pasal 35), setiap istilah dengan `dasar` (tes `tests/unit/istilah.test.ts`).
+  Di isi halaman (`main`), skrip menandai kemunculan pertama setiap istilah per bagian dengan garis bawah titik-titik;
+  diketuk, muncul kotak penjelasan (Popover API; di ponsel lembar di bawah layar). Tanpa JavaScript teks tetap biasa; tanpa
+  dukungan popover, tautannya membuka `/istilah/#<id>`. Teks di tautan, tombol, judul, dan `[data-tanpa-istilah]` tidak
+  ditandai. Singkatan (semua huruf kapital) hanya cocok bila ditulis kapital; `tandai: false` untuk istilah yang terlalu
+  umum (KBLI, OSS, risiko) agar hanya ada di `/istilah/`.
 - Halaman: `/alur-perizinan/<slug>/` (`src/pages/alur-perizinan/[topik].astro`) dan `/badan-usaha/`.
 
 ## Situs
@@ -98,6 +106,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Asisten AI (`POST /api/tanya`) | `worker/index.ts`, `src/lib/ai-tanya.ts` (pilih KBLI, konteks, prompt, pemeriksa), data `src/pages/tanya/kbli/[kode].json.ts` dan `src/pages/tanya/umum.json.ts`, `wrangler.jsonc` |
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
+| Kamus istilah `/istilah/` dan kotak penjelasan saat istilah diketuk | `data/istilah.json`, `src/lib/istilah.ts`, `src/scripts/istilah.ts`, `src/pages/istilah.astro` |
 | Ilustrasi halaman dan ikon kategori/tahap | `src/components/ilustrasi/` (`Ilustrasi.astro` adegan SVG per halaman, `Ikon.astro` kategori A–V dan tahap panduan, `Pin.astro`) |
 
 Tata letak dan SEO:
