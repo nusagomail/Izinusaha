@@ -1,7 +1,7 @@
 ---
 id: 37c6ec6dfc1f
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi, bagi yang
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bila menangkap ikan di kawasan konservasi:** wajib punya Tanda Daftar Kegiatan Penangkapan Ikan di Kawasan Konservasi.

@@ -1,7 +1,7 @@
 ---
 id: ff876d3baaf0
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 22
@@ -12,4 +12,4 @@ Untuk KBLI {kode_kbli}, Lembaga OSS hanya menerbitkan NIB, sesuai  Surat Edaran 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Untuk KBLI ini, OSS hanya menerbitkan NIB.** Dasar yang disebut OSS: Surat Edaran Kemendikbudristek Nomor 26 Tahun 2021 tentang Pemberian Izin Pendirian Satuan Pendidikan.
