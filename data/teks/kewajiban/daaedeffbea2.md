@@ -1,7 +1,7 @@
 ---
 id: daaedeffbea2
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Menyampaikan Laporan Kegiatan Penanaman Modal (LKPM) melalui Sistem OSS per triw
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**LKPM** (Laporan Kegiatan Penanaman Modal), disampaikan lewat sistem OSS setiap triwulan.

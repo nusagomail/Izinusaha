@@ -1,7 +1,7 @@
 ---
 id: c9adcbdb5e1e
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Melakukan pemantauan tapak
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Pantau tapak** (lokasi instalasi).

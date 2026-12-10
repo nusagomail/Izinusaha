@@ -1,7 +1,7 @@
 ---
 id: cc3b0b7a3cc1
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Menggunakan kaidah keteknikan yang baik
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Terapkan kaidah keteknikan yang baik.**

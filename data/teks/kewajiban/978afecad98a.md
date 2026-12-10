@@ -1,7 +1,7 @@
 ---
 id: 978afecad98a
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Dalam hal melakukan impor dan/atau ekspor narkotika, memiliki izin khusus impor/
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bila mengimpor/mengekspor narkotika:** izin khusus impor/ekspor narkotika sesuai peraturan kesehatan.

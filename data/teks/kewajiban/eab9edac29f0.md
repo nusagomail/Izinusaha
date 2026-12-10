@@ -1,7 +1,7 @@
 ---
 id: eab9edac29f0
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki sumber daya manusia dan tenaga ahli di bidang konservasi alam dan ekosi
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**SDM dan tenaga ahli konservasi** alam dan ekosistem, untuk kegiatan konservasi keanekaragaman hayati dan restorasi kawasan.

@@ -1,7 +1,7 @@
 ---
 id: 7aaf32c6b6cd
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menjaga dan meningkatkan keselamatan, keamanan, kelancaran, dan kenyamanan di Ba
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Jaga keselamatan, keamanan, kelancaran, dan kenyamanan** di bandar udara.

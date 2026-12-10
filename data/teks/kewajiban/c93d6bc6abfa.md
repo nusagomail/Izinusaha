@@ -1,7 +1,7 @@
 ---
 id: c93d6bc6abfa
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Pemegang PB wajib memperoleh persetujuan modifikasi dari BAPETEN dalam hal akan 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bila akan melakukan modifikasi:** dapatkan persetujuan modifikasi dari BAPETEN.

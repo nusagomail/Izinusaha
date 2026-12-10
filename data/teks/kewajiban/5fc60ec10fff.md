@@ -1,7 +1,7 @@
 ---
 id: 5fc60ec10fff
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Memberikan akses kepada BAPETEN untuk melakukan inspeksi pada saat proses dekomi
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Beri akses inspeksi kepada BAPETEN** selama dekomisioning.

@@ -1,7 +1,7 @@
 ---
 id: ca4d7aafb477
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Melaporkan hasil kegiatan pelayanan Bank Sel, Bank Sel Punca, dan/atau Bank Jari
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan hasil pelayanan bank sel, bank sel punca, dan/atau bank jaringan**.

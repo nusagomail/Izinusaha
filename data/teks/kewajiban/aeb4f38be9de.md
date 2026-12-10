@@ -1,7 +1,7 @@
 ---
 id: aeb4f38be9de
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Asal bahan baku berasal dari kapal penangkap ikan yang telah memiliki Sertifikat
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bahan baku dari kapal bersertifikat** Cara Penanganan Ikan yang Baik, bila disyaratkan negara tujuan ekspor dan/atau pasar dalam negeri.
