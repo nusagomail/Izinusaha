@@ -1,9 +1,9 @@
 ---
 id: bed4d904f4ee
 jenis: kewajiban
-status: draf
-ditinjau_oleh: 
-ditinjau_tanggal: 
+status: ditinjau
+ditinjau_oleh: Claude (AI), dicocokkan dengan teks asli OSS
+ditinjau_tanggal: 2026-12-10
 dipakai: 1
 ---
 

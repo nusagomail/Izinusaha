@@ -1,9 +1,9 @@
 ---
 id: e0e0ce0cf8f3
 jenis: kewajiban
-status: draf
-ditinjau_oleh: 
-ditinjau_tanggal: 
+status: ditinjau
+ditinjau_oleh: Claude (AI), dicocokkan dengan teks asli OSS
+ditinjau_tanggal: 2026-12-10
 dipakai: 1
 ---
 

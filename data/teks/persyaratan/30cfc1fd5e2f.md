@@ -1,9 +1,9 @@
 ---
 id: 30cfc1fd5e2f
 jenis: persyaratan
-status: draf
-ditinjau_oleh: 
-ditinjau_tanggal: 
+status: ditinjau
+ditinjau_oleh: Claude (AI), dicocokkan dengan teks asli OSS
+ditinjau_tanggal: 2026-12-10
 dipakai: 1
 ---
 

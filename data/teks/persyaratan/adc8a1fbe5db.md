@@ -1,9 +1,9 @@
 ---
 id: adc8a1fbe5db
 jenis: persyaratan
-status: draf
-ditinjau_oleh: 
-ditinjau_tanggal: 
+status: ditinjau
+ditinjau_oleh: Claude (AI), dicocokkan dengan teks asli OSS
+ditinjau_tanggal: 2026-12-10
 dipakai: 1
 ---
 
