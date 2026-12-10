@@ -1,7 +1,7 @@
 ---
 id: 531dadf8b4af
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat pernyataan penempatan tenaga kerja nonformal untuk pekerjaan kerumahtangga
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan penempatan tenaga kerja nonformal** untuk pekerjaan rumah tangga (perseorangan).

@@ -1,7 +1,7 @@
 ---
 id: 64edbb1fba96
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memenuhi ketentuan pedoman penyelenggaraan pendidikan dan/atau pelatihan dalam b
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Pedoman penyelenggaraan pendidikan/pelatihan** dalam bentuk training procedures manual (TPM).

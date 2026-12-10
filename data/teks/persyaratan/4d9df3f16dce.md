@@ -1,7 +1,7 @@
 ---
 id: 4d9df3f16dce
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Pertimbangan ekonomi yang mendasari pendirian Bursa Berjangka, termasuk uraian t
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Pertimbangan ekonomi pendirian Bursa Berjangka**, termasuk gambaran pasar yang akan dibentuk.

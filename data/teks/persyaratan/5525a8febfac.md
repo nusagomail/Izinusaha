@@ -1,7 +1,7 @@
 ---
 id: 5525a8febfac
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,8 @@ Pernyataan kesiapan mengoperasionalkan pelabuhan perikanan dengan melampirkan: a
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Pernyataan siap mengoperasikan pelabuhan perikanan**, dengan lampiran:
 
+- a. data dan foto fasilitas;
+- b. data SDM;
+- c. data ketersediaan anggaran operasional.

@@ -1,7 +1,7 @@
 ---
 id: 3da61bdaeea6
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Nomor Induk Berusaha (NIB)
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Nomor Induk Berusaha (NIB).**

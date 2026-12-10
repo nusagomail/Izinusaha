@@ -1,7 +1,7 @@
 ---
 id: 34a83dbef2ac
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki tenaga ahli berkerwarnageraan Indonesia minimal Ahli Nautika Tingkat II
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Tenaga ahli WNI** minimal ANT-III, ATT-III, atau Diploma III KALK/Transportasi Laut, dengan sertifikat kompetensi/keterampilan jasa keagenan kapal.

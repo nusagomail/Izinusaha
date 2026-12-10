@@ -1,7 +1,7 @@
 ---
 id: 3e7a97ccbeb3
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Badan Usaha Berbentuk Perseroan Terbatas yang didirikan oleh 2 (dua) orang atau 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Badan usaha berbentuk PT** yang didirikan oleh 2 orang atau lebih.
