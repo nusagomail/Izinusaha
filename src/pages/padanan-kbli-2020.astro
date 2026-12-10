@@ -1,4 +1,5 @@
 ---
+import Ilustrasi from '../components/ilustrasi/Ilustrasi.astro';
 import Base from '../layouts/Base.astro';
 import Cari from '../components/Cari.astro';
 import Koreksi from '../components/Koreksi.astro';
@@ -16,16 +17,19 @@ const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, 
 ---
 <Base jsonld={jsonld} title={judul} description={`Padanan ${semua.length} kode KBLI 2020 ke KBLI 2025 menurut Tabel Konversi BPS. Cari kode lama di NIB untuk menemukan kode KBLI 2025 dan persyaratan izinnya.`}>
   <div class="border-b border-garis bg-putih">
-    <div class="wadah py-12 sm:py-16">
-      <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Padanan kode KBLI 2020 ke KBLI 2025</h1>
-      <p class="mt-3 max-w-2xl text-tinta-2">
-        Padanan kode KBLI 2020 ke KBLI 2025 untuk {semua.length} kode kelompok, menurut Tabel Konversi BPS. {dipecah} kode lama dipecah
-        ke beberapa kode baru: pilih yang sesuai dengan kegiatan usaha. Ketik kode lama dari NIB untuk langsung ke kode KBLI 2025-nya.
-      </p>
-      <div class="mt-8 max-w-2xl"><Cari /></div>
-      <p class="mt-4 max-w-2xl text-sm text-tinta-3">
-        Sumber: <a class="tautan" href={sumber.url} rel="noopener">{sumber.penerbit}, {sumber.judul}</a>, {sumber.lampiran}.
-      </p>
+    <div class="wadah py-12 sm:py-16 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:grid-cols-[minmax(0,1fr)_21rem]">
+      <div>
+        <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Padanan kode KBLI 2020 ke KBLI 2025</h1>
+        <p class="mt-3 max-w-2xl text-tinta-2">
+          Padanan kode KBLI 2020 ke KBLI 2025 untuk {semua.length} kode kelompok, menurut Tabel Konversi BPS. {dipecah} kode lama dipecah
+          ke beberapa kode baru: pilih yang sesuai dengan kegiatan usaha. Ketik kode lama dari NIB untuk langsung ke kode KBLI 2025-nya.
+        </p>
+        <div class="mt-8 max-w-2xl"><Cari /></div>
+        <p class="mt-4 max-w-2xl text-sm text-tinta-3">
+          Sumber: <a class="tautan" href={sumber.url} rel="noopener">{sumber.penerbit}, {sumber.judul}</a>, {sumber.lampiran}.
+        </p>
+      </div>
+      <Ilustrasi nama="padanan" class="hidden sm:block max-w-[15rem] md:max-w-none" />
     </div>
   </div>
   <div class="wadah space-y-8 py-10 sm:py-12">

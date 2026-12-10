@@ -1,0 +1,8 @@
+---
+// Penanda lokasi untuk ilustrasi: ujung runcing di (x, y), kepala bulat di atasnya.
+interface Props { x: number; y: number; r?: number }
+const { x, y, r = 20 } = Astro.props;
+const c = y - r * 1.9;
+---
+<path class="fill-utama" d={`M${x} ${y}C${x} ${y} ${x - r} ${y - r * 0.9} ${x - r} ${c} a${r} ${r} 0 0 1 ${r * 2} 0C${x + r} ${y - r * 0.9} ${x} ${y} ${x} ${y}Z`} />
+<circle class="fill-putih" cx={x} cy={c} r={r * 0.36} />

@@ -1,0 +1,298 @@
+---
+import Pin from './Pin.astro';
+import type { NamaIlustrasi } from './nama';
+// Ilustrasi halaman (SVG inline, tanpa berkas gambar). Satu gaya untuk semua: garis tinta, isian lembut, dan petak
+// lahan bergaris putus-putus sebagai motif bersama (perizinan berusaha selalu berawal dari lokasi usaha).
+// Warna memakai token di global.css; warna risiko tidak dipakai untuk hiasan.
+interface Props { nama: NamaIlustrasi; class?: string }
+const { nama, class: kelas = '' } = Astro.props;
+const garis = { stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' } as const;
+---
+<svg viewBox="0 0 480 320" aria-hidden="true" focusable="false" class={`h-auto w-full text-tinta ${kelas}`}>
+  {/* latar dan petak lahan bersama */}
+  <path class="fill-utama-muda" d="M60 70c40-48 150-62 236-40 92 24 160 70 150 150-9 72-90 104-214 100C102 276 24 236 26 168c1-40 12-70 34-98Z" />
+  <path class="fill-pasir" d="M24 284 86 244h372l-62 40Z" />
+  <path class="fill-none stroke-utama" stroke-width="2.5" stroke-dasharray="7 7" d="M44 278 92 250h344l-48 28Z" />
+
+  {nama === 'beranda' && (
+    <g {...garis}>
+      {/* tiga ruko */}
+      <path class="fill-putih" d="M96 262V150h92v112" />
+      <path class="fill-atap" d="M92 152h100l-8-18h-84Z" />
+      <path class="fill-langit" d="M110 168h26v22h-26zM148 168h26v22h-26z" />
+      <path class="fill-pasir-tua" d="M108 210h68v52h-68z" />
+      <path class="fill-none" d="M108 222h68M108 234h68M108 246h68" />
+      <path class="fill-atap" d="M102 204h80l6 12H96Z" />
+      <path class="fill-putih" d="M188 262V118h100v144" />
+      <path class="fill-tinta" d="M184 120h108l-10-20h-88Z" />
+      <rect class="fill-utama" x="206" y="134" width="64" height="22" rx="4" />
+      <path class="fill-none stroke-putih" d="M218 145h40" />
+      <path class="fill-langit" d="M202 168h30v26h-30zM244 168h30v26h-30z" />
+      <path class="fill-utama-muda" d="M202 214h72v48h-72z" />
+      <path class="fill-none" d="M238 214v48" />
+      <path class="fill-utama" d="M196 206h84l8 14H188Z" />
+      <path class="fill-putih" d="M288 262V160h84v102" />
+      <path class="fill-atap" d="M284 162h92l-8-16h-76Z" />
+      <path class="fill-langit" d="M302 176h56v20h-56z" />
+      <path class="fill-putih" d="M302 214h28v48h-28z" />
+      <path class="fill-pasir-tua" d="M338 222h22v20h-22z" />
+      {/* gerobak */}
+      <path class="fill-putih" d="M386 228h50v20h-50z" />
+      <path class="fill-utama" d="M382 210h58l-6 -14h-46Z" />
+      <path class="fill-none" d="M390 210v18M432 210v18M436 238h14" />
+      <circle class="fill-tinta" cx="398" cy="254" r="7" />
+      <circle class="fill-tinta" cx="426" cy="254" r="7" />
+      {/* pin lokasi dan dokumen izin */}
+      <Pin x={238} y={98} />
+      <g transform="rotate(8 386 96)">
+        <rect class="fill-putih" x="346" y="40" width="82" height="104" rx="6" />
+        <path class="fill-none" d="M360 62h54M360 76h54M360 90h36M360 104h46" />
+        <circle class="fill-utama" cx="404" cy="124" r="15" />
+        <path class="fill-none stroke-putih" d="m397 124 5 5 9-10" />
+      </g>
+      <g transform="rotate(-10 92 92)">
+        <rect class="fill-putih" x="58" y="58" width="66" height="78" rx="6" />
+        <path class="fill-none" d="M70 76h42M70 88h42M70 100h28" />
+        <path class="fill-pasir-tua" d="M70 112h30v12H70z" />
+      </g>
+    </g>
+  )}
+
+  {nama === 'kkpr' && (
+    <g {...garis}>
+      {/* peta tata ruang */}
+      <path class="fill-putih" d="M70 70 170 48l100 22 100-22v176l-100 22-100-22-100 22Z" />
+      <path class="fill-none" d="M170 48v176M270 70v176" />
+      <path class="fill-langit" d="M70 150c30-6 50 10 100 0v40c-50 10-70-6-100 0Z" />
+      <path class="fill-daun" d="M190 84h60v40h-60z" />
+      <path class="fill-pasir-tua" d="M290 82h60v34h-60z" />
+      <path class="fill-atap" d="M290 128h60v30h-60z" />
+      <path class="fill-utama-muda stroke-utama" stroke-dasharray="6 5" d="M190 150h62v54h-62z" />
+      <path class="fill-none" d="M90 100h60M90 116h44M290 176h52M290 192h40" />
+      <Pin x={221} y={174} />
+      {/* kaca pembesar */}
+      <circle class="fill-putih" cx="390" cy="230" r="30" />
+      <path class="fill-none" d="m412 252 26 26" stroke-width="7" />
+      <path class="fill-none stroke-utama" d="m376 230 10 10 18-20" stroke-width="4" />
+    </g>
+  )}
+
+  {nama === 'kkprl' && (
+    <g {...garis}>
+      <path class="fill-air" d="M36 150c40-14 70 14 110 0s70 14 110 0 70 14 110 0 46 12 76 4c8 40 6 92-16 114-84 18-300 20-384 0-18-30-20-80-6-118Z" />
+      <path class="fill-none stroke-putih" d="M70 190c20-8 36 8 56 0M250 176c20-8 36 8 56 0M330 222c20-8 36 8 56 0" />
+      <path class="fill-utama-muda stroke-utama" stroke-dasharray="7 6" d="M150 196h190l-20 56H130Z" />
+      {/* keramba dan dermaga */}
+      <path class="fill-pasir-tua" d="M170 212h140v12H170z" />
+      <path class="fill-none" d="M184 224v20M222 224v20M260 224v20M298 224v20" />
+      <path class="fill-putih" d="M196 182h88v30h-88z" />
+      <path class="fill-atap" d="M190 184h100l-16-24h-68Z" />
+      {/* pelampung */}
+      <path class="fill-atap" d="M402 186h20l-4 26h-12Z" />
+      <path class="fill-none" d="M412 186v-22" />
+      <circle class="fill-utama" cx="412" cy="160" r="6" />
+      {/* perahu */}
+      <path class="fill-putih" d="M60 170h70l-12 18H72Z" />
+      <path class="fill-none" d="M96 170V126" />
+      <path class="fill-putih" d="M98 130l28 34H98Z" />
+      <Pin x={240} y={118} />
+    </g>
+  )}
+
+  {nama === 'kawasan-hutan' && (
+    <g {...garis}>
+      <path class="fill-utama-muda stroke-utama" stroke-dasharray="7 6" d="M100 252 140 178h220l40 74Z" />
+      {[[120, 190, 1], [170, 168, 1.2], [226, 180, 0.9], [300, 160, 1.3], [360, 186, 1]].map(([x, y, s]) => (
+        <g transform={`translate(${x} ${y}) scale(${s})`}>
+          <path class="fill-pasir-tua" d="M-5 40h10v26H-5z" />
+          <path class="fill-daun" d="M0-40 28 10H14l20 30h-68l20-30h-14Z" />
+        </g>
+      ))}
+      {/* rambu batas */}
+      <path class="fill-none" d="M420 262v-74" />
+      <rect class="fill-putih" x="400" y="160" width="58" height="34" rx="4" />
+      <path class="fill-none stroke-daun" d="M412 177h34" stroke-width="4" />
+      <Pin x={64} y={162} />
+    </g>
+  )}
+
+  {nama === 'lingkungan' && (
+    <g {...garis}>
+      {/* pabrik kecil */}
+      <path class="fill-putih" d="M80 262V180l40 22v-22l40 22v-22l40 22v60" />
+      <path class="fill-pasir-tua" d="M170 140h18v62h-18z" />
+      <path class="fill-langit" d="M96 214h20v18H96zM136 214h20v18h-20zM176 214h20v18h-20z" />
+      <path class="fill-utama-muda" d="M190 120c10-12 30-10 34 4 12-4 22 6 16 18-8 12-46 8-50-22Z" />
+      {/* daun */}
+      <path class="fill-daun" d="M250 210c0-60 50-96 110-96 0 66-44 100-110 96Z" />
+      <path class="fill-none stroke-putih" d="M262 200c20-26 46-48 82-70" />
+      {/* tetes air */}
+      <path class="fill-air" d="M396 232c-14 0-24-10-24-23 0-17 24-42 24-42s24 25 24 42c0 13-10 23-24 23Z" />
+      {/* papan penapisan: tiga tingkat dokumen */}
+      <rect class="fill-putih" x="300" y="34" width="122" height="78" rx="6" />
+      <path class="fill-utama-muda" d="M314 50h28v10h-28z" /><path class="fill-pasir-tua" d="M314 70h62v10h-62z" /><path class="fill-atap" d="M314 90h94v10h-94z" />
+    </g>
+  )}
+
+  {nama === 'pbg-slf' && (
+    <g {...garis}>
+      {/* gedung dengan perancah dan derek */}
+      <path class="fill-putih" d="M150 262V100h120v162" />
+      <path class="fill-langit" d="M166 118h26v22h-26zM228 118h26v22h-26zM166 156h26v22h-26zM228 156h26v22h-26zM166 194h26v22h-26z" />
+      <path class="fill-utama-muda" d="M228 194h26v68h-26z" />
+      <path class="fill-none" d="M136 262V140M284 262V140M136 180h14M270 180h14M136 220h14M270 220h14" />
+      <path class="fill-none" d="M340 262V50M300 64h150M340 64l40-14M426 64v40" />
+      <path class="fill-pasir-tua" d="M412 104h28v18h-28z" />
+      <path class="fill-tinta" d="M324 262h32v-16h-32z" />
+      {/* lembar gambar teknis */}
+      <g transform="rotate(-8 80 150)">
+        <rect class="fill-langit" x="40" y="110" width="90" height="70" rx="4" />
+        <path class="fill-none stroke-utama" d="M56 166v-38h56v38M56 146h56M84 128v38" />
+      </g>
+      {/* sertifikat laik fungsi */}
+      <rect class="fill-putih" x="360" y="160" width="74" height="54" rx="5" />
+      <circle class="fill-utama" cx="414" cy="198" r="11" />
+      <path class="fill-none stroke-putih" d="m409 198 4 4 7-8" />
+      <path class="fill-none" d="M372 176h40M372 188h24" />
+    </g>
+  )}
+
+  {nama === 'alur' && (
+    <g {...garis}>
+      {/* jalan dengan tiga pos: lokasi, lingkungan, izin */}
+      <path class="fill-none stroke-pasir-tua" stroke-width="22" d="M40 250c80-10 90-90 170-96s110 66 170 50 54-70 74-104" />
+      <path class="fill-none stroke-putih" stroke-dasharray="10 12" d="M40 250c80-10 90-90 170-96s110 66 170 50 54-70 74-104" />
+      <Pin x={96} y={202} />
+      <path class="fill-daun" d="M230 150c0-34 28-54 62-54 0 38-24 56-62 54Z" />
+      <rect class="fill-putih" x="390" y="30" width="62" height="78" rx="5" />
+      <circle class="fill-utama" cx="434" cy="88" r="11" />
+      <path class="fill-none stroke-putih" d="m429 88 4 4 7-8" />
+      <path class="fill-none" d="M402 48h36M402 60h26" />
+    </g>
+  )}
+
+  {nama === 'badan-usaha' && (
+    <g {...garis}>
+      {/* tiga bangunan berbeda ukuran dengan papan nama */}
+      <path class="fill-putih" d="M70 262V190h90v72" />
+      <path class="fill-atap" d="M62 192h106l-53-36Z" />
+      <path class="fill-pasir-tua" d="M102 222h26v40h-26z" />
+      <path class="fill-putih" d="M180 262V100h120v162" />
+      <path class="fill-langit" d="M198 118h24v20h-24zM258 118h24v20h-24zM198 152h24v20h-24zM258 152h24v20h-24zM198 186h24v20h-24zM258 186h24v20h-24z" />
+      <path class="fill-utama-muda" d="M222 222h36v40h-36z" />
+      <path class="fill-putih" d="M320 262V170h96v92" />
+      <path class="fill-utama" d="M312 172h112l-12-22h-88Z" />
+      <path class="fill-langit" d="M336 190h64v24h-64z" />
+      <path class="fill-pasir-tua" d="M354 226h28v36h-28z" />
+      {[[115, 'CV'], [240, 'PT'], [368, 'KOP']].map(([x, t]) => (
+        <g>
+          <rect class="fill-tinta" x={Number(x) - 26} y="40" width="52" height="28" rx="6" />
+          <text x={x} y="59" text-anchor="middle" class="fill-putih font-sans text-[15px] font-bold" stroke="none">{t}</text>
+        </g>
+      ))}
+    </g>
+  )}
+
+  {nama === 'tanya' && (
+    <g {...garis}>
+      <path class="fill-putih" d="M60 62h220a14 14 0 0 1 14 14v58a14 14 0 0 1-14 14H120l-30 26v-26H60a14 14 0 0 1-14-14V76a14 14 0 0 1 14-14Z" />
+      <path class="fill-none" d="M70 92h160M70 112h110" />
+      <path class="fill-utama" d="M420 150H220a14 14 0 0 0-14 14v58a14 14 0 0 0 14 14h130l30 26v-26h40a14 14 0 0 0 14-14v-58a14 14 0 0 0-14-14Z" />
+      <path class="fill-none stroke-putih" d="M226 180h150M226 200h170M226 220h90" />
+      <circle class="fill-utama" cx="350" cy="96" r="30" />
+      <path class="fill-none stroke-putih" d="M342 88a9 9 0 1 1 12 8c-3 2-4 4-4 7" stroke-width="4" />
+      <circle class="fill-putih" cx="350" cy="113" r="2.5" stroke="none" />
+    </g>
+  )}
+
+  {nama === 'panduan' && (
+    <g {...garis}>
+      <path class="fill-none stroke-pasir-tua" stroke-width="22" d="M30 262c60 0 70-40 120-44s60 40 110 36 50-56 100-60 60 30 92 10" />
+      <path class="fill-none stroke-putih" stroke-dasharray="10 12" d="M30 262c60 0 70-40 120-44s60 40 110 36 50-56 100-60 60 30 92 10" />
+      {[[70, 238], [150, 200], [250, 236], [350, 176], [440, 186]].map(([x, y], i) => (
+        <g>
+          <path class="fill-none" d={`M${x} ${y}v-60`} />
+          <path class={i === 4 ? 'fill-utama' : 'fill-putih'} d={`M${x} ${y - 60}h34l-8 11 8 11h-34Z`} />
+          <text x={x + 14} y={y - 44} text-anchor="middle" class={`${i === 4 ? 'fill-putih' : 'fill-tinta'} font-sans text-[13px] font-bold`} stroke="none">{i + 1}</text>
+        </g>
+      ))}
+    </g>
+  )}
+
+  {nama === 'kbli' && (
+    <g {...garis}>
+      {/* lemari arsip berlaci dengan kode */}
+      <path class="fill-putih" d="M120 262V60h240v202" />
+      {[0, 1, 2, 3].map((i) => (
+        <g>
+          <rect class={i === 1 ? 'fill-utama-muda' : 'fill-kertas'} x="136" y={74 + i * 46} width="208" height="36" rx="4" />
+          <rect class="fill-putih" x="210" y={84 + i * 46} width="60" height="16" rx="3" />
+        </g>
+      ))}
+      <text x="240" y="143" text-anchor="middle" class="fill-utama font-sans text-[13px] font-bold" stroke="none">56101</text>
+      {/* laci terbuka dengan kartu */}
+      <path class="fill-pasir-tua" d="M300 128h110l-16 36H316Z" />
+      <rect class="fill-putih" x="322" y="96" width="34" height="44" rx="3" />
+      <rect class="fill-utama" x="358" y="88" width="34" height="52" rx="3" />
+      <path class="fill-none stroke-putih" d="M366 104h18M366 114h12" />
+    </g>
+  )}
+
+  {nama === 'peraturan' && (
+    <g {...garis}>
+      {/* tumpukan buku dan lembar pasal */}
+      <path class="fill-utama" d="M90 262h170v-26H90z" />
+      <path class="fill-atap" d="M100 236h150v-24H100z" />
+      <path class="fill-tinta" d="M84 212h160v-26H84z" />
+      <path class="fill-none stroke-putih" d="M110 249h120M118 224h100M104 199h120" />
+      <rect class="fill-putih" x="280" y="56" width="120" height="156" rx="6" />
+      <text x="304" y="96" class="fill-utama font-sans text-[30px] font-bold" stroke="none">{"\u00a7"}</text>
+      <path class="fill-none" d="M330 86h52M296 120h88M296 138h88M296 156h60M296 174h76" />
+      <path class="fill-pasir-tua" d="M296 188h30v10h-30z" />
+    </g>
+  )}
+
+  {nama === 'padanan' && (
+    <g {...garis}>
+      <rect class="fill-putih" x="60" y="80" width="140" height="120" rx="8" />
+      <text x="130" y="122" text-anchor="middle" class="fill-tinta-3 font-sans text-[16px] font-bold" stroke="none">KBLI 2020</text>
+      <text x="130" y="168" text-anchor="middle" class="fill-tinta font-sans text-[30px] font-bold" stroke="none">56102</text>
+      <rect class="fill-utama" x="280" y="56" width="140" height="80" rx="8" />
+      <text x="350" y="106" text-anchor="middle" class="fill-putih font-sans text-[28px] font-bold" stroke="none">56101</text>
+      <rect class="fill-utama-muda" x="280" y="150" width="140" height="80" rx="8" />
+      <text x="350" y="200" text-anchor="middle" class="fill-utama font-sans text-[28px] font-bold" stroke="none">56400</text>
+      <path class="fill-none" d="M200 132c40 0 40-36 74-36M200 148c40 0 40 42 74 42" />
+      <path class="fill-none" d="m264 88 10 8-10 8M264 182l10 8-10 8" />
+    </g>
+  )}
+
+  {(nama === 'kontak' || nama === 'tentang') && (
+    <g {...garis}>
+      <path class="fill-putih" d="M110 110h260v150H110z" />
+      <path class="fill-langit" d="m110 110 130 90 130-90" />
+      <path class="fill-none" d="m110 260 100-74M370 260 270 186" />
+      {nama === 'kontak' ? (
+        <g>
+          <circle class="fill-utama" cx="370" cy="110" r="30" />
+          <path class="fill-none stroke-putih" d="m356 110 10 10 18-20" stroke-width="4" />
+        </g>
+      ) : (
+        <g>
+          <circle class="fill-utama" cx="370" cy="110" r="30" />
+          <text x="370" y="122" text-anchor="middle" class="fill-putih font-sans text-[34px] font-bold" stroke="none">i</text>
+        </g>
+      )}
+    </g>
+  )}
+
+  {nama === '404' && (
+    <g {...garis}>
+      <path class="fill-none" d="M240 262V92" />
+      <path class="fill-putih" d="M240 104h110l18 18-18 18H240Z" />
+      <path class="fill-putih" d="M240 150H130l-18 18 18 18h110Z" />
+      <path class="fill-none stroke-utama" d="M260 122h70M150 168h70" stroke-width="4" />
+      <Pin x={380} y={232} />
+      <path class="fill-none stroke-tinta-3" stroke-dasharray="4 7" d="M380 232c-20 20-80 10-110 26" />
+    </g>
+  )}
+</svg>

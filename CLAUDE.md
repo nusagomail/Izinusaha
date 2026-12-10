@@ -98,6 +98,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Asisten AI (`POST /api/tanya`) | `worker/index.ts`, `src/lib/ai-tanya.ts` (pilih KBLI, konteks, prompt, pemeriksa), data `src/pages/tanya/kbli/[kode].json.ts` dan `src/pages/tanya/umum.json.ts`, `wrangler.jsonc` |
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
+| Ilustrasi halaman dan ikon kategori/tahap | `src/components/ilustrasi/` (`Ilustrasi.astro` adegan SVG per halaman, `Ikon.astro` kategori A–V dan tahap panduan, `Pin.astro`) |
 
 Tata letak dan SEO:
 - Mayoritas pengguna membuka dari ponsel. Header di bawah lebar xl (1280 px) menampilkan tombol Cari dan Menu; semua menu ada di
@@ -118,6 +119,9 @@ Tata letak dan SEO:
   menyebut kondisi ("kalau modalnya 3 miliar?") memperbarui KBLI yang sedang dibahas. Kondisi yang belum diketahui
   ditanyakan satu per satu lewat tombol pilihan. Percakapan disimpan di `sessionStorage` agar tetap ada saat pindah
   halaman.
+- Gambar: ilustrasi SVG inline buatan sendiri (tanpa berkas gambar, tanpa foto stok), satu gaya: garis tinta, isian lembut,
+  dan petak lahan bergaris putus-putus sebagai motif bersama. Warna token `pasir`, `langit`, `air`, `daun`, `atap` hanya
+  untuk ilustrasi; warna risiko tidak dipakai sebagai hiasan. Ilustrasi selalu `aria-hidden`.
 - Bot AI (GPTBot, ClaudeBot, PerplexityBot, dll.) diizinkan di situs produksi; situs pratinjau `Disallow: /`.
 - Ikon dan gambar share (`public/og-default.png`, `icon-*.png`, `apple-touch-icon.png`) dibuat sekali dan disimpan di repo.
 - `npm run test:dist` memeriksa hasil build (SEO dasar, JSON-LD valid, tanpa `style` inline); jalankan setelah build.

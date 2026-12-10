@@ -1,4 +1,6 @@
 ---
+import Ilustrasi from '../../components/ilustrasi/Ilustrasi.astro';
+import type { NamaIlustrasi } from '../../components/ilustrasi/nama';
 import Base from '../../layouts/Base.astro';
 import DaftarButir from '../../components/DaftarButir.astro';
 import Bagian from '../../components/Bagian.astro';
@@ -28,10 +30,13 @@ const jsonld = [
 ---
 <Base jsonld={jsonld} title={t.judul} description={`${t.pengantar} Ringkasan dari ${pp.singkat}, dengan rujukan pasal.`}>
   <div class="border-b border-garis bg-putih">
-    <div class="wadah py-12 sm:py-16">
-      <p class="text-sm text-tinta-3"><a class="tautan" href="/alur-perizinan/">Alur perizinan</a> / Persyaratan dasar</p>
-      <h1 class="mt-2 max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">{t.judul}</h1>
-      <p class="mt-3 max-w-2xl text-tinta-2">{t.pengantar}</p>
+    <div class="wadah py-12 sm:py-16 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:grid-cols-[minmax(0,1fr)_21rem]">
+      <div>
+        <p class="text-sm text-tinta-3"><a class="tautan" href="/alur-perizinan/">Alur perizinan</a> / Persyaratan dasar</p>
+        <h1 class="mt-2 max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">{t.judul}</h1>
+        <p class="mt-3 max-w-2xl text-tinta-2">{t.pengantar}</p>
+      </div>
+      <Ilustrasi nama={t.slug as NamaIlustrasi} class="max-w-[15rem] md:max-w-none" />
     </div>
   </div>
   <div class="wadah grid gap-14 py-14 lg:grid-cols-[1.3fr_0.7fr]">

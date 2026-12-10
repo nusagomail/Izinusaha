@@ -1,4 +1,6 @@
 ---
+import Ikon from '../../components/ilustrasi/Ikon.astro';
+import Ilustrasi from '../../components/ilustrasi/Ilustrasi.astro';
 // Daftar panduan izin usaha: pencarian, contoh usaha yang sering dicari, dan semua KBLI per kategori.
 import Base from '../../layouts/Base.astro';
 import Cari from '../../components/Cari.astro';
@@ -23,13 +25,16 @@ const contoh = bacaSinonim()
   description={`Panduan izin usaha untuk ${ada.length.toLocaleString('id-ID')} KBLI 2025: bentuk usaha, NIB, persyaratan dasar, persyaratan per skala usaha, dan dasar hukumnya, disusun dari OSS dan JDIH.`}
 >
   <div class="border-b border-garis bg-putih">
-    <div class="wadah py-12 sm:py-16">
-      <h1 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Panduan izin usaha</h1>
-      <p class="mt-3 max-w-2xl text-lg text-tinta-2">
-        Syarat izin usaha untuk {ada.length.toLocaleString('id-ID')} KBLI 2025, dari bentuk usaha sampai kewajiban
-        setelah izin terbit. Cari jenis usaha Anda, lalu jawab beberapa pertanyaan agar yang tampil hanya yang berlaku.
-      </p>
-      <div class="mt-8 max-w-2xl"><Cari tujuan="panduan" /></div>
+    <div class="wadah py-12 sm:py-16 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:grid-cols-[minmax(0,1fr)_21rem]">
+      <div>
+        <h1 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Panduan izin usaha</h1>
+        <p class="mt-3 max-w-2xl text-lg text-tinta-2">
+          Syarat izin usaha untuk {ada.length.toLocaleString('id-ID')} KBLI 2025, dari bentuk usaha sampai kewajiban
+          setelah izin terbit. Cari jenis usaha Anda, lalu jawab beberapa pertanyaan agar yang tampil hanya yang berlaku.
+        </p>
+        <div class="mt-8 max-w-2xl"><Cari tujuan="panduan" /></div>
+      </div>
+      <Ilustrasi nama="panduan" class="hidden sm:block max-w-[15rem] md:max-w-none" />
     </div>
   </div>
 
@@ -54,7 +59,8 @@ const contoh = bacaSinonim()
       <div class="mt-4 divide-y divide-garis rounded-xl bg-putih ring-1 ring-garis">
         {kategori.map((kat) => (
           <details class="group">
-            <summary class="flex cursor-pointer items-baseline gap-3 px-5 py-3.5 hover:bg-kertas">
+            <summary class="flex cursor-pointer items-center gap-3 px-5 py-3 hover:bg-kertas">
+              <Ikon nama={kat.kode} class="size-10" />
               <span class="kode w-5 shrink-0 font-bold text-utama">{kat.kode}</span>
               <span class="font-semibold">{kat.judul}</span>
               <span class="ml-auto shrink-0 text-sm text-tinta-3">{kat.kbli.length} KBLI</span>

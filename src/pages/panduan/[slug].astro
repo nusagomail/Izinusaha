@@ -1,4 +1,6 @@
 ---
+import Ikon from '../../components/ilustrasi/Ikon.astro';
+import Ilustrasi from '../../components/ilustrasi/Ilustrasi.astro';
 // Panduan bertahap per KBLI: apa yang perlu disiapkan dan dipenuhi, beserta dasar hukumnya.
 // Alamat /panduan/<kode>-<judul>/ (urlPanduan). Tidak memuat langkah teknis aplikasi OSS (keputusan pemilik).
 // Butir disaring di peramban menurut jawaban (src/scripts/panduan.ts); tanpa JavaScript semua butir tampil.
@@ -91,14 +93,19 @@ const nomor = (id: string) => langkah.findIndex((l) => l.id === id) + 1;
           <li aria-current="page">Panduan izin usaha</li>
         </ol>
       </nav>
+      <div class="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_17rem]">
+        <div>
       <h1 class="mt-5 max-w-4xl text-3xl font-extrabold leading-tight text-balance sm:text-[2.5rem]">
-        Panduan izin usaha {k.judul} <span class="kode whitespace-nowrap text-utama">(KBLI {k.kode})</span>
-      </h1>
-      <p class="mt-4 max-w-3xl text-lg text-tinta-2">
-        {istilah.length > 0 && <>Untuk usaha seperti {daftarKata(istilah)}. </>}
-        Syarat yang perlu disiapkan dan dipenuhi untuk mengurus izin usaha KBLI {k.kode}, dari bentuk usaha sampai
-        kewajiban setelah izin terbit, lengkap dengan pasal dan sumber resminya.
-      </p>
+            Panduan izin usaha {k.judul} <span class="kode whitespace-nowrap text-utama">(KBLI {k.kode})</span>
+          </h1>
+          <p class="mt-4 max-w-3xl text-lg text-tinta-2">
+            {istilah.length > 0 && <>Untuk usaha seperti {daftarKata(istilah)}. </>}
+            Syarat yang perlu disiapkan dan dipenuhi untuk mengurus izin usaha KBLI {k.kode}, dari bentuk usaha sampai
+            kewajiban setelah izin terbit, lengkap dengan pasal dan sumber resminya.
+          </p>
+        </div>
+        <Ilustrasi nama="panduan" class="hidden lg:block" />
+      </div>
       <ol class="mt-8 grid gap-2 sm:grid-cols-2 lg:grid-cols-5 print:hidden" aria-label="Tahapan">
         {langkah.map((l, i) => (
           <li>
@@ -155,6 +162,7 @@ const nomor = (id: string) => langkah.findIndex((l) => l.id === id) + 1;
               <h2 id={`h-${l.id}`} class="text-xl font-bold leading-snug">{l.judul}</h2>
               <p class="mt-1 text-sm text-tinta-2"><span class="font-semibold text-tinta">Hasilnya:</span> {l.hasil}</p>
             </div>
+            <Ikon nama={l.id} class="ml-auto hidden size-16 bg-putih rounded-full sm:block print:hidden" />
           </header>
           <div class="px-5 py-5 sm:px-6">
             {l.id === 'bentuk-usaha' && (

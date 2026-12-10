@@ -13,6 +13,7 @@ import Koreksi from '../../components/Koreksi.astro';
 import { getSiteUrl } from '../../lib/site';
 import { breadcrumbJsonLd, halamanJsonLd } from '../../lib/jsonld';
 import { disebut, perPeran, tanggalCek, untukSektor, type Peraturan } from '../../lib/peraturan';
+import Ikon from '../../components/ilustrasi/Ikon.astro';
 import { semuaKbli, kbli as cari, anak, leluhur, kategoriDari, semuaTeks, semuaUmku, grupkan, anchor, type Kbli } from '../../lib/data';
 import { LABEL_SKALA, URUT_RISIKO } from '../../lib/risiko';
 import { dari2020, semua2020, sumberKonversi } from '../../lib/padanan';
@@ -93,7 +94,10 @@ const bagian = [
       <Remah jejak={jejak} kode={k.kode} />
       <p class="mt-5 text-sm font-medium text-tinta-3 first-letter:uppercase">{k.tingkat} KBLI 2025{kat ? `, kategori ${kat.kode} (${kat.judul})` : ''}{k.sektor?.length ? `, sektor ${k.sektor.join(', ')}` : ''}</p>
       <h1 class="mt-2 max-w-4xl">
-        <span class="kode block text-5xl font-extrabold tracking-tight text-utama sm:text-7xl">{k.kode}</span>
+        <span class="flex items-center gap-4">
+          {kat && <Ikon nama={kat.kode} class="size-14 sm:size-20" />}
+          <span class="kode block text-5xl font-extrabold tracking-tight text-utama sm:text-7xl">{k.kode}</span>
+        </span>
         <span class="mt-2 block text-2xl font-bold leading-tight text-balance sm:text-[2rem]">{k.judul}</span>
       </h1>
       {adaData && (
