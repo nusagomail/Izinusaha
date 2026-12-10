@@ -1,4 +1,5 @@
 ---
+import Bagian from '../components/Bagian.astro';
 import Base from '../layouts/Base.astro';
 import PeraturanItem from '../components/PeraturanItem.astro';
 import { perPeran, semuaPeraturan, tanggalCek } from '../lib/peraturan';
@@ -23,10 +24,11 @@ const kelompok = [
       kementeriannya. Judul dan status diambil dari sumber tersebut pada {tgl}.
     </p>
     {kelompok.filter((k) => k.isi.length).map((k) => (
-      <section class="mt-12">
-        <h2 class="text-xl font-bold">{k.judul}</h2>
-        <ul class="mt-2 divide-y divide-garis">{k.isi.map((p) => <PeraturanItem p={p} />)}</ul>
-      </section>
+      <div class="mt-8">
+        <Bagian id={k.judul.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')} judul={k.judul} ket={`${k.isi.length} peraturan`} polos>
+          <ul class="divide-y divide-garis px-5 sm:px-6">{k.isi.map((p) => <PeraturanItem p={p} />)}</ul>
+        </Bagian>
+      </div>
     ))}
     <p class="mt-12 text-sm text-tinta-3">
       Peraturan menteri baru dimuat untuk sektor perdagangan, ESDM, serta kelautan dan perikanan. JDIH kementerian lain

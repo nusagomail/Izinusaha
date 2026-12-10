@@ -8,6 +8,9 @@ import TeksOss from '../../components/TeksOss.astro';
 import Uraian from '../../components/Uraian.astro';
 import AlurDasar from '../../components/AlurDasar.astro';
 import PeraturanItem from '../../components/PeraturanItem.astro';
+import Bagian from '../../components/Bagian.astro';
+import { getSiteUrl } from '../../lib/site';
+import { breadcrumbJsonLd, halamanJsonLd } from '../../lib/jsonld';
 import { disebut, perPeran, tanggalCek, untukSektor, type Peraturan } from '../../lib/peraturan';
 import { semuaKbli, kbli as cari, anak, leluhur, kategoriDari, semuaTeks, semuaUmku, grupkan, anchor, type Kbli } from '../../lib/data';
 import { LABEL_SKALA, URUT_RISIKO } from '../../lib/risiko';
@@ -51,225 +54,230 @@ const deskripsi = adaData
   ? `KBLI ${k.kode} ${k.judul}: tingkat risiko, perizinan, persyaratan, dan kewajiban per skala usaha, diringkas dari OSS.`
   : `KBLI ${k.kode} ${k.judul}: uraian dan cakupan kegiatan usaha dalam KBLI 2025.`;
 
+const site = getSiteUrl();
+const jsonld = [
+  breadcrumbJsonLd(site, [
+    { name: 'Beranda', path: '/' },
+    { name: 'Daftar KBLI', path: '/kbli/' },
+    ...jejak.map((x) => ({ name: `${x.kode} ${x.judul}`, path: `/kbli/${x.kode}/` })),
+    { name: `${k.kode} ${k.judul}`, path: `/kbli/${k.kode}/` },
+  ]),
+  halamanJsonLd(site, {
+    judul: judulHalaman, deskripsi, path: `/kbli/${k.kode}/`, diperbarui: k.sumber.diambil,
+    sumber: [k.sumber.url], tentang: `KBLI ${k.kode} ${k.judul}`,
+  }),
+];
+
 const bagian = [
   adaData && { id: 'risiko', label: 'Ringkasan risiko' },
   { id: 'cakupan', label: 'Cakupan usaha' },
-  adaData && { id: 'alur', label: 'Alur perizinan' },
   adaData && { id: 'persyaratan', label: 'Persyaratan dan kewajiban' },
-  ketentuan.length > 0 && { id: 'penanaman-modal', label: 'Ketentuan penanaman modal' },
-  daftarUmku.length > 0 && { id: 'pb-umku', label: 'PB UMKU terkait' },
-  { id: 'dasar-hukum', label: 'Dasar hukum' },
+  ketentuan.length > 0 && { id: 'penanaman-modal', label: 'Penanaman modal' },
+  daftarUmku.length > 0 && { id: 'pb-umku', label: 'PB UMKU' },
   turunan.length > 0 && { id: 'turunan', label: 'Kode di bawahnya' },
+  adaData && { id: 'alur', label: 'Alur perizinan' },
+  { id: 'dasar-hukum', label: 'Dasar hukum' },
   serumpun.length > 0 && { id: 'serumpun', label: 'KBLI serumpun' },
 ].filter((x): x is { id: string; label: string } => !!x);
 ---
-<Base title={judulHalaman} description={deskripsi}>
+<Base title={judulHalaman} description={deskripsi} jsonld={jsonld}>
   <div class="border-b border-garis bg-putih">
-    <div class="wadah py-10 sm:py-14">
+    <div class="wadah py-8 sm:py-12">
       <Remah jejak={jejak} kode={k.kode} />
-      <p class="mt-6 text-sm font-medium text-tinta-3 first-letter:uppercase">{k.tingkat} KBLI 2025{kat ? `, kategori ${kat.kode} (${kat.judul})` : ''}{k.sektor?.length ? `, sektor ${k.sektor.join(', ')}` : ''}</p>
+      <p class="mt-5 text-sm font-medium text-tinta-3 first-letter:uppercase">{k.tingkat} KBLI 2025{kat ? `, kategori ${kat.kode} (${kat.judul})` : ''}{k.sektor?.length ? `, sektor ${k.sektor.join(', ')}` : ''}</p>
       <h1 class="mt-2 max-w-4xl">
         <span class="kode block text-5xl font-extrabold tracking-tight text-utama sm:text-7xl">{k.kode}</span>
-        <span class="mt-3 block text-2xl font-bold leading-tight text-balance sm:text-[2rem]">{k.judul}</span>
+        <span class="mt-2 block text-2xl font-bold leading-tight text-balance sm:text-[2rem]">{k.judul}</span>
       </h1>
       {adaData && (
-        <div class="mt-6 flex flex-wrap items-center gap-2">
+        <div class="mt-5 flex flex-wrap items-center gap-2">
           {risikoAda.map((r) => <RisikoChip risiko={r} />)}
         </div>
       )}
       {adaData && (
-        <a href={urlPanduan(k)} class="mt-6 inline-block rounded-lg bg-utama px-4 py-2.5 font-semibold text-white hover:opacity-90">Panduan izin usaha KBLI {k.kode} langkah demi langkah</a>
+        <a href={urlPanduan(k)} class="mt-6 flex w-full items-center justify-between gap-3 rounded-xl bg-utama px-5 py-3.5 font-semibold text-white hover:bg-utama-gelap sm:inline-flex sm:w-auto">
+          <span>Panduan izin usaha KBLI {k.kode} langkah demi langkah</span>
+          <svg class="size-4 shrink-0" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </a>
       )}
+      <p class="mt-4 text-sm text-tinta-3">
+        Sumber: <a class="tautan" href={k.sumber.url} rel="noopener">halaman KBLI {k.kode} di OSS</a>{tanggal(k.sumber.diambil) ? `, diambil ${tanggal(k.sumber.diambil)}` : ''}. Ketentuan yang berlaku adalah yang tercantum di OSS.
+      </p>
     </div>
   </div>
 
-  <div class="wadah grid gap-12 py-12 lg:grid-cols-[minmax(0,1fr)_15rem]">
-    <div class="min-w-0 space-y-16">
+  {bagian.length > 2 && (
+    <nav aria-label="Di halaman ini" class="sticky top-16 z-30 border-b border-garis bg-kertas lg:hidden">
+      <ul class="wadah flex gap-2 overflow-x-auto py-2.5 text-sm [scrollbar-width:none]">
+        {bagian.map((b) => <li class="shrink-0"><a href={`#${b.id}`} class="block rounded-full bg-putih px-3.5 py-1.5 font-medium text-tinta-2 ring-1 ring-garis hover:text-tinta">{b.label}</a></li>)}
+      </ul>
+    </nav>
+  )}
+
+  <div class="wadah grid gap-10 py-8 sm:py-12 lg:grid-cols-[minmax(0,1fr)_15rem]">
+    <div class="min-w-0 space-y-8">
       {adaData && (
-        <section id="risiko" aria-labelledby="h-risiko">
-          <h2 id="h-risiko" class="text-xl font-bold">Ringkasan risiko</h2>
-          <p class="mt-1 mb-4 text-tinta-2">Tingkat risiko dan perizinan yang dibutuhkan, menurut ruang lingkup dan skala usaha. Pilih sel untuk melihat persyaratannya.</p>
+        <Bagian id="risiko" judul="Ringkasan risiko" ket="Tingkat risiko dan perizinan menurut ruang lingkup dan skala usaha. Pilih salah satu untuk melihat persyaratannya.">
           <Matriks kbli={k} />
-        </section>
+        </Bagian>
       )}
 
-      <section id="cakupan" aria-labelledby="h-cakupan">
-        <h2 id="h-cakupan" class="mb-4 text-xl font-bold">Cakupan usaha</h2>
+      <Bagian id="cakupan" judul="Cakupan usaha" ket="Uraian KBLI apa adanya dari OSS.">
         {k.uraian ? <div class="max-w-3xl"><Uraian teks={k.uraian} /></div> : <p class="text-tinta-2">OSS tidak mencantumkan uraian untuk kode ini.</p>}
-      </section>
-
-      {k.tingkat === 'kelompok' && !adaData && (
-        <section class="rounded-xl bg-putih p-6 ring-1 ring-garis">
-          <h2 class="font-semibold">Data perizinan belum tersedia</h2>
-          <p class="mt-1 text-tinta-2">
-            {k.dataOss === 'kosong'
-              ? 'OSS tidak mencantumkan tingkat risiko dan persyaratan untuk KBLI ini.'
-              : 'Data perizinan untuk KBLI ini belum kami ambil dari OSS.'}
-            {' '}Periksa langsung di <a class="tautan" href={k.sumber.url} rel="noopener">halaman KBLI {k.kode} di OSS</a>.
-          </p>
-        </section>
-      )}
-
-      {adaData && (
-        <section id="alur" aria-labelledby="h-alur">
-          <h2 id="h-alur" class="text-xl font-bold">Alur perizinan</h2>
-          <p class="mt-1 mb-6 text-tinta-2">Urutan ini sama untuk semua KBLI. <a class="tautan" href="/alur-perizinan/">Baca penjelasan lengkapnya</a>.</p>
-          <AlurDasar ringkas />
-        </section>
-      )}
+        {k.tingkat === 'kelompok' && !adaData && (
+          <div class="mt-5 rounded-xl bg-kertas p-5">
+            <h3 class="font-semibold">Data perizinan belum tersedia</h3>
+            <p class="mt-1 text-tinta-2">
+              {k.dataOss === 'kosong'
+                ? 'OSS tidak mencantumkan tingkat risiko dan persyaratan untuk KBLI ini.'
+                : 'Data perizinan untuk KBLI ini belum kami ambil dari OSS.'}
+              {' '}Periksa langsung di <a class="tautan" href={k.sumber.url} rel="noopener">halaman KBLI {k.kode} di OSS</a>.
+            </p>
+          </div>
+        )}
+      </Bagian>
 
       {adaData && (
-        <section id="persyaratan" aria-labelledby="h-persyaratan">
-          <h2 id="h-persyaratan" class="text-xl font-bold">Persyaratan dan kewajiban</h2>
-          <p class="mt-1 text-tinta-2">Skala usaha dengan ketentuan yang sama ditampilkan bersama.</p>
-          {rl.map((r, i) => (
-            <div class="mt-10">
-              <h3 class="text-lg font-bold">{r.nama}</h3>
-              <div class="mt-4 space-y-6">
-                {grupkan(r.baris).map((g) => {
-                  const b = g.baris;
-                  const kw = new Set(g.kewenangan.map((x) => JSON.stringify(x.daftar)));
-                  return (
-                    <article id={anchor(i, g.skala)} class="scroll-mt-24 overflow-hidden rounded-xl bg-putih ring-1 ring-garis">
-                      <header class={`flex flex-wrap items-center justify-between gap-3 border-l-4 px-5 py-4 ${{ rendah: 'border-risiko-r', 'menengah-rendah': 'border-risiko-mr', 'menengah-tinggi': 'border-risiko-mt', tinggi: 'border-risiko-t' }[b.risiko]}`}>
-                        <div>
-                          <h4 class="font-semibold">{daftarSkala(g.skala)}</h4>
-                          <p class="text-sm text-tinta-2">Perizinan: <strong class="font-semibold text-tinta">{b.perizinan}</strong></p>
-                        </div>
-                        <RisikoChip risiko={b.risiko} />
-                      </header>
-                      <div class="space-y-5 border-t border-garis px-5 py-4">
-                        {b.persyaratan.length > 0 && (
+        <Bagian id="persyaratan" judul="Persyaratan dan kewajiban" ket="Per ruang lingkup dan skala usaha. Skala dengan ketentuan yang sama ditampilkan bersama.">
+          <div class="space-y-8">
+            {rl.map((r, i) => (
+              <div>
+                {rl.length > 1 && <h3 class="mb-3 border-l-4 border-utama pl-3 font-bold">{r.nama}</h3>}
+                <div class="space-y-5">
+                  {grupkan(r.baris).map((g) => {
+                    const b = g.baris;
+                    const kw = new Set(g.kewenangan.map((x) => JSON.stringify(x.daftar)));
+                    return (
+                      <article id={anchor(i, g.skala)} class="-mx-5 scroll-mt-32 overflow-hidden border-y border-garis sm:mx-0 sm:rounded-xl sm:border-0 sm:ring-1 sm:ring-garis lg:scroll-mt-24">
+                        <header class={`flex flex-wrap items-center justify-between gap-3 border-l-4 bg-kertas px-5 py-3 sm:px-4 ${{ rendah: 'border-risiko-r', 'menengah-rendah': 'border-risiko-mr', 'menengah-tinggi': 'border-risiko-mt', tinggi: 'border-risiko-t' }[b.risiko]}`}>
                           <div>
-                            <h5 class="text-sm font-semibold text-tinta-3">Persyaratan</h5>
-                            <ul class="divide-y divide-garis">
-                              {b.persyaratan.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktu={p.jangkaWaktu} />)}
+                            <h4 class="font-semibold">{daftarSkala(g.skala)}</h4>
+                            <p class="text-sm text-tinta-2">Perizinan: <strong class="font-semibold text-tinta">{b.perizinan}</strong></p>
+                          </div>
+                          <RisikoChip risiko={b.risiko} />
+                        </header>
+                        <div class="space-y-6 px-5 py-4 sm:px-4">
+                          {b.persyaratan.length > 0 && (
+                            <div>
+                              <h5 class="font-bold">Persyaratan yang harus dipenuhi</h5>
+                              <ul class="divide-y divide-garis">
+                                {b.persyaratan.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktu={p.jangkaWaktu} />)}
+                              </ul>
+                            </div>
+                          )}
+                          {b.kewajiban.length > 0 && (
+                            <div>
+                              <h5 class="font-bold">Kewajiban setelah izin terbit</h5>
+                              <ul class="divide-y divide-garis">
+                                {b.kewajiban.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktu={p.jangkaWaktu} />)}
+                              </ul>
+                            </div>
+                          )}
+                          {b.persyaratan.length === 0 && b.kewajiban.length === 0 && (
+                            <p class="text-tinta-2">OSS tidak mencantumkan persyaratan atau kewajiban tambahan.</p>
+                          )}
+                          <div class="text-sm text-tinta-2">
+                            <h5 class="font-semibold text-tinta-3">Kewenangan</h5>
+                            <ul class="mt-1 space-y-0.5">
+                              {kw.size === 1
+                                ? b.kewenangan.map((w) => <li>{w.instansi}{w.parameter && w.parameter.toLowerCase() !== 'seluruh' ? ` (${w.parameter})` : ''}</li>)
+                                : g.kewenangan.map((x) => <li>Usaha {LABEL_SKALA[x.skala].toLowerCase()}: {x.daftar.map((w) => `${w.instansi}${w.parameter && w.parameter.toLowerCase() !== 'seluruh' ? ` (${w.parameter})` : ''}`).join('; ')}</li>)}
                             </ul>
                           </div>
-                        )}
-                        {b.kewajiban.length > 0 && (
-                          <div>
-                            <h5 class="text-sm font-semibold text-tinta-3">Kewajiban</h5>
-                            <ul class="divide-y divide-garis">
-                              {b.kewajiban.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktu={p.jangkaWaktu} />)}
-                            </ul>
-                          </div>
-                        )}
-                        {b.persyaratan.length === 0 && b.kewajiban.length === 0 && (
-                          <p class="text-tinta-2">OSS tidak mencantumkan persyaratan atau kewajiban tambahan.</p>
-                        )}
-                        <div class="text-sm text-tinta-2">
-                          <h5 class="font-semibold text-tinta-3">Kewenangan</h5>
-                          <ul class="mt-1 space-y-0.5">
-                            {kw.size === 1
-                              ? b.kewenangan.map((w) => <li>{w.instansi}{w.parameter && w.parameter.toLowerCase() !== 'seluruh' ? ` (${w.parameter})` : ''}</li>)
-                              : g.kewenangan.map((x) => <li>Usaha {LABEL_SKALA[x.skala].toLowerCase()}: {x.daftar.map((w) => `${w.instansi}${w.parameter && w.parameter.toLowerCase() !== 'seluruh' ? ` (${w.parameter})` : ''}`).join('; ')}</li>)}
-                          </ul>
                         </div>
-                      </div>
-                    </article>
-                  );
-                })}
+                      </article>
+                    );
+                  })}
+                </div>
               </div>
-            </div>
-          ))}
-        </section>
+            ))}
+          </div>
+        </Bagian>
       )}
 
       {ketentuan.length > 0 && (
-        <section id="penanaman-modal" aria-labelledby="h-pm">
-          <h2 id="h-pm" class="text-xl font-bold">Ketentuan penanaman modal</h2>
-          <p class="mt-1 text-tinta-2">Batasan bidang usaha, misalnya untuk modal asing atau yang dialokasikan untuk UMKM.</p>
-          <ul class="mt-2 divide-y divide-garis">
-            {ketentuan.map((t) => <TeksOss teks={t} />)}
-          </ul>
-        </section>
+        <Bagian id="penanaman-modal" judul="Ketentuan penanaman modal" ket="Batasan bidang usaha, misalnya untuk modal asing atau yang dialokasikan untuk UMKM.">
+          <ul class="divide-y divide-garis">{ketentuan.map((t) => <TeksOss teks={t} />)}</ul>
+        </Bagian>
       )}
 
       {daftarUmku.length > 0 && (
-        <section id="pb-umku" aria-labelledby="h-umku">
-          <h2 id="h-umku" class="text-xl font-bold">PB UMKU terkait</h2>
-          <p class="mt-1 mb-4 text-tinta-2">Perizinan untuk menunjang kegiatan usaha. Hanya diperlukan bila usaha menjalankan kegiatan yang memerlukannya.</p>
+        <Bagian id="pb-umku" judul="PB UMKU terkait" ket="Perizinan penunjang. Hanya diperlukan bila usaha menjalankan kegiatan yang memerlukannya.">
           <ul class="grid gap-x-8 sm:grid-cols-2">
             {daftarUmku.map((u) => <li class="border-b border-garis py-2.5 text-[0.95rem]">{u!.nama}</li>)}
           </ul>
-        </section>
+        </Bagian>
       )}
 
-      <section id="dasar-hukum" aria-labelledby="h-hukum">
-        <h2 id="h-hukum" class="text-xl font-bold">Dasar hukum</h2>
-        <p class="mt-1 text-tinta-2">
-          Baca dan unduh peraturannya langsung dari sumber resmi: JDIH Kementerian Sekretariat Negara untuk UU, PP, dan
-          Perpres, serta JDIH kementerian untuk peraturan menteri. Status peraturan dicek pada {tanggal(tanggalCek())}.
-        </p>
+      {turunan.length > 0 && (
+        <Bagian id="turunan" judul="Kode di bawahnya" ket={`${turunan.length} kode KBLI di bawah ${k.kode}.`} polos>
+          <ul class="divide-y divide-garis">
+            {turunan.map((t) => (
+              <li><a href={`/kbli/${t.kode}/`} class="flex gap-4 px-5 py-3.5 hover:bg-kertas sm:px-6"><span class="kode w-14 shrink-0 font-semibold text-utama">{t.kode}</span><span>{t.judul}</span></a></li>
+            ))}
+          </ul>
+        </Bagian>
+      )}
+
+      {adaData && (
+        <Bagian id="alur" judul="Alur perizinan" ket="Urutan ini sama untuk semua KBLI.">
+          <AlurDasar ringkas />
+          <p class="mt-5 text-sm"><a class="tautan" href="/alur-perizinan/">Penjelasan lengkap alur perizinan berusaha</a></p>
+        </Bagian>
+      )}
+
+      <Bagian id="dasar-hukum" judul="Dasar hukum" ket={`Baca dan unduh dari sumber resmi: JDIH Kementerian Sekretariat Negara untuk UU, PP, dan Perpres, serta JDIH kementerian untuk peraturan menteri. Status dicek pada ${tanggal(tanggalCek())}.`}>
         {hukumDisebut.length > 0 && (
           <>
-            <h3 class="mt-6 font-semibold">Disebut dalam teks OSS di halaman ini</h3>
-            <ul class="divide-y divide-garis">{hukumDisebut.map((p) => <PeraturanItem p={p} />)}</ul>
+            <h3 class="font-semibold">Disebut dalam teks OSS di halaman ini</h3>
+            <ul class="mb-6 divide-y divide-garis">{hukumDisebut.map((p) => <PeraturanItem p={p} />)}</ul>
           </>
         )}
         {hukumSektor.length > 0 && (
           <>
-            <h3 class="mt-6 font-semibold">Peraturan sektor: {k.sektor!.join(', ')}</h3>
-            <ul class="divide-y divide-garis">{hukumSektor.map((p) => <PeraturanItem p={p} />)}</ul>
+            <h3 class="font-semibold">Peraturan sektor: {k.sektor!.join(', ')}</h3>
+            <ul class="mb-6 divide-y divide-garis">{hukumSektor.map((p) => <PeraturanItem p={p} />)}</ul>
           </>
         )}
         {hukumPm.length > 0 && (
           <>
-            <h3 class="mt-6 font-semibold">Ketentuan penanaman modal</h3>
-            <ul class="divide-y divide-garis">{hukumPm.map((p) => <PeraturanItem p={p} />)}</ul>
+            <h3 class="font-semibold">Ketentuan penanaman modal</h3>
+            <ul class="mb-6 divide-y divide-garis">{hukumPm.map((p) => <PeraturanItem p={p} />)}</ul>
           </>
         )}
-        <h3 class="mt-6 font-semibold">Berlaku untuk semua KBLI</h3>
+        <h3 class="font-semibold">Berlaku untuk semua KBLI</h3>
         <ul class="divide-y divide-garis">{hukumUmum.map((p) => <PeraturanItem p={p} />)}</ul>
         <details class="group mt-2">
-          <summary class="cursor-pointer text-sm font-medium text-tinta-2">Peraturan untuk langkah alur perizinan (PKKPR, lingkungan, PPKH, PBG/SLF)</summary>
+          <summary class="cursor-pointer py-2 text-sm font-medium text-tinta-2">Peraturan untuk langkah alur perizinan (PKKPR, lingkungan, PPKH, PBG/SLF)</summary>
           <ul class="divide-y divide-garis">{hukumAlur.map((p) => <PeraturanItem p={p} />)}</ul>
         </details>
         <p class="mt-4 text-sm text-tinta-3">
           Peraturan menteri yang sudah dimuat baru untuk sektor perdagangan, ESDM, serta kelautan dan perikanan. Daftar
-          lengkap ada di <a class="tautan" href="/peraturan/">halaman peraturan</a>.
+          lengkap ada di <a class="tautan" href="/peraturan/">halaman peraturan perizinan berusaha</a>.
         </p>
-      </section>
-
-      {turunan.length > 0 && (
-        <section id="turunan" aria-labelledby="h-turunan">
-          <h2 id="h-turunan" class="mb-4 text-xl font-bold">Kode di bawahnya</h2>
-          <ul class="divide-y divide-garis rounded-xl bg-putih ring-1 ring-garis">
-            {turunan.map((t) => (
-              <li><a href={`/kbli/${t.kode}/`} class="flex gap-4 px-5 py-3 hover:bg-kertas"><span class="kode w-14 shrink-0 font-semibold text-utama">{t.kode}</span><span>{t.judul}</span></a></li>
-            ))}
-          </ul>
-        </section>
-      )}
+      </Bagian>
 
       {serumpun.length > 0 && (
-        <section id="serumpun" aria-labelledby="h-serumpun">
-          <h2 id="h-serumpun" class="mb-4 text-xl font-bold">KBLI serumpun</h2>
-          <ul class="space-y-2">
+        <Bagian id="serumpun" judul="KBLI serumpun" ket={k.induk ? `Kode lain di bawah ${k.induk}.` : undefined} polos>
+          <ul class="divide-y divide-garis">
             {serumpun.map((t) => (
-              <li><a href={`/kbli/${t.kode}/`} class="group flex gap-4"><span class="kode w-14 shrink-0 font-semibold text-utama">{t.kode}</span><span class="group-hover:underline">{t.judul}</span></a></li>
+              <li><a href={`/kbli/${t.kode}/`} class="flex gap-4 px-5 py-3.5 hover:bg-kertas sm:px-6"><span class="kode w-14 shrink-0 font-semibold text-utama">{t.kode}</span><span>{t.judul}</span></a></li>
             ))}
           </ul>
-        </section>
+        </Bagian>
       )}
     </div>
 
-    <aside class="order-first lg:order-none">
-      <div class="space-y-8 lg:sticky lg:top-24">
+    <aside class="hidden lg:block">
+      <div class="lg:sticky lg:top-24">
         {bagian.length > 2 && (
-          <nav aria-label="Di halaman ini" class="hidden text-sm lg:block">
+          <nav aria-label="Di halaman ini" class="text-sm">
             <p class="mb-2 font-semibold">Di halaman ini</p>
             <ul class="space-y-1.5 border-l border-garis">
               {bagian.map((b) => <li><a href={`#${b.id}`} class="-ml-px block border-l border-transparent pl-3 text-tinta-2 hover:border-tinta hover:text-tinta">{b.label}</a></li>)}
             </ul>
           </nav>
         )}
-        <div class="rounded-xl bg-utama-muda p-4 text-sm text-tinta-2">
-          <p class="font-semibold text-tinta">Sumber</p>
-          <p class="mt-1">Diringkas dari <a class="tautan" href={k.sumber.url} rel="noopener">halaman KBLI {k.kode} di OSS</a>{tanggal(k.sumber.diambil) ? `, diambil ${tanggal(k.sumber.diambil)}` : ''}.</p>
-          <p class="mt-2">Ketentuan yang berlaku adalah yang tercantum di OSS.</p>
-        </div>
       </div>
     </aside>
   </div>

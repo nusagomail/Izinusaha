@@ -1,0 +1,15 @@
+---
+// Satu bagian halaman sebagai kartu: kepala (judul + keterangan) terpisah jelas dari isinya.
+interface Props { id: string; judul: string; ket?: string; polos?: boolean }
+const { id, judul, ket, polos } = Astro.props;
+---
+<section id={id} aria-labelledby={`h-${id}`} class="scroll-mt-32 overflow-hidden rounded-2xl bg-putih ring-1 ring-garis lg:scroll-mt-24">
+  <header class="border-b border-garis bg-utama-muda/60 px-5 py-4 sm:px-6">
+    <h2 id={`h-${id}`} class="text-lg font-bold leading-snug sm:text-xl">{judul}</h2>
+    {ket && <p class="mt-0.5 text-sm text-tinta-2">{ket}</p>}
+    <slot name="kepala" />
+  </header>
+  <div class:list={[!polos && 'px-5 py-5 sm:px-6']}>
+    <slot />
+  </div>
+</section>

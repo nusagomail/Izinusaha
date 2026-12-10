@@ -11,6 +11,8 @@ import { panduan, persyaratanDasar } from '../../lib/dasar';
 import { peraturan, untukSektor, type Peraturan } from '../../lib/peraturan';
 import { semuaKbli, semuaTeks, semuaUmku, grupkan, istilahSehari, type Kbli } from '../../lib/data';
 import { LABEL_SKALA, SKALA } from '../../lib/risiko';
+import { getSiteUrl } from '../../lib/site';
+import { breadcrumbJsonLd, halamanJsonLd } from '../../lib/jsonld';
 import { daftarKata, urlPanduan, type ButirPanduan, type Pertanyaan } from '../../lib/panduan';
 
 export function getStaticPaths() {
@@ -64,9 +66,21 @@ const langkah = [
   { id: 'persyaratan-kbli', judul: `Penuhi persyaratan KBLI ${k.kode}`, hasil: 'Perizinan sesuai tingkat risiko: NIB saja, Sertifikat Standar, atau Izin.' },
   ...(daftarUmku.length ? [{ id: 'pb-umku', judul: 'Urus izin penunjang (PB UMKU) bila diperlukan', hasil: 'PB UMKU untuk kegiatan yang memerlukannya.' }] : []),
 ];
+const site = getSiteUrl();
+const jsonld = [
+  breadcrumbJsonLd(site, [
+    { name: 'Beranda', path: '/' },
+    { name: 'Panduan izin usaha', path: '/panduan/' },
+    { name: judulInti, path: urlPanduan(k) },
+  ]),
+  halamanJsonLd(site, {
+    judul: judulHalaman, deskripsi, path: urlPanduan(k), diperbarui: k.sumber.diambil,
+    sumber: [k.sumber.url, ...[...hukum.values()].map((p) => p.url)], tentang: `Perizinan berusaha KBLI ${k.kode} ${k.judul}`,
+  }),
+];
 const nomor = (id: string) => langkah.findIndex((l) => l.id === id) + 1;
 ---
-<Base title={judulHalaman} description={deskripsi}>
+<Base title={judulHalaman} description={deskripsi} jsonld={jsonld}>
   <div class="border-b border-garis bg-putih">
     <div class="wadah py-10 sm:py-14">
       <nav aria-label="Lokasi halaman" class="text-sm text-tinta-3">

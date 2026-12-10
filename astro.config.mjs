@@ -3,13 +3,31 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { getSiteUrl } from './src/lib/site.ts';
 import { izinusahaHeaders } from './integrations/headers.ts';
+import { readFileSync } from 'node:fs';
+
+// lastmod sitemap untuk halaman KBLI dan panduan: tanggal data diambil dari OSS.
+const diambil = new Map(
+  JSON.parse(readFileSync(new URL('./data/olahan/kbli.json', import.meta.url), 'utf8'))
+    .filter((k) => k.sumber?.diambil)
+    .map((k) => [k.kode, k.sumber.diambil]),
+);
+const lastmod = (url) => {
+  const m = /\/(?:kbli|panduan)\/(\d{2,5})(?:-[^/]*)?\/$/.exec(new URL(url).pathname);
+  return m && diambil.get(m[1]);
+};
 
 export default defineConfig({
   output: 'static',
   site: getSiteUrl().href,
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'never' },
-  prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
-  integrations: [sitemap({ filter: (page) => !/\/(404|tinjauan)\/?$/.test(page) }), izinusahaHeaders()],
+  prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
+  integrations: [sitemap({
+      filter: (page) => !/\/(404|tinjauan)\/?$/.test(page),
+      serialize(item) {
+        const t = lastmod(item.url);
+        return t ? { ...item, lastmod: new Date(t).toISOString() } : item;
+      },
+    }), izinusahaHeaders()],
   vite: { plugins: [tailwindcss()] },
 });

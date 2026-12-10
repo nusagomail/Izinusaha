@@ -12,7 +12,8 @@
     "dev": "astro dev",
     "build": "astro check && vitest run tests/unit && astro build",
     "test": "vitest run tests/unit",
-    "preview": "wrangler dev --port 8787"
+    "preview": "wrangler dev --port 8787",
+    "test:dist": "TES_DIST=1 vitest run"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

@@ -6,7 +6,34 @@ interface Props { kbli: Kbli }
 const { kbli } = Astro.props;
 const rl = kbli.ruangLingkup ?? [];
 ---
-<div class="overflow-x-auto rounded-xl border border-garis bg-putih">
+<!-- Ponsel: daftar per ruang lingkup, tanpa geser ke samping -->
+<ul class="space-y-4 sm:hidden">
+  {rl.map((r, i) => {
+    const grup = grupkan(r.baris);
+    return (
+      <li>
+        {rl.length > 1 && <p class="mb-2 font-semibold">{r.nama}</p>}
+        <ul class="divide-y divide-garis rounded-xl ring-1 ring-garis">
+          {grup.map((g) => {
+            const R = RISIKO[g.baris.risiko];
+            return (
+              <li>
+                <a href={`#${anchor(i, g.skala)}`} class="flex items-center justify-between gap-3 px-4 py-3">
+                  <span>
+                    <span class="block font-medium">Usaha {g.skala.map((s) => LABEL_SKALA[s].toLowerCase()).join(', ')}</span>
+                    <span class="block text-sm text-tinta-2">{g.baris.perizinan}</span>
+                  </span>
+                  <span class={`shrink-0 rounded-full px-2.5 py-1 text-xs font-semibold ${R.kelasMuda}`}>{R.label}</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </li>
+    );
+  })}
+</ul>
+<div class="hidden overflow-x-auto rounded-xl border border-garis bg-putih sm:block">
   <table class="w-full min-w-[34rem] border-collapse text-sm">
     <caption class="sr-only">Tingkat risiko dan perizinan per ruang lingkup dan skala usaha</caption>
     <thead>

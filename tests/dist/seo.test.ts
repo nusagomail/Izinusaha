@@ -1,0 +1,55 @@
+// Pemeriksaan hasil build (dist/): jalankan setelah `astro build` dengan `npm run test:dist`.
+import { describe, expect, it } from 'vitest';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+const DIST = join(import.meta.dirname, '../../dist');
+const halaman = (p: string) => readFileSync(join(DIST, p, 'index.html'), 'utf8');
+
+function semuaHtml(dir = DIST, out: string[] = []): string[] {
+  for (const f of readdirSync(dir)) {
+    const p = join(dir, f);
+    if (statSync(p).isDirectory()) semuaHtml(p, out);
+    else if (f.endsWith('.html')) out.push(p);
+  }
+  return out;
+}
+
+const CONTOH = ['', 'kbli', 'kbli/56101', 'kbli/56', 'panduan', 'panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap',
+  'alur-perizinan', 'alur-perizinan/kkpr', 'badan-usaha', 'peraturan', 'tentang'];
+
+describe.skipIf(!existsSync(DIST))('hasil build', () => {
+  it.each(CONTOH)('halaman /%s memenuhi aturan SEO dasar', (p) => {
+    const h = halaman(p);
+    expect(h.match(/<h1[\s>]/g)?.length, 'tepat satu h1').toBe(1);
+    const judul = /<title>([^<]+)<\/title>/.exec(h)?.[1] ?? '';
+    expect(judul.length).toBeGreaterThan(10);
+    expect(judul.length, judul).toBeLessThanOrEqual(75);
+    const desk = /<meta name="description" content="([^"]+)"/.exec(h)?.[1] ?? '';
+    expect(desk.length).toBeGreaterThan(50);
+    expect(h).toMatch(/<link rel="canonical" href="[^"]+\/"/);
+    expect(h).toContain('property="og:image"');
+    for (const m of h.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)) expect(() => JSON.parse(m[1])).not.toThrow();
+  });
+
+  it('halaman KBLI dan panduan punya JSON-LD breadcrumb', () => {
+    for (const p of ['kbli/56101', 'panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap', 'alur-perizinan/kkpr'])
+      expect(halaman(p)).toContain('"BreadcrumbList"');
+    expect(halaman('')).toContain('"WebSite"');
+  });
+
+  it('tanpa atribut style, blok <style>, atau penanda TODO di semua halaman', () => {
+    const salah: string[] = [];
+    for (const f of semuaHtml()) {
+      const h = readFileSync(f, 'utf8');
+      if (/<style[\s>]|\sstyle="|TODO-KONFIRMASI/.test(h)) salah.push(f.slice(DIST.length));
+    }
+    expect(salah).toEqual([]);
+  });
+
+  it('robots.txt, llms.txt, sitemap, dan manifest tersedia', () => {
+    for (const f of ['robots.txt', 'llms.txt', 'llms-full.txt', 'sitemap-index.xml', 'manifest.webmanifest', 'og-default.png'])
+      expect(existsSync(join(DIST, f)), f).toBe(true);
+    expect(readFileSync(join(DIST, 'llms.txt'), 'utf8')).toContain('/panduan/56101-');
+  });
+});

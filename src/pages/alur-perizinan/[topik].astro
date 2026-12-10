@@ -1,7 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import DaftarButir from '../../components/DaftarButir.astro';
+import Bagian from '../../components/Bagian.astro';
 import PeraturanItem from '../../components/PeraturanItem.astro';
+import { getSiteUrl } from '../../lib/site';
+import { breadcrumbJsonLd, halamanJsonLd } from '../../lib/jsonld';
 import { persyaratanDasar, sumberDasar, wajibPeraturan, type Topik } from '../../lib/dasar';
 
 export function getStaticPaths() {
@@ -12,8 +15,17 @@ const d = persyaratanDasar();
 const pp = sumberDasar();
 const lain = d.topik.filter((x) => x.slug !== t.slug);
 const terkait = [pp, ...t.terkait.map(wajibPeraturan)];
+const site = getSiteUrl();
+const jsonld = [
+  breadcrumbJsonLd(site, [
+    { name: 'Beranda', path: '/' },
+    { name: 'Alur perizinan', path: '/alur-perizinan/' },
+    { name: t.judul, path: `/alur-perizinan/${t.slug}/` },
+  ]),
+  halamanJsonLd(site, { judul: t.judul, deskripsi: t.pengantar, path: `/alur-perizinan/${t.slug}/`, sumber: terkait.map((p) => p.url) }),
+];
 ---
-<Base title={t.judul} description={`${t.pengantar} Ringkasan dari ${pp.singkat}, dengan rujukan pasal.`}>
+<Base jsonld={jsonld} title={t.judul} description={`${t.pengantar} Ringkasan dari ${pp.singkat}, dengan rujukan pasal.`}>
   <div class="border-b border-garis bg-putih">
     <div class="wadah py-12 sm:py-16">
       <p class="text-sm text-tinta-3"><a class="tautan" href="/alur-perizinan/">Alur perizinan</a> / Persyaratan dasar</p>
@@ -22,12 +34,11 @@ const terkait = [pp, ...t.terkait.map(wajibPeraturan)];
     </div>
   </div>
   <div class="wadah grid gap-14 py-14 lg:grid-cols-[1.3fr_0.7fr]">
-    <div class="space-y-10">
+    <div class="space-y-6">
       {t.bagian.map((b, i) => (
-        <section aria-labelledby={`h-${i}`}>
-          <h2 id={`h-${i}`} class="text-xl font-bold">{b.judul}</h2>
+        <Bagian id={`bagian-${i + 1}`} judul={b.judul}>
           <DaftarButir butir={b.butir} peraturan={d.peraturan} />
-        </section>
+        </Bagian>
       ))}
       <p class="text-sm text-tinta-3">
         Ringkasan ini disusun dari teks {pp.jenis} Nomor {pp.no} Tahun {pp.thn} dan menyebut pasalnya di setiap butir.
@@ -35,18 +46,16 @@ const terkait = [pp, ...t.terkait.map(wajibPeraturan)];
         Dibaca {new Date(d.dibaca).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}.
       </p>
     </div>
-    <aside class="space-y-8">
-      <section aria-labelledby="h-hukum">
-        <h2 id="h-hukum" class="text-lg font-bold">Peraturan</h2>
-        <ul class="mt-1 divide-y divide-garis">{terkait.map((p) => <PeraturanItem p={p} />)}</ul>
-      </section>
-      <nav aria-labelledby="h-lain">
-        <h2 id="h-lain" class="text-lg font-bold">Persyaratan dasar lainnya</h2>
-        <ul class="mt-3 space-y-2">
-          {lain.map((x) => <li><a class="tautan" href={`/alur-perizinan/${x.slug}/`}>{x.singkat}</a></li>)}
-          <li><a class="tautan" href="/badan-usaha/">Jenis badan usaha</a></li>
+    <aside class="space-y-6">
+      <Bagian id="peraturan" judul="Peraturan" polos>
+        <ul class="divide-y divide-garis px-5 sm:px-6">{terkait.map((p) => <PeraturanItem p={p} />)}</ul>
+      </Bagian>
+      <Bagian id="lainnya" judul="Persyaratan dasar lainnya">
+        <ul class="space-y-2">
+          {lain.map((x) => <li><a class="tautan" href={`/alur-perizinan/${x.slug}/`}>Rincian {x.singkat}</a></li>)}
+          <li><a class="tautan" href="/badan-usaha/">Jenis pelaku usaha dan badan usaha</a></li>
         </ul>
-      </nav>
+      </Bagian>
     </aside>
   </div>
 </Base>

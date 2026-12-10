@@ -43,7 +43,7 @@ function pasang(wadah: HTMLElement) {
     daftar.replaceChildren(
       ...hasil.map(([kode, judul, rl, sin], i) => {
         const li = document.createElement('li');
-        li.id = `hasil-${i}`;
+        li.id = `${daftar.id}-${i}`;
         li.setAttribute('role', 'option');
         li.setAttribute('aria-selected', 'false');
         const a = document.createElement('a');

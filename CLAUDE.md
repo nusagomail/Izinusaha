@@ -79,8 +79,23 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Daftar dan tampilan peraturan | `src/pages/peraturan.astro`, `src/components/PeraturanItem.astro`, `src/lib/peraturan.ts` |
 | Tampilan teks persyaratan/kewajiban | `src/components/TeksOss.astro` |
 | Pencarian | `src/components/Cari.astro`, `src/scripts/cari.ts`, indeks `src/pages/cari.json.ts` |
+| Menu dan pencarian di header (panel Cari dan Menu di ponsel) | `src/components/Header.astro`, `src/scripts/header.ts` |
+| Kartu bagian halaman (kepala berwarna + isi) | `src/components/Bagian.astro` |
+| SEO dan GEO: meta, og/twitter, JSON-LD | `src/layouts/Base.astro` (prop `jsonld`), `src/lib/jsonld.ts` |
+| robots.txt, llms.txt, llms-full.txt, manifest, sitemap | `src/lib/robots.ts`, `src/lib/llms.ts`, `src/pages/*.ts`, `astro.config.mjs` (lastmod) |
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
+
+Tata letak dan SEO:
+- Mayoritas pengguna membuka dari ponsel. Header ponsel selalu menampilkan tombol Cari dan Menu; semua menu ada di
+  panel Menu. Periksa setiap perubahan tampilan di lebar 390 px: tanpa geser horizontal.
+- Halaman KBLI mendahulukan isi KBLI itu (risiko, cakupan, persyaratan dan kewajiban, penanaman modal, PB UMKU); alur
+  umum dan dasar hukum di bawahnya. Setiap bagian halaman memakai kartu `Bagian` agar batasnya jelas.
+- Setiap halaman: satu `h1`, judul maksimal 75 karakter, deskripsi, canonical, og:image (`public/og-default.png`).
+  Halaman KBLI, panduan, alur, dan badan usaha mengirim JSON-LD BreadcrumbList; beranda WebSite dan Organization.
+- Bot AI (GPTBot, ClaudeBot, PerplexityBot, dll.) diizinkan di situs produksi; situs pratinjau `Disallow: /`.
+- Ikon dan gambar share (`public/og-default.png`, `icon-*.png`, `apple-touch-icon.png`) dibuat sekali dan disimpan di repo.
+- `npm run test:dist` memeriksa hasil build (SEO dasar, JSON-LD valid, tanpa `style` inline); jalankan setelah build.
 
 ```bash
 npm run data     # olah data mentah OSS -> data/olahan dan data/teks
@@ -88,6 +103,7 @@ npm run peraturan  # ambil ulang data peraturan dari JDIH Setneg
 npm run dev      # http://localhost:4321
 npm test         # tes unit
 npm run build    # astro check + tes unit + build
+npm run test:dist  # periksa hasil build di dist/
 ```
 
 - HTML dari OSS selalu lewat `saringHtml()` sebelum ditampilkan.

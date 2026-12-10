@@ -4,6 +4,9 @@ import Cari from '../components/Cari.astro';
 import AlurDasar from '../components/AlurDasar.astro';
 import { semuaKbli, kbli } from '../lib/data';
 import { RISIKO, URUT_RISIKO } from '../lib/risiko';
+import { getSiteUrl } from '../lib/site';
+import { orgJsonLd, websiteJsonLd } from '../lib/jsonld';
+const site = getSiteUrl();
 
 const jumlahKelompok = semuaKbli().filter((k) => k.tingkat === 'kelompok').length;
 const contoh = ['56101', '10761', '47243'].map((k) => kbli(k)).filter((k) => k !== undefined);
@@ -15,11 +18,12 @@ const arti: Record<string, string> = {
 };
 ---
 <Base
+  jsonld={[websiteJsonLd(site), orgJsonLd(site)]}
   title="izinusaha: persyaratan izin usaha per KBLI 2025, diringkas dari OSS"
   description="Cari KBLI usaha Anda dan lihat tingkat risiko, perizinan, persyaratan, dan kewajibannya per skala usaha. Diringkas dari data OSS."
 >
   <section class="border-b border-garis bg-putih">
-    <div class="wadah grid gap-12 py-16 sm:py-24 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+    <div class="wadah grid gap-12 py-10 sm:py-24 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
       <div>
         <h1 class="max-w-2xl text-4xl font-extrabold leading-[1.08] tracking-tight text-balance sm:text-6xl">Izin apa yang dibutuhkan usaha Anda?</h1>
         <p class="mt-5 max-w-xl text-lg text-tinta-2">

@@ -9,11 +9,16 @@ interface Props {
   title: string;
   description: string;
   noindex?: boolean;
+  /** Data terstruktur schema.org untuk halaman ini. */
+  jsonld?: object[];
 }
-const { title, description, noindex } = Astro.props;
+const { title, description, noindex, jsonld = [] } = Astro.props;
 const site = getSiteUrl();
 const canonical = new URL(Astro.url.pathname, site).href;
 const judul = Astro.url.pathname === '/' ? title : `${title} | izinusaha`;
+const gambar = new URL('/og-default.png', site).href;
+// `<` di-escape agar teks data tidak bisa menutup tag script.
+const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
 ---
 <!doctype html>
 <html lang="id">
@@ -30,7 +35,19 @@ const judul = Astro.url.pathname === '/' ? title : `${title} | izinusaha`;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="izinusaha" />
+    <meta property="og:image" content={gambar} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="izinusaha: syarat izin usaha per KBLI 2025, mudah dipahami" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={judul} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={gambar} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    {ld.map((j) => <script type="application/ld+json" set:html={j} />)}
     <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
     <slot name="head" />
   </head>
