@@ -9,6 +9,7 @@ import Uraian from '../../components/Uraian.astro';
 import AlurDasar from '../../components/AlurDasar.astro';
 import PeraturanItem from '../../components/PeraturanItem.astro';
 import Bagian from '../../components/Bagian.astro';
+import Koreksi from '../../components/Koreksi.astro';
 import { getSiteUrl } from '../../lib/site';
 import { breadcrumbJsonLd, halamanJsonLd } from '../../lib/jsonld';
 import { disebut, perPeran, tanggalCek, untukSektor, type Peraturan } from '../../lib/peraturan';
@@ -266,6 +267,7 @@ const bagian = [
           </ul>
         </Bagian>
       )}
+      <Koreksi subjek={`Koreksi KBLI ${k.kode}`} />
     </div>
 
     <aside class="hidden lg:block">

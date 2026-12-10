@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Pasal from '../components/Pasal.astro';
 import Bagian from '../components/Bagian.astro';
+import Koreksi from '../components/Koreksi.astro';
 import PeraturanItem from '../components/PeraturanItem.astro';
 import { badanUsaha } from '../lib/dasar';
 import { untukAlur } from '../lib/peraturan';
@@ -47,6 +48,7 @@ const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, 
         </Bagian>
       ))}
       <p class="text-sm text-tinta-3">Ringkasan ini disusun dari teks peraturannya. Yang berlaku adalah teks peraturan; baca dan unduh di sumber resminya.</p>
+      <Koreksi subjek="Koreksi jenis badan usaha" />
     </div>
     <aside>
       <Bagian id="peraturan" judul="Peraturan" polos>

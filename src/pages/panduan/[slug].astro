@@ -6,6 +6,7 @@ import Base from '../../layouts/Base.astro';
 import TeksOss from '../../components/TeksOss.astro';
 import RisikoChip from '../../components/RisikoChip.astro';
 import Pasal from '../../components/Pasal.astro';
+import Koreksi from '../../components/Koreksi.astro';
 import PeraturanItem from '../../components/PeraturanItem.astro';
 import { panduan, persyaratanDasar } from '../../lib/dasar';
 import { peraturan, untukSektor, type Peraturan } from '../../lib/peraturan';
@@ -297,6 +298,7 @@ const nomor = (id: string) => langkah.findIndex((l) => l.id === id) + 1;
           <a class="tautan" href={k.sumber.url} rel="noopener">ketentuan KBLI {k.kode} di OSS</a>. Pasal dibaca pada {new Date(d.dibaca).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}.
         </p>
       </section>
+      <Koreksi subjek={`Koreksi panduan KBLI ${k.kode}`} />
     </div>
   </div>
 </Base>

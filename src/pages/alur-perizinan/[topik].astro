@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import DaftarButir from '../../components/DaftarButir.astro';
 import Bagian from '../../components/Bagian.astro';
+import Koreksi from '../../components/Koreksi.astro';
 import PeraturanItem from '../../components/PeraturanItem.astro';
 import { getSiteUrl } from '../../lib/site';
 import { breadcrumbJsonLd, halamanJsonLd } from '../../lib/jsonld';
@@ -45,6 +46,7 @@ const jsonld = [
         Yang berlaku adalah teks peraturannya; baca dan unduh di sumber resminya. Hari dalam peraturan ini berarti hari kerja (Pasal 1 angka 26).
         Dibaca {new Date(d.dibaca).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}.
       </p>
+      <Koreksi subjek={`Koreksi ${t.singkat}`} />
     </div>
     <aside class="space-y-6">
       <Bagian id="peraturan" judul="Peraturan" polos>

@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import Bagian from '../components/Bagian.astro';
+import { EMAIL, mailto } from '../lib/kontak';
+import { getSiteUrl } from '../lib/site';
+import { breadcrumbJsonLd } from '../lib/jsonld';
+const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, { name: 'Kontak: saran, kritik, dan koreksi', path: '/kontak/' }])];
+const jenis = [
+  { subjek: 'Koreksi isi izinusaha', judul: 'Koreksi isi', teks: 'Ringkasan, persyaratan, atau rujukan pasal yang keliru atau sudah tidak berlaku.' },
+  { subjek: 'Tinjauan ahli izinusaha', judul: 'Tinjauan ahli', teks: 'Anda konsultan perizinan, notaris, atau ahli hukum dan bersedia meninjau isi untuk bidang tertentu.' },
+  { subjek: 'Saran dan kritik izinusaha', judul: 'Saran dan kritik', teks: 'Jenis usaha yang sulit dicari, bagian yang membingungkan, atau fitur yang Anda butuhkan.' },
+];
+---
+<Base jsonld={jsonld} title="Kontak: saran, kritik, dan koreksi" description="Kirim saran, kritik, atau koreksi isi izinusaha lewat email. Masukan pelaku usaha, konsultan perizinan, dan ahli hukum dipakai untuk memperbaiki ringkasan perizinan per KBLI.">
+  <div class="border-b border-garis bg-putih">
+    <div class="wadah py-12 sm:py-16">
+      <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Saran, kritik, dan koreksi</h1>
+      <p class="mt-3 max-w-2xl text-tinta-2">
+        Ringkasan di situs ini disusun dari OSS dan teks peraturan, lalu diperiksa dengan bantuan AI, belum oleh ahli
+        hukum. Masukan Anda membantu memperbaikinya. Kirim lewat email ke <a class="tautan" href={mailto('Masukan untuk izinusaha')}>{EMAIL}</a>.
+      </p>
+    </div>
+  </div>
+  <div class="wadah grid max-w-4xl gap-6 py-10 sm:py-14">
+    <Bagian id="jenis" judul="Pilih jenis masukan" ket="Subjek email terisi otomatis sesuai pilihan Anda." polos>
+      <ul class="divide-y divide-garis">
+        {jenis.map((j) => (
+          <li>
+            <a href={mailto(j.subjek)} class="group flex items-center gap-4 px-5 py-4 hover:bg-utama-muda sm:px-6">
+              <span class="min-w-0 flex-1">
+                <span class="block font-semibold group-hover:underline">{j.judul}</span>
+                <span class="block text-sm text-tinta-2">{j.teks}</span>
+              </span>
+              <svg aria-hidden="true" viewBox="0 0 20 20" class="size-5 shrink-0 text-tinta-3"><path fill="currentColor" d="M7.3 4.3a1 1 0 0 1 1.4 0l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 1 1-1.4-1.4L11.6 10 7.3 5.7a1 1 0 0 1 0-1.4Z"/></svg>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </Bagian>
+    <Bagian id="isi" judul="Agar koreksi mudah diperiksa">
+      <ul class="list-disc space-y-2 pl-5 text-tinta-2">
+        <li>Sebutkan alamat halaman atau kode KBLI-nya. Tombol "Kirim koreksi lewat email" di halaman KBLI dan panduan sudah mengisinya.</li>
+        <li>Tulis bagian yang keliru dan yang seharusnya.</li>
+        <li>Sertakan sumbernya: pasal peraturan, halaman OSS, atau dokumen resmi lain.</li>
+      </ul>
+      <p class="mt-4 text-sm text-tinta-3">
+        Ketentuan yang berlaku tetap yang tercantum di OSS dan teks peraturan. Situs ini bukan situs pemerintah.
+      </p>
+    </Bagian>
+  </div>
+</Base>
