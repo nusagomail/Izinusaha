@@ -29,5 +29,6 @@ export default defineConfig({
         return t ? { ...item, lastmod: new Date(t).toISOString() } : item;
       },
     }), izinusahaHeaders()],
-  vite: { plugins: [tailwindcss()] },
+  // Aset kecil (mis. font cyrillic-ext 1,7 KB) tidak di-inline sebagai data: URI, karena CSP font-src hanya 'self'.
+  vite: { plugins: [tailwindcss()], build: { assetsInlineLimit: 0 } },
 });
