@@ -123,7 +123,12 @@ Tata letak dan SEO:
   dan petak lahan bergaris putus-putus sebagai motif bersama. Warna token `pasir`, `langit`, `air`, `daun`, `atap` hanya
   untuk ilustrasi; warna risiko tidak dipakai sebagai hiasan. Ilustrasi selalu `aria-hidden`.
 - Bot AI (GPTBot, ClaudeBot, PerplexityBot, dll.) diizinkan di situs produksi; situs pratinjau `Disallow: /`.
-- Ikon dan gambar share (`public/og-default.png`, `icon-*.png`, `apple-touch-icon.png`) dibuat sekali dan disimpan di repo.
+- Logo (keputusan pemilik, 2026-12-10): lencana teal berisi dokumen izin dengan cap resmi bergerigi bercentang, warna token
+  situs saja (`utama`, `utama-gelap`, `pasir`, `pasir-tua`), tanpa warna risiko. Ditolak pemilik: batang naik (seperti situs
+  analitik), penanda lokasi (seperti tanda peta), toko bercentang. Bentuknya ada di `src/components/Logo.astro` dan
+  `public/favicon.svg`; ubah keduanya bersamaan.
+- Ikon dan gambar share (`public/og-default.png`, `icon-*.png`, `icon-maskable-512.png`, `apple-touch-icon.png`) dibuat dari
+  `public/favicon.svg` dengan `node scripts/buat_ikon.cjs` setelah `npm run build`, lalu disimpan di repo.
 - `npm run test:dist` memeriksa hasil build (SEO dasar, JSON-LD valid, tanpa `style` inline); jalankan setelah build.
 
 ```bash
@@ -233,12 +238,7 @@ npm run test:dist  # periksa hasil build di dist/
 
 Kerjakan dari sini bila sesi baru. Hapus butir dari daftar ini setelah selesai, lalu catat keputusannya di bagian yang sesuai.
 
-1. **Logo baru.** Logo sekarang (`src/components/Logo.astro`: empat batang naik berwarna risiko) menurut pemilik terlihat
-   seperti situs analitik. Buat tanda baru yang mencerminkan izin usaha (mis. petak lahan, penanda lokasi, dokumen bercap),
-   tidak memakai warna risiko. Ganti juga `public/favicon.svg`, `public/icon-192.png`, `public/icon-512.png`,
-   `public/apple-touch-icon.png`, dan `public/og-default.png` (belum ada skrip pembuatnya; buat skrip agar bisa diulang).
-   Periksa ukuran kecil (favicon 16–32 px) dan header ponsel.
-2. **Ilustrasi bergerak.** Ilustrasi di `src/components/ilustrasi/` sudah disukai isinya, tetapi terlalu datar. Pemilik
+1. **Ilustrasi bergerak.** Ilustrasi di `src/components/ilustrasi/` sudah disukai isinya, tetapi terlalu datar. Pemilik
    ingin seperti motion graphic yang hidup langsung di halaman (bukan video MP4 yang diputar manual). Arah: tambah
    kedalaman (bayangan, gradasi halus, lapisan depan/belakang) dan gerak SVG yang berjalan sendiri: pin memantul, bendera
    berkibar, air dan awan bergeser, cap centang muncul, jalan tahap terisi bertahap. Batasan:

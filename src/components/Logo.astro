@@ -1,14 +1,17 @@
 ---
-// Tanda: empat batang naik dengan warna spektrum risiko, dari rendah ke tinggi.
+// Tanda izinusaha: lencana teal berisi dokumen izin dengan cap resmi bergerigi bercentang (izin usaha adalah dokumen yang disahkan).
+// Bentuk yang sama dipakai public/favicon.svg dan ikon PNG (scripts/buat_ikon.cjs); ubah keduanya bersamaan.
 interface Props { class?: string }
 const { class: kelas = '' } = Astro.props;
 ---
-<span class={`inline-flex items-center gap-2 font-bold tracking-tight text-tinta ${kelas}`}>
-  <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
-    <rect x="1" y="13" width="4" height="8" rx="1.5" class="fill-risiko-r" />
-    <rect x="6.5" y="9" width="4" height="12" rx="1.5" class="fill-risiko-mr" />
-    <rect x="12" y="5" width="4" height="16" rx="1.5" class="fill-risiko-mt" />
-    <rect x="17.5" y="1" width="4" height="20" rx="1.5" class="fill-risiko-t" />
+<span class={`inline-flex items-center gap-2 font-extrabold tracking-tight text-tinta ${kelas}`}>
+  <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" class="shrink-0">
+    <rect width="32" height="32" rx="8" class="fill-utama" />
+    <path class="fill-putih" d="M7.5 4.5h12l5 5V25a1.5 1.5 0 0 1-1.5 1.5H7.5A1.5 1.5 0 0 1 6 25V6a1.5 1.5 0 0 1 1.5-1.5Z" />
+    <path class="fill-pasir-tua" d="M19.5 4.5v3.5a1.5 1.5 0 0 0 1.5 1.5h3.5z" />
+    <path class="fill-none stroke-pasir-tua" stroke-width="1.8" stroke-linecap="round" d="M10 11h6M10 15h9" />
+    <path class="fill-pasir stroke-utama-gelap" stroke-width="1.4" stroke-linejoin="round" d="M21.50 14.90L23.13 16.41L25.30 15.92L25.95 18.05L28.08 18.70L27.59 20.87L29.10 22.50L27.59 24.13L28.08 26.30L25.95 26.95L25.30 29.08L23.13 28.59L21.50 30.10L19.87 28.59L17.70 29.08L17.05 26.95L14.92 26.30L15.41 24.13L13.90 22.50L15.41 20.87L14.92 18.70L17.05 18.05L17.70 15.92L19.87 16.41Z" />
+    <path class="fill-none stroke-utama-gelap" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="m18.5 22.6 2.1 2.1 4-4.2" />
   </svg>
-  <span class="text-[1.15rem]">izinusaha</span>
+  <span class="text-[1.2rem]">izinusaha</span>
 </span>
