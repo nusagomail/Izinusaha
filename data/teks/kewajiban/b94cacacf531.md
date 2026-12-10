@@ -1,7 +1,7 @@
 ---
 id: b94cacacf531
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Pengusahaan lahan paling lambat 2 (dua) tahun setelah pemberian status hak atas 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Usahakan lahan** paling lambat 2 tahun setelah hak atas tanah diberikan.

@@ -1,7 +1,7 @@
 ---
 id: 6d29d9af9fec
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Advokat yang bekerja pada Kantor Advokat wajib mendapatkan Surat Keputusan Penga
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Advokat** yang bekerja di kantor advokat wajib punya SK Pengangkatan Advokat dari Organisasi Advokat. Salinannya disampaikan ke Mahkamah Agung dan Kementerian Hukum dan HAM. Advokat berkegiatan sesuai peraturan yang berlaku.

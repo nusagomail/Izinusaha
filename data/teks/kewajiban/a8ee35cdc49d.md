@@ -1,7 +1,7 @@
 ---
 id: a8ee35cdc49d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Menggunakan sarana dan prasarana yang memenuhi persyaratan SNI/Persyaratan Tekni
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sarana dan prasarana memenuhi SNI** atau persyaratan teknis minimal.

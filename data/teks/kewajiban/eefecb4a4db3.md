@@ -1,7 +1,7 @@
 ---
 id: eefecb4a4db3
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Memiliki surat Penetapan Kode Perusahaan/ Nomor Identifikasi Kendaraan (NIK) dar
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat penetapan kode perusahaan / Nomor Identifikasi Kendaraan (NIK)** dari instansi yang membidangi industri.

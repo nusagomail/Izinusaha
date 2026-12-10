@@ -1,7 +1,7 @@
 ---
 id: 04a4a8fdff2b
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,9 @@ Menyerahkan laporan kinerja keuangan yang telah diaudit oleh kantor akuntan publ
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Laporan keuangan tahunan yang diaudit** kantor akuntan publik terdaftar, disampaikan kepada Menteri paling lambat akhir April tahun berikutnya. Isinya paling sedikit:
 
+- neraca;
+- laporan laba rugi;
+- arus kas;
+- rincian biaya.

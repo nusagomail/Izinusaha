@@ -1,7 +1,7 @@
 ---
 id: ca6a4c8fc4ce
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Mencantumkan nomor Perizinan Berusaha P4 di tempat yang mudah terlihat pada loka
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Pasang nomor perizinan berusaha P4** di tempat yang mudah terlihat di lokasi usaha, dan di setiap publikasi (media cetak, elektronik, dan lainnya).

@@ -1,7 +1,7 @@
 ---
 id: e16c1d1fcb4a
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Memenuhi kewajiban pembayaran Biaya Hak Penyelenggaraan Telekomunikasi sesuai de
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bayar BHP telekomunikasi** (biaya hak penyelenggaraan), sesuai peraturan yang berlaku.

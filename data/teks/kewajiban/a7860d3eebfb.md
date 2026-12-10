@@ -1,7 +1,7 @@
 ---
 id: a7860d3eebfb
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Menentukan besaran/ nilai komisi sesuai ketentuan peraturan perundang undangan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Tetapkan besaran komisi** sesuai peraturan yang berlaku.

@@ -1,7 +1,7 @@
 ---
 id: dcc55a9ff6cc
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 4
@@ -12,4 +12,4 @@ Menyampaikan laporan penyelenggaraan jasa telekomunikasi sesuai dengan ketentuan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan penyelenggaraan telekomunikasi**, sesuai peraturan yang berlaku.
