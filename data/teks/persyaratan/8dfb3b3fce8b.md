@@ -1,7 +1,7 @@
 ---
 id: 8dfb3b3fce8b
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Bersedia berintegrasi dengan sistem informasi ketenagakerjaan dari Kementerian b
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan bersedia terhubung dengan sistem informasi ketenagakerjaan Kementerian.**

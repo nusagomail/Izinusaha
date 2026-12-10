@@ -1,7 +1,7 @@
 ---
 id: 93bdcc6ff3be
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Neraca awal perseroan terbatas yang telah diaudit oleh Akuntan Publik dengan Mod
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Neraca awal PT yang diaudit akuntan publik**, dengan modal disetor Bursa Berjangka paling sedikit Rp100.000.000.000,00 (seratus miliar rupiah).

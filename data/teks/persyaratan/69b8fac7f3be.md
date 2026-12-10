@@ -1,7 +1,7 @@
 ---
 id: 69b8fac7f3be
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Data Standar dan Mutu (spesifikasi) Bahan Bakar Nabati (Biofuel) yang akan dinia
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Data standar dan mutu (spesifikasi) biofuel** yang akan dijual.

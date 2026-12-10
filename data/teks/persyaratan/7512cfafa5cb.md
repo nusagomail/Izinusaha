@@ -1,7 +1,7 @@
 ---
 id: 7512cfafa5cb
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ fotokopi ijazah pendidikan formal terakhir minimal Diploma III (D-III) dan/atau 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Fotokopi ijazah terakhir minimal Diploma III (D-III)** dan/atau surat keabsahan ijazah dari kementerian pendidikan tinggi.

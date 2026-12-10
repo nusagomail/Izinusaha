@@ -1,7 +1,7 @@
 ---
 id: 7dcababac50e
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Pengesahan rencana usaha penyediaan tenaga listrik oleh Menteri atau Gubernur se
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Pengesahan rencana usaha penyediaan tenaga listrik** oleh Menteri atau Gubernur sesuai kewenangan.

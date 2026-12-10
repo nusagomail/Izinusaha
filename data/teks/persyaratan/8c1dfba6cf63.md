@@ -1,7 +1,7 @@
 ---
 id: 8c1dfba6cf63
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Berita Acara Pemeriksaan Sarana dan Prasarana Fisik
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Berita acara pemeriksaan sarana dan prasarana fisik.**

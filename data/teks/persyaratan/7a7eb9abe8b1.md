@@ -1,7 +1,7 @@
 ---
 id: 7a7eb9abe8b1
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Standar Penetapan Kemampuan Sertifikasi Badan Usaha Jasa Konstruksi/ Lisensi Lem
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Lisensi Lembaga Sertifikasi Badan Usaha Jasa Konstruksi.**

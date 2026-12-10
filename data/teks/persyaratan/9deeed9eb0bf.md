@@ -1,7 +1,7 @@
 ---
 id: 9deeed9eb0bf
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Laporan Keuangan 3 tahun terakhir yang telah diaudit oleh KAP terdaftar;
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan keuangan 3 tahun terakhir** yang diaudit KAP terdaftar.

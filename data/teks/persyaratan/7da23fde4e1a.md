@@ -1,7 +1,7 @@
 ---
 id: 7da23fde4e1a
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,8 @@ Memiliki dokumen berupa: d. Spesifikasi mesin dan/atau daftar peralatan e. Foto 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dokumen mesin dan peralatan:**
 
+- spesifikasi mesin dan/atau daftar peralatan;
+- foto mesin/peralatan;
+- perjanjian jual beli/sewa yang membuktikan Anda menguasai (memiliki/menyewa) mesin untuk menghasilkan produk industri alat kesehatan, beserta peralatan uji kualitas produk,, dan bahwa kapasitas produksi terpasang sesuai data usaha.

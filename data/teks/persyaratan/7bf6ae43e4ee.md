@@ -1,7 +1,7 @@
 ---
 id: 7bf6ae43e4ee
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Keterangan mengenai Sistem (Server (lokasi, pemilik), Topologi Infrastruktur, Bu
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Keterangan sistem:** server (lokasi dan pemilik), topologi infrastruktur, Business Continuity Plan (BCP), Disaster Recovery Center (DRC), proses bisnis, dan hal lain terkait sistem perdagangan komoditi.

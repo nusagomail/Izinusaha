@@ -1,7 +1,7 @@
 ---
 id: 7f1da6f0cab9
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi /Sertifikat Badan Usaha 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat Badan Usaha (SBU) jasa konstruksi, subklasifikasi BS010**, sebagai bukti kemampuan badan usaha jasa konstruksi.

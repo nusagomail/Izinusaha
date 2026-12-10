@@ -1,7 +1,7 @@
 ---
 id: 9b7cbbc9ed47
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki perjanjian kerja sama dengan pengguna tenaga kerja atau perjanjian keag
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Perjanjian kerja sama dengan pengguna tenaga kerja**, atau perjanjian keagenan dengan prinsipal.

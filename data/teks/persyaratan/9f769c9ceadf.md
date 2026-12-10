@@ -1,7 +1,7 @@
 ---
 id: 9f769c9ceadf
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,6 @@ Apabila Pelaku Usaha menggunakan standar kompetensi khusus maka Pelaku Usaha waj
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Bila memakai standar kompetensi khusus:** lampirkan bukti registrasinya (Dokumen Registrasi SKK) dari Kementerian Ketenagakerjaan.
 
+**KTP/paspor dan CV penanggung jawab LPK.**

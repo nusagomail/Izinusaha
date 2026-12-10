@@ -1,7 +1,7 @@
 ---
 id: 7eedad72f2d0
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,10 @@ Teknis a. Ruang Kantor b. Ruang Belajar c. Alat Peraga Peralatan Penanggulangan 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Persyaratan teknis:**
 
+- a. ruang kantor;
+- b. ruang belajar;
+- c. alat peraga penanggulangan pencemaran: oil boom, skimmer, sorbent, storage tank, dan dispersant;
+- d. tenaga pengajar bersertifikat IMO Level 1, Level 2, dan Level 3;
+- e. materi dan jam pelajaran (kurikulum/silabus).
