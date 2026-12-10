@@ -1,7 +1,7 @@
 ---
 id: fda0dadd0b45
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Sertifikat Penerapan PMMT/ HACCP sepanjang untuk tujuan ekspor
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat Penerapan PMMT/HACCP**, bila untuk ekspor.

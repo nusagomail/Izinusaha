@@ -1,7 +1,7 @@
 ---
 id: 2bf3ff0ada1c
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Apabila melintasi Wilayah Kerja maksimal 30% dari seluruh luasan area, panjang l
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Bila survei melintasi Wilayah Kerja** (maksimal 30% dari luas area, panjang lintasan, atau jumlah titik), lampirkan:
 
+- a. surat tidak keberatan dari kontraktor pemilik Wilayah Kerja;
+- b. dokumen/peta yang menunjukkan bagian survei di Wilayah Kerja tersebut.

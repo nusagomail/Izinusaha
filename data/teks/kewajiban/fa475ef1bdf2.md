@@ -1,7 +1,7 @@
 ---
 id: fa475ef1bdf2
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Mematuhi ketentuan peraturan perundang-undangan, baik secara nasional maupun int
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Patuhi peraturan nasional dan internasional.**

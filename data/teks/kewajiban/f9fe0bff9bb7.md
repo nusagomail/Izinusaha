@@ -1,7 +1,7 @@
 ---
 id: f9fe0bff9bb7
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Bukti untuk produksi benih atau untuk peredaran benih
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bukti untuk produksi atau peredaran benih.**

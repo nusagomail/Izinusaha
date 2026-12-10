@@ -1,7 +1,7 @@
 ---
 id: fb6eefefea38
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan laporan realisasi pengembangan pembangunan unit usaha peternakan ke
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan realisasi pengembangan unit usaha peternakan** ke instansi berwenang.

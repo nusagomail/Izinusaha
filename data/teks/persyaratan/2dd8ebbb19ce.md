@@ -1,7 +1,7 @@
 ---
 id: 2dd8ebbb19ce
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Dokumen laporan keuangan Perusahaan 1 (satu) tahun terakhir dan telah diaudit ol
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan keuangan 1 tahun terakhir**, diaudit akuntan publik terdaftar di Kementerian Keuangan dengan opini Wajar Tanpa Pengecualian (WTP).

@@ -1,7 +1,7 @@
 ---
 id: 30cfc1fd5e2f
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Daftar dosen dan tenaga kependidikan serta kualifikasinya dan status kewarganega
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Daftar dosen dan tenaga kependidikan**, beserta kualifikasi dan kewarganegaraannya.

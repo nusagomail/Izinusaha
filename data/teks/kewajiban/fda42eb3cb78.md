@@ -1,7 +1,7 @@
 ---
 id: fda42eb3cb78
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memenuhi kewajiban standar usaha pembersihan dan pencucian sarang burung walet
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Jalankan standar usaha pembersihan dan pencucian sarang burung walet.**

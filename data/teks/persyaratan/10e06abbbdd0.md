@@ -1,7 +1,7 @@
 ---
 id: 10e06abbbdd0
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Izin untuk usaha koperasi simpan pinjam sekunder
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Izin usaha koperasi simpan pinjam sekunder.**

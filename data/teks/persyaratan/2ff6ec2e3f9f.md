@@ -1,7 +1,7 @@
 ---
 id: 2ff6ec2e3f9f
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Sumber perolehan bahan baku/Bahan Bakar Nabati (Biofuel) yang diusahakan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sumber bahan baku biofuel** yang diusahakan.
