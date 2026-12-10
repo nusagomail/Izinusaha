@@ -75,6 +75,11 @@
   .sederhana li { @apply my-1; }
   .sederhana p { @apply my-2; }
   .sederhana strong { @apply font-semibold; }
+
+  /* Istilah yang bisa diketuk (src/scripts/istilah.ts) dan kotak penjelasannya (popover). */
+  .istilah { @apply cursor-help text-inherit underline decoration-utama/60 decoration-dotted decoration-2 underline-offset-4 hover:decoration-utama hover:text-utama-gelap; }
+  .kotak-istilah { @apply fixed inset-x-3 top-auto bottom-3 m-0 max-h-[70vh] w-auto overflow-y-auto rounded-xl border border-garis bg-putih p-4 text-left text-tinta shadow-xl sm:right-auto sm:bottom-auto sm:w-96 sm:max-w-[calc(100vw-1.5rem)]; }
+  .kotak-istilah::backdrop { @apply bg-tinta/10 sm:bg-transparent; }
 }
 
 /*

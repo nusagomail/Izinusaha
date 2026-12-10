@@ -1,0 +1,64 @@
+---
+// Daftar istilah perizinan berusaha: definisi singkat dari pasal peraturannya. Istilah yang sama muncul sebagai kotak
+// penjelasan saat diketuk di halaman lain (src/scripts/istilah.ts).
+import Ilustrasi from '../components/ilustrasi/Ilustrasi.astro';
+import Base from '../layouts/Base.astro';
+import Pasal from '../components/Pasal.astro';
+import Bagian from '../components/Bagian.astro';
+import Koreksi from '../components/Koreksi.astro';
+import { daftarIstilah } from '../lib/istilah';
+import { getSiteUrl } from '../lib/site';
+import { breadcrumbJsonLd } from '../lib/jsonld';
+
+const urut = daftarIstilah.slice().sort((a, b) => a.istilah.localeCompare(b.istilah, 'id'));
+const huruf = [...new Set(urut.map((x) => x.istilah[0].toUpperCase()))];
+const site = getSiteUrl();
+const jsonld = [
+  breadcrumbJsonLd(site, [{ name: 'Beranda', path: '/' }, { name: 'Istilah perizinan berusaha', path: '/istilah/' }]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    name: 'Istilah perizinan berusaha',
+    url: new URL('/istilah/', site).href,
+    hasDefinedTerm: urut.map((x) => ({
+      '@type': 'DefinedTerm',
+      name: x.istilah,
+      ...(x.kepanjangan ? { alternateName: x.kepanjangan } : {}),
+      description: x.teks,
+      url: new URL(`/istilah/#${x.id}`, site).href,
+    })),
+  },
+];
+---
+<Base jsonld={jsonld} title="Istilah perizinan berusaha: KKPR, PKKPR, NIB, PBG, SLF" description="Arti singkat istilah perizinan berusaha seperti KKPR, PKKPR, KKPRL, persetujuan lingkungan, Amdal, UKL-UPL, SPPL, PBG, SLF, NIB, dan sertifikat standar, dengan pasal peraturannya.">
+  <div class="border-b border-garis bg-putih">
+    <div class="wadah py-12 sm:py-16 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:grid-cols-[minmax(0,1fr)_21rem]">
+      <div>
+        <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Istilah perizinan berusaha</h1>
+        <p class="mt-3 max-w-2xl text-tinta-2">Arti singkat istilah yang sering muncul saat mengurus izin usaha, disusun dari pasal peraturannya. Di halaman lain, istilah bergaris bawah titik-titik bisa diketuk untuk melihat artinya.</p>
+      </div>
+      <Ilustrasi nama="peraturan" class="max-w-[15rem] md:max-w-none" />
+    </div>
+  </div>
+  <div class="wadah max-w-4xl space-y-6 py-10 sm:py-14">
+    <nav aria-label="Huruf awal" class="flex flex-wrap gap-2">
+      {huruf.map((h) => <a href={`#huruf-${h.toLowerCase()}`} class="rounded-full bg-putih px-3.5 py-1.5 text-sm ring-1 ring-garis hover:ring-utama">{h}</a>)}
+    </nav>
+    {huruf.map((h) => (
+      <Bagian id={`huruf-${h.toLowerCase()}`} judul={h}>
+        <dl class="divide-y divide-garis">
+          {urut.filter((x) => x.istilah[0].toUpperCase() === h).map((x) => (
+            <div id={x.id} class="scroll-mt-32 py-4 first:pt-0 last:pb-0 lg:scroll-mt-24">
+              <dt class="font-bold">{x.istilah}{x.kepanjangan && <span class="font-normal text-tinta-2"> · {x.kepanjangan}</span>}</dt>
+              <dd class="mt-1 text-tinta-2">{x.teks}</dd>
+              <dd class="mt-1 text-sm text-tinta-3">{x.dasar.map((d, i) => <>{i > 0 && '; '}<Pasal peraturan={d.peraturan} pasal={d.pasal} /></>)}</dd>
+              {x.tautan && <dd class="mt-1 text-sm"><a class="tautan" href={x.tautan.href}>{x.tautan.label}</a></dd>}
+            </div>
+          ))}
+        </dl>
+      </Bagian>
+    ))}
+    <p class="text-sm text-tinta-3">Arti di halaman ini diringkas dari teks peraturannya. Yang berlaku adalah teks peraturan; baca dan unduh di sumber resminya lewat tautan pasal.</p>
+    <Koreksi subjek="Koreksi istilah perizinan" />
+  </div>
+</Base>

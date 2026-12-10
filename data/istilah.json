@@ -1,0 +1,241 @@
+{
+  "_catatan": "Kamus istilah perizinan (/istilah/ dan kotak penjelasan saat istilah diketuk). Setiap definisi disusun dari pasal definisi peraturannya (teks resmi yang diunduh dari JDIH Setneg), tanpa menambah syarat, angka, atau klaim. 'sebutan': bentuk yang dikenali di teks; yang semuanya huruf kapital dicocokkan persis, selain itu tanpa membedakan huruf besar-kecil. 'tandai': false bila istilahnya terlalu sering muncul untuk ditandai di setiap halaman (tetap tampil di /istilah/).",
+  "dibaca": "2026-12-10",
+  "istilah": [
+    {
+      "id": "kkpr",
+      "istilah": "KKPR",
+      "kepanjangan": "Kesesuaian Kegiatan Pemanfaatan Ruang",
+      "sebutan": ["KKPR", "kesesuaian kegiatan pemanfaatan ruang"],
+      "teks": "Kesesuaian antara rencana kegiatan pemanfaatan ruang dengan rencana tata ruang. Untuk lokasi usaha di darat, KKPR berupa konfirmasi KKPR atau persetujuan KKPR.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 27 dan Pasal 15 ayat (2)" }],
+      "tautan": { "href": "/alur-perizinan/kkpr/", "label": "Rincian KKPR darat" }
+    },
+    {
+      "id": "konfirmasi-kkpr",
+      "istilah": "Konfirmasi KKPR (KKKPR)",
+      "kepanjangan": "Konfirmasi Kesesuaian Kegiatan Pemanfaatan Ruang",
+      "sebutan": ["konfirmasi KKPR", "KKKPR", "konfirmasi kesesuaian kegiatan pemanfaatan ruang"],
+      "teks": "Dokumen yang menyatakan kesesuaian antara rencana kegiatan pemanfaatan ruang dengan RDTR. Diberikan untuk lokasi yang RDTR-nya sudah terintegrasi dengan Sistem OSS; persetujuan atau penolakannya dilakukan otomatis.",
+      "dasar": [{ "peraturan": "pp-21-2021", "pasal": "Pasal 1 angka 18" }, { "peraturan": "pp-28-2025", "pasal": "Pasal 17" }],
+      "tautan": { "href": "/alur-perizinan/kkpr/", "label": "Rincian KKPR darat" }
+    },
+    {
+      "id": "pkkpr",
+      "istilah": "Persetujuan KKPR (PKKPR)",
+      "kepanjangan": "Persetujuan Kesesuaian Kegiatan Pemanfaatan Ruang",
+      "sebutan": ["persetujuan KKPR", "PKKPR", "persetujuan kesesuaian kegiatan pemanfaatan ruang"],
+      "teks": "Dokumen yang menyatakan kesesuaian antara rencana kegiatan pemanfaatan ruang dengan rencana tata ruang selain RDTR. Diberikan bila RDTR belum tersedia, dengan tahapan pendaftaran, pemeriksaan dokumen, penilaian dokumen, lalu penerbitan.",
+      "dasar": [{ "peraturan": "pp-21-2021", "pasal": "Pasal 1 angka 19" }, { "peraturan": "pp-28-2025", "pasal": "Pasal 18" }],
+      "tautan": { "href": "/alur-perizinan/kkpr/", "label": "Rincian KKPR darat" }
+    },
+    {
+      "id": "rtr",
+      "istilah": "RTR",
+      "kepanjangan": "Rencana Tata Ruang",
+      "sebutan": ["RTR", "rencana tata ruang"],
+      "teks": "Hasil perencanaan tata ruang.",
+      "dasar": [{ "peraturan": "pp-21-2021", "pasal": "Pasal 1 angka 5" }]
+    },
+    {
+      "id": "rdtr",
+      "istilah": "RDTR",
+      "kepanjangan": "Rencana Detail Tata Ruang",
+      "sebutan": ["RDTR", "rencana detail tata ruang"],
+      "teks": "Rencana secara terperinci tentang tata ruang wilayah kabupaten/kota yang dilengkapi dengan peraturan zonasi kabupaten/kota.",
+      "dasar": [{ "peraturan": "pp-21-2021", "pasal": "Pasal 1 angka 6" }]
+    },
+    {
+      "id": "kkprl",
+      "istilah": "KKPRL",
+      "kepanjangan": "Kesesuaian Kegiatan Pemanfaatan Ruang Laut",
+      "sebutan": ["KKPRL", "kesesuaian kegiatan pemanfaatan ruang laut"],
+      "teks": "Kesesuaian antara rencana kegiatan pemanfaatan ruang dengan rencana tata ruang, untuk lokasi usaha yang berada di laut.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 28" }],
+      "tautan": { "href": "/alur-perizinan/kkprl/", "label": "Rincian KKPRL" }
+    },
+    {
+      "id": "ppkh",
+      "istilah": "PPKH",
+      "kepanjangan": "Persetujuan Penggunaan Kawasan Hutan",
+      "sebutan": ["PPKH", "persetujuan penggunaan kawasan hutan"],
+      "teks": "Persetujuan untuk kegiatan usaha di luar sektor kehutanan yang berada di dalam kawasan hutan produksi atau kawasan hutan lindung.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 38 ayat (1)" }],
+      "tautan": { "href": "/alur-perizinan/kawasan-hutan/", "label": "Rincian usaha di kawasan hutan" }
+    },
+    {
+      "id": "persetujuan-lingkungan",
+      "istilah": "Persetujuan lingkungan",
+      "sebutan": ["persetujuan lingkungan"],
+      "teks": "Keputusan kelayakan lingkungan hidup (untuk usaha yang wajib Amdal) atau pernyataan kesanggupan pengelolaan lingkungan hidup (untuk usaha yang wajib UKL-UPL) yang telah mendapat persetujuan Pemerintah Pusat atau Pemerintah Daerah.",
+      "dasar": [{ "peraturan": "pp-22-2021", "pasal": "Pasal 1 angka 4, 7, dan 8" }],
+      "tautan": { "href": "/alur-perizinan/lingkungan/", "label": "Rincian persetujuan lingkungan" }
+    },
+    {
+      "id": "amdal",
+      "istilah": "Amdal",
+      "kepanjangan": "Analisis Mengenai Dampak Lingkungan Hidup",
+      "sebutan": ["Amdal", "analisis mengenai dampak lingkungan hidup"],
+      "teks": "Kajian dampak penting pada lingkungan hidup dari suatu usaha dan/atau kegiatan yang direncanakan, sebagai prasyarat pengambilan keputusan tentang penyelenggaraan usaha dan/atau kegiatan itu.",
+      "dasar": [{ "peraturan": "pp-22-2021", "pasal": "Pasal 1 angka 5" }],
+      "tautan": { "href": "/alur-perizinan/lingkungan/", "label": "Rincian persetujuan lingkungan" }
+    },
+    {
+      "id": "ukl-upl",
+      "istilah": "UKL-UPL",
+      "kepanjangan": "Upaya Pengelolaan Lingkungan Hidup dan Upaya Pemantauan Lingkungan Hidup",
+      "sebutan": ["UKL-UPL"],
+      "teks": "Rangkaian proses pengelolaan dan pemantauan lingkungan hidup yang dituangkan dalam bentuk standar, sebagai prasyarat pengambilan keputusan.",
+      "dasar": [{ "peraturan": "pp-22-2021", "pasal": "Pasal 1 angka 6" }],
+      "tautan": { "href": "/alur-perizinan/lingkungan/", "label": "Rincian persetujuan lingkungan" }
+    },
+    {
+      "id": "sppl",
+      "istilah": "SPPL",
+      "kepanjangan": "Surat Pernyataan Kesanggupan Pengelolaan dan Pemantauan Lingkungan Hidup",
+      "sebutan": ["SPPL"],
+      "teks": "Pernyataan kesanggupan dari penanggung jawab usaha untuk mengelola dan memantau dampak lingkungan hidup dari usahanya, bagi usaha yang tidak wajib Amdal atau UKL-UPL.",
+      "dasar": [{ "peraturan": "pp-22-2021", "pasal": "Pasal 1 angka 9" }],
+      "tautan": { "href": "/alur-perizinan/lingkungan/", "label": "Rincian persetujuan lingkungan" }
+    },
+    {
+      "id": "pbg",
+      "istilah": "PBG",
+      "kepanjangan": "Persetujuan Bangunan Gedung",
+      "sebutan": ["PBG", "persetujuan bangunan gedung"],
+      "teks": "Perizinan yang diberikan kepada pemilik bangunan gedung untuk membangun baru, mengubah, memperluas, mengurangi, dan/atau merawat bangunan gedung sesuai standar teknis bangunan gedung.",
+      "dasar": [{ "peraturan": "pp-16-2021", "pasal": "Pasal 1 angka 17" }],
+      "tautan": { "href": "/alur-perizinan/pbg-slf/", "label": "Rincian PBG dan SLF" }
+    },
+    {
+      "id": "slf",
+      "istilah": "SLF",
+      "kepanjangan": "Sertifikat Laik Fungsi Bangunan Gedung",
+      "sebutan": ["SLF", "sertifikat laik fungsi"],
+      "teks": "Sertifikat dari Pemerintah Daerah yang menyatakan kelaikan fungsi bangunan gedung sebelum bangunan itu dapat dimanfaatkan.",
+      "dasar": [{ "peraturan": "pp-16-2021", "pasal": "Pasal 1 angka 18" }],
+      "tautan": { "href": "/alur-perizinan/pbg-slf/", "label": "Rincian PBG dan SLF" }
+    },
+    {
+      "id": "nib",
+      "istilah": "NIB",
+      "kepanjangan": "Nomor Induk Berusaha",
+      "sebutan": ["NIB", "nomor induk berusaha"],
+      "teks": "Bukti registrasi/pendaftaran pelaku usaha untuk melakukan kegiatan usaha, sekaligus identitas pelaku usaha dalam menjalankan usahanya.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 12" }]
+    },
+    {
+      "id": "sertifikat-standar",
+      "istilah": "Sertifikat Standar",
+      "sebutan": ["sertifikat standar"],
+      "teks": "Pernyataan dan/atau bukti pemenuhan standar pelaksanaan kegiatan usaha.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 13" }]
+    },
+    {
+      "id": "izin",
+      "istilah": "Izin",
+      "sebutan": ["izin"],
+      "tandai": false,
+      "teks": "Persetujuan Pemerintah Pusat atau Pemerintah Daerah untuk pelaksanaan kegiatan usaha, yang wajib dipenuhi pelaku usaha sebelum menjalankan usahanya.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 14" }]
+    },
+    {
+      "id": "pb",
+      "istilah": "Perizinan berusaha (PB)",
+      "sebutan": ["perizinan berusaha"],
+      "tandai": false,
+      "teks": "Legalitas yang diberikan kepada pelaku usaha untuk memulai dan menjalankan usaha dan/atau kegiatannya.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 3" }]
+    },
+    {
+      "id": "pb-umku",
+      "istilah": "PB UMKU",
+      "kepanjangan": "Perizinan Berusaha untuk Menunjang Kegiatan Usaha",
+      "sebutan": ["PB UMKU", "perizinan berusaha untuk menunjang kegiatan usaha"],
+      "teks": "Legalitas yang diberikan kepada pelaku usaha untuk menunjang kegiatan usaha.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 4" }]
+    },
+    {
+      "id": "pbbr",
+      "istilah": "PBBR",
+      "kepanjangan": "Perizinan Berusaha Berbasis Risiko",
+      "sebutan": ["PBBR", "perizinan berusaha berbasis risiko"],
+      "teks": "Perizinan berusaha yang menggunakan pendekatan berbasis risiko, yang diperoleh dari hasil analisis risiko setiap kegiatan usaha.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 1" }],
+      "tautan": { "href": "/alur-perizinan/", "label": "Alur perizinan berbasis risiko" }
+    },
+    {
+      "id": "risiko",
+      "istilah": "Risiko",
+      "sebutan": ["risiko"],
+      "tandai": false,
+      "teks": "Potensi terjadinya cedera atau kerugian dari suatu bahaya, atau kombinasi kemungkinan dan akibat bahaya.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 2" }]
+    },
+    {
+      "id": "pelaku-usaha",
+      "istilah": "Pelaku usaha",
+      "sebutan": ["pelaku usaha"],
+      "tandai": false,
+      "teks": "Orang perseorangan atau badan usaha yang melakukan usaha dan/atau kegiatan pada bidang tertentu.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 11" }],
+      "tautan": { "href": "/badan-usaha/", "label": "Jenis pelaku usaha dan badan usaha" }
+    },
+    {
+      "id": "kbli",
+      "istilah": "KBLI",
+      "kepanjangan": "Klasifikasi Baku Lapangan Usaha Indonesia",
+      "sebutan": ["KBLI"],
+      "tandai": false,
+      "teks": "Kode klasifikasi yang diatur oleh lembaga pemerintah nonkementerian yang melaksanakan tugas pemerintahan di bidang statistik.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 20" }],
+      "tautan": { "href": "/kbli/", "label": "Daftar KBLI 2025" }
+    },
+    {
+      "id": "oss",
+      "istilah": "Sistem OSS",
+      "kepanjangan": "Sistem Perizinan Berusaha Terintegrasi Secara Elektronik (Online Single Submission)",
+      "sebutan": ["sistem OSS"],
+      "tandai": false,
+      "teks": "Sistem elektronik terintegrasi yang dikelola dan diselenggarakan oleh Lembaga OSS untuk penyelenggaraan perizinan berusaha berbasis risiko.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 21" }]
+    },
+    {
+      "id": "dpmptsp",
+      "istilah": "DPMPTSP",
+      "kepanjangan": "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu",
+      "sebutan": ["DPMPTSP", "dinas penanaman modal dan pelayanan terpadu satu pintu"],
+      "teks": "Organisasi perangkat daerah pemerintah provinsi atau kabupaten/kota yang bertugas menyelenggarakan urusan pemerintahan daerah di bidang penanaman modal.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 25" }]
+    },
+    {
+      "id": "hari",
+      "istilah": "Hari (dalam PP 28/2025)",
+      "sebutan": ["hari kerja"],
+      "tandai": false,
+      "teks": "Hari kerja sesuai dengan yang ditetapkan oleh Pemerintah Pusat. Jangka waktu dalam PP 28/2025 dihitung dalam hari kerja, kecuali pasalnya menyebut lain.",
+      "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 1 angka 26" }]
+    },
+    {
+      "id": "usaha-mikro",
+      "istilah": "Usaha mikro",
+      "sebutan": ["usaha mikro"],
+      "teks": "Untuk pendirian atau pendaftaran usaha: modal usaha sampai Rp1 miliar, tidak termasuk tanah dan bangunan tempat usaha. Untuk kemudahan, pelindungan, dan pemberdayaan UMKM dipakai juga kriteria hasil penjualan tahunan sampai Rp2 miliar.",
+      "dasar": [{ "peraturan": "pp-7-2021", "pasal": "Pasal 35 ayat (2) sampai (5)" }]
+    },
+    {
+      "id": "usaha-kecil",
+      "istilah": "Usaha kecil",
+      "sebutan": ["usaha kecil"],
+      "teks": "Untuk pendirian atau pendaftaran usaha: modal usaha lebih dari Rp1 miliar sampai Rp5 miliar, tidak termasuk tanah dan bangunan tempat usaha. Untuk kemudahan, pelindungan, dan pemberdayaan UMKM dipakai juga kriteria hasil penjualan tahunan lebih dari Rp2 miliar sampai Rp15 miliar.",
+      "dasar": [{ "peraturan": "pp-7-2021", "pasal": "Pasal 35 ayat (2) sampai (5)" }]
+    },
+    {
+      "id": "usaha-menengah",
+      "istilah": "Usaha menengah",
+      "sebutan": ["usaha menengah"],
+      "teks": "Untuk pendirian atau pendaftaran usaha: modal usaha lebih dari Rp5 miliar sampai Rp10 miliar, tidak termasuk tanah dan bangunan tempat usaha. Untuk kemudahan, pelindungan, dan pemberdayaan UMKM dipakai juga kriteria hasil penjualan tahunan lebih dari Rp15 miliar sampai Rp50 miliar.",
+      "dasar": [{ "peraturan": "pp-7-2021", "pasal": "Pasal 35 ayat (2) sampai (5)" }]
+    }
+  ]
+}
