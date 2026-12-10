@@ -1,7 +1,7 @@
 ---
 id: b4da27d6ee8a
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki dokumen perencanaan tata letak Fasilitas pabrik/ plant layout facilitie
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dokumen tata letak pabrik (plant layout)** yang menunjukkan ada ruang produksi khusus dan ruang quality control.

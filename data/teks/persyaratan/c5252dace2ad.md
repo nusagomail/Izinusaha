@@ -1,7 +1,7 @@
 ---
 id: c5252dace2ad
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,9 @@ Hasil verifikasi lapangan yang mencakup: a. Kondisi jalan yang memiliki paling s
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Hasil verifikasi lapangan:**
 
+- a. jalan paling sedikit 2 lajur per arah (jalan kabupaten/kota) atau 2 lajur (jalan desa);
+- b. rambu, marka, dan informasi fasilitas pejalan kaki;
+- c. penerangan jalan yang cukup;
+- d. petugas parkir yang kompeten.

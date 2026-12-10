@@ -1,7 +1,7 @@
 ---
 id: abd6b40ca34b
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Program dekomisioning pertambangan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Program dekomisioning pertambangan.**

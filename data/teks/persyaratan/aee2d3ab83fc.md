@@ -1,7 +1,7 @@
 ---
 id: aee2d3ab83fc
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Laporan keuangan 1 (satu) tahun terakhir yang telah diaudit instansi yang berwen
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan keuangan 1 tahun terakhir** yang diaudit instansi berwenang atau KAP, kecuali badan hukum yang baru berdiri kurang dari 1 tahun.

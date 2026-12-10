@@ -1,7 +1,7 @@
 ---
 id: bec7eff55daa
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki rencana kerja dan anggaran penyelenggaraan pos untuk layanan pos univer
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rencana kerja dan anggaran layanan pos universal** paling singkat 5 tahun.

@@ -1,7 +1,7 @@
 ---
 id: aa5ee40d1cb5
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Daftar pengurus (calon komisaris dan direksi), Pemegang Saham/pengendali, dengan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Daftar calon komisaris, direksi, dan pemegang saham/pengendali**, dengan CV dan SKCK/SKKB, serta permohonan penilaian kepatutan dan kelayakan (Peraturan Kepala Bappebti 96/Bappebti/Per/06/2012).

@@ -1,7 +1,7 @@
 ---
 id: cc7cf5ae1e84
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat pernyataan memiliki instalasi pembuangan limbah atau bekerjasama dengan Le
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan punya instalasi pembuangan limbah**, atau bekerja sama dengan lembaga lain.

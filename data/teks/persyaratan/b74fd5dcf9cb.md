@@ -1,7 +1,7 @@
 ---
 id: b74fd5dcf9cb
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat pernyataan yang menyatakan telah memiliki sistem tanggap darurat yang dile
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan sudah punya sistem tanggap darurat**, lengkap dengan nama tenaga ahli kimia yang dibuktikan dengan ijazah dan/atau sertifikat bidang kimia yang masih berlaku.

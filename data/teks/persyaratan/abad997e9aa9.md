@@ -1,7 +1,7 @@
 ---
 id: abad997e9aa9
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Daftar jenis Alat Kesehatan yang akan didistribusikan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Daftar jenis alat kesehatan yang akan didistribusikan.**

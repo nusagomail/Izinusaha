@@ -1,7 +1,7 @@
 ---
 id: cdedd40ce6a3
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Dalam hal melakukan kegiatan penelitian dan pengembangan dengan zat radioaktif k
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bila litbang memakai zat radioaktif kategori I, II, dan III:** lampirkan jaminan finansial untuk pengelolaan limbah radioaktif.

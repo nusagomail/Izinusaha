@@ -1,7 +1,7 @@
 ---
 id: bb1086a7fdef
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Perjanjian kerja atau kontrak kerja tenaga ahli yang memiliki tanda lulus ujian 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Perjanjian/kontrak kerja tenaga ahli** yang lulus ujian profesi Wakil Penasihat Berjangka dan akan diusulkan menjadi Wakil Penasihat Berjangka.

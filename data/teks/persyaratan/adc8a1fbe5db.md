@@ -1,7 +1,7 @@
 ---
 id: adc8a1fbe5db
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Material Safety Data Sheet (MSDS)/ Lembar Data Keselamatan (LDK)
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Material Safety Data Sheet (MSDS)/Lembar Data Keselamatan (LDK).**

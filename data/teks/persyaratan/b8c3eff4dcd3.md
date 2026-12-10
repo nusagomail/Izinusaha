@@ -1,7 +1,7 @@
 ---
 id: b8c3eff4dcd3
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki sistem peralatan perangkat lunak dan keras serta sistem informasi dan k
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sistem perangkat keras/lunak dan informasi-komunikasi** yang terintegrasi dengan sistem informasi perhubungan laut.

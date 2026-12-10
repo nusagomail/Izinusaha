@@ -1,7 +1,7 @@
 ---
 id: ac960cba5fb8
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Dokumen pemberitahuan adanya risiko;
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dokumen pemberitahuan risiko.**

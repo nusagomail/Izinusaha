@@ -1,7 +1,7 @@
 ---
 id: aca2d5dd3af6
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Tanda Tangan Elektronik
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Tanda tangan elektronik.**

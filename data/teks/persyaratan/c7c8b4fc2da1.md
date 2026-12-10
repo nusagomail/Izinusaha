@@ -1,7 +1,7 @@
 ---
 id: c7c8b4fc2da1
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melampirkan surat pernyataan sebagai tenaga ahli dan tenaga teknis yang menyatak
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan tenaga ahli dan tenaga teknis** bahwa mereka bekerja penuh di perusahaan.

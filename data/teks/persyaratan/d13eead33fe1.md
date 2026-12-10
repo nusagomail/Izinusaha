@@ -1,7 +1,7 @@
 ---
 id: d13eead33fe1
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Sistem irigasi dan penyiraman, yang dibuktikan dengan foto berikut deng
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sistem irigasi dan penyiraman**, dibuktikan dengan foto dan desainnya.

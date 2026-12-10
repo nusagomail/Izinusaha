@@ -1,7 +1,7 @@
 ---
 id: a6d7fbc4afa9
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Data rencana distribusi/ penyaluran obat bahan alam, suplemen kesehatan, dan oba
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Data rencana distribusi** obat bahan alam, suplemen kesehatan, dan obat kuasi.

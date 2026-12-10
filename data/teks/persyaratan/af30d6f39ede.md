@@ -1,7 +1,7 @@
 ---
 id: af30d6f39ede
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki dokumen rencana penggunaan jenis, spesifikasi, jumlah, dan asal dari ba
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rencana kebutuhan produksi** untuk 1 siklus produksi atau paling lama 6 bulan ke depan: jenis, spesifikasi, jumlah, dan asal bahan baku, serta sumber dan besaran energi dan air baku.

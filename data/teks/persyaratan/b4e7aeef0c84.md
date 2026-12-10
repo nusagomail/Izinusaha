@@ -1,7 +1,7 @@
 ---
 id: b4e7aeef0c84
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ fotokopi Nomor Pokok Wajib Pajak (NPWP);
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Fotokopi NPWP.**

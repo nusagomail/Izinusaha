@@ -1,7 +1,7 @@
 ---
 id: aa7b92aea5d6
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki dokumen bagan alur bisnis proses pemberian jasa reparasi mesin
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bagan alur proses bisnis jasa reparasi mesin.**

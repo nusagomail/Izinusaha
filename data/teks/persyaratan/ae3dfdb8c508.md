@@ -1,7 +1,7 @@
 ---
 id: ae3dfdb8c508
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Prosedur Operasional Standar tentang : Keanggotaan Bursa, Operasional /
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**SOP** tentang keanggotaan bursa, pelaksanaan perdagangan, pencatatan/pelaporan transaksi, penyelesaian perselisihan, manajemen risiko, serta program anti pencucian uang, pencegahan pendanaan terorisme dan proliferasi senjata pemusnah massal (APU PPT).

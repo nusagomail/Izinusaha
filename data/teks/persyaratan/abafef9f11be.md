@@ -1,7 +1,7 @@
 ---
 id: abafef9f11be
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Surat Pernyataan Komitmen Pemenuhan Cara Pembuatan yang Baik (CPB) Alat
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan komitmen memenuhi CPB** untuk alat kesehatan/PKRT.

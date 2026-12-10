@@ -1,7 +1,7 @@
 ---
 id: b18df84abbb8
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki paling sedikit 5 (lima) kendaraan yang dibuktikan dengan salinan STNK, 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Paling sedikit 5 kendaraan**, dibuktikan dengan salinan STNK, SRUT (untuk kendaraan baru), bukti lulus uji berkala, foto kendaraan, dan GPS yang terpasang.

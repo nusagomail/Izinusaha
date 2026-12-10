@@ -1,7 +1,7 @@
 ---
 id: ca98fcfd04b1
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyiapkan dokumen sistem manajemen keselamatan (untuk Badan Hukum) atau surat p
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dokumen sistem manajemen keselamatan** (badan hukum), atau surat pernyataan sanggup menjalankan SMK (UMKM).

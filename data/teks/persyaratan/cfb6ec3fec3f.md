@@ -1,7 +1,7 @@
 ---
 id: cfb6ec3fec3f
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat keterangan memiliki atau menguasai sarana produksi benih atau peredaran be
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat keterangan punya/menguasai sarana produksi atau peredaran benih.**

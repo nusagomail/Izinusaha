@@ -1,7 +1,7 @@
 ---
 id: bc267bbfe8d7
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki sertifikat penyedia jasa bidang informasi geospasial terkait pelaksanaa
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat penyedia jasa informasi geospasial** untuk fotogrametri dan penginderaan jauh, dari Lembaga Penilaian Kesesuaian berdasarkan SNI ISO/IEC 17065.

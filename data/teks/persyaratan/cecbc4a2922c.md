@@ -1,7 +1,7 @@
 ---
 id: cecbc4a2922c
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Sumber pasokan mineral yang dibuktikan dengan salinan nota kesepahaman atau perj
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bukti sumber pasokan mineral:** nota kesepahaman atau perjanjian kerja sama pengangkutan dan penjualan yang masih berlaku dengan pemegang IUP, KK, IPR, atau Izin Pengangkutan dan Penjualan mineral.
