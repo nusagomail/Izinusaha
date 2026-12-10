@@ -1,7 +1,7 @@
 ---
 id: 2ead8ea7e01a
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menangani kebocoran pada saat operasi penyimpanan sesuai dengan ketentuan peratu
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Tangani kebocoran** saat operasi penyimpanan sesuai peraturan.

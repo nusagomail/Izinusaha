@@ -1,7 +1,7 @@
 ---
 id: 1ccaebc6856f
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Mempublikasikan inovasi dan pengembangan teknologi kepada publik melalui event, 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Publikasikan inovasi dan pengembangan teknologi** (lewat event, demo, dan cara lain yang bisa diakses publik), dengan memperhatikan privasi dan legalitas informasi.

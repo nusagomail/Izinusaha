@@ -1,7 +1,7 @@
 ---
 id: 1fa9bfbc7e4b
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,10 @@ Mengalokasikan anggaran untuk kegiatan:<br> <ol type="a"> <li>pemberdayaan masya
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Anggarkan dana untuk:**
 
+- a. pemberdayaan masyarakat sekitar areal usaha;
+- b. perlindungan dan pengamanan di dalam dan sekitar areal usaha;
+- c. pelestarian keanekaragaman hayati;
+- d. pengelolaan limbah;
+- e. kegiatan lain yang mendukung konservasi.

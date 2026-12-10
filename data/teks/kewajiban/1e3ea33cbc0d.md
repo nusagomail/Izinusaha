@@ -1,7 +1,7 @@
 ---
 id: 1e3ea33cbc0d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaksanakan ketentuan yang telah ditetapkan dalam standar usaha keagenan kapal
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Jalankan standar usaha keagenan kapal.**

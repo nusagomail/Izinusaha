@@ -1,7 +1,7 @@
 ---
 id: 16dcf9d8ffba
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memfasilitasi penyelenggaraan fungsi pemerintahan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Fasilitasi penyelenggaraan fungsi pemerintahan.**

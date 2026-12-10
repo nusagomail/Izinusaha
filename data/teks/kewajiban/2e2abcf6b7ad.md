@@ -1,7 +1,7 @@
 ---
 id: 2e2abcf6b7ad
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Dalam hal PB Operasi Reaktor Non Daya Kecil telah berakhir, pemegang PB wajib be
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Setelah izin operasi reaktor nondaya kecil berakhir:** Anda tetap bertanggung jawab atas pengelolaan reaktor nuklir, bahan nuklir, limbah radioaktif, dan pelaksanaan dekomisioning.

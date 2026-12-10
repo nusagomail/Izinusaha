@@ -1,7 +1,7 @@
 ---
 id: 25c7eaed6ebe
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki surat rekomendasi dari Dinas yang membidangi fungsi Peternakan dan Kese
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat rekomendasi** dari Dinas Peternakan dan Kesehatan Hewan atau Pejabat Otoritas Veteriner Kabupaten/Kota di lokasi usaha, paling lambat 3 bulan setelah perizinan berusaha terbit.

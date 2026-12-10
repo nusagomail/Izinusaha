@@ -1,7 +1,7 @@
 ---
 id: 29fb76bacef5
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Membayar PHUPSWA atau retribusi hasil Pengusahaan Sarana Jasa Lingkungan Wisata 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bayar PHUPSWA** atau retribusi hasil pengusahaan sarana jasa lingkungan wisata alam.

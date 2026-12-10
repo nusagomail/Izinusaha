@@ -1,7 +1,7 @@
 ---
 id: 0fca5aa3dd4d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menjamin muatan barang dan risiko pengangkutan barang khusus dalam melaksanakan 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Asuransikan muatan dan risiko pengangkutan barang khusus**, dibuktikan dengan polis asuransi.

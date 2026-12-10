@@ -1,7 +1,7 @@
 ---
 id: 2b4bfcf9bd29
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Setiap lokasi penyimpanan B3 wajib diberikan simbol dan label B3 sesuai dengan p
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Beri simbol dan label B3** di setiap lokasi penyimpanan B3.
