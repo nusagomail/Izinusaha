@@ -194,7 +194,7 @@ interface JawabanAi { teks: string | null; kode?: string; j?: Jawaban; rupiah?: 
 async function tanyaAi(t: string): Promise<HTMLElement | null> {
   if (aiMati) return null;
   const henti = new AbortController();
-  const waktu = setTimeout(() => henti.abort(), 20000);
+  const waktu = setTimeout(() => henti.abort(), 40000);
   try {
     const r = await fetch('/api/tanya', {
       method: 'POST', signal: henti.signal, headers: { 'Content-Type': 'application/json' },
@@ -229,7 +229,9 @@ async function kirim(teks: string, tampil = teks) {
   const t = teks.trim();
   if (!t) return;
   bubble('saya', tampil);
-  const tunggu = bubble('asisten', el('p', 'text-tinta-3', 'Menyusun jawaban…'));
+  const keterangan = el('p', 'text-tinta-3', 'Mencari KBLI yang sesuai…');
+  const tunggu = bubble('asisten', keterangan);
+  const lambat = setTimeout(() => { keterangan.textContent = 'Menyusun jawaban dari data situs… biasanya 10 sampai 20 detik.'; }, 4000);
   let awal: HTMLElement | null = null;
   try {
     awal = await tanyaAi(t);
@@ -237,6 +239,7 @@ async function kirim(teks: string, tampil = teks) {
   } catch {
     bubble('asisten', el('p', '', 'Jawaban gagal dimuat. Periksa koneksi lalu coba lagi.'));
   }
+  clearTimeout(lambat);
   tunggu.remove();
   gulir(awal); // jawaban AI dibaca dari atas, rincian data situs di bawahnya
   simpan();

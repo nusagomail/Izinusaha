@@ -139,7 +139,7 @@ async function tanya(req: Request, env: Env): Promise<Response> {
   let teks: string | null = null;
   let alasan: string | undefined;
   try {
-    const r = await jalankan(env, pesan, 450, 0.2);
+    const r = await jalankan(env, pesan, 400, 0.2);
     const isi = r.isi.replace(/\*\*/g, '').replace(/^#+\s*/gm, '').trim();
     neurons += r.neurons;
     const cek = periksaJawaban(isi, konteks, `${p.pesan} ${(p.riwayat ?? []).map((g) => g.teks).join(' ')}`);
