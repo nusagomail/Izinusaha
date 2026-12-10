@@ -31,7 +31,7 @@ for (const r of rl) for (const b of r.baris) for (const i of [...b.persyaratan, 
 const sudah = new Set<string>();
 const ambilBaru = (d: Peraturan[]) => d.filter((p) => !sudah.has(p.id) && sudah.add(p.id));
 const hukumDisebut = ambilBaru([...new Map([...idTeks].flatMap((id) => disebut(teks.get(id)?.asli ?? '')).map((p) => [p.id, p])).values()]);
-const hukumSektor = ambilBaru(untukSektor(k.sektor ?? []));
+const hukumSektor = ambilBaru(untukSektor(k.sektor ?? [], k.kode));
 const hukumPm = ambilBaru(ketentuan.length ? perPeran('penanaman-modal') : []);
 const hukumUmum = ambilBaru(perPeran('dasar'));
 const hukumAlur = ambilBaru(perPeran('alur'));

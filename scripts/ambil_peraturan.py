@@ -120,6 +120,7 @@ def ambil(entri: dict) -> dict:
         "peran": entri["peran"],
         "alur": entri.get("alur", []),
         "sektor": entri.get("sektor", []),
+        "kbli": entri.get("kbli", []),
         "catatan": entri["catatan"],
     }
 

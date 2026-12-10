@@ -1,5 +1,5 @@
 {
-  "_catatan": "Daftar kurasi peraturan yang ditautkan situs. Data resminya (judul, tanggal, status, relasi) diambil dari JDIH Setneg oleh scripts/ambil_peraturan.py ke data/peraturan.json. 'peran': dasar = berlaku untuk semua KBLI; alur = langkah alur perizinan; penanaman-modal = ketentuan penanaman modal; sektor = dipetakan ke nama sektor OSS; disebut-oss = hanya ditampilkan di halaman yang teks OSS-nya menyebut peraturan ini. 'catatan' ditulis manusia: hanya kaitan yang pasti, tanpa menafsirkan isi. Peraturan menteri (jns PERMEN) diambil dari JDIH kementeriannya lewat 'url'; 'dicabutOleh' diisi manusia hanya bila relasinya tercantum di halaman JDIH sumber.",
+  "_catatan": "Daftar kurasi peraturan yang ditautkan situs. Data resminya (judul, tanggal, status, relasi) diambil dari JDIH Setneg oleh scripts/ambil_peraturan.py ke data/peraturan.json. 'peran': dasar = berlaku untuk semua KBLI; alur = langkah alur perizinan; penanaman-modal = ketentuan penanaman modal; sektor = dipetakan ke nama sektor OSS; disebut-oss = hanya ditampilkan di halaman yang teks OSS-nya menyebut peraturan ini. 'catatan' ditulis manusia: hanya kaitan yang pasti, tanpa menafsirkan isi. Peraturan menteri (jns PERMEN) diambil dari JDIH kementeriannya lewat 'url'; 'dicabutOleh' diisi manusia hanya bila relasinya tercantum di halaman JDIH sumber. 'kbli' (opsional): peraturan sektor hanya ditampilkan di halaman KBLI dengan kode tersebut; pemetaannya harus didukung judul atau uraian KBLI.",
   "peraturan": [
     {
       "jns": "UU",
@@ -248,6 +248,167 @@
         "Badan Pengawas Tenaga Nuklir"
       ],
       "catatan": "Keselamatan radiasi pengion dan keamanan zat radioaktif."
+    },
+    {
+      "jns": "UU",
+      "no": "21",
+      "thn": "2011",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "catatan": "Undang-Undang tentang Otoritas Jasa Keuangan (OJK), lembaga yang mengatur dan mengawasi sektor jasa keuangan."
+    },
+    {
+      "jns": "UU",
+      "no": "4",
+      "thn": "2023",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "catatan": "Pengembangan dan penguatan sektor keuangan."
+    },
+    {
+      "jns": "UU",
+      "no": "7",
+      "thn": "1992",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "kbli": [
+        "64121",
+        "64123"
+      ],
+      "catatan": "Perbankan. Ditampilkan untuk KBLI perbankan konvensional."
+    },
+    {
+      "jns": "UU",
+      "no": "10",
+      "thn": "1998",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "kbli": [
+        "64121",
+        "64123"
+      ],
+      "catatan": "Perubahan UU 7/1992 tentang Perbankan. Ditampilkan untuk KBLI perbankan konvensional."
+    },
+    {
+      "jns": "UU",
+      "no": "21",
+      "thn": "2008",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "kbli": [
+        "64122",
+        "64124"
+      ],
+      "catatan": "Perbankan syariah. Ditampilkan untuk KBLI perbankan syariah."
+    },
+    {
+      "jns": "UU",
+      "no": "40",
+      "thn": "2014",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "kbli": [
+        "65111",
+        "65112",
+        "65121",
+        "65122",
+        "65201",
+        "65202",
+        "66212",
+        "66221",
+        "66222",
+        "66223"
+      ],
+      "catatan": "Perasuransian. Ditampilkan untuk KBLI asuransi, reasuransi, dan penunjang asuransi."
+    },
+    {
+      "jns": "UU",
+      "no": "1",
+      "thn": "2016",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "kbli": [
+        "65131",
+        "65132",
+        "65203",
+        "65204",
+        "66225",
+        "66226"
+      ],
+      "catatan": "Penjaminan. Ditampilkan untuk KBLI penjaminan, penjaminan ulang, dan broker penjaminan."
+    },
+    {
+      "jns": "UU",
+      "no": "11",
+      "thn": "1992",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "kbli": [
+        "65301",
+        "65302",
+        "65303",
+        "65304"
+      ],
+      "catatan": "Dana pensiun. Ditampilkan untuk KBLI dana pensiun."
+    },
+    {
+      "jns": "UU",
+      "no": "8",
+      "thn": "1995",
+      "peran": "sektor",
+      "sektor": [
+        "Otoritas Jasa Keuangan"
+      ],
+      "kbli": [
+        "66111",
+        "66121",
+        "66126",
+        "66133",
+        "66151",
+        "66191",
+        "66193",
+        "66194",
+        "66196",
+        "66301",
+        "66302"
+      ],
+      "catatan": "Pasar modal. Ditampilkan untuk KBLI yang kegiatannya berkaitan dengan efek."
+    },
+    {
+      "jns": "UU",
+      "no": "10",
+      "thn": "2009",
+      "peran": "sektor",
+      "sektor": [
+        "Pariwisata"
+      ],
+      "catatan": "Kepariwisataan."
+    },
+    {
+      "jns": "UU",
+      "no": "18",
+      "thn": "2025",
+      "peran": "sektor",
+      "sektor": [
+        "Pariwisata"
+      ],
+      "catatan": "Perubahan ketiga UU 10/2009 tentang Kepariwisataan."
     },
     {
       "jns": "PERMEN",

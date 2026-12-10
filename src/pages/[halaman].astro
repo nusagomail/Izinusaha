@@ -1,5 +1,5 @@
 ---
-// Halaman tinjauan draf penyederhanaan: hanya dibuat di situs pratinjau (localhost, *.workers.dev),
+// Halaman tinjauan draf ringkasan: hanya dibuat di situs pratinjau (localhost, *.workers.dev),
 // tidak pernah di situs produksi.
 import Base from '../layouts/Base.astro';
 import { semuaKbli, semuaTeks } from '../lib/data';
@@ -24,11 +24,11 @@ const draf = [...teks.values()]
   .sort((a, b) => b.kode.length - a.kode.length);
 const ditinjau = [...teks.values()].filter((t) => t.status === 'ditinjau').length;
 ---
-<Base title="Tinjauan draf penyederhanaan" description="Daftar draf penyederhanaan teks OSS yang menunggu tinjauan." noindex>
+<Base title="Tinjauan draf ringkasan" description="Daftar draf ringkasan teks OSS yang menunggu tinjauan." noindex>
   <div class="wadah py-12">
-    <h1 class="text-3xl font-extrabold tracking-tight">Tinjauan draf penyederhanaan</h1>
+    <h1 class="text-3xl font-extrabold tracking-tight">Tinjauan draf ringkasan</h1>
     <p class="mt-3 max-w-3xl text-tinta-2">
-      {draf.length} draf menunggu tinjauan, {ditinjau} sudah ditinjau. Bandingkan versi sederhana dengan teks asli OSS.
+      {draf.length} draf menunggu tinjauan, {ditinjau} sudah ditinjau. Bandingkan ringkasan dengan teks asli OSS.
       Bila sudah sesuai, ubah di berkasnya <code>status: draf</code> menjadi <code>status: ditinjau</code>, lalu isi{' '}
       <code>ditinjau_oleh</code> dan <code>ditinjau_tanggal</code> (format 2026-12-31). Halaman ini tidak ada di situs produksi.
     </p>
@@ -41,7 +41,7 @@ const ditinjau = [...teks.values()].filter((t) => t.status === 'ditinjau').lengt
           </p>
           <div class="mt-4 grid gap-6 md:grid-cols-2">
             <div>
-              <h2 class="text-sm font-semibold text-tinta-2">Versi sederhana (draf)</h2>
+              <h2 class="text-sm font-semibold text-tinta-2">Ringkasan (draf)</h2>
               <div class="sederhana mt-2" set:html={t.sederhana} />
             </div>
             <div>

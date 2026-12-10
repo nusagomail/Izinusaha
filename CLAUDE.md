@@ -17,7 +17,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
   - Pemenuhan persyaratan berbeda per KBLI. Bagian ini yang paling banyak ditanyakan pelaku usaha.
 - Halaman KBLI memakai URL pendek `/kbli/<kode>/`. Semua ruang lingkup dan skala ditampilkan sekaligus, dengan
   tabel ringkasan di atasnya.
-- Yang disederhanakan lebih dulu adalah persyaratan (dan kewajiban). Uraian KBLI tampil apa adanya.
+- Yang diringkas lebih dulu adalah persyaratan (dan kewajiban). Uraian KBLI tampil apa adanya.
 
 ## Data
 
@@ -27,7 +27,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 | `data/persyaratan/<kode>.json` | Data mentah OSS per kelompok (5 digit) | `scripts/ambil_persyaratan.py` |
 | `data/pb-umku/<id>.json` | Data mentah PB UMKU, dipakai bersama oleh banyak KBLI | `scripts/ambil_persyaratan.py` |
 | `data/olahan/kbli.json` | Model data situs (ruang lingkup → skala → risiko → persyaratan/kewajiban) | `scripts/olah_data.py` |
-| `data/teks/<jenis>/<id>.md` | Pustaka teks unik: teks asli OSS + versi sederhana | `scripts/olah_data.py` + manusia |
+| `data/teks/<jenis>/<id>.md` | Pustaka teks unik: teks asli OSS + ringkasan | `scripts/olah_data.py` + manusia |
 | `data/peraturan-daftar.json` | Daftar kurasi peraturan (UU, PP, Perpres) dan kaitannya: dasar, alur, sektor | manusia |
 | `data/peraturan.json` | Data resmi peraturan dari JDIH Setneg: judul, tanggal, tautan, relasi dicabut/diubah | `scripts/ambil_peraturan.py` |
 
@@ -80,6 +80,9 @@ npm run build    # astro check + tes unit + build
   dan LHK tidak bisa diakses dari server pengambil; jangan menambah Permen dari sana tanpa verifikasi di sumbernya.
 - Relasi dicabut untuk Permen (`dicabutOleh`) hanya diisi bila tercantum di halaman JDIH sumber. Relasi yang janggal
   (mis. Permen ESDM 7/2026 tercatat "mencabut PP 5/2021") tidak dimuat.
+- Field opsional `kbli` di daftar membatasi peraturan sektor ke KBLI tertentu (mis. UU Perbankan hanya untuk bank,
+  UU Perasuransian hanya untuk asuransi). Pemetaan harus didukung judul/uraian KBLI; yang tidak pasti tidak dipetakan.
+- Sektor OJK memakai UU OJK dan UU P2SK untuk semua KBLI-nya; Pariwisata memakai UU Kepariwisataan dan perubahannya.
 
 ## Sinonim pencarian
 
@@ -94,15 +97,16 @@ npm run build    # astro check + tes unit + build
 ## Pustaka teks dan penyederhanaan
 
 - Teks OSS yang sama dipakai banyak KBLI, jadi penyederhanaan dikerjakan sekali per file di `data/teks/`.
-- Tulis versi sederhana di bawah penanda `SEDERHANA`. Jangan mengubah blok `ASLI`.
-- `status`: `asli` (belum disederhanakan) → `draf` → `ditinjau`. Situs hanya menampilkan versi sederhana bila
-  statusnya `ditinjau`. Selain itu yang tampil teks asli OSS dengan label "belum disederhanakan".
-- Versi sederhana tidak boleh menambah syarat, angka, atau klaim yang tidak ada di teks asli.
-- `scripts/olah_data.py` aman dijalankan berulang: status, versi sederhana, dan data tinjauan tidak ditimpa.
-- Teks asli OSS selalu tetap tampil di bawah versi sederhana (bisa dibuka), dengan catatan bahwa teks asli yang berlaku.
+- Di situs disebut **ringkasan** (bukan "versi sederhana"); nama field dan penanda internal tetap `sederhana`.
+- Tulis ringkasan di bawah penanda `SEDERHANA`. Jangan mengubah blok `ASLI`.
+- `status`: `asli` (belum diringkas) → `draf` → `ditinjau`. Situs hanya menampilkan ringkasan bila
+  statusnya `ditinjau`. Selain itu yang tampil teks asli OSS dengan label "belum diringkas".
+- Ringkasan tidak boleh menambah syarat, angka, atau klaim yang tidak ada di teks asli.
+- `scripts/olah_data.py` aman dijalankan berulang: status, ringkasan, dan data tinjauan tidak ditimpa.
+- Teks asli OSS selalu tetap tampil di bawah ringkasan (bisa dibuka), dengan catatan bahwa teks asli yang berlaku.
 - Draf hanya tampil di situs pratinjau (localhost, `*.workers.dev`), dengan label "Draf". Halaman `/tinjauan/` di
   pratinjau menjajarkan setiap draf dengan teks aslinya; halaman ini tidak dibuat di situs produksi.
-- Tes `tests/unit/teks.test.ts` menolak versi sederhana yang memuat angka yang tidak ada di teks asli, dan teks
+- Tes `tests/unit/teks.test.ts` menolak ringkasan yang memuat angka yang tidak ada di teks asli, dan teks
   `ditinjau` tanpa `ditinjau_oleh` dan `ditinjau_tanggal`.
 
 ## Git

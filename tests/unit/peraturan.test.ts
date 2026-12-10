@@ -43,6 +43,14 @@ describe('peraturan', () => {
   it('memetakan sektor OSS ke peraturan sektornya', () => {
     expect(untukSektor(['Perindustrian']).map((p) => p.id)).toContain('pp-28-2021');
     expect(untukSektor(['Perdagangan']).map((p) => p.id)).toContain('permen-perdagangan-33-2025');
-    expect(untukSektor(['Pariwisata'])).toEqual([]);
+    expect(untukSektor(['Pariwisata']).map((p) => p.id)).toContain('uu-10-2009');
+  });
+
+  it('peraturan dengan daftar KBLI hanya tampil di KBLI tersebut', () => {
+    const ojk = ['Otoritas Jasa Keuangan'];
+    expect(untukSektor(ojk, '64121').map((p) => p.id)).toContain('uu-7-1992');
+    expect(untukSektor(ojk, '65111').map((p) => p.id)).not.toContain('uu-7-1992');
+    expect(untukSektor(ojk, '65111').map((p) => p.id)).toContain('uu-40-2014');
+    expect(untukSektor(ojk).map((p) => p.id)).not.toContain('uu-7-1992');
   });
 });

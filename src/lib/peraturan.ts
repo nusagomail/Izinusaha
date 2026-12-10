@@ -21,6 +21,8 @@ export interface Peraturan {
   peran: 'dasar' | 'alur' | 'penanaman-modal' | 'sektor' | 'disebut-oss';
   alur: string[];
   sektor: string[];
+  /** Bila diisi: peraturan sektor hanya untuk kode KBLI ini (mis. UU Perbankan hanya untuk KBLI perbankan). */
+  kbli?: string[];
   catatan: string;
 }
 
@@ -36,7 +38,10 @@ export const tanggalCek = () => berkas().diambil;
 export const peraturan = (id: string) => semuaPeraturan().find((p) => p.id === id);
 export const perPeran = (...peran: Peraturan['peran'][]) => semuaPeraturan().filter((p) => peran.includes(p.peran));
 export const untukAlur = (langkah: string) => semuaPeraturan().filter((p) => p.alur.includes(langkah));
-export const untukSektor = (sektor: string[]) => semuaPeraturan().filter((p) => p.sektor.some((s) => sektor.includes(s)));
+export const untukSektor = (sektor: string[], kode?: string) =>
+  semuaPeraturan().filter(
+    (p) => p.sektor.some((s) => sektor.includes(s)) && (!p.kbli?.length || (kode !== undefined && p.kbli.includes(kode))),
+  );
 export const dicabut = (p: Peraturan) => Boolean(p.relasi.dicabutOleh?.length) || p.statusSumber === 'Tidak Berlaku';
 
 const POLA = /(Undang[- ]Undang|UU|Peraturan Pemerintah|PP|Peraturan Presiden|Perpres)\s*(?:Republik Indonesia\s*)?(?:Nomor|No\.?)?\s*(\d+)\s*(?:Tahun|\/)\s*(\d{4})/gi;

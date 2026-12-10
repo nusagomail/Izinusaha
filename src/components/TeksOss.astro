@@ -1,5 +1,5 @@
 ---
-// Satu teks dari pustaka. Bila ada versi sederhana, teks asli OSS tetap tersedia di bawahnya:
+// Satu teks dari pustaka. Bila ada ringkasan, teks asli OSS tetap tersedia di bawahnya:
 // teks asli adalah yang berlaku. Draf (belum ditinjau) hanya tampil di situs pratinjau.
 import type { Teks } from '../lib/data';
 import { getSiteUrl, isIndexable } from '../lib/site';
@@ -16,7 +16,8 @@ const ringkasJudul = teks.judul.length > 110 ? `${teks.judul.slice(0, 110).repla
     <p class="text-tinta-2">Teks ini tidak lengkap di OSS (ada nilai yang kosong). Periksa langsung di halaman OSS.</p>
   ) : sederhana ? (
     <>
-      {draf && <p class="mb-1 inline-block rounded border border-dashed border-tinta-3 px-2 py-0.5 text-xs font-semibold text-tinta-2">Draf penyederhanaan, belum ditinjau</p>}
+      {draf && <p class="mb-1 inline-block rounded border border-dashed border-tinta-3 px-2 py-0.5 text-xs font-semibold text-tinta-2">Draf ringkasan, belum ditinjau</p>}
+      <p class="mb-1 text-xs font-semibold text-tinta-3">Ringkasan</p>
       <div class="sederhana" set:html={sederhana} />
       <details class="group mt-2">
         <summary class="cursor-pointer list-none text-sm text-tinta-2 marker:hidden">
@@ -44,7 +45,7 @@ const ringkasJudul = teks.judul.length > 110 ? `${teks.judul.slice(0, 110).repla
   )}
   <p class="mt-1 flex flex-wrap gap-x-3 text-xs text-tinta-3">
     {jangkaWaktu && <span>Jangka waktu: {jangkaWaktu}</span>}
-    {sederhana && !draf && <span>Disederhanakan izinusaha; bila berbeda, teks asli OSS yang berlaku</span>}
-    {!sederhana && !teks.templatKosong && <span>Teks asli OSS, belum disederhanakan</span>}
+    {sederhana && !draf && <span>Ringkasan oleh izinusaha; bila berbeda, teks asli OSS yang berlaku</span>}
+    {!sederhana && !teks.templatKosong && <span>Teks asli OSS, belum diringkas</span>}
   </p>
 </li>
