@@ -3,7 +3,7 @@
 // Bila AI mati, kuota habis, atau jawaban gagal diperiksa, endpoint menjawab { teks: null } dan bubble chat memakai
 // jawaban tanpa AI.
 import type { Entri } from '../src/lib/cari-skor';
-import { SISTEM, buatKonteks, kataPokok, periksaJawaban, putuskan, rapikanRiwayat, type Permintaan, type Umum } from '../src/lib/ai-tanya';
+import { SISTEM, buatKonteks, kataPokok, periksaJawaban, rapikanJawaban, putuskan, rapikanRiwayat, type Permintaan, type Umum } from '../src/lib/ai-tanya';
 import type { Dasar, DataKbli } from '../src/lib/tanya-klien';
 import { PILIH, TAFSIR, bacaJson, calonKbli, perluTanyaBalik, rapikanPilihan, rapikanTafsir, teksCalon, type EntriUraian } from '../src/lib/ai-kbli';
 
@@ -169,9 +169,9 @@ async function tanya(req: Request, env: Env): Promise<Response> {
   let alasan: string | undefined;
   try {
     const r = await jalankan(env, pesan, 400, 0.2);
-    const isi = r.isi.replace(/\*\*/g, '').replace(/^#+\s*/gm, '').trim();
+    const isi = rapikanJawaban(r.isi.replace(/\*\*/g, '').replace(/^#+\s*/gm, ''));
     neurons += r.neurons;
-    const cek = periksaJawaban(isi, konteks, `${p.pesan} ${(p.riwayat ?? []).map((g) => g.teks).join(' ')}`);
+    const cek = periksaJawaban(isi, konteks, `${p.pesan} ${(p.riwayat ?? []).map((g) => g.teks).join(' ')}`, !!k.kode);
     if (cek.ok) teks = isi;
     else alasan = cek.alasan;
   } catch (e) {

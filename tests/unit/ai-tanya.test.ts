@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { periksaJawaban, putuskan, rapikanRiwayat } from '../../src/lib/ai-tanya';
+import { periksaJawaban, putuskan, rapikanJawaban, rapikanRiwayat } from '../../src/lib/ai-tanya';
 import { indeksCari } from '../../src/lib/indeks-cari';
 
 const indeks = indeksCari();
@@ -126,5 +126,20 @@ describe('buatKonteks: pertanyaan umum', async () => {
   });
   it('"perlu amdal?" memuat ketentuan persetujuan lingkungan', () => {
     expect(konteks('perlu amdal gak?')).toMatch(/Amdal/);
+  });
+});
+
+describe('jawaban AI yang menolak atau berbasa-basi', () => {
+  it('menolak penolakan pendek bila KBLI sudah ditemukan (jualan baju online, cuci motor)', () => {
+    expect(periksaJawaban('Mohon maaf, saya hanya membahas perizinan usaha. Silakan ajukan pertanyaan terkait izin.', '', 'jualan baju online di shopee', true).ok).toBe(false);
+    expect(periksaJawaban('Data mengenai perizinan untuk usaha cuci motor tidak tersedia di situs ini, silakan buka panduan KBLI atau OSS.', '', 'cuci motor', true).ok).toBe(false);
+  });
+  it('penolakan tetap sah untuk pertanyaan di luar topik (tanpa KBLI)', () => {
+    expect(periksaJawaban('Mohon maaf, saya hanya membahas perizinan usaha.', '', 'resep nasi goreng').ok).toBe(true);
+  });
+  it('membuang pembuka "tidak tersedia" bila sisanya menjawab dari data', () => {
+    const j = 'Informasi mengenai definisi KKPR tidak tersedia di situs ini. Namun, berdasarkan data yang ada, ketentuan KKPR adalah sebagai berikut: usaha di darat pada lokasi sendiri harus mengajukan KKPR (PP 28/2025 Pasal 15–21).';
+    expect(rapikanJawaban(j)).toMatch(/^Berdasarkan data yang ada/);
+    expect(rapikanJawaban('Datanya tidak tersedia di situs ini.')).toBe('Datanya tidak tersedia di situs ini.');
   });
 });
