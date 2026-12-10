@@ -95,7 +95,11 @@ async function tanya(req: Request, env: Env): Promise<Response> {
       neurons += t1.neurons;
       const tafsir = rapikanTafsir(bacaJson(t1.isi));
       if (tafsir.kegiatan.length || tafsir.kata.length) {
-        const calon = calonKbli(await dataUraian(env, asal), tafsir.kegiatan, tafsir.kata, 8);
+        const uraian = await dataUraian(env, asal);
+        // calon dari tafsiran AI, ditambah hasil pencarian kata dari kalimat penanya (mis. istilah sehari-hari)
+        const benih = k.lain.map(([kode]) => uraian.find((e) => e[0] === kode)).filter((e): e is EntriUraian => !!e);
+        const dariAi = calonKbli(uraian, tafsir.kegiatan, tafsir.kata, 8);
+        const calon = [...new Map([...dariAi.slice(0, 6), ...benih.slice(0, 3), ...dariAi.slice(6)].map((e) => [e[0], e])).values()].slice(0, 10);
         if (calon.length) {
           const daftar = teksCalon(calon);
           const t2 = await jalankan(env, [{ role: 'system', content: PILIH }, { role: 'user', content: `CALON\n${daftar}\n\nPERTANYAAN\n${kalimat}` }], 200, 0);

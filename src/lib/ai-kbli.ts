@@ -104,6 +104,9 @@ export const sebutKegiatan = (s: string) => KEGIATAN.test(s);
  */
 export function perluTanyaBalik(pilih: Pilihan, calon: EntriUraian[], kalimat: string): boolean {
   if (!pilih.kode || sebutKegiatan(kalimat)) return false;
-  const jenis = new Set(pilih.pilihan.map((k) => jenisKegiatan(calon.find((e) => e[0] === k)?.[1] ?? '')));
+  const jenisDari = (k: string) => jenisKegiatan(calon.find((e) => e[0] === k)?.[1] ?? '');
+  // jasa dan penyediaan (kafe, reparasi sofa) tidak dibedakan membuat atau menjual barang
+  if (jenisDari(pilih.kode) === 'lain') return false;
+  const jenis = new Set(pilih.pilihan.map(jenisDari).filter((j) => j !== 'lain'));
   return jenis.size > 1;
 }

@@ -46,15 +46,20 @@ export function cariFrasa(indeks: Entri[], kueri: string): Entri[] {
   return [];
 }
 
-/** KBLI dan kondisi usaha yang dibahas, dengan aturan yang sama seperti bubble chat tanpa AI. */
+/**
+ * KBLI dan kondisi usaha yang dibahas. Kode langsung dipakai hanya bila seluruh kalimat cocok pasti dengan istilah
+ * atau judul KBLI ("laundry"), atau untuk pertanyaan lanjutan. Selain itu hasil pencarian kata hanya menjadi calon
+ * (`lain`) untuk dipilih AI: potongan kata seperti "jasa" atau "service" terlalu mudah salah tebak.
+ */
 export function putuskan(p: Permintaan, indeks: Entri[]): Keputusan {
   const b = baca(p.pesan);
   const baru = kondisiDari(b);
   const utuh = b.kueri ? cariRinci(indeks, b.kueri, 5) : { hasil: [] as Entri[], longgar: true };
-  const frasa = utuh.hasil.length && !utuh.longgar ? utuh.hasil : cariFrasa(indeks, b.kueri);
-  const { hasil, longgar } = frasa.length ? { hasil: frasa, longgar: false } : utuh;
-  const lain = hasil.map((e) => [e[0], e[1]] as [string, string]);
-  if (hasil.length && !longgar) return { kode: hasil[0][0], j: baru, rupiah: b.rupiah, kueri: b.kueri, lain };
+  if (utuh.hasil.length && !utuh.longgar && skor(utuh.hasil[0], b.kueri) >= 60) {
+    return { kode: utuh.hasil[0][0], j: baru, rupiah: b.rupiah, kueri: b.kueri, lain: utuh.hasil.map((e) => [e[0], e[1]] as [string, string]) };
+  }
+  const benih = [...cariFrasa(indeks, b.kueri), ...utuh.hasil];
+  const lain = [...new Map(benih.map((e) => [e[0], [e[0], e[1]] as [string, string]])).values()].slice(0, 5);
   // pertanyaan lanjutan tentang usaha yang sedang dibahas: menyebut kondisi baru, atau tidak menyebut jenis usaha lain.
   // "usaha bantal guling" setelah membahas restoran adalah topik baru, jadi KBLI lama tidak dipakai.
   const sisa = b.kueri.split(' ').filter((x) => x && !BUKAN_USAHA.has(x) && !LANJUTAN.has(x));

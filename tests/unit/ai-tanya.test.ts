@@ -9,8 +9,17 @@ describe('putuskan: KBLI untuk asisten AI', () => {
     ['saya mau buka warung makan kecil-kecilan modal 50 juta di rumah sendiri, izinnya apa aja?', '56101'],
     ['mau bikin PT atau CV ya untuk usaha laundry? modal 300 juta', '96100'],
     ['pabrik roti di kawasan industri, investor asing, butuh amdal gak?', '10710'],
-  ])('%s -> %s', (pesan, kode) => {
-    expect(putuskan({ pesan }, indeks).kode).toBe(kode);
+  ])('%s -> calon %s untuk dipilih AI', (pesan, kode) => {
+    const k = putuskan({ pesan }, indeks);
+    expect(k.kode ?? k.lain.map(([x]) => x)).toContain(kode);
+  });
+
+  it.each(['laundry', 'warung makan'])('istilah yang cocok pasti langsung dipakai: %s', (pesan) => {
+    expect(putuskan({ pesan }, indeks).kode).toBeDefined();
+  });
+
+  it.each(['Jasa service sofa', 'usaha cover ban serep'])('potongan kata tidak dipakai sebagai KBLI pasti: %s', (pesan) => {
+    expect(putuskan({ pesan }, indeks).kode).toBeUndefined();
   });
 
   it('pertanyaan lanjutan tetap membahas KBLI sebelumnya dan memperbarui kondisinya', () => {
@@ -85,5 +94,13 @@ describe('ai-kbli: calon KBLI dari tafsiran jenis usaha', async () => {
     const p = rapikanPilihan({ kode: '13922', pilihan: ['13922', '47512'] }, bantal);
     expect(perluTanyaBalik(p, bantal, 'Usaha bantal guling')).toBe(true);
     expect(perluTanyaBalik(p, bantal, 'saya mau jual bantal guling di toko')).toBe(false);
+  });
+});
+
+describe('ai-kbli: jasa tidak ditanya balik', async () => {
+  const { perluTanyaBalik } = await import('../../src/lib/ai-kbli');
+  const calon = [['56303', 'Aktivitas Rumah Minum/Kafe', ''], ['28250', 'Industri Mesin Pengolahan Makanan', ''], ['46319', 'Perdagangan Besar Bahan Makanan', '']] as [string, string, string][];
+  it('kafe dipilih langsung walau calon lain berupa industri dan grosir', () => {
+    expect(perluTanyaBalik({ kode: '56303', pilihan: ['56303', '28250', '46319'], tanya: '' }, calon, 'bikin kafe kekinian')).toBe(false);
   });
 });
