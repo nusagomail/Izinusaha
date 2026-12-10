@@ -1,0 +1,53 @@
+# izinusaha
+
+Situs gratis yang meringkas informasi perizinan berusaha per KBLI 2025 agar mudah dipahami pelaku usaha.
+Setiap informasi ditautkan ke sumber resminya (OSS, JDIH); dokumen peraturan tidak di-hosting di sini.
+
+Aturan kerja, keputusan pemilik, dan batasan isi ada di [CLAUDE.md](CLAUDE.md). Baca itu sebelum mengubah data atau teks.
+
+## Kebutuhan
+
+- Node.js 22 atau lebih baru (npm)
+- Python 3 (skrip data hanya memakai pustaka bawaan)
+- `pdftotext` (paket `poppler-utils`), hanya untuk `scripts/ambil_kategori.py`
+
+## Menjalankan
+
+```bash
+npm install
+npm run dev        # http://localhost:4321 (mode pratinjau: draf dan /tinjauan/ ikut tampil)
+npm test           # tes unit
+npm run build      # astro check + tes unit + build ke dist/
+```
+
+## Alur data
+
+```
+OSS ──ambil_kbli.py──────────▶ data/kbli-2025.json/.csv
+OSS ──ambil_persyaratan.py───▶ data/persyaratan/<kode>.json, data/pb-umku/<id>.json   (mentah, jangan diedit)
+JDIH BPS ──ambil_kategori.py─▶ data/kbli-kategori.json
+                 olah_data.py ▶ data/olahan/kbli.json + data/teks/<jenis>/<id>.md (teks asli + ringkasan)
+JDIH Setneg/kementerian ──ambil_peraturan.py (dari data/peraturan-daftar.json) ──▶ data/peraturan.json
+Ditulis dari teks peraturan:  data/persyaratan-dasar.json, data/badan-usaha.json, data/sinonim.json
+```
+
+`npm run data` menjalankan `olah_data.py` (aman diulang: ringkasan dan status tinjauan tidak ditimpa).
+`npm run peraturan` mengambil ulang data peraturan. Pengambilan dari OSS dan JDIH dilakukan pelan, satu permintaan
+per kode dengan jeda.
+
+## Struktur
+
+| Folder | Isi |
+|---|---|
+| `src/pages/` | Halaman: beranda, `kbli/[kode]`, `alur-perizinan/`, `badan-usaha`, `peraturan`, `tentang`, indeks pencarian |
+| `src/components/` | Komponen tampilan (matriks risiko, teks OSS + ringkasan, alur, peraturan) |
+| `src/lib/` | Pembaca data, penyaring HTML OSS, pencarian, peraturan, persyaratan dasar |
+| `scripts/` | Pengambil dan pengolah data (Python) |
+| `tests/unit/` | Tes data dan logika (vitest); ikut dijalankan saat build |
+| `integrations/headers.ts` | Header keamanan (CSP) untuk Cloudflare |
+
+## Deploy
+
+Cloudflare Workers Builds terhubung ke repo: push ke `main` otomatis build dan deploy (Worker `izinusaha`, static
+assets dari `dist/`). Variabel build `SITE_URL` wajib diisi; alamat `*.workers.dev` dan localhost dianggap pratinjau
+(tidak diindeks mesin pencari).

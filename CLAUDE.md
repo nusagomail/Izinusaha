@@ -13,7 +13,9 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 - Alur perizinan:
   - Persyaratan dasar sama untuk semua KBLI: PKKPR/KKPR (ada beberapa jenis) dan penapisan persetujuan lingkungan.
   - Kasus lokasi khusus: kawasan hutan (PPKH), laut (KKPRL).
-  - PBG dan SLF selalu diurus terpisah; cukup dicatat, tidak masuk alur.
+  - PBG dan SLF selalu diurus terpisah; cukup dicatat, tidak masuk alur. (PP 28/2025 Pasal 12 menyebut keduanya
+    persyaratan dasar dan Pasal 106 mewajibkannya hanya bila membangun gedung tempat usaha; halaman rinciannya
+    mengutip pasal apa adanya.)
   - Pemenuhan persyaratan berbeda per KBLI. Bagian ini yang paling banyak ditanyakan pelaku usaha.
 - Halaman KBLI memakai URL pendek `/kbli/<kode>/`. Semua ruang lingkup dan skala ditampilkan sekaligus, dengan
   tabel ringkasan di atasnya.
@@ -31,6 +33,9 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 | `data/teks/<jenis>/<id>.md` | Pustaka teks unik: teks asli OSS + ringkasan | `scripts/olah_data.py` + manusia |
 | `data/peraturan-daftar.json` | Daftar kurasi peraturan (UU, PP, Perpres) dan kaitannya: dasar, alur, sektor | manusia |
 | `data/peraturan.json` | Data resmi peraturan dari JDIH Setneg: judul, tanggal, tautan, relasi dicabut/diubah | `scripts/ambil_peraturan.py` |
+| `data/persyaratan-dasar.json` | Rincian persyaratan dasar (KKPR, KKPRL, kawasan hutan, persetujuan lingkungan, PBG/SLF) per butir dengan pasal PP 28/2025 | manusia, dari teks PP |
+| `data/badan-usaha.json` | Jenis pelaku usaha dan badan usaha, per butir dengan pasal dan id peraturannya | manusia, dari teks peraturan |
+| `data/sinonim.json` | Istilah sehari-hari → kode KBLI untuk pencarian | manusia |
 
 - Data mentah OSS jangan diedit tangan. Ambil ulang dengan skripnya. Kode dengan data kosong di OSS (misalnya 64110)
   memang kosong di sumbernya.
@@ -39,6 +44,16 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
   (`python3 scripts/ambil_kategori.py`, butuh `pdftotext`). Skrip berhenti bila kode di Lampiran BPS tidak sama persis
   dengan data OSS. Perubahannya (Peraturan BPS 6/2026, mengubah uraian) belum bisa diunduh: berkasnya kosong di JDIH BPS.
 - Dua judul OSS berbeda dari Lampiran BPS: 46591 (OSS menambah "Pengolahan") dan 84 (tanda baca). Yang tampil judul OSS.
+
+## Persyaratan dasar dan badan usaha
+
+- `data/persyaratan-dasar.json` dan `data/badan-usaha.json` ditulis dari teks resmi peraturan (diunduh dari JDIH),
+  bukan dari ingatan. Setiap butir wajib punya `pasal`; peraturannya harus ada di `data/peraturan.json`
+  (tes `tests/unit/dasar.test.ts`).
+- "Hari" di PP 28/2025 berarti hari kerja (Pasal 1 angka 26); tulis "hari kerja" atau "hari kalender" sesuai pasal.
+- Jangan menambah syarat, angka, atau jangka waktu yang tidak ada di pasal yang disebut. Bila PP 28/2025 diubah,
+  baca ulang pasalnya dan perbarui `dibaca`.
+- Halaman: `/alur-perizinan/<slug>/` (`src/pages/alur-perizinan/[topik].astro`) dan `/badan-usaha/`.
 
 ## Situs
 
@@ -49,7 +64,8 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 |---|---|
 | Halaman KBLI `/kbli/<kode>/` | `src/pages/kbli/[kode].astro` |
 | Tabel ringkasan risiko | `src/components/Matriks.astro` |
-| Alur persyaratan dasar (semua KBLI) | `src/components/AlurDasar.astro` |
+| Alur persyaratan dasar (semua KBLI) | `src/components/AlurDasar.astro`, `src/pages/alur-perizinan/` |
+| Rincian persyaratan dasar dan badan usaha | `data/persyaratan-dasar.json`, `data/badan-usaha.json`, `src/lib/dasar.ts`, `src/pages/badan-usaha.astro` |
 | Daftar dan tampilan peraturan | `src/pages/peraturan.astro`, `src/components/PeraturanItem.astro`, `src/lib/peraturan.ts` |
 | Tampilan teks persyaratan/kewajiban | `src/components/TeksOss.astro` |
 | Pencarian | `src/components/Cari.astro`, `src/scripts/cari.ts`, indeks `src/pages/cari.json.ts` |
@@ -113,10 +129,22 @@ npm run build    # astro check + tes unit + build
 - Teks asli OSS selalu tetap tampil di bawah ringkasan (bisa dibuka), dengan catatan bahwa teks asli yang berlaku.
 - Draf hanya tampil di situs pratinjau (localhost, `*.workers.dev`), dengan label "Draf". Halaman `/tinjauan/` di
   pratinjau menjajarkan setiap draf dengan teks aslinya; halaman ini tidak dibuat di situs produksi.
+- Semua ringkasan saat ini (2026-12-10) ditinjau oleh Claude (AI), bukan ahli hukum: dicocokkan otomatis dengan teks
+  asli (angka dan satuan, kata larangan, batas waktu, singkatan baru, butir daftar), lalu yang ditandai dibaca ulang.
+  `ditinjau_oleh` mencatatnya apa adanya. Peninjauan manusia nanti cukup mengganti `ditinjau_oleh`/`ditinjau_tanggal`.
+- Ringkasan baru melewati pemeriksaan yang sama sebelum diberi status `ditinjau`.
 - Tes `tests/unit/teks.test.ts` menolak ringkasan yang memuat angka yang tidak ada di teks asli, dan teks
   `ditinjau` tanpa `ditinjau_oleh` dan `ditinjau_tanggal`.
 
+## Deploy
+
+- Workers Builds di Cloudflare terhubung ke repo ini: setiap push ke `main` menjalankan `npm run build` lalu
+  `npx wrangler deploy` (Worker `izinusaha`).
+- Variabel build `SITE_URL` wajib diisi (build gagal tanpa itu). Sekarang `https://izinusaha.nusagomail.workers.dev`:
+  alamat `*.workers.dev` diperlakukan sebagai pratinjau (tidak diindeks, ada `/tinjauan/`). Saat pindah ke domain
+  sendiri, ganti `SITE_URL` di pengaturan build.
+
 ## Git
 
-Commit kecil dengan pesan berbahasa Indonesia yang menjelaskan perubahan untuk pemilik. Jangan membuat dokumen
+Branch utama `main`. Commit kecil dengan pesan berbahasa Indonesia yang menjelaskan perubahan untuk pemilik. Jangan membuat dokumen
 rencana atau catatan sesi baru di repo; keputusan baru dicatat di file ini.
