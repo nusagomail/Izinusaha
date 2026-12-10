@@ -1,7 +1,7 @@
 ---
 id: dae191bd8cb0
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ daftar & foto sarana dan prasarana pelatihan per program pelatihan.
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Daftar dan foto sarana dan prasarana pelatihan**, per program pelatihan.

@@ -1,7 +1,7 @@
 ---
 id: 15cc3a5bb5de
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Dokumen program komisioning
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dokumen program komisioning** (uji coba sebelum operasi).

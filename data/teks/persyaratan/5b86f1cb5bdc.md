@@ -1,7 +1,7 @@
 ---
 id: 5b86f1cb5bdc
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Dokumen program proteksi dan keselamatan radiasi yang diperbarui sesuai dengan t
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dokumen program proteksi dan keselamatan radiasi** yang diperbarui sesuai tahap operasi.

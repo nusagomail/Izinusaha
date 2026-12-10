@@ -1,7 +1,7 @@
 ---
 id: fc6d689aeb9c
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Melakukan kegiatan tally hanya untuk kegiatan cargodoring, receiving/delivery, s
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Kegiatan tally hanya untuk keperluan sendiri**, yaitu untuk cargodoring, receiving/delivery, stuffing, dan stripping.
