@@ -1,7 +1,7 @@
 ---
 id: 11cedf6dce9c
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Rencana pusat kegiatan operasi penerbangan (operation base) dan rencana daerah o
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rencana pusat operasi penerbangan** (operation base) dan rencana daerah operasi.

@@ -1,7 +1,7 @@
 ---
 id: ccce570de30e
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Sertifikasi kompetensi di bidang keuangan koperasi bagi pengelola
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat kompetensi keuangan koperasi** untuk pengelola.

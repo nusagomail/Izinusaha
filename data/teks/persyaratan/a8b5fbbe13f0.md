@@ -1,7 +1,7 @@
 ---
 id: a8b5fbbe13f0
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,16 @@ Memiliki dokumen perencanaan tata letak fasilitas pabrik/plant layout facilities
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Denah tata letak pabrik** (plant layout) yang menunjukkan tersedianya:
 
+- a. ruang produksi khusus;
+- b. ruang quality control;
+- c. TPS B3 (tempat penampungan sementara limbah bahan berbahaya dan beracun), bila memakai bahan kimia B3;
+- d. IPAL (instalasi pengolahan air limbah) untuk limbah cair dari proses pengawetan kayu.
+
+**Lampirkan juga bukti** (perjanjian jual beli atau sewa) bahwa Anda menguasai:
+
+- mesin untuk produk industri kayu, furniture, kerajinan, dan aneka;
+- peralatan uji kualitas produk, penyedot debu (dust collector) dan/atau cylo (dengan pembakaran), serta instalasi pemadam kebakaran (hidran dan/atau kolam air dengan mesin penyemprot);
+
+serta kesesuaian kapasitas produksi terpasang dengan data usaha.

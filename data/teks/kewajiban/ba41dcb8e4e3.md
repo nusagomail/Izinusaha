@@ -1,7 +1,7 @@
 ---
 id: ba41dcb8e4e3
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan laporan kegiatan usaha kepada pimpinan instansi sesuai dengan kewen
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan kegiatan usaha**, disampaikan kepada pimpinan instansi yang berwenang.

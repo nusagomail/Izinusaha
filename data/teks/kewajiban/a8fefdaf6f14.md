@@ -1,7 +1,7 @@
 ---
 id: a8fefdaf6f14
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Menerapkan cara pembenihan ikan yang baik dan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Terapkan cara pembenihan ikan yang baik.**

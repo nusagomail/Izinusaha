@@ -1,7 +1,7 @@
 ---
 id: 969a6bfb1ebe
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan apabila terjadi perubahan penanggung jawab atau pemilik badan usaha a
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Lapor kepada Menteri** bila berubah: penanggung jawab atau pemilik badan usaha angkutan udara niaga, domisili badan usaha, atau kepemilikan pesawat udara.

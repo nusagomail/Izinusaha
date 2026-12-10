@@ -1,7 +1,7 @@
 ---
 id: 9ebd80a0c7cd
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan Laporan Pengelolaan Sampah kepada Pemerintah Daerah, termasuk penca
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan pengelolaan sampah** kepada pemerintah daerah, 2 kali setahun (Januari dan Juli). Isinya jenis, jumlah, dan/atau sumber sampah yang dikumpulkan, dipilah, dan diangkut.
