@@ -1,7 +1,7 @@
 ---
 id: f91aceb88a0d
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Menempati tempat usaha, baik berupa milik sendiri maupun sewa, berdasarkan surat
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Tempat usaha** milik sendiri atau sewa, dibuktikan dengan surat keterangan domisili perusahaan atau koperasi dari instansi yang berwenang.

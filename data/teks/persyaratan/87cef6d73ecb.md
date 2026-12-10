@@ -1,7 +1,7 @@
 ---
 id: 87cef6d73ecb
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Memiliki dokumen berupa: a) Daftar peralatan prasarana pendukung dan b) Foto per
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dokumen prasarana pendukung:**
 
+- daftar peralatan prasarana pendukung;
+- foto peralatan prasarana pendukung.

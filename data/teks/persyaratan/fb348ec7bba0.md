@@ -1,7 +1,7 @@
 ---
 id: fb348ec7bba0
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat pernyataan kesanggupan Melaksanakan kemitraan dengan pekebun, karyawan dan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan sanggup bermitra** dengan pekebun, karyawan, dan masyarakat sekitar perkebunan.

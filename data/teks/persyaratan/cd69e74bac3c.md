@@ -1,7 +1,7 @@
 ---
 id: cd69e74bac3c
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat Keterangan Kompetensi sebagai produsen atau pengedar benih dari Institusi 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat keterangan kompetensi** sebagai produsen atau pengedar benih, dari institusi yang berwenang.

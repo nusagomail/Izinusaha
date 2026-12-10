@@ -1,7 +1,7 @@
 ---
 id: 6e8f7dfcae08
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat Pernyataan ketersediaan tenaga kerja yang terampil untuk usaha budidaya
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan** tersedianya tenaga kerja terampil untuk usaha budidaya.

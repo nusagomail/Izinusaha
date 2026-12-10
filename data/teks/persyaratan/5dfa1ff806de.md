@@ -1,7 +1,7 @@
 ---
 id: 5dfa1ff806de
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat kerjasama dengan Lembaga Pelatihan Kerja yang sudah memperoleh Akreditasi 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Perjanjian kerja sama dengan LPK terakreditasi** (lembaga pelatihan kerja yang sudah diakreditasi lembaga akreditasi LPK), bermeterai cukup.

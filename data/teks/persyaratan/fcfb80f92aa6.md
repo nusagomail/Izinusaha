@@ -1,7 +1,7 @@
 ---
 id: fcfb80f92aa6
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**CV penanggung jawab LPK** (lembaga pelatihan kerja).

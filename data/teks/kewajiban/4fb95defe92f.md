@@ -1,7 +1,7 @@
 ---
 id: 4fb95defe92f
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memenuhi  kewajiban yang ditetapkan oleh Otoritas Jasa Keuangan (OJK) sesuai ket
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Penuhi kewajiban dari OJK** (Otoritas Jasa Keuangan), sesuai peraturan yang berlaku.

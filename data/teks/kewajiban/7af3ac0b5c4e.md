@@ -1,7 +1,7 @@
 ---
 id: 7af3ac0b5c4e
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ dipakai: 3
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat Laik Sehat (SLS)** yang masih berlaku, sesuai peraturan yang berlaku.

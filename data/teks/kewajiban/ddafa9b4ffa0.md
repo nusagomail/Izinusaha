@@ -1,7 +1,7 @@
 ---
 id: ddafa9b4ffa0
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Pelaksanaan tanggung jawab sosial dan lingkungan sesuai dengan ketentuan peratur
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laksanakan tanggung jawab sosial dan lingkungan** (TJSL/CSR), sesuai peraturan yang berlaku.

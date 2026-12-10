@@ -1,7 +1,7 @@
 ---
 id: 2b5bf998bedb
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,10 @@ Memiliki dokumen struktur organisasi SDM minimal terdiri dari: a. Pimpinan perus
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Struktur organisasi**, paling sedikit berisi:
 
+- pimpinan perusahaan;
+- penanggung jawab produksi dan/atau quality control;
+- penanggung jawab pemasaran;
+- penanggung jawab keuangan;
+- penanggung jawab pengembangan SDM.

@@ -1,7 +1,7 @@
 ---
 id: cbc210ce4cf8
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Memiliki dokumen perencanaan tata letak Fasilitas pabrik/ plant layout facilitie
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Denah tata letak pabrik** (plant layout) yang menunjukkan tersedianya:
 
+- ruang produksi khusus;
+- ruang quality control.

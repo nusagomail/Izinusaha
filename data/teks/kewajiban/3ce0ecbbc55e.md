@@ -1,7 +1,7 @@
 ---
 id: 3ce0ecbbc55e
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaksanakan ketentuan proteksi dan keselamatan radiasi dan ketentuan keamanan z
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Patuhi ketentuan proteksi dan keselamatan radiasi** serta keamanan zat radioaktif.
