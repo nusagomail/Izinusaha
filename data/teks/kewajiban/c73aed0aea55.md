@@ -1,7 +1,7 @@
 ---
 id: c73aed0aea55
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menjamin dan bertanggung jawab atas penggunaan peralatan, keakuratan, dan sistem
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Jamin peralatan dan alat ukur** akurat dan memenuhi standar.

@@ -1,7 +1,7 @@
 ---
 id: b41c2edba3c5
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Mengajukan perubahan SKPTBB apabila terdapat perubahan data atau informasi pada 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Ajukan perubahan SKPTBB** bila data atau informasinya berubah.

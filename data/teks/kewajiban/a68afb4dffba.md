@@ -1,7 +1,7 @@
 ---
 id: a68afb4dffba
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menggunakan alat yang memenuhi SNI/PTM
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Gunakan alat yang memenuhi SNI/PTM.**

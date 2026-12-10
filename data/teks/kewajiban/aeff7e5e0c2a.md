@@ -1,7 +1,7 @@
 ---
 id: aeff7e5e0c2a
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memahami dan menaati peraturan perundang undangan di bidang keselamatan dan kese
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Pahami dan taati peraturan keselamatan dan kesehatan kerja serta lingkungan hidup**, dan penuhi standar yang berlaku.

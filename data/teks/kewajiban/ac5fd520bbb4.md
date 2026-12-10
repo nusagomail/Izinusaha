@@ -1,7 +1,7 @@
 ---
 id: ac5fd520bbb4
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan secara berkala kegiatan usaha penanggulangan pencemaran kepada Direkt
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan kegiatan usaha penanggulangan pencemaran** secara berkala ke Direktur Jenderal Perhubungan Laut.

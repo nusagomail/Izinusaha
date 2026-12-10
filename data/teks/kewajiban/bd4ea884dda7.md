@@ -1,7 +1,7 @@
 ---
 id: bd4ea884dda7
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki SOP keamanan dan keselamatan atas: a. Penyimpanan bahan baku berupa bah
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**SOP keamanan dan keselamatan** untuk penyimpanan bahan kimia, penggunaan mesin/peralatan, dan proses produksi.

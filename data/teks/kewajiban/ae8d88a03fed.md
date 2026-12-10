@@ -1,7 +1,7 @@
 ---
 id: ae8d88a03fed
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyerahkan perencanaan/ Roadmap teknologi Blockchain termasuk rencana menerapka
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Serahkan roadmap teknologi blockchain**, termasuk rencana aktivitas usaha lain, kepada menteri komunikasi dan informatika.

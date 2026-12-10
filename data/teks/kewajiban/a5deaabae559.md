@@ -1,7 +1,7 @@
 ---
 id: a5deaabae559
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melakukan pemanfaatan bahan nuklir dengan memenuhi persyaratan keselamatan, keam
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Manfaatkan bahan nuklir** sesuai persyaratan keselamatan, keamanan, dan garda aman.

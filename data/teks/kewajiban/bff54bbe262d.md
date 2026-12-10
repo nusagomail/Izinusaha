@@ -1,7 +1,7 @@
 ---
 id: bff54bbe262d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyalurkan bahan obat bahan alam yang memenuhi standar dan persyaratan keamanan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Salurkan bahan obat bahan alam yang memenuhi standar** keamanan, mutu, dan khasiat.

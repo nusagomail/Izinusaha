@@ -1,7 +1,7 @@
 ---
 id: a4a8d1cdf7b6
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Membayar Penerimaan Negara Bukan Pajak  atau retribusi daerah atas kontribusi pe
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bayar PNBP atau retribusi daerah** atas pemanfaatan kawasan konservasi, bila jenis dan tarifnya sudah ditetapkan dalam peraturan pemerintah atau peraturan daerah.

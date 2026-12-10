@@ -1,7 +1,7 @@
 ---
 id: c73e8a0c3dbf
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melakukan Penyimpanan Limbah B3 yang dikumpulkan paling lama 90 (sembilan puluh)
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Simpan Limbah B3 yang dikumpulkan** paling lama 90 hari.

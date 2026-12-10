@@ -1,7 +1,7 @@
 ---
 id: c19edebb1ca1
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menggunakan produk jadi obat bahan alam yang telah memiliki izin edar sesuai ket
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Gunakan produk jadi obat bahan alam yang punya izin edar.**

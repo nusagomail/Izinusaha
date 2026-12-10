@@ -1,7 +1,7 @@
 ---
 id: af1b6fe0b5b6
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaksanakan kewajiban lainnya sesuai ketentuan peraturan perundangan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laksanakan kewajiban lain** sesuai peraturan.

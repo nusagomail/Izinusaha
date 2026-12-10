@@ -1,7 +1,7 @@
 ---
 id: be9ae1f6da34
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Penanggung Jawab Teknis memiliki Sertifikat pelatihan Cara Distribusi yang baik 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Penanggung Jawab Teknis punya sertifikat pelatihan CDB** (Cara Distribusi yang Baik) untuk alat kesehatan.

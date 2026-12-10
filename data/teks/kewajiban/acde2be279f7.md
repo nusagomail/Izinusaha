@@ -1,7 +1,7 @@
 ---
 id: acde2be279f7
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Pemegang perpanjangan Perizinan Berusaha Pengusahaan Taman Buru wajib merealisas
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bayar pungutan hasil pengusahaan Taman Buru** pada tahun yang sama dengan terbitnya perpanjangan izin.

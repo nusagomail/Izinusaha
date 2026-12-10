@@ -1,7 +1,7 @@
 ---
 id: c7edb9c3efe6
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menindaklanjuti setiap hasil pengawasan dan rekomendasi perbaikan yang dilaksana
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Tindak lanjuti hasil pengawasan dan rekomendasi perbaikan** dari Direktorat Jenderal Perhubungan Udara.

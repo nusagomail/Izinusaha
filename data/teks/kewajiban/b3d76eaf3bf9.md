@@ -1,7 +1,7 @@
 ---
 id: b3d76eaf3bf9
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Berkewajiban melakukan pembayaran PNBP berdasarkan ketentuan yang berlaku: Memba
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bayar PNBP:** iuran izin, penangkapan/pengambilan, spesimen yang diedarkan, dan blanko dokumen angkut.

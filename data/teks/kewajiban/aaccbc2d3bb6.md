@@ -1,7 +1,7 @@
 ---
 id: aaccbc2d3bb6
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan data spasial dan/atau non spasial terkait kegiatan Pemanfaatan Jasa
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Serahkan data spasial dan/atau non-spasial** kegiatan pemanfaatan jasa lingkungan energi air.

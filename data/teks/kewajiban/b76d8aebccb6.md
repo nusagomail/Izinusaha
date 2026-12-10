@@ -1,7 +1,7 @@
 ---
 id: b76d8aebccb6
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memberikan akses kepada BAPETEN untuk melakukan surveilan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Beri BAPETEN akses untuk surveilan.**

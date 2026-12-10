@@ -1,7 +1,7 @@
 ---
 id: bb7ac95add41
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampai-kan laporan tahunan kegiatan perusahaan kepada pejabat pemberi izin ya
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan tahunan ke pemberi izin:** data umum perusahaan, kapal milik dan/atau carteran, kegiatan keagenan kapal, dan kinerja keuangan.

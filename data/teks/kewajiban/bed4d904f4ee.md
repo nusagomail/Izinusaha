@@ -1,7 +1,7 @@
 ---
 id: bed4d904f4ee
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaksanakan koordinasi, monitoring, dan evaluasi secara berkala dengan UPT/UPTD
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Koordinasi, monitoring, dan evaluasi berkala** dengan UPT/UPTD setempat.
