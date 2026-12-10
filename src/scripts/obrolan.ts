@@ -1,5 +1,7 @@
-// Bubble chat "Tanya izin" (src/components/Obrolan.astro). Tanpa AI: kalimat dibaca dengan src/lib/tanya.ts,
-// KBLI dicari dengan cariRinci(), jawaban disusun dari data asisten /tanya/ (butir panduan dengan pasal + ringkasan OSS).
+// Bubble chat "Tanya izin" (src/components/Obrolan.astro). Pertanyaan bebas dikirim dulu ke /api/tanya
+// (worker/index.ts: Workers AI yang hanya menjawab dari data situs, lalu diperiksa src/lib/ai-tanya.ts).
+// Bila AI nonaktif, kuota habis, ditolak pemeriksa, atau gagal, dipakai jawaban tanpa AI: kalimat dibaca dengan
+// src/lib/tanya.ts, KBLI dicari dengan cariRinci(), jawaban disusun dari data asisten /tanya/.
 // Percakapan disimpan di sessionStorage agar tetap ada saat pindah halaman.
 import { cariRinci, normal, type Entri } from '../lib/cari-skor';
 import { baca, type Bacaan } from '../lib/tanya';
@@ -16,6 +18,8 @@ const log = dialog.querySelector<HTMLElement>('[data-obrolan-log]')!;
 const form = dialog.querySelector<HTMLFormElement>('[data-obrolan-form]')!;
 const input = form.querySelector<HTMLInputElement>('input')!;
 let keadaan: Keadaan | null = null;
+let riwayat: { peran: 'saya' | 'asisten'; teks: string }[] = [];
+let aiMati = false;
 let siap = false;
 let pemicu: HTMLElement | null = null;
 
@@ -37,10 +41,10 @@ function chip(teks: string, data: Record<string, string>) {
 const deretChip = (...c: HTMLElement[]) => el('div', 'mt-2 flex flex-wrap gap-2', ...c);
 
 function simpan() {
-  try { sessionStorage.setItem(SIMPAN, JSON.stringify({ log: log.innerHTML, keadaan })); } catch { /* penyimpanan penuh atau ditolak */ }
+  try { sessionStorage.setItem(SIMPAN, JSON.stringify({ log: log.innerHTML, keadaan, riwayat, aiMati })); } catch { /* penyimpanan penuh atau ditolak */ }
 }
-function gulir() {
-  const akhir = log.lastElementChild as HTMLElement | null;
+function gulir(dari?: HTMLElement | null) {
+  const akhir = dari ?? log.lastElementChild as HTMLElement | null;
   // gulir ke awal jawaban terakhir agar jawaban panjang terbaca dari atas
   if (akhir) log.scrollTop = akhir.offsetTop - log.offsetTop - 8;
 }
@@ -57,7 +61,7 @@ function bubble(dari: 'saya' | 'asisten', ...isi: Isi[]) {
 function sapa() {
   bubble('asisten',
     el('p', '', 'Halo! Tulis usaha yang ingin Anda buka. Sebutkan juga modal, lokasi, dan tempat usahanya bila sudah tahu.'),
-    el('p', 'text-sm text-tinta-3', 'Jawaban disusun dari data OSS dan teks peraturan, bukan nasihat hukum.'),
+    el('p', 'text-sm text-tinta-3', 'Jawaban disusun dari data OSS dan teks peraturan di situs ini, dibantu AI. Bukan nasihat hukum.'),
     deretChip(
       chip('Buka restoran di mal, modal 500 juta, sewa', { isi: 'Buka restoran di mal, modal 500 juta, tempatnya sewa' }),
       chip('Laundry di ruko sendiri', { isi: 'Usaha laundry di ruko sendiri' }),
@@ -84,7 +88,7 @@ function langkah(no: number, judul: string, buka: boolean, ...isi: Isi[]) {
   return d;
 }
 
-async function jawab(s: Keadaan) {
+async function jawab(s: Keadaan, setelahAi = false) {
   const [{ dasar: d }, k] = await Promise.all([muat(), dataKbli(s.kode)]);
   const j = s.j;
   // ruang lingkup yang namanya disebut di pertanyaan, mis. "restoran"
@@ -122,7 +126,7 @@ async function jawab(s: Keadaan) {
   const lain = s.lain.filter(([kode]) => kode !== k.kode).slice(0, 3);
 
   bubble('asisten',
-    el('p', '', 'KBLI yang paling sesuai: ', el('strong', '', el('span', 'kode text-utama', k.kode), ' ', k.judul), '.'),
+    el('p', '', setelahAi ? 'Rincian dari data situs untuk ' : 'KBLI yang paling sesuai: ', el('strong', '', el('span', 'kode text-utama', k.kode), ' ', k.judul), '.'),
     k.rl.length > 1 ? el('div', 'text-sm',
       el('p', 'text-tinta-2', `KBLI ini punya ${k.rl.length} kegiatan. Jawaban memakai: `, el('strong', 'text-tinta', rl.nama), '.'),
       deretChip(...k.rl.map((r, i) => i === rlI ? null : chip(r.nama, { set: `rl=${i}`, label: r.nama })).filter((x): x is HTMLButtonElement => !!x).slice(0, 4))) : null,
@@ -132,7 +136,7 @@ async function jawab(s: Keadaan) {
       langkah(1, 'Tentukan bentuk usaha', false, bentuk.ada.length ? daftarButir(bentuk.ada) : el('p', 'text-sm text-tinta-2', 'Butirnya bergantung pada asal modal dan skala usaha.')),
       langkah(2, 'Daftarkan usaha untuk mendapat NIB', false, daftarButir(d.nib)),
       langkah(3, 'Penuhi persyaratan dasar', false, lok.ada.length ? daftarButir(lok.ada) : el('p', 'text-sm text-tinta-2', 'Butirnya bergantung pada lokasi dan bangunan tempat usaha.')),
-      langkah(4, `Penuhi persyaratan KBLI ${k.kode}`, true, ...kbliIsi)),
+      langkah(4, `Penuhi persyaratan KBLI ${k.kode}`, !setelahAi, ...kbliIsi)),
     el('p', 'flex flex-wrap gap-x-4 gap-y-1 text-sm',
       tautan(panduan, `Panduan lengkap KBLI ${k.kode}`), tautan(k.kbli, `Halaman KBLI ${k.kode}`)),
     p ? el('div', 'border-t border-garis pt-3',
@@ -171,25 +175,70 @@ async function proses(teks: string) {
   await jawab({ kode: hasil[0][0], j: baru, rupiah: b.rupiah, kueri: b.kueri, lain });
 }
 
+/** Teks AI ditampilkan sebagai teks biasa (tanpa HTML): baris "- " menjadi daftar, sisanya paragraf. */
+function teksAi(t: string) {
+  const isi: HTMLElement[] = [];
+  let ul: HTMLElement | null = null;
+  for (const baris of t.split('\n').map((x) => x.trim()).filter(Boolean)) {
+    if (/^[-•*] /.test(baris)) {
+      if (!ul) { ul = el('ul', 'list-disc space-y-1 pl-5'); isi.push(ul); }
+      ul.append(el('li', '', baris.slice(2)));
+    } else { ul = null; isi.push(el('p', '', baris)); }
+  }
+  return el('div', 'space-y-2', ...isi);
+}
+
+interface JawabanAi { teks: string | null; kode?: string; j?: Jawaban; rupiah?: number; kueri?: string; lain?: [string, string][] }
+
+/** Tanya AI. Mengembalikan gelembung jawaban AI, atau null bila harus memakai jawaban tanpa AI. */
+async function tanyaAi(t: string): Promise<HTMLElement | null> {
+  if (aiMati) return null;
+  const henti = new AbortController();
+  const waktu = setTimeout(() => henti.abort(), 20000);
+  try {
+    const r = await fetch('/api/tanya', {
+      method: 'POST', signal: henti.signal, headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ pesan: t, riwayat, kode: keadaan?.kode, j: keadaan?.j, rupiah: keadaan?.rupiah }),
+    });
+    if (r.status === 503 || r.status === 404) aiMati = true; // AI dimatikan atau endpoint tidak ada (situs statis)
+    if (!r.ok) return null;
+    const x = await r.json() as JawabanAi;
+    if (!x.teks) return null;
+    const b = bubble('asisten', teksAi(x.teks),
+      el('p', 'text-xs text-tinta-3', 'Dijawab AI hanya dari data situs ini. AI bisa keliru: cocokkan dengan sumber dan panduan lengkapnya.'));
+    riwayat = [...riwayat, { peran: 'saya' as const, teks: t }, { peran: 'asisten' as const, teks: x.teks }].slice(-4);
+    if (x.kode) await jawab({ kode: x.kode, j: x.j ?? {}, rupiah: x.rupiah, kueri: x.kueri ?? t, lain: x.lain ?? [] }, true);
+    else bubble('asisten', el('p', 'flex flex-wrap gap-x-4 gap-y-1 text-sm',
+      tautan('/panduan/', 'Daftar panduan izin usaha'), tautan('/alur-perizinan/', 'Alur perizinan'), tautan('/badan-usaha/', 'Jenis badan usaha')));
+    return b;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(waktu);
+  }
+}
+
 async function kirim(teks: string, tampil = teks) {
   const t = teks.trim();
   if (!t) return;
   bubble('saya', tampil);
   const tunggu = bubble('asisten', el('p', 'text-tinta-3', 'Menyusun jawaban…'));
+  let awal: HTMLElement | null = null;
   try {
-    await proses(t);
+    awal = await tanyaAi(t);
+    if (!awal) await proses(t);
   } catch {
     bubble('asisten', el('p', '', 'Jawaban gagal dimuat. Periksa koneksi lalu coba lagi.'));
   }
   tunggu.remove();
-  gulir();
+  gulir(awal); // jawaban AI dibaca dari atas, rincian data situs di bawahnya
   simpan();
 }
 
 function pasang() {
   try {
-    const s = JSON.parse(sessionStorage.getItem(SIMPAN) ?? 'null') as { log: string; keadaan: Keadaan | null } | null;
-    if (s?.log) { log.innerHTML = s.log; keadaan = s.keadaan; }
+    const s = JSON.parse(sessionStorage.getItem(SIMPAN) ?? 'null') as { log: string; keadaan: Keadaan | null; riwayat?: typeof riwayat; aiMati?: boolean } | null;
+    if (s?.log) { log.innerHTML = s.log; keadaan = s.keadaan; riwayat = s.riwayat ?? []; aiMati = !!s.aiMati; }
   } catch { /* abaikan data rusak */ }
   if (!log.childElementCount) sapa();
 
@@ -222,6 +271,7 @@ function pasang() {
   dialog.querySelector('[data-obrolan-tutup]')!.addEventListener('click', () => dialog.close());
   dialog.querySelector('[data-obrolan-ulang]')!.addEventListener('click', () => {
     keadaan = null;
+    riwayat = [];
     log.replaceChildren();
     sapa();
     input.focus();

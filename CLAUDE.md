@@ -7,9 +7,11 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 ## Keputusan pemilik
 
 - Gratis dulu, tanpa akun dan pembayaran. Struktur data disiapkan agar bisa dikembangkan nanti.
-- Tanpa token AI berbayar. Asisten perizinan nanti disusun dari data terstruktur (pencarian dan template), bukan
-  dari LLM yang mengarang jawaban.
-- Situs statis (Astro + Cloudflare), sama seperti repo Coverbanserep, Multitangki, dan Samatva.
+- Tanpa token AI berbayar. AI hanya Cloudflare Workers AI dalam kuota gratis harian (paket Workers Free), dan hanya
+  untuk bubble chat; kalau kuota habis atau AI gagal, asisten kembali ke jawaban tanpa AI. Jawaban AI hanya dari data
+  situs, tidak mengarang (lihat "Asisten AI" di bawah).
+- Situs statis (Astro + Cloudflare), sama seperti repo Coverbanserep, Multitangki, dan Samatva. Satu-satunya bagian
+  dinamis adalah `POST /api/tanya` di `worker/index.ts`; halaman lain tetap static assets.
 - Alur perizinan:
   - Persyaratan dasar sama untuk semua KBLI: PKKPR/KKPR (ada beberapa jenis) dan penapisan persetujuan lingkungan.
   - Kasus lokasi khusus: kawasan hutan (PPKH), laut (KKPRL).
@@ -93,6 +95,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Kontak saran, kritik, dan koreksi (email) | `src/lib/kontak.ts` (alamat email hanya di sini), `src/components/Koreksi.astro`, `src/pages/kontak.astro` |
 | Asisten Tanya izin usaha `/tanya/` | `src/pages/tanya.astro`, `src/scripts/tanya.ts`, pembaca kalimat `src/lib/tanya.ts`, data `src/pages/tanya/` |
 | Bubble chat Tanya izin (semua halaman kecuali `/tanya/`) | `src/components/Obrolan.astro`, `src/scripts/obrolan.ts` (dimuat saat dibuka), data bersama `src/lib/tanya-klien.ts` |
+| Asisten AI (`POST /api/tanya`) | `worker/index.ts`, `src/lib/ai-tanya.ts` (pilih KBLI, konteks, prompt, pemeriksa), data `src/pages/tanya/kbli/[kode].json.ts` dan `src/pages/tanya/umum.json.ts`, `wrangler.jsonc` |
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
 
@@ -110,7 +113,8 @@ Tata letak dan SEO:
   asisten tidak menebak dan menawarkan pilihan. Jawaban hanya memakai butir `data/panduan.json` (dengan pasal) dan
   ringkasan OSS; butir yang bergantung pada kondisi yang belum diketahui tidak ditampilkan. Tambahkan kasus ke
   `tests/unit/tanya.test.ts` untuk pola kalimat baru.
-- Bubble chat memakai pembaca kalimat dan data yang sama dengan `/tanya/`, tanpa AI. Pertanyaan lanjutan yang hanya
+- Bubble chat mengirim pertanyaan bebas ke `/api/tanya` dulu; bila gagal, memakai pembaca kalimat dan data yang sama
+  dengan `/tanya/`, tanpa AI. Tombol pilihan selalu tanpa AI. Pertanyaan lanjutan yang hanya
   menyebut kondisi ("kalau modalnya 3 miliar?") memperbarui KBLI yang sedang dibahas. Kondisi yang belum diketahui
   ditanyakan satu per satu lewat tombol pilihan. Percakapan disimpan di `sessionStorage` agar tetap ada saat pindah
   halaman.
@@ -183,10 +187,26 @@ npm run test:dist  # periksa hasil build di dist/
 - Tes `tests/unit/teks.test.ts` menolak ringkasan yang memuat angka yang tidak ada di teks asli, dan teks
   `ditinjau` tanpa `ditinjau_oleh` dan `ditinjau_tanggal`.
 
+## Asisten AI
+
+- Model `@cf/google/gemma-4-26b-a4b-it` (variabel `AI_MODEL`) dengan `chat_template_kwargs.enable_thinking: false`
+  (`reasoning_effort: "none"` menghasilkan jawaban kosong). Sekitar 4–20 Neurons per jawaban, kuota gratis 10.000
+  Neurons per hari. Model seperti Kimi dan GLM-5 butuh paket berbayar: jangan dipakai.
+- KBLI dipilih tanpa AI (`putuskan()`: pencarian ketat, lalu frasa terpanjang, lalu KBLI yang sedang dibahas). AI hanya
+  menerima konteks dari data situs (`buatKonteks()`), dengan label sumber di setiap butir; badan usaha hanya bila
+  ditanyakan. Butir khusus risiko rendah dibuang bila risiko yang dibahas bukan rendah.
+- `periksaJawaban()` menolak angka yang tidak ada di konteks atau pertanyaan dan kata langkah teknis OSS; jawaban yang
+  ditolak diganti jawaban tanpa AI. Di bawah jawaban AI selalu tampil rincian dari data situs.
+- Pembatas `BATAS_TANYA`: 8 pertanyaan per menit per IP. Log hanya mencatat kode KBLI, hasil pemeriksaan, dan Neurons,
+  tanpa teks pertanyaan (halaman Tentang menjanjikannya).
+- Mematikan AI: ubah `AI_AKTIF` di `wrangler.jsonc` menjadi `"0"` (endpoint menjawab 503, bubble langsung tanpa AI).
+- Tambahkan kasus ke `tests/unit/ai-tanya.test.ts` untuk pola pertanyaan baru.
+
 ## Deploy
 
 - Workers Builds di Cloudflare terhubung ke repo ini: setiap push ke `main` menjalankan `npm run build` lalu
-  `npx wrangler deploy` (Worker `izinusaha`).
+  `npx wrangler deploy` (Worker `izinusaha`: `worker/index.ts` + static assets `dist/`, binding `AI` dan
+  `BATAS_TANYA`; worker hanya jalan lebih dulu untuk `/api/*`).
 - Variabel build `SITE_URL` wajib diisi (build gagal tanpa itu). Sekarang `https://izinusaha.nusagomail.workers.dev`:
   alamat `*.workers.dev` diperlakukan sebagai pratinjau (tidak diindeks, ada `/tinjauan/`). Saat pindah ke domain
   sendiri, ganti `SITE_URL` di pengaturan build.

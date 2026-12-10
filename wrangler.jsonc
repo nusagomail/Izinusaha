@@ -1,10 +1,20 @@
 {
   "name": "izinusaha",
   "compatibility_date": "2026-12-01",
+  // Worker hanya menangani /api/*; selain itu aset statis dari dist/ dilayani langsung.
+  "main": "worker/index.ts",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "html_handling": "auto-trailing-slash"
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/api/*"]
   },
+  // Workers AI untuk asisten di bubble chat (kuota gratis harian). Matikan dengan AI_AKTIF = "0".
+  "ai": { "binding": "AI" },
+  "vars": { "AI_AKTIF": "1", "AI_MODEL": "@cf/google/gemma-4-26b-a4b-it" },
+  // Batas pertanyaan AI per alamat IP: 8 per menit.
+  "ratelimits": [{ "name": "BATAS_TANYA", "namespace_id": "20261210", "simple": { "limit": 8, "period": 60 } }],
+  "observability": { "enabled": true },
   "workers_dev": true
 }

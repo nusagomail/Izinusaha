@@ -1,5 +1,5 @@
 ---
-// Bubble chat "Tanya izin" di semua halaman. Jawaban disusun dari data asisten /tanya/ (tanpa AI).
+// Bubble chat "Tanya izin" di semua halaman. Jawaban AI dari data situs (/api/tanya), dengan cadangan tanpa AI.
 // Skrip percakapan (src/scripts/obrolan.ts) baru dimuat saat bubble dibuka.
 ---
 <button type="button" data-obrolan-buka aria-haspopup="dialog" aria-controls="obrolan"
@@ -13,7 +13,7 @@
   <header class="flex items-start gap-3 border-b border-garis bg-putih px-4 py-3">
     <div class="min-w-0 flex-1">
       <h2 id="obrolan-judul" class="font-bold">Tanya izin usaha</h2>
-      <p class="text-sm text-tinta-3">Dijawab dari data OSS dan peraturan, tanpa AI.</p>
+      <p class="text-sm text-tinta-3">Dijawab hanya dari data OSS dan peraturan di situs ini.</p>
     </div>
     <button type="button" data-obrolan-ulang class="rounded-lg px-2.5 py-2 text-sm font-medium text-tinta-2 hover:bg-kertas">Mulai ulang</button>
     <button type="button" data-obrolan-tutup class="grid size-10 place-items-center rounded-lg text-tinta-2 hover:bg-kertas" aria-label="Tutup">

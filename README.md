@@ -52,3 +52,7 @@ per kode dengan jeda.
 Cloudflare Workers Builds terhubung ke repo: push ke `main` otomatis build dan deploy (Worker `izinusaha`, static
 assets dari `dist/`). Variabel build `SITE_URL` wajib diisi; alamat `*.workers.dev` dan localhost dianggap pratinjau
 (tidak diindeks mesin pencari).
+
+Worker `worker/index.ts` hanya melayani `POST /api/tanya` (asisten AI bubble chat, Cloudflare Workers AI dalam
+kuota gratis); semua alamat lain dilayani static assets. `npm run dev` tidak menjalankan endpoint itu, jadi bubble
+chat di lokal memakai jawaban tanpa AI. Untuk mencoba AI di lokal: `npm run build && npx wrangler dev --remote`.

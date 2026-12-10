@@ -13,8 +13,12 @@ export interface Dasar {
   risiko: Record<Risiko, string> & { dasar: Rujukan[] };
   skala: { teks: string; dasar: Rujukan[] };
 }
-export interface Grup { skala: Skala[]; risiko: Risiko; perizinan: string; persyaratan: string[]; kewajiban: string[] }
-export interface DataKbli { kode: string; judul: string; kbli: string; panduan: string; oss: string; rl: { nama: string; grup: Grup[] }[] }
+export interface Grup {
+  skala: Skala[]; risiko: Risiko; perizinan: string; persyaratan: string[]; kewajiban: string[];
+  /** Teks lengkap (ringkasan atau teks asli OSS) untuk konteks asisten AI. */
+  rinci?: { persyaratan: string[]; kewajiban: string[] };
+}
+export interface DataKbli { kode: string; judul: string; kbli: string; panduan: string; oss: string; penanamanModal?: string[]; rl: { nama: string; grup: Grup[] }[] }
 
 export const json = async <T,>(u: string): Promise<T> => (await fetch(u)).json() as Promise<T>;
 

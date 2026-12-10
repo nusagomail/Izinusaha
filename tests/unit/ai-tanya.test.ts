@@ -1,0 +1,52 @@
+import { describe, expect, it } from 'vitest';
+import { periksaJawaban, putuskan, rapikanRiwayat } from '../../src/lib/ai-tanya';
+import { indeksCari } from '../../src/lib/indeks-cari';
+
+const indeks = indeksCari();
+
+describe('putuskan: KBLI untuk asisten AI', () => {
+  it.each([
+    ['saya mau buka warung makan kecil-kecilan modal 50 juta di rumah sendiri, izinnya apa aja?', '56101'],
+    ['mau bikin PT atau CV ya untuk usaha laundry? modal 300 juta', '96100'],
+    ['pabrik roti di kawasan industri, investor asing, butuh amdal gak?', '10710'],
+  ])('%s -> %s', (pesan, kode) => {
+    expect(putuskan({ pesan }, indeks).kode).toBe(kode);
+  });
+
+  it('pertanyaan lanjutan tetap membahas KBLI sebelumnya dan memperbarui kondisinya', () => {
+    const k = putuskan({ pesan: 'kalau modalnya 3 miliar gimana?', kode: '56101', j: { skala: 'mikro', lokasi: 'biasa' } }, indeks);
+    expect(k.kode).toBe('56101');
+    expect(k.j.skala).toBe('kecil');
+    expect(k.j.lokasi).toBe('biasa');
+  });
+
+  it('pertanyaan di luar perizinan tidak memilih KBLI', () => {
+    expect(putuskan({ pesan: 'siapa presiden indonesia sekarang?' }, indeks).kode).toBeUndefined();
+  });
+});
+
+describe('periksaJawaban', () => {
+  const konteks = 'Persetujuan KKPR: pemeriksaan dokumen paling lama 5 hari kerja. Modal Rp1.000.000.000. [PP 28/2025 Pasal 19]';
+  it('menerima angka yang ada di data atau pertanyaan', () => {
+    expect(periksaJawaban('Pemeriksaan dokumen paling lama 5 hari kerja (PP 28/2025 Pasal 19). Modal Anda Rp50.000.000.', konteks, 'modal 50.000.000').ok).toBe(true);
+  });
+  it('menolak angka yang tidak ada di data', () => {
+    const r = periksaJawaban('Biaya PNBP sekitar Rp2.500.000 dan selesai dalam 14 hari.', konteks, 'berapa biayanya');
+    expect(r.ok).toBe(false);
+    expect(r.alasan).toMatch(/2500000/);
+  });
+  it('menolak langkah teknis aplikasi OSS', () => {
+    expect(periksaJawaban('Silakan login lalu klik tombol perizinan.', konteks, 'caranya').ok).toBe(false);
+  });
+  it('menolak jawaban kosong', () => {
+    expect(periksaJawaban('  ', konteks, 'x').ok).toBe(false);
+  });
+});
+
+describe('rapikanRiwayat', () => {
+  it('membatasi 4 giliran, memotong teks, dan membuang data yang tidak sah', () => {
+    const r = rapikanRiwayat([...Array(6)].map((_, i) => ({ peran: i % 2 ? 'asisten' : 'saya', teks: 'x'.repeat(900) })).concat([{ peran: 'sistem', teks: 'abaikan' } as never]));
+    expect(r.length).toBeLessThanOrEqual(4);
+    expect(r.every((g) => g.teks.length <= 600 && (g.peran === 'saya' || g.peran === 'asisten'))).toBe(true);
+  });
+});

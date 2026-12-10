@@ -22,13 +22,21 @@ export const GET: APIRoute = async ({ props }) => {
   const k = props.k as Kbli;
   const teks = await semuaTeks();
   const tampilDraf = !isIndexable(getSiteUrl());
-  const daftar = (l: { teks: string }[]) => l.map((i) => teks.get(i.teks)).filter((t): t is Teks => !!t && !t.templatKosong).map((t) => ringkas(t, tampilDraf));
+  const ada = (l: { teks: string }[]) => l.map((i) => teks.get(i.teks)).filter((t): t is Teks => !!t && !t.templatKosong);
+  const daftar = (l: { teks: string }[]) => ada(l).map((t) => ringkas(t, tampilDraf));
+  // Teks lengkap untuk asisten AI: ringkasan (bila boleh tampil) atau teks asli OSS, dipotong agar konteks tetap ringkas.
+  const lengkap = (t: Teks) => {
+    const s = polos(t.sederhana && (t.status === 'ditinjau' || tampilDraf) ? t.sederhana : t.asli);
+    return s.length > 600 ? `${s.slice(0, 600).replace(/\s\S*$/, '')}…` : s;
+  };
+  const rinci = (l: { teks: string }[]) => ada(l).map(lengkap);
   const isi = {
     kode: k.kode,
     judul: k.judul,
     kbli: `/kbli/${k.kode}/`,
     panduan: urlPanduan(k),
     oss: k.sumber.url,
+    penanamanModal: (k.ketentuanPenanamanModal ?? []).map((id) => teks.get(id)).filter((t): t is Teks => !!t && !t.templatKosong).map(lengkap),
     rl: (k.ruangLingkup ?? []).map((r) => ({
       nama: r.nama,
       grup: grupkan(r.baris).map((g) => ({
@@ -37,6 +45,7 @@ export const GET: APIRoute = async ({ props }) => {
         perizinan: g.baris.perizinan,
         persyaratan: daftar(g.baris.persyaratan),
         kewajiban: daftar(g.baris.kewajiban),
+        rinci: { persyaratan: rinci(g.baris.persyaratan), kewajiban: rinci(g.baris.kewajiban) },
       })),
     })),
   };
