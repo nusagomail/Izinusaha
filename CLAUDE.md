@@ -190,22 +190,29 @@ npm run test:dist  # periksa hasil build di dist/
 ## Asisten AI
 
 - Model `@cf/google/gemma-4-26b-a4b-it` (variabel `AI_MODEL`) dengan `chat_template_kwargs.enable_thinking: false`
-  (`reasoning_effort: "none"` menghasilkan jawaban kosong). Sekitar 4–20 Neurons per jawaban, kuota gratis 10.000
-  Neurons per hari. Model seperti Kimi dan GLM-5 butuh paket berbayar: jangan dipakai.
-- KBLI dipilih tanpa AI (`putuskan()`: pencarian ketat, lalu frasa terpanjang, lalu KBLI yang sedang dibahas). AI hanya
+  (`reasoning_effort: "none"` menghasilkan jawaban kosong). Kuota gratis 10.000 Neurons per hari. Terukur: jawaban
+  lengkap sekitar 20 Neurons (ditambah sekitar 10 bila KBLI dicarikan AI), tanya balik sekitar 10, tolak di luar topik
+  sekitar 4. Waktu jawab 8–13 detik, sampai 30–40 detik saat worker baru dimuat; bubble menunggu sampai 40 detik. Model seperti Kimi dan GLM-5 butuh paket berbayar: jangan dipakai.
+- `putuskan()` memakai KBLI langsung hanya bila seluruh kalimat cocok pasti dengan istilah atau judul KBLI ("laundry",
+  "warung makan"), atau untuk pertanyaan lanjutan (menyebut kondisi baru atau tidak menyebut usaha lain). Hasil
+  pencarian potongan kata hanya menjadi calon: "jasa service sofa" pernah tertebak 09100 lewat kata "jasa". AI hanya
   menerima konteks dari data situs (`buatKonteks()`), dengan label sumber di setiap butir; badan usaha hanya bila
   ditanyakan. Butir khusus risiko rendah dibuang bila risiko yang dibahas bukan rendah.
-- Jenis usaha yang tidak dikenali pencarian biasa ("cover ban serep", "bantal guling"): AI menafsirkan kegiatannya
-  (`TAFSIR` di `src/lib/ai-kbli.ts`), calon KBLI dicari dari judul dan uraian (`calonKbli()`, data
-  `/tanya/uraian.json`), lalu AI memilih satu dari calon (`PILIH`). Kode di luar calon dibuang. Bila penanya belum
-  menyebut kegiatannya (membuat, menjual, jasa) dan calon mencakup kegiatan berbeda, asisten bertanya balik dan
-  menampilkan tombol KBLI (`perluTanyaBalik()`). Pengguna menulis jenis usaha, bukan KBLI: asisten yang mencarikannya.
+- Selain itu (kebanyakan pertanyaan, mis. "cover ban serep", "bantal guling"): AI menafsirkan kegiatannya (`TAFSIR`
+  di `src/lib/ai-kbli.ts`), calon KBLI dicari dari judul dan uraian (`calonKbli()`, data `/tanya/uraian.json`) dan
+  digabung dengan calon pencarian kata, lalu AI memilih satu dari calon (`PILIH`). Kode di luar calon dibuang. Usaha
+  barang yang belum jelas dibuat atau dijual ditanya balik dengan tombol KBLI (`perluTanyaBalik()`); usaha jasa dan
+  makan-minum (kafe, bengkel, reparasi) langsung dipilih. Pengguna menulis jenis usaha, bukan KBLI: asisten yang mencarikannya.
 - `periksaJawaban()` menolak angka yang tidak ada di konteks atau pertanyaan dan kata langkah teknis OSS; jawaban yang
   ditolak diganti jawaban tanpa AI. Di bawah jawaban AI selalu tampil rincian dari data situs.
 - Pembatas `BATAS_TANYA`: 8 pertanyaan per menit per IP. Log hanya mencatat kode KBLI, hasil pemeriksaan, dan Neurons,
   tanpa teks pertanyaan (halaman Tentang menjanjikannya).
 - Mematikan AI: ubah `AI_AKTIF` di `wrangler.jsonc` menjadi `"0"` (endpoint menjawab 503, bubble langsung tanpa AI).
-- Tambahkan kasus ke `tests/unit/ai-tanya.test.ts` untuk pola pertanyaan baru.
+- Tambahkan kasus ke `tests/unit/ai-tanya.test.ts` untuk pola pertanyaan baru. Setelah deploy, uji situs yang tayang
+  dengan `scripts/uji_tanya_live.sh` (tanpa argumen: 12 contoh; atau tulis pertanyaannya sebagai argumen). Kalimat
+  keliru dari pemilik dijadikan kasus tes dan contoh di skrip itu.
+- `npm run dev` tidak menjalankan `/api/tanya`; di lokal bubble memakai jawaban tanpa AI. Workers AI tidak punya
+  simulasi lokal, jadi perilaku AI diuji di situs pratinjau (workers.dev) setelah push ke `main`.
 
 ## Deploy
 
