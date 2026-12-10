@@ -1,0 +1,54 @@
+{
+  "_catatan": "Jenis pelaku usaha dan badan usaha pemohon perizinan berusaha. Sumber utama PP 28/2025 Pasal 189-194; rincian PT dari UU 40/2007 (sebagaimana diubah UU 6/2023) dan PP 8/2021; bentuk penanaman modal dari UU 25/2007. Setiap butir menyebut pasal dan peraturannya (id di data/peraturan.json). Tidak menafsirkan di luar teks pasal.",
+  "dibaca": "2026-12-10",
+  "pelaku": [
+    { "nama": "Orang perseorangan", "teks": "Warga negara Indonesia yang cakap bertindak dan melakukan perbuatan hukum.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 189 ayat (2)" }] },
+    { "nama": "Badan usaha", "teks": "Berbadan hukum atau tidak berbadan hukum, didirikan di Indonesia. Jenisnya dirinci di bawah.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 189 ayat (3) dan (6)" }] },
+    { "nama": "Kantor perwakilan", "teks": "Perwakilan pelaku usaha luar negeri dengan persetujuan pendirian kantor di Indonesia: kantor perwakilan perusahaan perdagangan asing, kantor perwakilan perusahaan asing, atau kantor perwakilan badan usaha jasa konstruksi asing.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 189 ayat (4) dan (7)" }] },
+    { "nama": "Badan usaha luar negeri", "teks": "Badan usaha asing yang didirikan di luar Indonesia. Yang dapat berusaha di Indonesia: pemberi waralaba dari luar negeri, pedagang berjangka asing, penyelenggara sistem elektronik lingkup privat asing, dan bentuk usaha tetap.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 189 ayat (5) dan (8)" }] }
+  ],
+  "badan": [
+    {
+      "slug": "pt",
+      "nama": "Perseroan terbatas (PT)",
+      "butir": [
+        { "teks": "Badan hukum, mengikuti undang-undang perseroan terbatas.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 190" }] },
+        { "teks": "Didirikan oleh 2 orang atau lebih dengan akta notaris berbahasa Indonesia; setiap pendiri wajib mengambil bagian saham.", "dasar": [{ "peraturan": "uu-40-2007", "pasal": "Pasal 7" }, { "peraturan": "uu-6-2023", "pasal": "Pasal 109 (mengubah UU 40/2007)" }] },
+        { "teks": "Wajib punya modal dasar; besarnya ditentukan berdasarkan keputusan pendiri.", "dasar": [{ "peraturan": "pp-8-2021", "pasal": "Pasal 3" }] },
+        { "teks": "Penanaman modal asing wajib berbentuk PT berdasarkan hukum Indonesia dan berkedudukan di Indonesia, kecuali ditentukan lain oleh undang-undang.", "dasar": [{ "peraturan": "uu-25-2007", "pasal": "Pasal 5 ayat (2)" }] }
+      ]
+    },
+    {
+      "slug": "pt-perorangan",
+      "nama": "PT perorangan (usaha mikro dan kecil)",
+      "butir": [
+        { "teks": "PT yang memenuhi kriteria usaha mikro dan kecil dapat didirikan oleh 1 orang.", "dasar": [{ "peraturan": "pp-8-2021", "pasal": "Pasal 2" }, { "peraturan": "uu-6-2023", "pasal": "Pasal 109 (Pasal 153A UU 40/2007)" }] },
+        { "teks": "Pendirinya warga negara Indonesia berusia paling rendah 17 tahun dan cakap hukum, dengan mengisi Pernyataan Pendirian dalam bahasa Indonesia.", "dasar": [{ "peraturan": "pp-8-2021", "pasal": "Pasal 6 ayat (1) dan (2)" }] },
+        { "teks": "Menjadi badan hukum setelah didaftarkan secara elektronik kepada Menteri dan mendapat sertifikat pendaftaran.", "dasar": [{ "peraturan": "pp-8-2021", "pasal": "Pasal 6 ayat (3) dan Pasal 7" }] }
+      ]
+    },
+    {
+      "slug": "persekutuan",
+      "nama": "CV, firma, dan persekutuan perdata",
+      "butir": [
+        { "teks": "Persekutuan komanditer (CV), persekutuan firma, dan persekutuan perdata yang diakui sebagai pemohon adalah yang sudah didaftarkan kepada Pemerintah Pusat.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 191–193" }] },
+        { "teks": "Pendaftarannya meliputi akta pendirian, perubahan anggaran dasar, dan pembubaran, di kementerian bidang hukum.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 191 ayat (2)" }] }
+      ]
+    },
+    {
+      "slug": "koperasi",
+      "nama": "Koperasi",
+      "butir": [
+        { "teks": "Koperasi menurut undang-undang perkoperasian yang sudah disahkan Pemerintah Pusat. Pengesahannya meliputi akta pendirian, perubahan anggaran dasar, dan pembubaran, di kementerian bidang hukum.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 194" }] }
+      ]
+    },
+    {
+      "slug": "lainnya",
+      "nama": "Badan usaha lainnya",
+      "butir": [
+        { "teks": "Perusahaan umum, perusahaan umum daerah, badan usaha milik desa/desa bersama, lembaga penyiaran, badan hukum lain milik negara, dan badan hukum lainnya (misalnya yayasan, persyarikatan, atau perkumpulan).", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 189 ayat (6) dan penjelasannya" }] },
+        { "teks": "Penanaman modal dalam negeri dapat berbentuk badan hukum, tidak berbadan hukum, atau usaha perseorangan.", "dasar": [{ "peraturan": "uu-25-2007", "pasal": "Pasal 5 ayat (1)" }] }
+      ]
+    }
+  ]
+}

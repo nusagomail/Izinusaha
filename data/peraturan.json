@@ -27,7 +27,9 @@
     ]
    },
    "peran": "dasar",
-   "alur": [],
+   "alur": [
+    "badan-usaha"
+   ],
    "sektor": [],
    "kbli": [],
    "catatan": "Dasar hukum perizinan berusaha berbasis risiko."
@@ -2086,6 +2088,82 @@
     "Kelautan dan Perikanan"
    ],
    "catatan": "Standar kegiatan usaha dan/atau standar produk/jasa sektor kelautan dan perikanan. Mencabut Permen KP 10/2021."
+  },
+  {
+   "id": "uu-40-2007",
+   "jns": "UU",
+   "jenis": "Undang-Undang",
+   "no": "40",
+   "thn": "2007",
+   "singkat": "UU 40/2007",
+   "tentang": "Perseroan Terbatas",
+   "ditetapkan": "2007-08-16",
+   "lembaranNegara": 106,
+   "jumlahBerkas": 1,
+   "url": "https://jdih.setneg.go.id/detailperaturan?jns=UU&no=40&thn=2007",
+   "sumber": "JDIH Kementerian Sekretariat Negara",
+   "relasi": {
+    "mencabut": [
+     {
+      "jns": "UU",
+      "no": "1",
+      "thn": "1995",
+      "tentang": "Perseroan Terbatas",
+      "url": "https://jdih.setneg.go.id/detailperaturan?jns=UU&no=1&thn=1995"
+     }
+    ]
+   },
+   "peran": "alur",
+   "alur": [
+    "badan-usaha"
+   ],
+   "sektor": [],
+   "kbli": [],
+   "catatan": "Perseroan terbatas (PT), termasuk PT perorangan setelah diubah UU 6/2023."
+  },
+  {
+   "id": "pp-8-2021",
+   "jns": "PP",
+   "jenis": "Peraturan Pemerintah",
+   "no": "8",
+   "thn": "2021",
+   "singkat": "PP 8/2021",
+   "tentang": "Modal Dasar Perseroan serta Pendaftaran Pendirian, Perubahan, dan Pembubaran Perseroan yang Memenuhi Kriteria untuk Usaha Mikro dan Kecil",
+   "ditetapkan": "2021-02-02",
+   "lembaranNegara": 18,
+   "jumlahBerkas": 5,
+   "url": "https://jdih.setneg.go.id/detailperaturan?jns=PP&no=8&thn=2021",
+   "sumber": "JDIH Kementerian Sekretariat Negara",
+   "relasi": {},
+   "peran": "alur",
+   "alur": [
+    "badan-usaha"
+   ],
+   "sektor": [],
+   "kbli": [],
+   "catatan": "Modal dasar perseroan serta pendaftaran pendirian, perubahan, dan pembubaran perseroan yang memenuhi kriteria usaha mikro dan kecil."
+  },
+  {
+   "id": "uu-25-2007",
+   "jns": "UU",
+   "jenis": "Undang-Undang",
+   "no": "25",
+   "thn": "2007",
+   "singkat": "UU 25/2007",
+   "tentang": "Penanaman Modal",
+   "ditetapkan": "2007-04-26",
+   "lembaranNegara": 67,
+   "jumlahBerkas": 1,
+   "url": "https://jdih.setneg.go.id/detailperaturan?jns=UU&no=25&thn=2007",
+   "sumber": "JDIH Kementerian Sekretariat Negara",
+   "relasi": {},
+   "peran": "penanaman-modal",
+   "alur": [
+    "badan-usaha"
+   ],
+   "sektor": [],
+   "kbli": [],
+   "catatan": "Penanaman modal, termasuk bentuk badan usaha untuk penanaman modal dalam negeri dan asing."
   }
  ]
 }

@@ -1,0 +1,7 @@
+---
+// Rujukan pasal: "PP 28/2025 Pasal 19" dengan tautan ke halaman peraturannya di JDIH.
+import { wajibPeraturan } from '../lib/dasar';
+interface Props { peraturan: string; pasal: string }
+const p = wajibPeraturan(Astro.props.peraturan);
+---
+<a class="tautan whitespace-nowrap" href={p.url} rel="noopener" title={`${p.jenis} Nomor ${p.no} Tahun ${p.thn} tentang ${p.tentang}`}>{p.singkat}</a> {Astro.props.pasal}

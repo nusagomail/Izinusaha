@@ -1,0 +1,15 @@
+---
+// Daftar butir persyaratan dasar; setiap butir diikuti rujukan pasalnya.
+import Pasal from './Pasal.astro';
+import type { Butir } from '../lib/dasar';
+interface Props { butir: Butir[]; peraturan: string }
+const { butir, peraturan } = Astro.props;
+---
+<ul class="mt-3 space-y-3">
+  {butir.map((b) => (
+    <li class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis">
+      <p>{b.teks}</p>
+      <p class="mt-1 text-sm text-tinta-3"><Pasal peraturan={peraturan} pasal={b.pasal} /></p>
+    </li>
+  ))}
+</ul>

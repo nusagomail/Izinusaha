@@ -35,8 +35,8 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 - Data mentah OSS jangan diedit tangan. Ambil ulang dengan skripnya. Kode dengan data kosong di OSS (misalnya 64110)
   memang kosong di sumbernya.
 - Pengambilan dari OSS harus sopan: satu permintaan per kode, dengan jeda.
-- Kategori (huruf A, B, dst.) tidak ada di data OSS, jadi diambil dari Peraturan BPS 7/2025 (`npm`-less:
-  `python3 scripts/ambil_kategori.py`, butuh `pdftotext`). Skrip berhenti bila kode di Lampiran BPS tidak sama persis
+- Kategori (huruf A, B, dst.) tidak ada di data OSS, jadi diambil dari Peraturan BPS 7/2025
+  (`python3 scripts/ambil_kategori.py`, butuh `pdftotext`). Skrip berhenti bila kode di Lampiran BPS tidak sama persis
   dengan data OSS. Perubahannya (Peraturan BPS 6/2026, mengubah uraian) belum bisa diunduh: berkasnya kosong di JDIH BPS.
 - Dua judul OSS berbeda dari Lampiran BPS: 46591 (OSS menambah "Pengolahan") dan 84 (tanda baca). Yang tampil judul OSS.
 

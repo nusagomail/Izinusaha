@@ -8,18 +8,21 @@ const hukum = (langkah: string) => untukAlur(langkah).map((p) => ({ nama: p.sing
 const langkah = [
   {
     judul: 'Kesesuaian kegiatan pemanfaatan ruang',
-    isi: 'PKKPR atau KKPR untuk lokasi usaha. Ada beberapa jenis, tergantung lokasi dan kegiatan.',
+    isi: 'KKPR untuk lokasi usaha: konfirmasi KKPR bila lokasinya punya RDTR yang terintegrasi dengan OSS, persetujuan KKPR bila belum.',
     hukum: hukum('pkkpr'),
+    rinci: '/alur-perizinan/kkpr/',
   },
   {
     judul: 'Penapisan persetujuan lingkungan',
-    isi: 'Menentukan dokumen lingkungan yang wajib dimiliki untuk kegiatan usaha di lokasi tersebut.',
+    isi: 'Menentukan dokumen lingkungan yang wajib dimiliki: Amdal, UKL-UPL, atau SPPL.',
     hukum: hukum('lingkungan'),
+    rinci: '/alur-perizinan/lingkungan/',
   },
   {
     judul: 'Perizinan sesuai tingkat risiko KBLI',
     isi: 'Untuk risiko menengah tinggi dan tinggi, persyaratan KBLI harus dipenuhi sebelum perizinan terbit.',
     hukum: hukum('risiko'),
+    rinci: '',
   },
 ];
 ---
@@ -29,16 +32,16 @@ const langkah = [
       <li class="relative">
         <span class="absolute -left-[2.45rem] flex h-7 w-7 items-center justify-center rounded-full border-2 border-garis bg-putih text-sm font-bold text-utama">{i + 1}</span>
         <h3 class="font-semibold">{l.judul}</h3>
-        <p class="text-tinta-2">{l.isi}</p>
+        <p class="text-tinta-2">{l.isi}{!ringkas && l.rinci && <> <a class="tautan" href={l.rinci}>Rinciannya</a></>}</p>
         {!ringkas && l.hukum.length > 0 && <Hukum daftar={l.hukum} />}
       </li>
     ))}
   </ol>
   {!ringkas && (
     <div class="mt-6 grid gap-3 text-sm sm:grid-cols-2">
-      <div class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><p><strong class="font-semibold">Lokasi di kawasan hutan:</strong> perlu PPKH.</p><Hukum daftar={hukum('ppkh')} /></div>
-      <div class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><p><strong class="font-semibold">Lokasi di laut:</strong> memakai KKPRL.</p><Hukum daftar={hukum('kkprl')} /></div>
-      <div class="rounded-lg px-4 py-3 text-tinta-2 sm:col-span-2"><p>PBG dan SLF untuk bangunan diurus terpisah dari alur ini.</p><Hukum daftar={hukum('pbg-slf')} /></div>
+      <div class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><p><strong class="font-semibold">Lokasi di kawasan hutan:</strong> perlu persetujuan kehutanan, misalnya PPKH. <a class="tautan" href="/alur-perizinan/kawasan-hutan/">Rinciannya</a></p><Hukum daftar={hukum('ppkh')} /></div>
+      <div class="rounded-lg bg-putih px-4 py-3 ring-1 ring-garis"><p><strong class="font-semibold">Lokasi di laut:</strong> memakai KKPRL. <a class="tautan" href="/alur-perizinan/kkprl/">Rinciannya</a></p><Hukum daftar={hukum('kkprl')} /></div>
+      <div class="rounded-lg px-4 py-3 text-tinta-2 sm:col-span-2"><p>PBG dan SLF hanya diperlukan bila membangun gedung sebagai tempat usaha, dan diurus terpisah dari persyaratan KBLI. <a class="tautan" href="/alur-perizinan/pbg-slf/">Rinciannya</a></p><Hukum daftar={hukum('pbg-slf')} /></div>
     </div>
   )}
 </div>
