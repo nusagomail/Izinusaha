@@ -1,7 +1,7 @@
 ---
 id: 01be3d7dfe9e
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ melakukan kegiatan perlindungan dan pengamanan kawasan dan potensinya di dalam a
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Lindungi dan amankan kawasan** di dalam areal usaha PJL Karbon, dan bersama UPT/UPTD/Dinas Provinsi/Kabupaten/Kota di sekitarnya.

@@ -1,7 +1,7 @@
 ---
 id: 09ddf3adfb2e
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Penyampaian laporan realisasi pendistribusian Bahan Berbahaya (B2) secara berkal
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan berkala realisasi distribusi bahan berbahaya (B2)** kepada Menteri Perdagangan.

@@ -1,7 +1,7 @@
 ---
 id: fbe23e8caa7b
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Ruang Lingkup Sekolah Menengah Pertama dan Sekolah Menengah Pertama Luar Biasa y
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Untuk SMP dan SMP Luar Biasa yang dikelola swasta, OSS hanya menerbitkan NIB.** Perizinan lainnya tidak diurus lewat OSS.

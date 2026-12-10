@@ -1,7 +1,7 @@
 ---
 id: e9aed7d2a29a
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,6 @@ Bidang Usaha Obat Tradisional (Usaha Kecil Obat Tradisional/UKOT dan Usaha Mikro
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dialokasikan untuk koperasi dan UMKM:** obat tradisional skala kecil dan mikro (UKOT dan UMOT).
 
+Dasar yang disebut OSS: Perpres 49/2021 tentang Perubahan atas Perpres 10/2021 tentang Bidang Usaha Penanaman Modal.

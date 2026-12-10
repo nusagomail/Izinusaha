@@ -1,7 +1,7 @@
 ---
 id: 0c8fa3af07bf
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Paling lambat 1 tahun telah memenuhi self declare terhadap standar kegiatan usah
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Paling lambat 1 tahun:** penuhi pernyataan mandiri (self declare) standar usaha perbenihan tanaman pakan ternak.

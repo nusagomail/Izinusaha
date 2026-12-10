@@ -1,7 +1,7 @@
 ---
 id: f8dcecda8cd9
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Bidang Usaha Angkutan Penyeberangan Umum Antar Propinsi (kecuali Cabotage), terb
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Modal asing paling banyak 60% untuk investor dari ASEAN** pada bidang usaha angkutan penyeberangan umum antarprovinsi (kecuali cabotage), berdasarkan perjanjian internasional.

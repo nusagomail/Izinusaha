@@ -1,7 +1,7 @@
 ---
 id: f26f4ebbcd5d
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Bidang Usaha Angkutan Laut Luar Negeri Untuk Barang Khusus (kecuali usaha persew
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Modal asing paling banyak 60% untuk investor dari ASEAN** pada bidang usaha angkutan laut luar negeri untuk barang khusus (bukan persewaan angkutan penyeberangan berikut operatornya) (kecuali cabotage), berdasarkan perjanjian internasional.
