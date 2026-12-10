@@ -210,8 +210,14 @@ npm run test:dist  # periksa hasil build di dist/
   menolak atau berkata "tidak tersedia" padahal KBLI sudah ditemukan; `rapikanJawaban()` membuang pembuka "tidak tersedia" bila
   sisanya tetap menjawab dari data; jawaban yang
   ditolak diganti jawaban tanpa AI. Di bawah jawaban AI selalu tampil rincian dari data situs.
-- Pembatas `BATAS_TANYA`: 8 pertanyaan per menit per IP. Log hanya mencatat kode KBLI, hasil pemeriksaan, dan Neurons,
-  tanpa teks pertanyaan (halaman Tentang menjanjikannya).
+- Pembatas `BATAS_TANYA`: 8 pertanyaan per menit per IP. Log Worker hanya mencatat kode KBLI, hasil pemeriksaan, dan Neurons.
+- Catatan pertanyaan (keputusan pemilik, untuk perbaikan asisten): setiap pertanyaan bebas di bubble disimpan di D1
+  `izinusaha-tanya` (binding `DB`, tabel `pertanyaan`: tanggal, teks, langkah, kode, pilihan, ok, alasan, lanjutan) lewat
+  `src/lib/catatan.ts`. Tanpa IP atau pengenal pengunjung; email, telepon, dan NIK disamarkan (`samarkan()`); dihapus setelah
+  365 hari. Halaman Tentang (`#asisten`) dan bubble memberitahukannya: ubah keduanya bila aturan ini berubah.
+  Membaca: dasbor Cloudflare > D1 > izinusaha-tanya > Console, misalnya
+  `SELECT tanggal, teks, kode, ok, alasan FROM pertanyaan ORDER BY id DESC LIMIT 100`. Pertanyaan yang keliru dijadikan
+  kasus tes dan contoh di `scripts/uji_tanya_live.sh`.
 - Mematikan AI: ubah `AI_AKTIF` di `wrangler.jsonc` menjadi `"0"` (endpoint menjawab 503, bubble langsung tanpa AI).
 - Tambahkan kasus ke `tests/unit/ai-tanya.test.ts` untuk pola pertanyaan baru. Setelah deploy, uji situs yang tayang
   dengan `scripts/uji_tanya_live.sh` (tanpa argumen: 12 contoh; atau tulis pertanyaannya sebagai argumen). Kalimat

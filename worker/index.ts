@@ -5,12 +5,14 @@
 import type { Entri } from '../src/lib/cari-skor';
 import { SISTEM, buatKonteks, kataPokok, periksaJawaban, rapikanJawaban, putuskan, rapikanRiwayat, type Permintaan, type Umum } from '../src/lib/ai-tanya';
 import type { Dasar, DataKbli } from '../src/lib/tanya-klien';
+import { simpanCatatan, type Catatan } from '../src/lib/catatan';
 import { PILIH, TAFSIR, bacaJson, calonKbli, perluTanyaBalik, rapikanPilihan, rapikanTafsir, teksCalon, type EntriUraian } from '../src/lib/ai-kbli';
 
 interface Env {
   ASSETS: { fetch(req: Request | string): Promise<Response> };
   AI: { run(model: string, input: unknown): Promise<unknown> };
   BATAS_TANYA: { limit(o: { key: string }): Promise<{ success: boolean }> };
+  DB?: { prepare(sql: string): { bind(...v: unknown[]): { run(): Promise<unknown> } } };
   AI_AKTIF?: string;
   AI_MODEL?: string;
 }
@@ -68,7 +70,9 @@ async function jalankan(env: Env, messages: Pesan[], max_tokens: number, tempera
 
 const TANYA_BAWAAN = 'Jenis usaha ini bisa masuk beberapa KBLI, tergantung kegiatannya. Apakah Anda membuat sendiri barangnya, menjual eceran, atau menjual grosir? Anda juga bisa langsung memilih KBLI dari tombol di bawah.';
 
-async function tanya(req: Request, env: Env): Promise<Response> {
+interface Ctx { waitUntil(p: Promise<unknown>): void }
+
+async function tanya(req: Request, env: Env, ctx: Ctx): Promise<Response> {
   if (req.method !== 'POST') return jsonRes({ galat: 'metode' }, 405);
   if (env.AI_AKTIF !== '1') return jsonRes({ teks: null, alasan: 'nonaktif' }, 503);
   const ip = req.headers.get('CF-Connecting-IP') ?? 'anon';
@@ -92,6 +96,9 @@ async function tanya(req: Request, env: Env): Promise<Response> {
   const asal = new URL(req.url).origin;
   const { indeks, dasar, umum } = await dataSitus(env, asal);
   const k = putuskan(p, indeks);
+  // catatan pertanyaan untuk perbaikan asisten (tanpa IP; data pribadi disamarkan), tidak menunda jawaban
+  const catat = (c: Omit<Catatan, 'teks' | 'lanjutan'>) =>
+    ctx.waitUntil(simpanCatatan(env.DB, { ...c, teks: p.pesan, lanjutan: !!p.riwayat?.length }).catch((e) => console.error('catatan', String(e))));
   let neurons = 0;
   let langkah = 'langsung';
   let usaha = true;
@@ -143,6 +150,7 @@ async function tanya(req: Request, env: Env): Promise<Response> {
             const cek = periksaJawaban(pilih.tanya, daftar, kalimat);
             const teks = pilih.tanya && cek.ok ? pilih.tanya : TANYA_BAWAAN;
             console.log(JSON.stringify({ tanya: true, langkah: 'tanya balik', kode: null, ok: true, neurons }));
+            catat({ langkah: 'tanya balik', kode: null, pilihan: pilih.pilihan, ok: true });
             return jsonRes({ teks, ...k, kode: null });
           }
         }
@@ -178,15 +186,16 @@ async function tanya(req: Request, env: Env): Promise<Response> {
     alasan = `ai: ${String(e).slice(0, 120)}`;
   }
   console.log(JSON.stringify({ tanya: true, langkah, kode: k.kode ?? null, ok: !!teks, alasan, neurons }));
+  catat({ langkah: usaha ? langkah : 'umum', kode: k.kode ?? null, pilihan: (k.lain ?? []).map((e) => e[0]), ok: !!teks, alasan });
   return jsonRes({ teks, alasan, ...k, kode: k.kode ?? null });
 }
 
 export default {
-  async fetch(req: Request, env: Env): Promise<Response> {
+  async fetch(req: Request, env: Env, ctx: Ctx): Promise<Response> {
     const url = new URL(req.url);
     if (url.pathname === '/api/tanya') {
       try {
-        return await tanya(req, env);
+        return await tanya(req, env, ctx);
       } catch (e) {
         console.error(e);
         return jsonRes({ teks: null, alasan: 'galat' }, 500);

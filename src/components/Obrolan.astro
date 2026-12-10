@@ -21,7 +21,7 @@
     </button>
   </header>
   <div data-obrolan-log role="log" aria-live="polite" class="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain px-3 py-4"></div>
-  <form data-obrolan-form class="flex items-end gap-2 border-t border-garis bg-putih p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]" novalidate>
+  <form data-obrolan-form class="flex items-end gap-2 border-t border-garis bg-putih p-3 pb-2" novalidate>
     <label for="obrolan-q" class="sr-only">Tulis pertanyaan</label>
     <input id="obrolan-q" type="text" autocomplete="off" enterkeyhint="send" placeholder="Contoh: buka laundry di ruko sewa"
       class="min-h-11 min-w-0 flex-1 rounded-xl border border-garis bg-kertas px-3.5 text-base focus:border-utama focus:outline-none focus:ring-2 focus:ring-utama/30" />
@@ -29,6 +29,7 @@
       <svg class="size-5" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M2.5 9.2 17 3l-6.2 14.5-1.9-5.6-6.4-2.7Z" /></svg>
     </button>
   </form>
+  <p class="bg-putih px-3 pb-[max(0.5rem,env(safe-area-inset-bottom))] text-xs text-tinta-3">Pertanyaan disimpan tanpa identitas untuk memperbaiki asisten. Jangan tulis data pribadi. <a class="tautan" href="/tentang/#asisten">Selengkapnya</a></p>
 </dialog>
 
 <script>

@@ -15,6 +15,8 @@
   "vars": { "AI_AKTIF": "1", "AI_MODEL": "@cf/google/gemma-4-26b-a4b-it" },
   // Batas pertanyaan AI per alamat IP: 8 per menit.
   "ratelimits": [{ "name": "BATAS_TANYA", "namespace_id": "20261210", "simple": { "limit": 8, "period": 60 } }],
+  // Catatan pertanyaan bubble chat untuk perbaikan asisten (tanpa IP, data pribadi disamarkan, dihapus setelah 365 hari).
+  "d1_databases": [{ "binding": "DB", "database_name": "izinusaha-tanya", "database_id": "485a827c-4b3e-48d4-8715-17f7411d6686" }],
   "observability": { "enabled": true },
   "workers_dev": true
 }

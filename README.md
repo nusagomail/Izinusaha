@@ -56,7 +56,7 @@ assets dari `dist/`). Variabel build `SITE_URL` wajib diisi; alamat `*.workers.d
 Worker `worker/index.ts` hanya melayani `POST /api/tanya` (asisten AI bubble chat, Cloudflare Workers AI dalam
 kuota gratis); semua alamat lain dilayani static assets. `npm run dev` tidak menjalankan endpoint itu, jadi bubble
 chat di lokal memakai jawaban tanpa AI. Untuk mencoba AI di lokal: `npm run build && npx wrangler dev --remote`
-(butuh login Cloudflare). Untuk menguji AI di situs yang sudah tayang: `scripts/uji_tanya_live.sh`.
+(butuh login Cloudflare). Untuk menguji AI di situs yang sudah tayang: `scripts/uji_tanya_live.sh`. Pertanyaan bubble chat tersimpan (tanpa IP, data pribadi disamarkan) di D1 `izinusaha-tanya`, tabel `pertanyaan`; baca lewat dasbor Cloudflare > D1 > Console.
 
 Alur asisten AI: kalimat penanya → KBLI langsung bila cocok pasti dengan istilah sehari-hari, selain itu AI
 menafsirkan jenis usahanya → calon KBLI dari judul dan uraian resmi → AI memilih satu calon atau bertanya balik
