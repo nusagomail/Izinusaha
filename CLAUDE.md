@@ -249,6 +249,44 @@ Kerjakan dari sini bila sesi baru. Hapus butir dari daftar ini setelah selesai, 
      video atau GIF.
    - Ponsel dulu: cek di 390 px, tanpa geser horizontal, gerak tidak mengganggu teks dan kotak pencarian.
 
+Perlu pemilik (tidak bisa dikerjakan Claude sendiri):
+
+2. **Domain sendiri** (mis. izinusaha.id): hubungkan ke Worker `izinusaha`, ganti `SITE_URL` di pengaturan build, lalu
+   daftarkan di Google Search Console. Selama masih `*.workers.dev`, situs tidak diindeks (lihat "Deploy").
+3. **Catatan pertanyaan pengguna** dibaca berkala (D1 `izinusaha-tanya`, lihat "Asisten AI"). Pemilik cukup meminta
+   "cek pertanyaan pengguna": kelompokkan pertanyaan yang tidak menemukan KBLI atau jawabannya ditolak, perbaiki, dan
+   jadikan kasus tes.
+
+Kekurangan data:
+
+4. **Permen sektor** baru untuk perdagangan, ESDM, dan KKP. Pertanian, perindustrian, PU, pariwisata, LHK, dan lainnya
+   belum karena JDIH-nya tidak bisa diakses otomatis (lihat "Peraturan"). Pemilik bisa mengunduh dan mengirim tautan
+   atau teksnya; jangan menambah Permen tanpa verifikasi di sumbernya.
+5. **UU sektor** belum ada untuk Kepolisian, BIG, koperasi, dan sebagian KBLI sektor BKPM (alasannya di "Peraturan").
+6. **Aturan turunan persyaratan dasar** belum dirinci: PP 22/2021 (persetujuan lingkungan) dan PP 16/2021 (PBG/SLF).
+   Isi sekarang hanya dari PP 28/2025. Tulis dari teks resmi, setiap butir dengan pasal.
+7. **Peraturan BPS 6/2026** (perubahan uraian KBLI 2025) belum masuk: berkasnya kosong di JDIH BPS.
+8. **63 teks OSS** di `data/teks/` tetap berstatus `asli` karena terpotong, judul bagian, atau templat kosong di OSS.
+
+Asisten:
+
+9. **Pertanyaan yang belum tercatat** di D1: yang diketik di `/tanya/` dan yang dijawab tanpa AI saat AI gagal atau kuota
+   habis (keduanya dijawab di peramban tanpa lewat worker). Bila ditambah, aturan privasinya sama dan halaman Tentang
+   tetap sesuai.
+10. **Sinonim pencarian** (`data/sinonim.json`) ditambah dari pertanyaan pengguna yang sungguhan, mengikuti aturan
+    "Sinonim pencarian".
+
+Teknis:
+
+11. **Halaman berat**: KBLI 61101 dan beberapa KBLI pertambangan sekitar 1,2 MB, `/padanan-kbli-2020/` sekitar 1,1 MB
+    (sebelum kompresi). Ringankan, mis. teks asli OSS dimuat saat dibuka atau daftar padanan dipecah per awalan kode.
+12. **Tes tampilan otomatis**: e2e dan aksesibilitas (Playwright + axe) serta Lighthouse, seperti di repo Samatva dan
+    Coverbanserep. Playwright pakai `--trace off`.
+13. **Statistik pengunjung**: Cloudflare Web Analytics (gratis, tanpa cookie). `integrations/headers.ts` sudah punya opsi `analytics` untuk CSP; aktifkan di
+    dasbor Cloudflare dan pasang skripnya.
+14. **`npm audit`**: 5 kerentanan tingkat sedang di dependensi, periksa dan perbarui bila aman.
+15. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Bila dibuat, ikuti pola dwibahasa repo Samatva.
+
 ## Deploy
 
 - Workers Builds di Cloudflare terhubung ke repo ini: setiap push ke `main` menjalankan `npm run build` lalu
