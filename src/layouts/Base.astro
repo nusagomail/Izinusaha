@@ -3,6 +3,7 @@ import '../styles/global.css';
 import fontUrl from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Obrolan from '../components/Obrolan.astro';
 import { getSiteUrl, isIndexable } from '../lib/site';
 
 interface Props {
@@ -58,5 +59,11 @@ const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
       <slot />
     </main>
     <Footer />
+    {Astro.url.pathname !== '/tanya/' && (
+      <>
+        <div class="h-20 print:hidden" aria-hidden="true"></div>
+        <Obrolan />
+      </>
+    )}
   </body>
 </html>

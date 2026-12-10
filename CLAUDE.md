@@ -92,6 +92,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | robots.txt, llms.txt, llms-full.txt, manifest, sitemap | `src/lib/robots.ts`, `src/lib/llms.ts`, `src/pages/*.ts`, `astro.config.mjs` (lastmod) |
 | Kontak saran, kritik, dan koreksi (email) | `src/lib/kontak.ts` (alamat email hanya di sini), `src/components/Koreksi.astro`, `src/pages/kontak.astro` |
 | Asisten Tanya izin usaha `/tanya/` | `src/pages/tanya.astro`, `src/scripts/tanya.ts`, pembaca kalimat `src/lib/tanya.ts`, data `src/pages/tanya/` |
+| Bubble chat Tanya izin (semua halaman kecuali `/tanya/`) | `src/components/Obrolan.astro`, `src/scripts/obrolan.ts` (dimuat saat dibuka), data bersama `src/lib/tanya-klien.ts` |
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
 
@@ -109,6 +110,10 @@ Tata letak dan SEO:
   asisten tidak menebak dan menawarkan pilihan. Jawaban hanya memakai butir `data/panduan.json` (dengan pasal) dan
   ringkasan OSS; butir yang bergantung pada kondisi yang belum diketahui tidak ditampilkan. Tambahkan kasus ke
   `tests/unit/tanya.test.ts` untuk pola kalimat baru.
+- Bubble chat memakai pembaca kalimat dan data yang sama dengan `/tanya/`, tanpa AI. Pertanyaan lanjutan yang hanya
+  menyebut kondisi ("kalau modalnya 3 miliar?") memperbarui KBLI yang sedang dibahas. Kondisi yang belum diketahui
+  ditanyakan satu per satu lewat tombol pilihan. Percakapan disimpan di `sessionStorage` agar tetap ada saat pindah
+  halaman.
 - Bot AI (GPTBot, ClaudeBot, PerplexityBot, dll.) diizinkan di situs produksi; situs pratinjau `Disallow: /`.
 - Ikon dan gambar share (`public/og-default.png`, `icon-*.png`, `apple-touch-icon.png`) dibuat sekali dan disimpan di repo.
 - `npm run test:dist` memeriksa hasil build (SEO dasar, JSON-LD valid, tanpa `style` inline); jalankan setelah build.

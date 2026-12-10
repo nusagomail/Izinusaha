@@ -1,20 +1,10 @@
 // Asisten /tanya/: baca pertanyaan, cari KBLI, lalu susun langkah perizinan dari data panduan dan ringkasan OSS.
 import { cariRinci, normal, type Entri } from '../lib/cari-skor';
 import { baca, type Bacaan } from '../lib/tanya';
-import { cocok, type Jawaban } from '../lib/panduan';
-import { LABEL_SKALA, RISIKO, type Risiko, type Skala } from '../lib/risiko';
+import type { Jawaban } from '../lib/panduan';
+import { LABEL_SKALA, RISIKO, type Skala } from '../lib/risiko';
 
-interface Rujukan { label: string; url: string }
-interface Butir { jika: string; teks: string; rinci: string; dasar: Rujukan[] }
-interface Pertanyaan { kunci: string; label: string; pilihan: { nilai: string; label: string }[] }
-interface Dasar {
-  pertanyaan: Pertanyaan[];
-  bentuk: Butir[]; nib: Butir[]; lokasi: Butir[]; lingkungan: Butir[]; bangunan: Butir[];
-  risiko: Record<Risiko, string> & { dasar: Rujukan[] };
-  skala: { teks: string; dasar: Rujukan[] };
-}
-interface Grup { skala: Skala[]; risiko: Risiko; perizinan: string; persyaratan: string[]; kewajiban: string[] }
-interface DataKbli { kode: string; judul: string; kbli: string; panduan: string; oss: string; rl: { nama: string; grup: Grup[] }[] }
+import { berlaku, dataKbli, muat, type Butir, type Dasar, type DataKbli, type Pertanyaan } from '../lib/tanya-klien';
 
 const form = document.querySelector<HTMLFormElement>('[data-tanya]');
 const hasil = document.querySelector<HTMLElement>('[data-hasil]');
@@ -27,35 +17,6 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, kelas = '', ...isi: (
   return e;
 }
 const tautan = (href: string, teks: string, kelas = 'tautan') => Object.assign(el('a', kelas, teks), { href });
-
-let indeks: Entri[] | null = null;
-let dasar: Dasar | null = null;
-const json = async <T,>(u: string): Promise<T> => (await fetch(u)).json() as Promise<T>;
-
-async function muat() {
-  if (!indeks) {
-    const [semua, peta, d] = await Promise.all([
-      json<Entri[]>('/cari.json'),
-      json<Record<string, string>>('/panduan/daftar.json'),
-      json<Dasar>('/tanya/dasar.json'),
-    ]);
-    indeks = semua.filter((e) => e[0] in peta);
-    dasar = d;
-  }
-  return { indeks, dasar: dasar! };
-}
-
-/** Butir yang berlaku. Butir yang bergantung pada kondisi yang belum dijawab tidak ditampilkan. */
-function berlaku(l: Butir[], j: Jawaban) {
-  const kurang = new Set<string>();
-  const ada = l.filter((b) => {
-    const kunci = b.jika ? b.jika.split(';').map((s) => s.split('=')[0]) : [];
-    const belum = kunci.filter((k) => !j[k]);
-    belum.forEach((k) => kurang.add(k));
-    return !belum.length && cocok(b.jika, j);
-  });
-  return { ada, kurang: [...kurang] };
-}
 
 function daftarButir(l: Butir[]) {
   return el('ul', 'divide-y divide-garis', ...l.map((b) => el('li', 'py-3 first:pt-0 last:pb-0',
@@ -153,7 +114,7 @@ if (form && hasil) {
 
   const tampilKbli = async (j: Jawaban, kode: string) => {
     const { dasar: d } = await muat();
-    const k = await json<DataKbli>(`/tanya/kbli/${kode}.json`);
+    const k = await dataKbli(kode);
     // Ruang lingkup yang namanya disebut di pertanyaan, mis. "restoran" -> ruang lingkup "Restoran".
     if (j.rl === undefined && k.rl.length > 1) {
       const kata = terakhir!.b.kueri.split(' ').filter((x) => x.length >= 4);

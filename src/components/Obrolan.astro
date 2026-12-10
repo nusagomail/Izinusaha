@@ -1,0 +1,40 @@
+---
+// Bubble chat "Tanya izin" di semua halaman. Jawaban disusun dari data asisten /tanya/ (tanpa AI).
+// Skrip percakapan (src/scripts/obrolan.ts) baru dimuat saat bubble dibuka.
+---
+<button type="button" data-obrolan-buka aria-haspopup="dialog" aria-controls="obrolan"
+  class="fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 flex items-center gap-2 rounded-full bg-utama py-3 pr-5 pl-4 font-semibold text-white shadow-lg shadow-tinta/20 hover:bg-utama-gelap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-utama print:hidden">
+  <svg class="size-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4V5Z" /><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5" /></svg>
+  <span>Tanya izin</span>
+</button>
+
+<dialog id="obrolan" aria-labelledby="obrolan-judul"
+  class="m-0 h-dvh max-h-none w-full max-w-none bg-kertas p-0 text-tinta backdrop:bg-tinta/40 sm:mt-auto sm:mr-4 sm:mb-4 sm:ml-auto sm:h-[min(42rem,calc(100dvh-2rem))] sm:w-[26rem] sm:rounded-2xl sm:shadow-2xl sm:ring-1 sm:ring-garis open:flex open:flex-col">
+  <header class="flex items-start gap-3 border-b border-garis bg-putih px-4 py-3">
+    <div class="min-w-0 flex-1">
+      <h2 id="obrolan-judul" class="font-bold">Tanya izin usaha</h2>
+      <p class="text-sm text-tinta-3">Dijawab dari data OSS dan peraturan, tanpa AI.</p>
+    </div>
+    <button type="button" data-obrolan-ulang class="rounded-lg px-2.5 py-2 text-sm font-medium text-tinta-2 hover:bg-kertas">Mulai ulang</button>
+    <button type="button" data-obrolan-tutup class="grid size-10 place-items-center rounded-lg text-tinta-2 hover:bg-kertas" aria-label="Tutup">
+      <svg class="size-5" viewBox="0 0 20 20" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 5l10 10M15 5L5 15" /></svg>
+    </button>
+  </header>
+  <div data-obrolan-log role="log" aria-live="polite" class="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain px-3 py-4"></div>
+  <form data-obrolan-form class="flex items-end gap-2 border-t border-garis bg-putih p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]" novalidate>
+    <label for="obrolan-q" class="sr-only">Tulis pertanyaan</label>
+    <input id="obrolan-q" type="text" autocomplete="off" enterkeyhint="send" placeholder="Contoh: buka laundry di ruko sewa"
+      class="min-h-11 min-w-0 flex-1 rounded-xl border border-garis bg-kertas px-3.5 text-base focus:border-utama focus:outline-none focus:ring-2 focus:ring-utama/30" />
+    <button type="submit" class="grid size-11 shrink-0 place-items-center rounded-xl bg-utama text-white hover:bg-utama-gelap" aria-label="Kirim">
+      <svg class="size-5" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M2.5 9.2 17 3l-6.2 14.5-1.9-5.6-6.4-2.7Z" /></svg>
+    </button>
+  </form>
+</dialog>
+
+<script>
+  const tombol = document.querySelector<HTMLButtonElement>('[data-obrolan-buka]');
+  tombol?.addEventListener('click', async () => {
+    const m = await import('../scripts/obrolan');
+    m.buka(tombol);
+  });
+</script>
