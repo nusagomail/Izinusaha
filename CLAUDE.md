@@ -122,6 +122,12 @@ Tata letak dan SEO:
 - Gambar: ilustrasi SVG inline buatan sendiri (tanpa berkas gambar, tanpa foto stok), satu gaya: garis tinta, isian lembut,
   dan petak lahan bergaris putus-putus sebagai motif bersama. Warna token `pasir`, `langit`, `air`, `daun`, `atap` hanya
   untuk ilustrasi; warna risiko tidak dipakai sebagai hiasan. Ilustrasi selalu `aria-hidden`.
+- Ilustrasi bergerak (permintaan pemilik, 2026-12-10): gambar dan gerak digabung. Kedalaman lewat lapisan belakang
+  (gradasi langit, cahaya, bukit, awan), petak lahan bertebal dengan bayangan, bayangan tanah, dan rumput di depan. Gerak
+  lewat kelas `g-*` di `global.css` (hanya transform, opacity, `stroke-dashoffset`): pin memantul, dokumen melayang, cap
+  centang muncul, jalan tahap terisi, bendera berkibar, ombak, asap, derek berayun. Elemen bergerak tidak boleh punya
+  atribut `transform` (bungkus dengan `<g>`). Keadaan dasar selalu gambar utuh, jadi `prefers-reduced-motion` menampilkan
+  ilustrasi diam dan lengkap; skrip kecil di `Ilustrasi.astro` menjeda gerak di luar layar (`data-diam`). Ikon tetap diam.
 - Bot AI (GPTBot, ClaudeBot, PerplexityBot, dll.) diizinkan di situs produksi; situs pratinjau `Disallow: /`.
 - Logo (keputusan pemilik, 2026-12-10): lencana teal berisi dokumen izin dengan cap resmi bergerigi bercentang, warna token
   situs saja (`utama`, `utama-gelap`, `pasir`, `pasir-tua`), tanpa warna risiko. Ditolak pemilik: batang naik (seperti situs
@@ -233,21 +239,6 @@ npm run test:dist  # periksa hasil build di dist/
   keliru dari pemilik dijadikan kasus tes dan contoh di skrip itu.
 - `npm run dev` tidak menjalankan `/api/tanya`; di lokal bubble memakai jawaban tanpa AI. Workers AI tidak punya
   simulasi lokal, jadi perilaku AI diuji di situs pratinjau (workers.dev) setelah push ke `main`.
-
-## Permintaan pemilik yang belum dikerjakan (2026-12-10)
-
-Kerjakan dari sini bila sesi baru. Hapus butir dari daftar ini setelah selesai, lalu catat keputusannya di bagian yang sesuai.
-
-1. **Ilustrasi bergerak.** Ilustrasi di `src/components/ilustrasi/` sudah disukai isinya, tetapi terlalu datar. Pemilik
-   ingin seperti motion graphic yang hidup langsung di halaman (bukan video MP4 yang diputar manual). Arah: tambah
-   kedalaman (bayangan, gradasi halus, lapisan depan/belakang) dan gerak SVG yang berjalan sendiri: pin memantul, bendera
-   berkibar, air dan awan bergeser, cap centang muncul, jalan tahap terisi bertahap. Batasan:
-   - CSP: tanpa atribut `style` dan blok `<style>`; animasi lewat kelas di `global.css` (`@keyframes`, `transform-box: fill-box`)
-     atau `<animate>`/`<animateTransform>` SMIL di dalam SVG.
-   - Hormati `prefers-reduced-motion` (gerak berhenti), jalankan hanya saat terlihat bila memakai JavaScript
-     (`IntersectionObserver`), dan JavaScript tetap < 15 KB gzip per halaman. Tanpa Lottie atau pustaka berat; tanpa berkas
-     video atau GIF.
-   - Ponsel dulu: cek di 390 px, tanpa geser horizontal, gerak tidak mengganggu teks dan kotak pencarian.
 
 ## Deploy
 
