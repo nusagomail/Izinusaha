@@ -1,7 +1,7 @@
 ---
 id: dec4c0ca2b45
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Formulir nomor III.PRO.60 (Daftar Isian Permohonan Persetujuan Sebagai Pialang B
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Formulir III.PRO.60:** daftar isian permohonan persetujuan sebagai Pialang Berjangka yang menyalurkan amanat nasabah ke Bursa Berjangka luar negeri.

@@ -1,7 +1,7 @@
 ---
 id: deddea340f70
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ fotokopi Surat Keterangan Catatan Kepolisian (SKCK);
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Fotokopi SKCK** (Surat Keterangan Catatan Kepolisian).

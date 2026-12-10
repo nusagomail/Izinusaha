@@ -1,7 +1,7 @@
 ---
 id: da557ddcee71
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ surat rekomendasi dari perusahaan yang akan mempekerjakan;
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat rekomendasi dari perusahaan yang akan mempekerjakan.**

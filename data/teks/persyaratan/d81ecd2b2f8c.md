@@ -1,7 +1,7 @@
 ---
 id: d81ecd2b2f8c
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat rekomendasi dari penyelenggara pelabuhan atau intansi pemerintah daerah ya
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rekomendasi dari penyelenggara pelabuhan atau dinas perhubungan daerah** sesuai kewenangan, tentang keseimbangan penyediaan dan permintaan jasa pengurusan transportasi di wilayah setempat (berdasarkan jumlah perusahaan yang sudah beroperasi).

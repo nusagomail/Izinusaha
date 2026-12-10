@@ -1,7 +1,7 @@
 ---
 id: ee56c50bcef4
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Pemenuhan Standar Perizinan Berusaha Jasa Penelitian dan Pengembangan yang Terka
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Penuhi standar usaha jasa penelitian dan pengembangan** terkait instalasi tenaga listrik.

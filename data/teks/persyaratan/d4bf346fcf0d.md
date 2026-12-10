@@ -1,7 +1,7 @@
 ---
 id: d4bf346fcf0d
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Persetujuan rencana pengembangan dan operasi (plan for development and operation
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Persetujuan rencana pengembangan dan operasi** (plan for development and operation).

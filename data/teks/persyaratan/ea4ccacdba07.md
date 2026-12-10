@@ -1,7 +1,7 @@
 ---
 id: ea4ccacdba07
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Dalam hal memproduksi peralatan kesehatan/laboratorium dari plastik, memiliki: e
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Bila memproduksi peralatan kesehatan/laboratorium dari plastik:**
 
+- e. perjanjian kerja dengan karyawan yang menjadi Penanggung Jawab Teknis (PJT) alat kesehatan;
+- f. surat pernyataan komitmen memenuhi CPB (Cara Pembuatan yang Baik) alat kesehatan.

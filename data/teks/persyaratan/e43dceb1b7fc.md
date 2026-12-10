@@ -1,7 +1,7 @@
 ---
 id: e43dceb1b7fc
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Standar Penetapan Kemampuan Badan Usaha Jasa Konstruksi /Sertifikat Badan Usaha 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat Badan Usaha (SBU) jasa konstruksi, subklasifikasi AL004**, sebagai bukti kemampuan badan usaha jasa konstruksi.

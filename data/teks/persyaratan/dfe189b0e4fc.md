@@ -1,7 +1,7 @@
 ---
 id: dfe189b0e4fc
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Rancangan Kontrak Berjangka, Kontrak Derivatif Syariah, Kontrak Derivatif lainny
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rancangan kontrak** berjangka, kontrak derivatif syariah, kontrak derivatif lainnya, dan/atau perdagangan fisik komoditi.

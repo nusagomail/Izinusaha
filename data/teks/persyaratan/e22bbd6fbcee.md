@@ -1,7 +1,7 @@
 ---
 id: e22bbd6fbcee
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki kapal layar berbendera Indonesia yang laik laut dan digerakkan sepenuhn
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Kapal layar berbendera Indonesia yang laik laut**, digerakkan sepenuhnya oleh tenaga angin.

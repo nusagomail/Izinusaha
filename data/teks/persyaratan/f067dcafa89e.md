@@ -1,7 +1,7 @@
 ---
 id: f067dcafa89e
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Terintegrasi dengan kebun tembakau
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Terintegrasi dengan kebun tembakau.**

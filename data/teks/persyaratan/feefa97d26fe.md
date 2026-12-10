@@ -1,7 +1,7 @@
 ---
 id: feefa97d26fe
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -13,4 +13,4 @@ Formulir Nomor I.WPB.1 (Permohonan Izin Sebagai Wakil Pialang Berjangka Untuk Pe
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Formulir I.WPB.1:** permohonan izin sebagai Wakil Pialang Berjangka di kantor pusat atau cabang (pilih salah satu), dibuat di atas kop perusahaan.

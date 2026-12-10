@@ -1,7 +1,7 @@
 ---
 id: e6f101f7bdff
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Dokumen penunjukan sebagai pimpinan PBF Cabang dari pimpinan PBF Pusat
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dokumen penunjukan pimpinan PBF cabang** dari pimpinan PBF pusat.

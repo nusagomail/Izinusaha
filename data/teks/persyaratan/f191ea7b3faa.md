@@ -1,7 +1,7 @@
 ---
 id: f191ea7b3faa
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat Pernyataan memiliki persyaratan teknis seperti perlengkapan dan peralatan 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan punya persyaratan teknis ambulatori** (perlengkapan dan peralatan) sesuai peraturan pelayanan jasa medik veteriner.

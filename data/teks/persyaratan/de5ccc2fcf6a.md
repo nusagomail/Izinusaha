@@ -1,7 +1,7 @@
 ---
 id: de5ccc2fcf6a
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memliki tenaga ahli berkerwarnageraan Indonesia dengan ijazah S1/D.III umum Deng
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Tenaga ahli WNI berijazah S1/D.III umum** dengan sertifikat kompetensi/keterampilan penyewaan peralatan angkutan laut atau peralatan jasa terkait angkutan laut.

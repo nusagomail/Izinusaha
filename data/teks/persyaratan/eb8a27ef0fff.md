@@ -1,7 +1,7 @@
 ---
 id: eb8a27ef0fff
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,9 @@ Memiliki dokumen bagan alur: a) Pengadaan, penerimaan, penyimpanan bahan baku b)
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dokumen bagan alur:**
 
+- pengadaan, penerimaan, dan penyimpanan bahan baku;
+- proses produksi;
+- quality control;
+- pengemasan, penyimpanan, pengangkutan, dan distribusi produk.

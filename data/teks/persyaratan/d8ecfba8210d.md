@@ -1,7 +1,7 @@
 ---
 id: d8ecfba8210d
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat pernyataan tertulis di atas materai dan distempel basah (cap perusahaan as
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan bermeterai dan bercap basah perusahaan** bahwa semua keterangan dalam surat permohonan benar.

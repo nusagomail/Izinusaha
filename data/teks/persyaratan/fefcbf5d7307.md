@@ -1,7 +1,7 @@
 ---
 id: fefcbf5d7307
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki fasilitas dan peralatan yang laik operasi yang dibuktikan dengan surat 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Fasilitas dan peralatan laik operasi**, dibuktikan dengan surat laik peralatan dari badan usaha angkutan udara.

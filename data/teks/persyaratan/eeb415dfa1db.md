@@ -1,7 +1,7 @@
 ---
 id: eeb415dfa1db
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Izin untuk usaha koperasi simpan pinjam dan pembiayaan syariah primer
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Izin usaha koperasi simpan pinjam dan pembiayaan syariah primer.**

@@ -1,7 +1,7 @@
 ---
 id: ecdeba36d0f1
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat Pernyataan memiliki persyaratan teknis seperti fasilitas perlengkapan, per
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat pernyataan punya persyaratan teknis rumah sakit hewan** (fasilitas, perlengkapan, peralatan, dan instalasi farmasi) sesuai peraturan pelayanan jasa medik veteriner.

@@ -1,7 +1,7 @@
 ---
 id: df5c6dcb0d08
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Analisis manajemen risiko keselamatan peralatan Minyak dan Gas Bumi
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Analisis manajemen risiko keselamatan peralatan minyak dan gas bumi.**

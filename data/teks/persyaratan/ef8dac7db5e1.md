@@ -1,7 +1,7 @@
 ---
 id: ef8dac7db5e1
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Pemenuhan Standar Perizinan Berusaha Jasa Sertifikasi Peralatan dan Pemanfaat Te
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Penuhi standar usaha jasa sertifikasi** peralatan dan pemanfaat tenaga listrik.

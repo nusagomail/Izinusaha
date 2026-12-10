@@ -1,7 +1,7 @@
 ---
 id: daac18ef08dd
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Rancang bangun yang dibuat berdasarkan perhitungan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rancang bangun** yang dibuat berdasarkan perhitungan.

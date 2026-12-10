@@ -1,7 +1,7 @@
 ---
 id: e8ed3ac193dd
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Rencana pembiayaan perolehan data Survei Umum
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rencana pembiayaan perolehan data survei umum.**

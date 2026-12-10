@@ -1,7 +1,7 @@
 ---
 id: e492dcfe1c7f
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki pedoman perawatan dan pemeriksaan terkini yang dikeluarkan oleh pabrika
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Pedoman perawatan dan pemeriksaan terbaru dari pabrikan**, sesuai kemampuan organisasi perawatan pesawat udara.

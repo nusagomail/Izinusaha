@@ -1,7 +1,7 @@
 ---
 id: ffd1e28defa5
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Surat rekomendasi dari penyelenggara pelabuhan setempat tentang keseimbangan pen
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rekomendasi dari penyelenggara pelabuhan setempat** tentang keseimbangan penyediaan dan permintaan angkutan perairan pelabuhan (berdasarkan jumlah perusahaan dan kunjungan kapal di pelabuhan itu).
