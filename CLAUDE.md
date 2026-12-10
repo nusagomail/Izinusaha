@@ -103,6 +103,8 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 Tata letak dan SEO:
 - Mayoritas pengguna membuka dari ponsel. Header di bawah lebar xl (1280 px) menampilkan tombol Cari dan Menu; semua menu ada di
   panel Menu. Periksa setiap perubahan tampilan di lebar 390 px: tanpa geser horizontal.
+- Menu header tidak memuat Tanya izin (keputusan pemilik, 2026-12-10): asisten sudah ada sebagai bubble chat di semua
+  halaman. Halaman `/tanya/` tetap ada dan ditautkan dari beranda dan footer.
 - Halaman KBLI mendahulukan isi KBLI itu (risiko, cakupan, persyaratan dan kewajiban, penanaman modal, PB UMKU); alur
   umum dan dasar hukum di bawahnya. Setiap bagian halaman memakai kartu `Bagian` agar batasnya jelas.
 - Setiap halaman: satu `h1`, judul maksimal 75 karakter, deskripsi, canonical, og:image (`public/og-default.png`).
