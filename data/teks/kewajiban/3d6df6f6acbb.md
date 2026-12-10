@@ -1,7 +1,7 @@
 ---
 id: 3d6df6f6acbb
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Tidak melanggar ketentuan larangan tidak melakukan siaran lebih dari 3 (tiga) bu
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Patuhi larangan siaran**, dan jangan berhenti bersiaran lebih dari 3 bulan secara akumulatif tanpa pemberitahuan dengan alasan yang sah.

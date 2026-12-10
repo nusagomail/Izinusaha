@@ -1,7 +1,7 @@
 ---
 id: cea9bbeb7996
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,10 @@ Memiliki dokumen perencanaan tata letak Fasilitas pabrik/plant layout facilities
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Denah tata letak pabrik** (plant layout) yang menunjukkan tersedianya:
 
+- a. ruang produksi khusus;
+- b. ruang quality control;
+- c. TPS B3 (tempat penampungan sementara limbah bahan berbahaya dan beracun), bila memakai bahan kimia B3;
+- d. IPAL (instalasi pengolahan air limbah) untuk limbah cair dari proses pengawetan kayu;
+- e. penyedot debu (dust collector) dan/atau cylo (dengan pembakaran), serta instalasi pemadam kebakaran (hidran dan/atau kolam air dengan mesin penyemprot).

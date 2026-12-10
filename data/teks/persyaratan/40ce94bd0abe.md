@@ -1,7 +1,7 @@
 ---
 id: 40ce94bd0abe
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Berbadan hukum dalam bentuk Perseroan Terbatas
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Harus berbentuk PT** (Perseroan Terbatas).

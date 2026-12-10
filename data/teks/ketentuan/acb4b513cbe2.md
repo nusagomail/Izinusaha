@@ -1,7 +1,7 @@
 ---
 id: acb4b513cbe2
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -17,4 +17,9 @@ dipakai: 2
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Batas luas lahan per skala usaha** untuk budi daya kemiri, panili, kayu manis, dan pala:
 
+- mikro dan kecil: kurang dari 25 ha;
+- menengah dan besar: lebih dari 25 ha.
+
+Dasar yang disebut OSS: PP 5/2021, Lampiran I Sektor Pertanian.

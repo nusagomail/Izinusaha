@@ -1,7 +1,7 @@
 ---
 id: 2f98c1d4cada
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memberikan kemudahan bagi petugas baik pusat maupun daerah pada saat melakukan p
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Permudah petugas** pusat maupun daerah saat melakukan pengawasan, pembinaan, dan evaluasi.

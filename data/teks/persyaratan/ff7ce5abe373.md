@@ -1,7 +1,7 @@
 ---
 id: ff7ce5abe373
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Memiliki perjanjian kerja sama dengan penyelenggara lain dan/atau Perizinan Beru
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Perjanjian kerja sama dengan penyelenggara lain** dan/atau perizinan berusaha penyelenggaraan jaringan, sesuai peraturan yang berlaku.

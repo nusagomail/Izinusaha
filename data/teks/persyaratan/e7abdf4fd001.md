@@ -1,7 +1,7 @@
 ---
 id: e7abdf4fd001
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Memperoleh dokumen penetapan penomoran telekomunikasi
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dokumen penetapan penomoran telekomunikasi.**

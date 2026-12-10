@@ -1,7 +1,7 @@
 ---
 id: 0b2fcf6efc02
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan laporan produksi dan distribusi ternak umur sehari
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan produksi dan distribusi DOC** (ternak umur sehari).

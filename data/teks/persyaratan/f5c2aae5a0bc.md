@@ -1,7 +1,7 @@
 ---
 id: f5c2aae5a0bc
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Surat keterangan/ sertifikat keahlian sesuai dengan bidang yang diajukan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Surat keterangan/sertifikat keahlian** sesuai bidang yang diajukan.

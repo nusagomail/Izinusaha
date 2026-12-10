@@ -1,7 +1,7 @@
 ---
 id: 09dcddf1a6cb
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Memperoleh sertifikat legalitas kayu melalui mekanisme Sistem Verifikasi Legalit
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat legalitas kayu** lewat SVLK (Sistem Verifikasi Legalitas Kayu), sesuai peraturan kehutanan.

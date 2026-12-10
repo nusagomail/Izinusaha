@@ -1,7 +1,7 @@
 ---
 id: ec35f150bace
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Bukti kepemilikan atau legalitas penguasaan lahan yang sah
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bukti kepemilikan atau penguasaan lahan yang sah.**

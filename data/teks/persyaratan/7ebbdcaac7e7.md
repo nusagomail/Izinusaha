@@ -1,7 +1,7 @@
 ---
 id: 7ebbdcaac7e7
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Daftar bangunan, prasarana dan peralatan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Daftar bangunan, prasarana, dan peralatan.**

@@ -1,7 +1,7 @@
 ---
 id: 21fb4d70fdad
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Menyampaikan laporan penyaluran produk setiap 6 (enam) bulan sesuai ketentuan pe
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan penyaluran produk** setiap 6 bulan, sesuai peraturan kesehatan.

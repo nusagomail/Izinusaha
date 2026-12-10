@@ -1,7 +1,7 @@
 ---
 id: cd5cee5f791c
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ dipakai: 2
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Modal asing paling banyak 49%**, dan pemilik modal nasional harus tetap lebih besar dari seluruh pemilik modal asing (single majority). Berlaku untuk semua bidang usaha di KBLI ini (Perpres 49/2021, perubahan Perpres 10/2021).

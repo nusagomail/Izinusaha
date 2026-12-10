@@ -1,7 +1,7 @@
 ---
 id: 87d9d6afac4d
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Harga jual tenaga listrik dalam PJBL telah mendapatkan persetujuan harga jual te
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Harga jual listrik di PJBL** (perjanjian jual beli tenaga listrik) sudah disetujui Menteri atau Gubernur, sesuai kewenangannya.

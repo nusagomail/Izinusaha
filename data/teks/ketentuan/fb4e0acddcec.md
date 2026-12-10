@@ -1,7 +1,7 @@
 ---
 id: fb4e0acddcec
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -16,4 +16,9 @@ dipakai: 2
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Harus PT dengan modal dan kekayaan bersih di atas Rp 500 juta** (tidak termasuk tanah dan bangunan tempat usaha), untuk:
 
+- survei tanah/lapisan tanah (batu-batuan);
+- survei air di permukaan maupun di dalam bumi (geographical/geological survey).
+
+Dasar yang disebut OSS: PP 5/2021, Lampiran II Sektor Perdagangan.

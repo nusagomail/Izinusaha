@@ -1,7 +1,7 @@
 ---
 id: a63faaf0a17f
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,4 @@ Permohonan Surat Izin Pemanfaatan Jenis Ikan (SIPJI) yang Dilindungi dan/atau Te
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Permohonan SIPJI** (Surat Izin Pemanfaatan Jenis Ikan) untuk ikan dilindungi dan/atau yang masuk Appendiks CITES, hasil pengembangbiakan.

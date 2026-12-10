@@ -1,7 +1,7 @@
 ---
 id: 9c128e3ddeba
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -12,4 +12,7 @@ Dalam hal industri menghasilkan kertas EKG, memiliki: a. Dokumen perjanjian kerj
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Bila memproduksi kertas EKG:**
 
+- perjanjian kerja dengan Penanggung Jawab Teknis (PJT) alat kesehatan, sebagai bukti PJT adalah karyawan Anda;
+- surat pernyataan komitmen memenuhi CPB (Cara Pembuatan yang Baik) untuk alat kesehatan.
