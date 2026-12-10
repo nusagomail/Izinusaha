@@ -3,7 +3,7 @@
 // Bila AI mati, kuota habis, atau jawaban gagal diperiksa, endpoint menjawab { teks: null } dan bubble chat memakai
 // jawaban tanpa AI.
 import type { Entri } from '../src/lib/cari-skor';
-import { SISTEM, buatKonteks, periksaJawaban, putuskan, rapikanRiwayat, type Permintaan, type Umum } from '../src/lib/ai-tanya';
+import { SISTEM, buatKonteks, kataPokok, periksaJawaban, putuskan, rapikanRiwayat, type Permintaan, type Umum } from '../src/lib/ai-tanya';
 import type { Dasar, DataKbli } from '../src/lib/tanya-klien';
 import { PILIH, TAFSIR, bacaJson, calonKbli, perluTanyaBalik, rapikanPilihan, rapikanTafsir, teksCalon, type EntriUraian } from '../src/lib/ai-kbli';
 
@@ -35,6 +35,16 @@ function dataSitus(env: Env, asal: string) {
   ]).then(([semua, peta, dasar, umum]) => ({ indeks: semua.filter((e) => e[0] in peta), dasar, umum }));
   _data.catch(() => { _data = undefined; });
   return _data;
+}
+
+let _padanan: Promise<Record<string, [string, string[]]>> | undefined;
+function dataPadanan(env: Env, asal: string) {
+  _padanan ??= env.ASSETS.fetch(new Request(new URL('/tanya/padanan.json', asal))).then((r) => {
+    if (!r.ok) throw new Error(`padanan: ${r.status}`);
+    return r.json() as Promise<Record<string, [string, string[]]>>;
+  });
+  _padanan.catch(() => { _padanan = undefined; });
+  return _padanan;
 }
 
 let _uraian: Promise<EntriUraian[]> | undefined;
@@ -84,6 +94,23 @@ async function tanya(req: Request, env: Env): Promise<Response> {
   const k = putuskan(p, indeks);
   let neurons = 0;
   let langkah = 'langsung';
+  let usaha = true;
+  const tambahan: string[] = [];
+
+  // kode 5 digit di pertanyaan ("KBLI 2020 47111 sekarang apa?"): padanan resmi BPS dan judul KBLI 2025-nya
+  const kodeDisebut = [...new Set(p.pesan.match(/\b\d{5}\b/g) ?? [])].slice(0, 3);
+  if (kodeDisebut.length) {
+    const padanan = await dataPadanan(env, asal);
+    const judul2025 = new Map(indeks.map((e) => [e[0], e[1]]));
+    const sumber = '[BPS, Tabel Konversi KBLI 2020—2025]';
+    tambahan.push('## Kode KBLI yang disebut penanya');
+    for (const kode of kodeDisebut) {
+      const lama = padanan[kode];
+      if (lama) tambahan.push(`- KBLI 2020 ${kode} ${lama[0]}: padanannya di KBLI 2025 ${lama[1].map((x) => `${x} ${judul2025.get(x) ?? ''}`.trim()).join('; ')} ${sumber}`);
+      if (judul2025.has(kode)) tambahan.push(`- KBLI 2025 ${kode}: ${judul2025.get(kode)} [OSS KBLI ${kode}]`);
+      if (!lama && !judul2025.has(kode)) tambahan.push(`- ${kode}: tidak ada di daftar KBLI 2025 situs ini maupun di tabel padanan KBLI 2020.`);
+    }
+  }
 
   // Jenis usaha tidak dikenali pencarian biasa ("cover ban serep"): AI menafsirkan kegiatannya, calon KBLI dicari
   // dari judul dan uraian KBLI, lalu AI memilih satu dari calon itu atau bertanya balik (membuat atau menjual?).
@@ -94,11 +121,13 @@ async function tanya(req: Request, env: Env): Promise<Response> {
       const t1 = await jalankan(env, [{ role: 'system', content: TAFSIR }, { role: 'user', content: kalimat }], 200, 0);
       neurons += t1.neurons;
       const tafsir = rapikanTafsir(bacaJson(t1.isi));
-      if (tafsir.kegiatan.length || tafsir.kata.length) {
+      // bukan tentang jenis usaha ("apa itu KKPR?"): jangan tawarkan tombol KBLI dari pencarian kata
+      if (!tafsir.kegiatan.length) { usaha = false; k.lain = []; }
+      if (tafsir.kegiatan.length) {
         const uraian = await dataUraian(env, asal);
         // calon dari tafsiran AI, ditambah hasil pencarian kata dari kalimat penanya (mis. istilah sehari-hari)
         const benih = k.lain.map(([kode]) => uraian.find((e) => e[0] === kode)).filter((e): e is EntriUraian => !!e);
-        const dariAi = calonKbli(uraian, tafsir.kegiatan, tafsir.kata, 8);
+        const dariAi = calonKbli(uraian, tafsir.kegiatan, [...tafsir.kata, ...kataPokok(k.kueri)], 8);
         const calon = [...new Map([...dariAi.slice(0, 6), ...benih.slice(0, 3), ...dariAi.slice(6)].map((e) => [e[0], e])).values()].slice(0, 10);
         if (calon.length) {
           const daftar = teksCalon(calon);
@@ -129,7 +158,7 @@ async function tanya(req: Request, env: Env): Promise<Response> {
     if (r.ok) data = (await r.json()) as DataKbli;
     else k.kode = undefined;
   }
-  const konteks = buatKonteks(p, k, dasar, data, umum);
+  const konteks = buatKonteks(p, k, dasar, data, umum, usaha, tambahan);
   const pesan = [
     { role: 'system', content: SISTEM },
     ...(p.riwayat ?? []).map((g) => ({ role: g.peran === 'saya' ? 'user' : 'assistant', content: g.teks })),

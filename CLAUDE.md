@@ -203,6 +203,9 @@ npm run test:dist  # periksa hasil build di dist/
   digabung dengan calon pencarian kata, lalu AI memilih satu dari calon (`PILIH`). Kode di luar calon dibuang. Usaha
   barang yang belum jelas dibuat atau dijual ditanya balik dengan tombol KBLI (`perluTanyaBalik()`); usaha jasa dan
   makan-minum (kafe, bengkel, reparasi) langsung dipilih. Pengguna menulis jenis usaha, bukan KBLI: asisten yang mencarikannya.
+- Pertanyaan umum ("apa itu KKPR?", "bedanya PBG dan SLF", "perlu amdal?", "NIB"): `buatKonteks()` menambah semua
+  butir panduan topik itu dengan syarat berlakunya (`TOPIK`), dan tidak meminta penanya memilih KBLI. Kode 5 digit di
+  pertanyaan dicarikan padanan KBLI 2020 (data `/tanya/padanan.json`) dan judul KBLI 2025-nya.
 - `periksaJawaban()` menolak angka yang tidak ada di konteks atau pertanyaan dan kata langkah teknis OSS; jawaban yang
   ditolak diganti jawaban tanpa AI. Di bawah jawaban AI selalu tampil rincian dari data situs.
 - Pembatas `BATAS_TANYA`: 8 pertanyaan per menit per IP. Log hanya mencatat kode KBLI, hasil pemeriksaan, dan Neurons,

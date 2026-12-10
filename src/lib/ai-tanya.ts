@@ -24,6 +24,9 @@ const BUKAN_USAHA = new Set(('saya aku kami kita mau ingin pengen pingin buka me
   'dong sih nih tuh kalau kalo gimana bagaimana berapa untuk yang kecil kecilan pt cv firma koperasi perorangan perseorangan amdal ' +
   'slhs nib sppl ukl upl pbg slf kkpr pkkpr kkprl oss lama biaya urus mengurus ngurus caranya cara gitu atau').split(' '));
 
+/** Kata isi dari kalimat penanya (tanpa kata percakapan): ikut dipakai mencari calon KBLI. */
+export const kataPokok = (kueri: string) => kueri.split(' ').filter((x) => x.length > 2 && !BUKAN_USAHA.has(x) && !LANJUTAN.has(x));
+
 /** Kata sambung pertanyaan lanjutan ("terus SLHS itu apa?"): tidak menandakan jenis usaha baru. */
 const LANJUTAN = new Set('terus lalu trus itu ini nya bedanya beda dan dengan di ke dari jadi apakah kapan siapa mana sama juga lagi kok'.split(' '));
 
@@ -70,7 +73,19 @@ export function putuskan(p: Permintaan, indeks: Entri[]): Keputusan {
 const BADAN = /\b(pt|cv|firma|koperasi|persekutuan|perseroan|badan usaha|badan hukum|perorangan|perseorangan|yayasan|bumdes|bentuk usaha)\b/i;
 
 /** Konteks untuk AI. Setiap baris data diberi sumber dalam kurung siku. */
-export function buatKonteks(p: Permintaan, k: Keputusan, d: Dasar, data: DataKbli | null, umum: Umum): string {
+/** Topik umum perizinan dan kelompok butir panduan yang menjawabnya. */
+const TOPIK: [RegExp, keyof Pick<Dasar, 'bentuk' | 'nib' | 'lokasi' | 'lingkungan' | 'bangunan'>, string][] = [
+  [/\b(nib|nomor induk berusaha)\b/i, 'nib', 'NIB'],
+  [/\b(kkpr|pkkpr|kkprl|tata ruang|rdtr|ppkh|kawasan hutan|laut|pesisir)\b/i, 'lokasi', 'Persyaratan dasar: lokasi (KKPR/KKPRL/kawasan hutan)'],
+  [/\b(amdal|ukl|upl|sppl|lingkungan|limbah)\b/i, 'lingkungan', 'Persyaratan dasar: persetujuan lingkungan'],
+  [/\b(pbg|slf|imb|bangunan|gedung|laik fungsi)\b/i, 'bangunan', 'Persyaratan dasar: bangunan (PBG dan SLF)'],
+];
+
+/**
+ * Konteks untuk AI. `usaha` false bila pertanyaan bukan tentang jenis usaha (mis. "apa itu KKPR?"): AI tidak diminta
+ * memilih KBLI. `tambahan` berisi bagian data lain (mis. padanan KBLI 2020).
+ */
+export function buatKonteks(p: Permintaan, k: Keputusan, d: Dasar, data: DataKbli | null, umum: Umum, usaha = true, tambahan: string[] = []): string {
   const b: string[] = [];
   const label = (kunci: string, nilai?: string) => d.pertanyaan.find((x) => x.kunci === kunci)?.pilihan.find((o) => o.nilai === nilai)?.label;
   const kondisi = URUT.map((x) => [x, label(x, k.j[x])] as const);
@@ -80,7 +95,7 @@ export function buatKonteks(p: Permintaan, k: Keputusan, d: Dasar, data: DataKbl
   b.push(`- Batas skala usaha: ${d.skala.teks} [${d.skala.dasar.map((r) => r.label).join('; ')}]`);
 
   const risikoDibahas = new Set<string>();
-  if (!data) {
+  if (!data && usaha) {
     b.push('', '## KBLI belum dipastikan',
       '- Jenis usaha penanya belum dikenali dengan pasti dari pertanyaannya. Situs ini memuat semua KBLI 2025, jadi jangan katakan datanya tidak ada. ' +
       'Minta penanya memilih KBLI yang sesuai dari pilihan di bawah jawaban ini, atau menulis kegiatan usahanya dengan kata lain ' +
@@ -123,6 +138,23 @@ export function buatKonteks(p: Permintaan, k: Keputusan, d: Dasar, data: DataKbl
   butir('Persyaratan dasar: lokasi (KKPR/KKPRL/kawasan hutan)', d.lokasi);
   butir('Persyaratan dasar: persetujuan lingkungan', d.lingkungan);
   butir('Persyaratan dasar: bangunan (PBG dan SLF)', d.bangunan);
+
+  // pertanyaan tentang topik umum ("apa itu KKPR?", "perlu amdal?"): semua butir topik itu, dengan syarat berlakunya,
+  // karena kondisi usaha penanya sering belum diketahui
+  const percakapanTopik = [p.pesan, ...(p.riwayat ?? []).filter((g) => g.peran === 'saya').map((g) => g.teks)].join(' ');
+  const syarat = (jika: string) => jika.split(';').filter(Boolean).map((c) => {
+    const [kunci, nilai] = c.split('=');
+    return nilai.split('|').map((v) => label(kunci, v) ?? v).join(' atau ');
+  }).join('; ');
+  for (const [pola, kunci, judul] of TOPIK) {
+    if (!pola.test(percakapanTopik)) continue;
+    const sudah = new Set(berlaku(d[kunci], k.j).ada);
+    const sisa = d[kunci].filter((x) => !sudah.has(x));
+    if (!sisa.length) continue;
+    b.push('', `## ${judul}: ketentuan menurut kondisi usaha`);
+    sisa.forEach((x) => b.push(`- ${x.jika ? `Bila ${syarat(x.jika)}: ` : ''}${x.teks} [${x.dasar.map((r) => r.label).join('; ')}]`));
+  }
+  if (tambahan.length) b.push('', ...tambahan);
 
   const percakapan = [p.pesan, ...(p.riwayat ?? []).map((g) => g.teks)].join(' ');
   if (BADAN.test(percakapan)) {

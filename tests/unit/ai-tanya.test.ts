@@ -104,3 +104,27 @@ describe('ai-kbli: jasa tidak ditanya balik', async () => {
     expect(perluTanyaBalik({ kode: '56303', pilihan: ['56303', '28250', '46319'], tanya: '' }, calon, 'bikin kafe kekinian')).toBe(false);
   });
 });
+
+describe('buatKonteks: pertanyaan umum', async () => {
+  const { buatKonteks } = await import('../../src/lib/ai-tanya');
+  const { GET: dasarGet } = await import('../../src/pages/tanya/dasar.json');
+  const { GET: umumGet } = await import('../../src/pages/tanya/umum.json');
+  const dasar = await dasarGet().json();
+  const umum = await umumGet().json();
+  const konteks = (pesan: string) => buatKonteks({ pesan }, { j: {}, kueri: pesan, lain: [] }, dasar, null, umum, false);
+
+  it('"apa itu KKPR?" memuat butir KKPR dengan pasalnya', () => {
+    const t = konteks('apa itu KKPR?');
+    expect(t).toMatch(/KKPR/);
+    expect(t).toMatch(/PP 28\/2025 Pasal 1[5-9]/);
+    expect(t).not.toMatch(/KBLI belum dipastikan/);
+  });
+  it('"bedanya PBG dan SLF apa?" memuat butir PBG dan SLF beserta syarat berlakunya', () => {
+    const t = konteks('bedanya PBG dan SLF apa?');
+    expect(t).toMatch(/SLF/);
+    expect(t).toMatch(/Bila /);
+  });
+  it('"perlu amdal?" memuat ketentuan persetujuan lingkungan', () => {
+    expect(konteks('perlu amdal gak?')).toMatch(/Amdal/);
+  });
+});
