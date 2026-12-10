@@ -60,3 +60,30 @@ describe('putuskan: topik baru setelah percakapan sebelumnya', () => {
     expect(putuskan({ pesan: 'terus SLHS itu perlu gak?', ...tadi }, indeks).kode).toBe('41011');
   });
 });
+
+describe('ai-kbli: calon KBLI dari tafsiran jenis usaha', async () => {
+  const { calonKbli, perluTanyaBalik, rapikanPilihan, bacaJson } = await import('../../src/lib/ai-kbli');
+  const { GET } = await import('../../src/pages/tanya/uraian.json');
+  const ix = await GET().json();
+  const bantal = calonKbli(ix, ['industri pembuatan bantal dan guling', 'perdagangan eceran bantal dan guling'], ['bantal', 'guling', 'perlengkapan tidur']);
+
+  it('bantal guling: calon memuat pembuatan dan penjualan eceran', () => {
+    const kode = bantal.map((e) => e[0]);
+    expect(kode).toContain('13922');
+    expect(kode).toContain('47512');
+  });
+  it('cover ban: calon memuat aksesori mobil', () => {
+    const kode = calonKbli(ix, ['perdagangan eceran suku cadang dan aksesori kendaraan bermotor'], ['cover ban', 'aksesori mobil', 'ban serep']).map((e) => e[0]);
+    expect(kode).toContain('47820');
+  });
+  it('pilihan AI di luar calon dibuang', () => {
+    const p = rapikanPilihan(bacaJson('```json\n{"kode": "99999", "pilihan": ["99999", "13922"], "tanya": "x"}\n```'), bantal);
+    expect(p.kode).toBe('');
+    expect(p.pilihan).toEqual(['13922']);
+  });
+  it('bertanya balik bila kegiatan belum disebut dan calon mencakup membuat dan menjual', () => {
+    const p = rapikanPilihan({ kode: '13922', pilihan: ['13922', '47512'] }, bantal);
+    expect(perluTanyaBalik(p, bantal, 'Usaha bantal guling')).toBe(true);
+    expect(perluTanyaBalik(p, bantal, 'saya mau jual bantal guling di toko')).toBe(false);
+  });
+});

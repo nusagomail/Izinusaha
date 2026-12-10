@@ -212,7 +212,7 @@ async function tanyaAi(t: string): Promise<HTMLElement | null> {
       // jenis usaha belum dikenali: topik baru, jadi KBLI yang tadi dibahas tidak dipakai lagi
       keadaan = null;
       const lain = (x.lain ?? []).slice(0, 5);
-      if (lain.length) bubble('asisten', el('p', 'text-sm text-tinta-3', 'Mungkin salah satu KBLI ini:'),
+      if (lain.length) bubble('asisten', el('p', 'text-sm text-tinta-3', 'Pilih KBLI yang paling sesuai dengan kegiatan Anda:'),
         deretChip(...lain.map(([kode, judul]) => chip(`${kode} ${judul}`, { kode, label: `${kode} ${judul}`, kondisi: JSON.stringify(x.j ?? {}), kueri: x.kueri ?? t }))));
       bubble('asisten', el('p', 'flex flex-wrap gap-x-4 gap-y-1 text-sm',
       tautan('/panduan/', 'Cari di daftar panduan izin usaha'), tautan('/alur-perizinan/', 'Alur perizinan'), tautan('/badan-usaha/', 'Jenis badan usaha')));

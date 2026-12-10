@@ -195,6 +195,11 @@ npm run test:dist  # periksa hasil build di dist/
 - KBLI dipilih tanpa AI (`putuskan()`: pencarian ketat, lalu frasa terpanjang, lalu KBLI yang sedang dibahas). AI hanya
   menerima konteks dari data situs (`buatKonteks()`), dengan label sumber di setiap butir; badan usaha hanya bila
   ditanyakan. Butir khusus risiko rendah dibuang bila risiko yang dibahas bukan rendah.
+- Jenis usaha yang tidak dikenali pencarian biasa ("cover ban serep", "bantal guling"): AI menafsirkan kegiatannya
+  (`TAFSIR` di `src/lib/ai-kbli.ts`), calon KBLI dicari dari judul dan uraian (`calonKbli()`, data
+  `/tanya/uraian.json`), lalu AI memilih satu dari calon (`PILIH`). Kode di luar calon dibuang. Bila penanya belum
+  menyebut kegiatannya (membuat, menjual, jasa) dan calon mencakup kegiatan berbeda, asisten bertanya balik dan
+  menampilkan tombol KBLI (`perluTanyaBalik()`). Pengguna menulis jenis usaha, bukan KBLI: asisten yang mencarikannya.
 - `periksaJawaban()` menolak angka yang tidak ada di konteks atau pertanyaan dan kata langkah teknis OSS; jawaban yang
   ditolak diganti jawaban tanpa AI. Di bawah jawaban AI selalu tampil rincian dari data situs.
 - Pembatas `BATAS_TANYA`: 8 pertanyaan per menit per IP. Log hanya mencatat kode KBLI, hasil pemeriksaan, dan Neurons,

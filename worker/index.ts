@@ -5,6 +5,7 @@
 import type { Entri } from '../src/lib/cari-skor';
 import { SISTEM, buatKonteks, periksaJawaban, putuskan, rapikanRiwayat, type Permintaan, type Umum } from '../src/lib/ai-tanya';
 import type { Dasar, DataKbli } from '../src/lib/tanya-klien';
+import { PILIH, TAFSIR, bacaJson, calonKbli, perluTanyaBalik, rapikanPilihan, rapikanTafsir, teksCalon, type EntriUraian } from '../src/lib/ai-kbli';
 
 interface Env {
   ASSETS: { fetch(req: Request | string): Promise<Response> };
@@ -36,6 +37,27 @@ function dataSitus(env: Env, asal: string) {
   return _data;
 }
 
+let _uraian: Promise<EntriUraian[]> | undefined;
+function dataUraian(env: Env, asal: string) {
+  _uraian ??= env.ASSETS.fetch(new Request(new URL('/tanya/uraian.json', asal))).then((r) => {
+    if (!r.ok) throw new Error(`uraian: ${r.status}`);
+    return r.json() as Promise<EntriUraian[]>;
+  });
+  _uraian.catch(() => { _uraian = undefined; });
+  return _uraian;
+}
+
+type Pesan = { role: string; content: string };
+/** Satu panggilan Workers AI; mengembalikan teks dan Neurons yang terpakai. */
+async function jalankan(env: Env, messages: Pesan[], max_tokens: number, temperature: number) {
+  const r = (await env.AI.run(env.AI_MODEL || MODEL, {
+    messages, max_tokens, temperature, chat_template_kwargs: { enable_thinking: false },
+  })) as { response?: string; choices?: { message?: { content?: string } }[]; usage?: { neurons?: number } };
+  return { isi: (r.choices?.[0]?.message?.content ?? r.response ?? '').trim(), neurons: r.usage?.neurons ?? 0 };
+}
+
+const TANYA_BAWAAN = 'Jenis usaha ini bisa masuk beberapa KBLI, tergantung kegiatannya. Apakah Anda membuat sendiri barangnya, menjual eceran, atau menjual grosir? Anda juga bisa langsung memilih KBLI dari tombol di bawah.';
+
 async function tanya(req: Request, env: Env): Promise<Response> {
   if (req.method !== 'POST') return jsonRes({ galat: 'metode' }, 405);
   if (env.AI_AKTIF !== '1') return jsonRes({ teks: null, alasan: 'nonaktif' }, 503);
@@ -60,6 +82,43 @@ async function tanya(req: Request, env: Env): Promise<Response> {
   const asal = new URL(req.url).origin;
   const { indeks, dasar, umum } = await dataSitus(env, asal);
   const k = putuskan(p, indeks);
+  let neurons = 0;
+  let langkah = 'langsung';
+
+  // Jenis usaha tidak dikenali pencarian biasa ("cover ban serep"): AI menafsirkan kegiatannya, calon KBLI dicari
+  // dari judul dan uraian KBLI, lalu AI memilih satu dari calon itu atau bertanya balik (membuat atau menjual?).
+  if (!k.kode) {
+    try {
+      const sebelum = (p.riwayat ?? []).slice(-2).map((g) => g.teks).join('\n');
+      const kalimat = sebelum ? `${sebelum}\n${p.pesan}` : p.pesan;
+      const t1 = await jalankan(env, [{ role: 'system', content: TAFSIR }, { role: 'user', content: kalimat }], 200, 0);
+      neurons += t1.neurons;
+      const tafsir = rapikanTafsir(bacaJson(t1.isi));
+      if (tafsir.kegiatan.length || tafsir.kata.length) {
+        const calon = calonKbli(await dataUraian(env, asal), tafsir.kegiatan, tafsir.kata, 8);
+        if (calon.length) {
+          const daftar = teksCalon(calon);
+          const t2 = await jalankan(env, [{ role: 'system', content: PILIH }, { role: 'user', content: `CALON\n${daftar}\n\nPERTANYAAN\n${kalimat}` }], 200, 0);
+          neurons += t2.neurons;
+          const pilih = rapikanPilihan(bacaJson(t2.isi), calon);
+          if (perluTanyaBalik(pilih, calon, kalimat)) { pilih.kode = ''; pilih.tanya = ''; }
+          k.lain = pilih.pilihan.map((kode) => [kode, calon.find((e) => e[0] === kode)![1]] as [string, string]);
+          if (pilih.kode) {
+            k.kode = pilih.kode;
+            langkah = 'dipilih AI';
+          } else {
+            const cek = periksaJawaban(pilih.tanya, daftar, kalimat);
+            const teks = pilih.tanya && cek.ok ? pilih.tanya : TANYA_BAWAAN;
+            console.log(JSON.stringify({ tanya: true, langkah: 'tanya balik', kode: null, ok: true, neurons }));
+            return jsonRes({ teks, ...k, kode: null });
+          }
+        }
+      }
+    } catch (e) {
+      console.error(e);
+    }
+  }
+
   let data: DataKbli | null = null;
   if (k.kode) {
     const r = await env.ASSETS.fetch(new Request(new URL(`/tanya/kbli/${k.kode}.json`, asal)));
@@ -75,20 +134,17 @@ async function tanya(req: Request, env: Env): Promise<Response> {
 
   let teks: string | null = null;
   let alasan: string | undefined;
-  let neurons: number | undefined;
   try {
-    const r = (await env.AI.run(env.AI_MODEL || MODEL, {
-      messages: pesan, max_tokens: 450, temperature: 0.2, chat_template_kwargs: { enable_thinking: false },
-    })) as { response?: string; choices?: { message?: { content?: string } }[]; usage?: { neurons?: number } };
-    const isi = (r.choices?.[0]?.message?.content ?? r.response ?? '').replace(/\*\*/g, '').replace(/^#+\s*/gm, '').trim();
-    neurons = r.usage?.neurons;
+    const r = await jalankan(env, pesan, 450, 0.2);
+    const isi = r.isi.replace(/\*\*/g, '').replace(/^#+\s*/gm, '').trim();
+    neurons += r.neurons;
     const cek = periksaJawaban(isi, konteks, `${p.pesan} ${(p.riwayat ?? []).map((g) => g.teks).join(' ')}`);
     if (cek.ok) teks = isi;
     else alasan = cek.alasan;
   } catch (e) {
     alasan = `ai: ${String(e).slice(0, 120)}`;
   }
-  console.log(JSON.stringify({ tanya: true, kode: k.kode ?? null, ok: !!teks, alasan, neurons }));
+  console.log(JSON.stringify({ tanya: true, langkah, kode: k.kode ?? null, ok: !!teks, alasan, neurons }));
   return jsonRes({ teks, alasan, ...k, kode: k.kode ?? null });
 }
 
