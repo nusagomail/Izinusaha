@@ -74,6 +74,23 @@ export function kbli(kode: string): Kbli | undefined {
   return _peta.get(kode);
 }
 
+export interface Kategori {
+  kode: string;
+  judul: string;
+  golonganPokok: string[];
+}
+
+let _kategori: Kategori[] | undefined;
+/** Kategori KBLI 2025 (A-V) dari Peraturan BPS 7/2025; data OSS tidak memuatnya. */
+export function semuaKategori(): Kategori[] {
+  _kategori ??= JSON.parse(readFileSync(join(ROOT, 'data/kbli-kategori.json'), 'utf8')).kategori as Kategori[];
+  return _kategori;
+}
+
+export function kategoriDari(kode: string): Kategori | undefined {
+  return semuaKategori().find((k) => k.golonganPokok.includes(kode.slice(0, 2)));
+}
+
 export function anak(kode: string): Kbli[] {
   return semuaKbli().filter((k) => k.induk === kode);
 }

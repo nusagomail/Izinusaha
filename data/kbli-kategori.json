@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "sumber": "Peraturan Badan Pusat Statistik Nomor 7 Tahun 2025 tentang Klasifikasi Baku Lapangan Usaha Indonesia",
+    "url": "https://jdih.bps.go.id/public/dokumen-hukum/eyJpdiI6ImNPT0NmcWJHcndXdmpVNThHZXhlV2c9PSIsInZhbHVlIjoidExLSVNBOUpqMXRBR2M2eGtmcW5Mdz09IiwibWFjIjoiZmU1OGQ4NDNkOWM1MjU1MTRjZDJiZjc4YzhiNGJkMDdhYjY3NTk1YmExMGQyNmVlZTVlYjk3YzcwMGU5ZmNlMCIsInRhZyI6IiJ9",
+    "diambil": "2026-12-10",
+    "catatan": "Nama kategori dari Pasal 3 ayat (1); pembagian golongan pokok dari Lampiran. Semua kode di Lampiran sama dengan data OSS (data/kbli-2025.json)."
+  },
+  "kategori": [
+    {
+      "kode": "A",
+      "judul": "Pertanian, Kehutanan, dan Perikanan",
+      "golonganPokok": [
+        "01",
+        "02",
+        "03"
+      ]
+    },
+    {
+      "kode": "B",
+      "judul": "Pertambangan dan Penggalian",
+      "golonganPokok": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ]
+    },
+    {
+      "kode": "C",
+      "judul": "Industri",
+      "golonganPokok": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33"
+      ]
+    },
+    {
+      "kode": "D",
+      "judul": "Penyediaan Listrik, Gas, Uap/Air Panas, dan Udara Dingin",
+      "golonganPokok": [
+        "35"
+      ]
+    },
+    {
+      "kode": "E",
+      "judul": "Penyediaan Air, Pengelolaan Air Limbah, Penanganan Limbah, dan Remediasi",
+      "golonganPokok": [
+        "36",
+        "37",
+        "38",
+        "39"
+      ]
+    },
+    {
+      "kode": "F",
+      "judul": "Konstruksi",
+      "golonganPokok": [
+        "41",
+        "42",
+        "43"
+      ]
+    },
+    {
+      "kode": "G",
+      "judul": "Perdagangan Besar dan Eceran",
+      "golonganPokok": [
+        "46",
+        "47"
+      ]
+    },
+    {
+      "kode": "H",
+      "judul": "Transportasi dan Penyimpanan",
+      "golonganPokok": [
+        "49",
+        "50",
+        "51",
+        "52",
+        "53"
+      ]
+    },
+    {
+      "kode": "I",
+      "judul": "Aktivitas Penyediaan Akomodasi dan Makan Minum",
+      "golonganPokok": [
+        "55",
+        "56"
+      ]
+    },
+    {
+      "kode": "J",
+      "judul": "Aktivitas Penerbitan, Penyiaran, serta Produksi dan Distribusi Konten",
+      "golonganPokok": [
+        "58",
+        "59",
+        "60"
+      ]
+    },
+    {
+      "kode": "K",
+      "judul": "Aktivitas Telekomunikasi, Pemrograman Komputer, Konsultansi, Infrastruktur Komputasi, dan Jasa Informasi Lainnya",
+      "golonganPokok": [
+        "61",
+        "62",
+        "63"
+      ]
+    },
+    {
+      "kode": "L",
+      "judul": "Aktivitas Keuangan dan Asuransi",
+      "golonganPokok": [
+        "64",
+        "65",
+        "66"
+      ]
+    },
+    {
+      "kode": "M",
+      "judul": "Aktivitas Real Estat",
+      "golonganPokok": [
+        "68"
+      ]
+    },
+    {
+      "kode": "N",
+      "judul": "Aktivitas Profesional, Ilmiah, dan Teknis",
+      "golonganPokok": [
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75"
+      ]
+    },
+    {
+      "kode": "O",
+      "judul": "Aktivitas Administratif dan Penunjang Usaha",
+      "golonganPokok": [
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82"
+      ]
+    },
+    {
+      "kode": "P",
+      "judul": "Administrasi Pemerintahan dan Pertahanan, serta Jaminan Sosial Wajib",
+      "golonganPokok": [
+        "84"
+      ]
+    },
+    {
+      "kode": "Q",
+      "judul": "Pendidikan",
+      "golonganPokok": [
+        "85"
+      ]
+    },
+    {
+      "kode": "R",
+      "judul": "Aktivitas Kesehatan Manusia dan Aktivitas Sosial",
+      "golonganPokok": [
+        "86",
+        "87",
+        "88"
+      ]
+    },
+    {
+      "kode": "S",
+      "judul": "Kesenian, Olahraga, dan Rekreasi",
+      "golonganPokok": [
+        "90",
+        "91",
+        "92",
+        "93"
+      ]
+    },
+    {
+      "kode": "T",
+      "judul": "Aktivitas Jasa Lainnya",
+      "golonganPokok": [
+        "94",
+        "95",
+        "96"
+      ]
+    },
+    {
+      "kode": "U",
+      "judul": "Aktivitas Rumah Tangga sebagai Pemberi Kerja dan Aktivitas Produksi Barang dan Jasa oleh Rumah Tangga untuk Keperluan Sendiri yang Tidak Terdiferensiasi",
+      "golonganPokok": [
+        "97",
+        "98"
+      ]
+    },
+    {
+      "kode": "V",
+      "judul": "Aktivitas Badan Internasional dan Badan Ekstra Internasional Lainnya",
+      "golonganPokok": [
+        "99"
+      ]
+    }
+  ]
+}

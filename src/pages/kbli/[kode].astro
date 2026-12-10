@@ -8,7 +8,7 @@ import Uraian from '../../components/Uraian.astro';
 import AlurDasar from '../../components/AlurDasar.astro';
 import PeraturanItem from '../../components/PeraturanItem.astro';
 import { disebut, perPeran, tanggalCek, untukSektor, type Peraturan } from '../../lib/peraturan';
-import { semuaKbli, kbli as cari, anak, leluhur, semuaTeks, semuaUmku, grupkan, anchor, type Kbli } from '../../lib/data';
+import { semuaKbli, kbli as cari, anak, leluhur, kategoriDari, semuaTeks, semuaUmku, grupkan, anchor, type Kbli } from '../../lib/data';
 import { LABEL_SKALA, URUT_RISIKO } from '../../lib/risiko';
 
 export function getStaticPaths() {
@@ -17,6 +17,7 @@ export function getStaticPaths() {
 
 const k = cari(Astro.params.kode!) as Kbli;
 const jejak = leluhur(k);
+const kat = kategoriDari(k.kode);
 const turunan = anak(k.kode);
 const serumpun = k.induk ? anak(k.induk).filter((x) => x.kode !== k.kode) : [];
 const teks = await semuaTeks();
@@ -64,8 +65,8 @@ const bagian = [
 <Base title={judulHalaman} description={deskripsi}>
   <div class="border-b border-garis bg-putih">
     <div class="wadah py-10 sm:py-14">
-      <Remah jejak={jejak} />
-      <p class="mt-6 text-sm font-medium text-tinta-3 first-letter:uppercase">{k.tingkat} KBLI 2025{k.sektor?.length ? `, sektor ${k.sektor.join(', ')}` : ''}</p>
+      <Remah jejak={jejak} kode={k.kode} />
+      <p class="mt-6 text-sm font-medium text-tinta-3 first-letter:uppercase">{k.tingkat} KBLI 2025{kat ? `, kategori ${kat.kode} (${kat.judul})` : ''}{k.sektor?.length ? `, sektor ${k.sektor.join(', ')}` : ''}</p>
       <h1 class="mt-2 max-w-4xl">
         <span class="kode block text-5xl font-extrabold tracking-tight text-utama sm:text-7xl">{k.kode}</span>
         <span class="mt-3 block text-2xl font-bold leading-tight text-balance sm:text-[2rem]">{k.judul}</span>

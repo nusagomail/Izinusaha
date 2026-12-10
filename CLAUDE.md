@@ -24,6 +24,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 | File | Isi | Dibuat oleh |
 |---|---|---|
 | `data/kbli-2025.json`, `.csv` | Daftar lengkap KBLI 2025 (2–5 digit) dari OSS | `scripts/ambil_kbli.py` |
+| `data/kbli-kategori.json` | Kategori A–V dan golongan pokoknya, dari Peraturan BPS 7/2025 (JDIH BPS) | `scripts/ambil_kategori.py` |
 | `data/persyaratan/<kode>.json` | Data mentah OSS per kelompok (5 digit) | `scripts/ambil_persyaratan.py` |
 | `data/pb-umku/<id>.json` | Data mentah PB UMKU, dipakai bersama oleh banyak KBLI | `scripts/ambil_persyaratan.py` |
 | `data/olahan/kbli.json` | Model data situs (ruang lingkup → skala → risiko → persyaratan/kewajiban) | `scripts/olah_data.py` |
@@ -34,7 +35,10 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 - Data mentah OSS jangan diedit tangan. Ambil ulang dengan skripnya. Kode dengan data kosong di OSS (misalnya 64110)
   memang kosong di sumbernya.
 - Pengambilan dari OSS harus sopan: satu permintaan per kode, dengan jeda.
-- Kategori (huruf A, B, dst.) tidak ada di data OSS. Jangan ditebak; ambil dari publikasi resmi BPS.
+- Kategori (huruf A, B, dst.) tidak ada di data OSS, jadi diambil dari Peraturan BPS 7/2025 (`npm`-less:
+  `python3 scripts/ambil_kategori.py`, butuh `pdftotext`). Skrip berhenti bila kode di Lampiran BPS tidak sama persis
+  dengan data OSS. Perubahannya (Peraturan BPS 6/2026, mengubah uraian) belum bisa diunduh: berkasnya kosong di JDIH BPS.
+- Dua judul OSS berbeda dari Lampiran BPS: 46591 (OSS menambah "Pengolahan") dan 84 (tanda baca). Yang tampil judul OSS.
 
 ## Situs
 

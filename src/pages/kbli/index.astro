@@ -1,31 +1,54 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Cari from '../../components/Cari.astro';
-import { semuaKbli } from '../../lib/data';
-const pokok = semuaKbli().filter((k) => k.tingkat === 'golongan pokok').sort((a, b) => a.kode.localeCompare(b.kode));
+import { semuaKbli, semuaKategori, kbli } from '../../lib/data';
+const kategori = semuaKategori();
 const hitung = (kode: string) => semuaKbli().filter((k) => k.tingkat === 'kelompok' && k.kode.startsWith(kode)).length;
+const jumlahPokok = kategori.reduce((n, k) => n + k.golonganPokok.length, 0);
 ---
-<Base title="Daftar KBLI 2025 lengkap" description="Daftar lengkap KBLI 2025 per golongan pokok, dengan tingkat risiko dan persyaratan perizinan tiap kelompok usaha.">
+<Base title="Daftar KBLI 2025 lengkap per kategori" description="Daftar lengkap KBLI 2025 per kategori dan golongan pokok, dengan tingkat risiko dan persyaratan perizinan tiap kelompok usaha.">
   <div class="border-b border-garis bg-putih">
     <div class="wadah py-12 sm:py-16">
       <h1 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Daftar KBLI 2025</h1>
       <p class="mt-3 max-w-2xl text-tinta-2">
-        {pokok.length} golongan pokok. Pilih golongan pokok untuk melihat golongan, subgolongan, dan kelompok usahanya.
+        {kategori.length} kategori dan {jumlahPokok} golongan pokok. Pilih golongan pokok untuk melihat golongan,
+        subgolongan, dan kelompok usahanya.
       </p>
       <div class="mt-8 max-w-2xl"><Cari /></div>
     </div>
   </div>
   <div class="wadah py-12">
-    <ul class="grid gap-x-10 sm:grid-cols-2">
-      {pokok.map((k) => (
-        <li class="border-b border-garis">
-          <a href={`/kbli/${k.kode}/`} class="group flex items-baseline gap-4 py-4">
-            <span class="kode w-8 shrink-0 text-lg font-bold text-utama">{k.kode}</span>
-            <span class="min-w-0 flex-1 group-hover:underline">{k.judul}</span>
-            <span class="shrink-0 text-sm text-tinta-3">{hitung(k.kode)} kelompok</span>
-          </a>
-        </li>
+    <nav aria-label="Kategori" class="mb-10 flex flex-wrap gap-2">
+      {kategori.map((k) => (
+        <a href={`#kategori-${k.kode}`} title={k.judul} class="kode inline-flex h-9 w-9 items-center justify-center rounded border border-garis font-bold hover:border-utama hover:text-utama">{k.kode}</a>
       ))}
-    </ul>
+    </nav>
+    {kategori.map((kat) => (
+      <section id={`kategori-${kat.kode}`} class="mb-12 scroll-mt-6">
+        <h2 class="flex items-baseline gap-3 text-xl font-bold">
+          <span class="kode text-utama">{kat.kode}</span>
+          <span>{kat.judul}</span>
+        </h2>
+        <ul class="mt-3 grid gap-x-10 sm:grid-cols-2">
+          {kat.golonganPokok.map((kode) => {
+            const k = kbli(kode)!;
+            return (
+              <li class="border-b border-garis">
+                <a href={`/kbli/${k.kode}/`} class="group flex items-baseline gap-4 py-4">
+                  <span class="kode w-8 shrink-0 text-lg font-bold text-utama">{k.kode}</span>
+                  <span class="min-w-0 flex-1 group-hover:underline">{k.judul}</span>
+                  <span class="shrink-0 text-sm text-tinta-3">{hitung(k.kode)} kelompok</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+    <p class="text-sm text-tinta-3">
+      Kategori menurut Peraturan BPS Nomor 7 Tahun 2025 tentang Klasifikasi Baku Lapangan Usaha Indonesia
+      (<a class="underline" href="https://jdih.bps.go.id/public/dokumen-hukum?search=klasifikasi+baku+lapangan+usaha&docType=peraturan&subType=perban">JDIH BPS</a>).
+      Kode, judul, dan uraian KBLI dari OSS.
+    </p>
   </div>
 </Base>
