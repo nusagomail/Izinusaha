@@ -1,7 +1,7 @@
 // Penilaian hasil pencarian KBLI. Dipakai di peramban (src/scripts/cari.ts) dan di tes.
 
-/** [kode, judul, ruang lingkup, sinonim] */
-export type Entri = [kode: string, judul: string, ruangLingkup: string, sinonim: string];
+/** [kode, judul, ruang lingkup, sinonim, kode KBLI 2020 padanannya (dipisah spasi)] */
+export type Entri = [kode: string, judul: string, ruangLingkup: string, sinonim: string, lama?: string];
 
 export const normal = (s: string) =>
   s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
@@ -24,7 +24,11 @@ export function skor(e: Entri, kueri: string, longgar = false): number {
   const q = normal(kueri);
   if (!q) return -1;
   const [kode, judul, rl, sin] = e;
-  if (/^\d+$/.test(q)) return kode.startsWith(q) ? 100 - kode.length : -1;
+  if (/^\d+$/.test(q)) {
+    if (kode.startsWith(q)) return 100 - kode.length;
+    // kode lama (KBLI 2020) yang lengkap: tampilkan kode KBLI 2025 padanannya
+    return q.length === 5 && e[4]?.split(' ').includes(q) ? 50 : -1;
+  }
   const kata = q.split(' ');
   const sinonim = sin ? sin.split(';').map(normal) : [];
   const teks = ` ${normal(`${judul} ${rl} ${sin}`)} `;
@@ -66,3 +70,9 @@ function urutkan(indeks: Entri[], kueri: string, longgar: boolean, batas: number
     .slice(0, batas)
     .map(([e]) => e);
 }
+
+/** Benar bila entri muncul karena kueri adalah kode KBLI 2020 padanannya, bukan kodenya sendiri. */
+export const dariKodeLama = (e: Entri, kueri: string) => {
+  const q = normal(kueri);
+  return /^\d{5}$/.test(q) && e[0] !== q && !!e[4]?.split(' ').includes(q);
+};

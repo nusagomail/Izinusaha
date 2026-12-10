@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Cari from '../components/Cari.astro';
+import Koreksi from '../components/Koreksi.astro';
+import { getSiteUrl } from '../lib/site';
+import { breadcrumbJsonLd } from '../lib/jsonld';
+import { kbli } from '../lib/data';
+import { semua2020, sumberKonversi } from '../lib/padanan';
+
+const semua = semua2020();
+const sumber = sumberKonversi();
+const kelompok = [...new Set(semua.map((x) => x.kode.slice(0, 2)))].map((dua) => ({ dua, isi: semua.filter((x) => x.kode.startsWith(dua)) }));
+const dipecah = semua.filter((x) => x.ke.length > 1).length;
+const judul = 'Padanan Kode KBLI 2020 ke KBLI 2025: Tabel Konversi Lengkap';
+const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, { name: 'Daftar KBLI', path: '/kbli/' }, { name: 'Padanan KBLI 2020 ke KBLI 2025', path: '/padanan-kbli-2020/' }])];
+---
+<Base jsonld={jsonld} title={judul} description={`Padanan ${semua.length} kode KBLI 2020 ke KBLI 2025 menurut Tabel Konversi BPS. Cari kode lama di NIB untuk menemukan kode KBLI 2025 dan persyaratan izinnya.`}>
+  <div class="border-b border-garis bg-putih">
+    <div class="wadah py-12 sm:py-16">
+      <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Padanan kode KBLI 2020 ke KBLI 2025</h1>
+      <p class="mt-3 max-w-2xl text-tinta-2">
+        Padanan kode KBLI 2020 ke KBLI 2025 untuk {semua.length} kode kelompok, menurut Tabel Konversi BPS. {dipecah} kode lama dipecah
+        ke beberapa kode baru: pilih yang sesuai dengan kegiatan usaha. Ketik kode lama dari NIB untuk langsung ke kode KBLI 2025-nya.
+      </p>
+      <div class="mt-8 max-w-2xl"><Cari /></div>
+      <p class="mt-4 max-w-2xl text-sm text-tinta-3">
+        Sumber: <a class="tautan" href={sumber.url} rel="noopener">{sumber.penerbit}, {sumber.judul}</a>, {sumber.lampiran}.
+      </p>
+    </div>
+  </div>
+  <div class="wadah space-y-8 py-10 sm:py-12">
+    <nav aria-label="Lompat ke awalan kode" class="rounded-2xl bg-putih p-4 ring-1 ring-garis">
+      <p class="px-1 text-sm font-semibold">Lompat ke kode lama berawalan</p>
+      <ul class="mt-2 flex flex-wrap gap-1.5">
+        {kelompok.map((g) => <li><a href={`#awal-${g.dua}`} class="kode block rounded-lg px-2.5 py-1.5 text-sm font-semibold text-utama ring-1 ring-garis hover:bg-utama-muda">{g.dua}</a></li>)}
+      </ul>
+    </nav>
+    {kelompok.map((g) => (
+      <section id={`awal-${g.dua}`} aria-labelledby={`h-awal-${g.dua}`} class="scroll-mt-24 overflow-hidden rounded-2xl bg-putih ring-1 ring-garis">
+        <h2 id={`h-awal-${g.dua}`} class="border-b border-garis bg-utama-muda/60 px-5 py-4 text-lg font-bold sm:px-6">
+          Kode KBLI 2020 berawalan <span class="kode text-utama">{g.dua}</span>
+        </h2>
+        <ul class="divide-y divide-garis px-5 sm:px-6">
+          {g.isi.map((x) => (
+            <li class="grid gap-2 py-4 sm:grid-cols-2 sm:gap-8">
+              <p class="flex gap-4"><span class="kode w-14 shrink-0 font-bold text-tinta-2">{x.kode}</span><span class="min-w-0">{x.judul}</span></p>
+              <ul class="space-y-1.5 pl-[4.5rem] sm:pl-0">
+                {x.ke.map((b) => (
+                  <li class="flex gap-3">
+                    <span aria-hidden="true" class="text-tinta-3">→</span>
+                    <a href={`/kbli/${b}/`} class="tautan"><span class="kode font-semibold">{b}</span> {kbli(b)?.judul}</a>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <Koreksi subjek="Padanan KBLI 2020 ke KBLI 2025" />
+  </div>
+</Base>

@@ -15,6 +15,7 @@ import { breadcrumbJsonLd, halamanJsonLd } from '../../lib/jsonld';
 import { disebut, perPeran, tanggalCek, untukSektor, type Peraturan } from '../../lib/peraturan';
 import { semuaKbli, kbli as cari, anak, leluhur, kategoriDari, semuaTeks, semuaUmku, grupkan, anchor, type Kbli } from '../../lib/data';
 import { LABEL_SKALA, URUT_RISIKO } from '../../lib/risiko';
+import { dari2020, semua2020, sumberKonversi } from '../../lib/padanan';
 
 export function getStaticPaths() {
   return semuaKbli().map((k) => ({ params: { kode: k.kode } }));
@@ -41,6 +42,10 @@ const hukumSektor = ambilBaru(untukSektor(k.sektor ?? [], k.kode));
 const hukumPm = ambilBaru(ketentuan.length ? perPeran('penanaman-modal') : []);
 const hukumUmum = ambilBaru(perPeran('dasar'));
 const hukumAlur = ambilBaru(perPeran('alur'));
+const lama = k.tingkat === 'kelompok' ? dari2020(k.kode) : [];
+// kode yang sama di KBLI 2020 bisa berarti kegiatan lain (mis. 56102): beri tahu padanannya
+const samaDi2020 = k.tingkat === 'kelompok' ? semua2020().find((x) => x.kode === k.kode && !(x.ke.length === 1 && x.ke[0] === k.kode)) : undefined;
+const konversi = sumberKonversi();
 const risikoAda = URUT_RISIKO.filter((r) => rl.some((x) => x.baris.some((b) => b.risiko === r)));
 
 const daftarSkala = (s: string[]) => {
@@ -73,6 +78,7 @@ const bagian = [
   adaData && { id: 'risiko', label: 'Ringkasan risiko' },
   { id: 'cakupan', label: 'Cakupan usaha' },
   adaData && { id: 'persyaratan', label: 'Persyaratan dan kewajiban' },
+  lama.length > 0 && { id: 'kbli-2020', label: 'Padanan KBLI 2020' },
   ketentuan.length > 0 && { id: 'penanaman-modal', label: 'Penanaman modal' },
   daftarUmku.length > 0 && { id: 'pb-umku', label: 'PB UMKU' },
   turunan.length > 0 && { id: 'turunan', label: 'Kode di bawahnya' },
@@ -193,6 +199,37 @@ const bagian = [
               </div>
             ))}
           </div>
+        </Bagian>
+      )}
+
+      {lama.length > 0 && (
+        <Bagian id="kbli-2020" judul="Padanan KBLI 2020" ket={`Kode lama di KBLI 2020 yang padanannya KBLI ${k.kode}, menurut Tabel Konversi KBLI 2020—2025 dari BPS. Berguna bila NIB masih memakai kode lama.`}>
+          {samaDi2020 && (
+            <p class="mb-5 rounded-xl bg-kertas p-4 text-tinta-2">
+              Kode {k.kode} juga ada di KBLI 2020, tetapi untuk kegiatan <strong class="text-tinta">{samaDi2020.judul}</strong>. Padanan kode lama itu di KBLI 2025:{' '}
+              {samaDi2020.ke.map((b, i) => <>{i > 0 && ', '}<a class="tautan kode" href={`/kbli/${b}/`}>{b}</a></>)}.
+            </p>
+          )}
+          <ul class="divide-y divide-garis">
+            {lama.map((x) => (
+              <li class="flex gap-4 py-3 first:pt-0 last:pb-0">
+                <span class="kode w-14 shrink-0 font-bold text-tinta-2">{x.kode}</span>
+                <span class="min-w-0">
+                  <span class="block">{x.judul}</span>
+                  {x.ke.length > 1 && (
+                    <span class="mt-0.5 block text-sm text-tinta-3">
+                      Kode lama ini dipecah ke {x.ke.length} kode KBLI 2025:{' '}
+                      {x.ke.map((b, i) => <>{i > 0 && ', '}{b === k.kode ? <span class="kode">{b}</span> : <a class="tautan kode" href={`/kbli/${b}/`}>{b}</a>}</>)}.
+                      Pilih yang sesuai dengan kegiatan usaha.
+                    </span>
+                  )}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p class="mt-5 text-sm text-tinta-3">
+            Sumber: <a class="tautan" href={konversi.url} rel="noopener">{konversi.penerbit}, Tabel Konversi KBLI 2020—2025 (2026)</a>, {konversi.lampiran}. Daftar lengkapnya ada di halaman <a class="tautan" href="/padanan-kbli-2020/">padanan kode KBLI 2020 ke KBLI 2025</a>.
+          </p>
         </Bagian>
       )}
 

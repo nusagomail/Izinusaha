@@ -37,6 +37,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 | `data/badan-usaha.json` | Jenis pelaku usaha dan badan usaha, per butir dengan pasal dan id peraturannya | manusia, dari teks peraturan |
 | `data/panduan.json` | Isi panduan bertahap (bentuk usaha, NIB, persyaratan dasar per kondisi), per butir dengan pasal | manusia, dari teks peraturan |
 | `data/sinonim.json` | Istilah sehari-hari → kode KBLI untuk pencarian | manusia |
+| `data/kbli-2020-2025.json` | Padanan kode kelompok KBLI 2020 → KBLI 2025 (Tabel Konversi BPS, Lampiran 5 dan 10) | `scripts/olah_konversi.py` |
 
 - Data mentah OSS jangan diedit tangan. Ambil ulang dengan skripnya. Kode dengan data kosong di OSS (misalnya 64110)
   memang kosong di sumbernya.
@@ -45,6 +46,11 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
   (`python3 scripts/ambil_kategori.py`, butuh `pdftotext`). Skrip berhenti bila kode di Lampiran BPS tidak sama persis
   dengan data OSS. Perubahannya (Peraturan BPS 6/2026, mengubah uraian) belum bisa diunduh: berkasnya kosong di JDIH BPS.
 - Dua judul OSS berbeda dari Lampiran BPS: 46591 (OSS menambah "Pengolahan") dan 84 (tanda baca). Yang tampil judul OSS.
+- Padanan KBLI 2020 diambil dari publikasi BPS "Tabel Konversi KBLI 2020—2025" (2026). Situs BPS memblokir akses
+  otomatis, jadi teks PDF-nya diunduh manusia lalu diolah `python3 -I scripts/olah_konversi.py <teks.txt>`. Skrip
+  berhenti bila Lampiran 5 dan Lampiran 10 tidak sama persis, bila kode 2020 bukan 1.789, atau bila ada kode 2025 yang
+  tidak ada di data OSS. Jangan mengedit `data/kbli-2020-2025.json` dengan tangan. Tampil di halaman KBLI (bagian
+  "Padanan KBLI 2020"), `/padanan-kbli-2020/`, dan pencarian (mengetik kode lama 5 digit).
 
 ## Persyaratan dasar dan badan usaha
 
@@ -79,6 +85,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Daftar dan tampilan peraturan | `src/pages/peraturan.astro`, `src/components/PeraturanItem.astro`, `src/lib/peraturan.ts` |
 | Tampilan teks persyaratan/kewajiban | `src/components/TeksOss.astro` |
 | Pencarian | `src/components/Cari.astro`, `src/scripts/cari.ts`, indeks `src/pages/cari.json.ts` |
+| Padanan KBLI 2020 → 2025 | `src/lib/padanan.ts`, `src/pages/padanan-kbli-2020.astro`, bagian `kbli-2020` di `src/pages/kbli/[kode].astro` |
 | Menu dan pencarian di header (panel Cari dan Menu di ponsel) | `src/components/Header.astro`, `src/scripts/header.ts` |
 | Kartu bagian halaman (kepala berwarna + isi) | `src/components/Bagian.astro` |
 | SEO dan GEO: meta, og/twitter, JSON-LD | `src/layouts/Base.astro` (prop `jsonld`), `src/lib/jsonld.ts` |

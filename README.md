@@ -9,7 +9,7 @@ Aturan kerja, keputusan pemilik, dan batasan isi ada di [CLAUDE.md](CLAUDE.md). 
 
 - Node.js 22 atau lebih baru (npm)
 - Python 3 (skrip data hanya memakai pustaka bawaan)
-- `pdftotext` (paket `poppler-utils`), hanya untuk `scripts/ambil_kategori.py`
+- `pdftotext` (paket `poppler-utils`), hanya untuk `scripts/ambil_kategori.py` dan teks PDF Tabel Konversi untuk `scripts/olah_konversi.py`
 
 ## Menjalankan
 
@@ -26,6 +26,7 @@ npm run build      # astro check + tes unit + build ke dist/
 OSS ──ambil_kbli.py──────────▶ data/kbli-2025.json/.csv
 OSS ──ambil_persyaratan.py───▶ data/persyaratan/<kode>.json, data/pb-umku/<id>.json   (mentah, jangan diedit)
 JDIH BPS ──ambil_kategori.py─▶ data/kbli-kategori.json
+Tabel Konversi BPS (teks PDF, diunduh manual) ──olah_konversi.py─▶ data/kbli-2020-2025.json
                  olah_data.py ▶ data/olahan/kbli.json + data/teks/<jenis>/<id>.md (teks asli + ringkasan)
 JDIH Setneg/kementerian ──ambil_peraturan.py (dari data/peraturan-daftar.json) ──▶ data/peraturan.json
 Ditulis dari teks peraturan:  data/persyaratan-dasar.json, data/badan-usaha.json, data/sinonim.json

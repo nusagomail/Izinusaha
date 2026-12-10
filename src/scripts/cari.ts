@@ -1,5 +1,5 @@
 // Pencarian KBLI di peramban. Indeks (/cari.json) baru diunduh saat kolom pencarian dipakai.
-import { bersihkan, cari, normal, type Entri } from '../lib/cari-skor';
+import { bersihkan, cari, dariKodeLama, normal, type Entri } from '../lib/cari-skor';
 
 function pasang(wadah: HTMLElement) {
   const input = wadah.querySelector<HTMLInputElement>('input')!;
@@ -41,7 +41,8 @@ function pasang(wadah: HTMLElement) {
     const data = await muat();
     const hasil = cari(data, q);
     daftar.replaceChildren(
-      ...hasil.map(([kode, judul, rl, sin], i) => {
+      ...hasil.map((e, i) => {
+        const [kode, judul, rl, sin] = e;
         const li = document.createElement('li');
         li.id = `${daftar.id}-${i}`;
         li.setAttribute('role', 'option');
@@ -59,7 +60,7 @@ function pasang(wadah: HTMLElement) {
         // tampilkan istilah sehari-hari yang cocok, bila ada; selain itu ruang lingkupnya
         const inti = bersihkan(q);
         const cocok = sin.split('; ').find((x) => normal(x).includes(inti));
-        const ket = cocok ? `Termasuk: ${cocok}` : rl;
+        const ket = dariKodeLama(e, q) ? `Padanan kode lama ${q} (KBLI 2020)` : cocok ? `Termasuk: ${cocok}` : rl;
         if (ket) {
           const r = document.createElement('span');
           r.className = 'block text-sm text-tinta-3';
@@ -75,7 +76,7 @@ function pasang(wadah: HTMLElement) {
     input.setAttribute('aria-expanded', String(hasil.length > 0));
     const pesan = panduan
       ? 'Tidak ada panduan yang cocok. Coba kata lain, atau cari di daftar KBLI: tidak semua KBLI punya data perizinan di OSS.'
-      : 'Tidak ada KBLI yang cocok. Coba kata lain atau ketik kode KBLI.';
+      : 'Tidak ada KBLI yang cocok. Coba kata lain, atau ketik kode KBLI 2025 atau kode lama KBLI 2020.';
     status.textContent = hasil.length ? `${hasil.length} hasil teratas` : pesan;
     kosong.textContent = pesan;
     kosong.hidden = hasil.length > 0;

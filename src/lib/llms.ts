@@ -28,6 +28,7 @@ export function isiLlms(lengkap: boolean): string {
     `- [Panduan izin usaha per KBLI](${u('/panduan/')}): langkah bertahap dari bentuk usaha, NIB, persyaratan dasar, sampai persyaratan KBLI.`,
     `- [Tanya izin usaha](${u('/tanya/')}): tulis usaha yang ingin dibuka; jawaban disusun dari data panduan dan OSS, tanpa AI.`,
     `- [Daftar KBLI 2025](${u('/kbli/')}): semua kode per kategori, dengan tingkat risiko dan persyaratan.`,
+    `- [Padanan KBLI 2020 ke KBLI 2025](${u('/padanan-kbli-2020/')}): kode lama (misalnya di NIB lama) dan kode KBLI 2025 padanannya, menurut Tabel Konversi BPS.`,
     `- [Alur perizinan berbasis risiko](${u('/alur-perizinan/')}): persyaratan dasar yang berlaku untuk semua KBLI.`,
     `- [Jenis pelaku usaha dan badan usaha](${u('/badan-usaha/')})`,
     `- [Peraturan dan sumber resminya](${u('/peraturan/')})`,
