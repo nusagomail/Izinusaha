@@ -1,7 +1,7 @@
 ---
 id: 76b1c0efccf3
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menjamin kerugian akibat kegagalan layanan Penyelenggaraan Sertifikasi Elektroni
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Tanggung kerugian** yang timbul karena kegagalan layanan, kesengajaan, atau kelalaian Anda sebagai PSrE.

@@ -1,7 +1,7 @@
 ---
 id: 7baf0b0a2cf7
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan pelaksanaan kegiatan usaha PSE Bioenergi dan PSE BBMT kepada Menteri 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan usaha PSE Bioenergi dan PSE BBMT** kepada Menteri melalui Direktur Jenderal setiap 3 bulan, atau kapan saja bila diperlukan.

@@ -1,7 +1,7 @@
 ---
 id: 8d9acdcdf3c5
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan pelaksanaan Izin Usaha Sementara Pengolahan Minyak dan Gas Bumi secar
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan bulanan Izin Usaha Sementara pengolahan migas** kepada Menteri ESDM melalui Dirjen Migas.

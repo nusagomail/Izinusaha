@@ -1,7 +1,7 @@
 ---
 id: 9aa89de09fce
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan laporan rencana pelaksanaan kegiatan tally dan surat penunjukan pel
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan rencana tally** beserta surat penunjukan pelaksananya kepada penyelenggara pelabuhan.

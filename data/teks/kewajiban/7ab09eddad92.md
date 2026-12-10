@@ -1,7 +1,7 @@
 ---
 id: 7ab09eddad92
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ mendukung pengembangan masyarakat dan tanggung jawab sosial di sekitar kegiatan 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Dukung pengembangan masyarakat** dan tanggung jawab sosial di sekitar usaha.

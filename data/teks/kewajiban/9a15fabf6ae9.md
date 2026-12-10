@@ -1,7 +1,7 @@
 ---
 id: 9a15fabf6ae9
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,8 @@ TBB sebagai pengecer yang berlokasi di dalam kota hanya diizinkan menjual Minuma
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Toko Bebas Bea di dalam kota** hanya boleh menjual minuman beralkohol kepada:
 
+- a. anggota korps diplomatik di Indonesia beserta keluarga dan lembaganya;
+- b. pejabat/tenaga ahli badan internasional yang punya kekebalan diplomatik beserta keluarganya;
+- c. turis asing yang akan keluar daerah pabean.

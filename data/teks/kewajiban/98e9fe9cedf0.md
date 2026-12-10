@@ -1,7 +1,7 @@
 ---
 id: 98e9fe9cedf0
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Dalam hal PB Operasi Reaktor Daya Besar telah berakhir, pemegang PB wajib bertan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Setelah izin operasi reaktor daya besar berakhir:** Anda tetap bertanggung jawab atas pengelolaan reaktor nuklir, bahan nuklir, limbah radioaktif, dan pelaksanaan dekomisioning.
