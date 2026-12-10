@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { cocok, type BerkasPanduan } from '../../src/lib/panduan';
+import { cocok, slug, urlPanduan, daftarKata, type BerkasPanduan } from '../../src/lib/panduan';
 
 const d = JSON.parse(readFileSync('data/panduan.json', 'utf8')) as BerkasPanduan;
 const peraturan = new Set((JSON.parse(readFileSync('data/peraturan.json', 'utf8')) as { peraturan: { id: string }[] }).peraturan.map((p) => p.id));
@@ -43,5 +43,19 @@ describe('data/panduan.json', () => {
     const { _catatan, ...isi } = d as BerkasPanduan & { _catatan?: string };
     const semua = JSON.stringify(isi).toLowerCase();
     for (const kata of ['klik', 'menu', 'login', 'akun', 'tombol', 'unggah']) expect(semua).not.toMatch(new RegExp(`\\b${kata}\\b`));
+  });
+});
+
+describe('alamat panduan', () => {
+  it('kode diikuti judul, huruf kecil, dipotong di batas kata', () => {
+    expect(urlPanduan({ kode: '56101', judul: 'Aktivitas Penyediaan Makanan di Bangunan Tetap' })).toBe('/panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap/');
+    expect(slug('Perdagangan Besar Mesin, Peralatan & Perlengkapan (Lainnya)')).toBe('perdagangan-besar-mesin-peralatan-perlengkapan-lainnya');
+    const panjang = slug('a'.repeat(10) + ' ' + 'b'.repeat(30) + ' ' + 'c'.repeat(30));
+    expect(panjang).toBe('a'.repeat(10) + '-' + 'b'.repeat(30));
+  });
+  it('daftar kata', () => {
+    expect(daftarKata(['a'])).toBe('a');
+    expect(daftarKata(['a', 'b'])).toBe('a dan b');
+    expect(daftarKata(['a', 'b', 'c'])).toBe('a, b, dan c');
   });
 });

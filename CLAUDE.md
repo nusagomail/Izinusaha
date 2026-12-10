@@ -54,11 +54,14 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 - "Hari" di PP 28/2025 berarti hari kerja (Pasal 1 angka 26); tulis "hari kerja" atau "hari kalender" sesuai pasal.
 - Jangan menambah syarat, angka, atau jangka waktu yang tidak ada di pasal yang disebut. Bila PP 28/2025 diubah,
   baca ulang pasalnya dan perbarui `dibaca`.
-- Panduan `/panduan/<kode>/` (`src/pages/panduan/[kode].astro`, `src/lib/panduan.ts`, `src/scripts/panduan.ts`): pengguna
+- Panduan `/panduan/<kode>-<judul>/` (`src/pages/panduan/[slug].astro`, `src/lib/panduan.ts`, `src/scripts/panduan.ts`): pengguna
   menjawab kondisi usahanya (ruang lingkup, modal, skala, lokasi, bangunan) lalu hanya butir yang sesuai yang tampil;
   tanpa JavaScript semua tampil. Panduan **tidak memuat langkah teknis aplikasi OSS** (akun, menu, klik): keputusan
   pemilik. Batas skala dari PP 7/2021 Pasal 35 (modal usaha di luar tanah dan bangunan); "usaha besar" tidak punya
   kriteria tersendiri, jadi ditulis "di atas batas usaha menengah".
+- SEO panduan: alamat memuat kode dan judul KBLI (`urlPanduan()`); judul halaman memakai istilah sehari-hari dari
+  `data/sinonim.json` bila ada ("Izin Usaha Warung Makan, Rumah Makan, dan Restoran (KBLI 56101)"). Teks tautan harus
+  menjelaskan tujuannya ("Rincian KKPR darat", "Baca dan unduh PP 28/2025 di ..."), bukan "Rinciannya" atau "di sini".
 - Halaman: `/alur-perizinan/<slug>/` (`src/pages/alur-perizinan/[topik].astro`) dan `/badan-usaha/`.
 
 ## Situs

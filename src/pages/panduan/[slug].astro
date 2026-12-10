@@ -1,0 +1,292 @@
+---
+// Panduan bertahap per KBLI: apa yang perlu disiapkan dan dipenuhi, beserta dasar hukumnya.
+// Alamat /panduan/<kode>-<judul>/ (urlPanduan). Tidak memuat langkah teknis aplikasi OSS (keputusan pemilik).
+// Butir disaring di peramban menurut jawaban (src/scripts/panduan.ts); tanpa JavaScript semua butir tampil.
+import Base from '../../layouts/Base.astro';
+import TeksOss from '../../components/TeksOss.astro';
+import RisikoChip from '../../components/RisikoChip.astro';
+import Pasal from '../../components/Pasal.astro';
+import PeraturanItem from '../../components/PeraturanItem.astro';
+import { panduan, persyaratanDasar } from '../../lib/dasar';
+import { peraturan, untukSektor, type Peraturan } from '../../lib/peraturan';
+import { semuaKbli, semuaTeks, semuaUmku, grupkan, istilahSehari, type Kbli } from '../../lib/data';
+import { LABEL_SKALA, SKALA } from '../../lib/risiko';
+import { daftarKata, urlPanduan, type ButirPanduan, type Pertanyaan } from '../../lib/panduan';
+
+export function getStaticPaths() {
+  return semuaKbli()
+    .filter((k) => k.dataOss === 'ada')
+    .map((k) => ({ params: { slug: urlPanduan(k).split('/')[2] }, props: { k } }));
+}
+
+const { k } = Astro.props as { k: Kbli };
+const d = panduan();
+const teks = await semuaTeks();
+const umku = semuaUmku();
+const rl = k.ruangLingkup ?? [];
+const ketentuan = (k.ketentuanPenanamanModal ?? []).map((id) => teks.get(id)!).filter((t) => t && !t.templatKosong);
+const daftarUmku = (k.pbUmku ?? []).map((id) => umku.get(id)).filter((u) => u !== undefined);
+
+// Judul dan deskripsi memakai istilah sehari-hari (data/sinonim.json) bila ada, mis. "warung makan, restoran".
+const istilah = istilahSehari(k.kode);
+const besar = (s: string) => s.replace(/(^|\s)(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase());
+const namaUsaha = istilah.length ? daftarKata(istilah.slice(0, 3).map(besar)) : k.judul;
+// Judul dijaga pendek (mesin pencari memotong judul panjang); ": Syarat Lengkap" hanya bila muat.
+const judulInti = `Izin Usaha ${namaUsaha} (KBLI ${k.kode})`;
+const judulHalaman = judulInti.length <= 50 ? `${judulInti}: Syarat Lengkap` : judulInti;
+const deskripsi = `Syarat izin usaha ${istilah.length ? daftarKata(istilah.slice(0, 3)) : k.judul} (KBLI ${k.kode}): bentuk usaha, NIB, KKPR, persetujuan lingkungan, PBG/SLF, persyaratan per skala usaha, dan dasar hukumnya.`;
+
+const pertanyaan: Pertanyaan[] = [
+  ...(rl.length > 1
+    ? [{ kunci: 'rl', label: 'Kegiatan usaha mana yang akan dijalankan?', pilihan: rl.map((r, i) => ({ nilai: String(i), label: r.nama })) }]
+    : []),
+  ...d.pertanyaan,
+];
+
+// Teks tautan ke rincian persyaratan dasar: "Rincian KKPR darat", bukan "Rinciannya".
+const namaTopik = new Map(persyaratanDasar().topik.map((t) => [`/alur-perizinan/${t.slug}/`, t.singkat]));
+
+// Dasar hukum: peraturan yang dirujuk butir panduan, ditambah peraturan sektor KBLI ini.
+const semuaButir: ButirPanduan[] = [...d.bentuk, ...d.nib, ...d.lokasi, ...d.lingkungan, ...d.bangunan];
+const idDirujuk = new Set([...semuaButir.flatMap((b) => b.dasar), ...d.risiko.dasar, ...d.skalaRupiah.dasar].map((x) => x.peraturan));
+const hukum = new Map<string, Peraturan>();
+for (const id of idDirujuk) { const p = peraturan(id); if (p) hukum.set(p.id, p); }
+for (const p of untukSektor(k.sektor ?? [], k.kode)) hukum.set(p.id, p);
+
+const kewenangan = (w: { instansi: string; parameter: string }) =>
+  `${w.instansi}${w.parameter && w.parameter.toLowerCase() !== 'seluruh' ? ` (${w.parameter})` : ''}`;
+const daftarSkala = (s: string[]) => `Usaha ${daftarKata(s.map((x) => LABEL_SKALA[x as keyof typeof LABEL_SKALA].toLowerCase()))}`;
+
+const langkah = [
+  { id: 'bentuk-usaha', judul: 'Tentukan bentuk usaha', hasil: 'Bentuk usaha dipilih; badan usaha sudah disahkan atau didaftarkan.' },
+  { id: 'nib', judul: 'Daftarkan usaha untuk mendapat NIB', hasil: 'Nomor Induk Berusaha (NIB).' },
+  { id: 'persyaratan-dasar', judul: 'Penuhi persyaratan dasar', hasil: 'KKPR atau KKPRL, persetujuan lingkungan, serta PBG dan SLF bila membangun.' },
+  { id: 'persyaratan-kbli', judul: `Penuhi persyaratan KBLI ${k.kode}`, hasil: 'Perizinan sesuai tingkat risiko: NIB saja, Sertifikat Standar, atau Izin.' },
+  ...(daftarUmku.length ? [{ id: 'pb-umku', judul: 'Urus izin penunjang (PB UMKU) bila diperlukan', hasil: 'PB UMKU untuk kegiatan yang memerlukannya.' }] : []),
+];
+const nomor = (id: string) => langkah.findIndex((l) => l.id === id) + 1;
+---
+<Base title={judulHalaman} description={deskripsi}>
+  <div class="border-b border-garis bg-putih">
+    <div class="wadah py-10 sm:py-14">
+      <nav aria-label="Lokasi halaman" class="text-sm text-tinta-3">
+        <ol class="flex flex-wrap gap-x-2">
+          <li><a class="hover:text-tinta" href="/kbli/">KBLI 2025</a> <span aria-hidden="true">/</span></li>
+          <li><a class="hover:text-tinta" href={`/kbli/${k.kode}/`}>KBLI {k.kode} {k.judul}</a> <span aria-hidden="true">/</span></li>
+          <li aria-current="page">Panduan izin usaha</li>
+        </ol>
+      </nav>
+      <h1 class="mt-5 max-w-4xl text-3xl font-extrabold leading-tight text-balance sm:text-[2.5rem]">
+        Panduan izin usaha {k.judul} <span class="kode whitespace-nowrap text-utama">(KBLI {k.kode})</span>
+      </h1>
+      <p class="mt-4 max-w-3xl text-lg text-tinta-2">
+        {istilah.length > 0 && <>Untuk usaha seperti {daftarKata(istilah)}. </>}
+        Syarat yang perlu disiapkan dan dipenuhi untuk mengurus izin usaha KBLI {k.kode}, dari bentuk usaha sampai
+        kewajiban setelah izin terbit, lengkap dengan pasal dan sumber resminya.
+      </p>
+      <ol class="mt-8 grid gap-2 sm:grid-cols-2 lg:grid-cols-5 print:hidden" aria-label="Tahapan">
+        {langkah.map((l, i) => (
+          <li>
+            <a href={`#${l.id}`} class="flex h-full items-start gap-3 rounded-xl px-3 py-2.5 ring-1 ring-garis hover:bg-kertas">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-utama text-sm font-bold text-white">{i + 1}</span>
+              <span class="text-sm font-medium leading-snug">{l.judul}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+
+  <div class="wadah grid gap-10 py-12 lg:grid-cols-[19rem_minmax(0,1fr)]">
+    <aside class="print:hidden">
+      <form data-panduan class="space-y-6 rounded-2xl bg-putih p-5 ring-1 ring-garis lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto">
+        <div>
+          <h2 class="font-bold">Kondisi usaha Anda</h2>
+          <p class="mt-1 text-sm text-tinta-2">Jawab agar yang tampil hanya yang berlaku untuk usaha Anda.</p>
+        </div>
+        {pertanyaan.map((q) => (
+          <fieldset>
+            <legend class="text-sm font-semibold">{q.label}</legend>
+            <div class="mt-2 space-y-1.5">
+              {q.pilihan.map((p) => (
+                <label class="flex cursor-pointer gap-2.5 rounded-lg px-2.5 py-1.5 text-sm ring-1 ring-garis has-[:checked]:bg-utama-muda has-[:checked]:ring-utama">
+                  <input type="radio" name={q.kunci} value={p.nilai} class="mt-0.5 accent-utama" />
+                  <span>{p.label}</span>
+                </label>
+              ))}
+            </div>
+            {q.kunci === 'skala' && (
+              <p class="mt-2 text-xs text-tinta-3">
+                {d.skalaRupiah.teks}{' '}{d.skalaRupiah.dasar.map((x) => <Pasal peraturan={x.peraturan} pasal={x.pasal} />)}
+              </p>
+            )}
+          </fieldset>
+        ))}
+        <div class="flex flex-wrap gap-2">
+          <button type="reset" class="rounded-lg px-3 py-1.5 text-sm font-medium ring-1 ring-garis hover:bg-kertas">Hapus jawaban</button>
+          <button type="button" data-cetak hidden class="rounded-lg bg-utama px-3 py-1.5 text-sm font-medium text-white hover:opacity-90">Cetak atau simpan PDF</button>
+        </div>
+        <p class="text-xs text-tinta-3">Alamat halaman ikut berubah sesuai jawaban, jadi bisa disalin dan dibagikan.</p>
+      </form>
+    </aside>
+
+    <div class="min-w-0 space-y-10">
+      {langkah.map((l, i) => (
+        <section id={l.id} aria-labelledby={`h-${l.id}`} class="scroll-mt-24 overflow-hidden rounded-2xl bg-putih ring-1 ring-garis print:break-inside-auto">
+          <header class="flex gap-4 border-b border-garis bg-utama-muda px-5 py-5 sm:px-6">
+            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-utama text-lg font-extrabold text-white" aria-hidden="true">{i + 1}</span>
+            <div>
+              <p class="text-sm font-medium text-tinta-2">Tahap {i + 1} dari {langkah.length}</p>
+              <h2 id={`h-${l.id}`} class="text-xl font-bold leading-snug">{l.judul}</h2>
+              <p class="mt-1 text-sm text-tinta-2"><span class="font-semibold text-tinta">Hasilnya:</span> {l.hasil}</p>
+            </div>
+          </header>
+          <div class="px-5 py-5 sm:px-6">
+            {l.id === 'bentuk-usaha' && (
+              <>
+                <ul class="divide-y divide-garis">
+                  {d.bentuk.map((b) => (
+                    <li data-jika={b.jika} class="py-3 first:pt-0">
+                      <p>{b.teks}</p>
+                      <p class="mt-1 text-sm text-tinta-3">{b.dasar.map((x, j) => <>{j > 0 && '; '}<Pasal peraturan={x.peraturan} pasal={x.pasal} /></>)}</p>
+                    </li>
+                  ))}
+                </ul>
+                {ketentuan.length > 0 && (
+                  <div class="mt-6 border-l-4 border-utama pl-4">
+                    <h3 class="font-semibold">Ketentuan penanaman modal untuk KBLI {k.kode}</h3>
+                    <p class="text-sm text-tinta-2">Batasan dari OSS, misalnya untuk modal asing atau yang dialokasikan untuk UMKM.</p>
+                    <ul class="mt-2 divide-y divide-garis">{ketentuan.map((t) => <TeksOss teks={t} />)}</ul>
+                  </div>
+                )}
+                <p class="mt-5 text-sm print:hidden"><a class="tautan" href="/badan-usaha/">Jenis badan usaha: PT, PT perorangan, CV, firma, dan koperasi</a></p>
+              </>
+            )}
+
+            {l.id === 'nib' && (
+              <ul class="divide-y divide-garis">
+                {d.nib.map((b) => (
+                  <li class="py-3 first:pt-0">
+                    <p>{b.teks}</p>
+                    <p class="mt-1 text-sm text-tinta-3">{b.dasar.map((x) => <Pasal peraturan={x.peraturan} pasal={x.pasal} />)}</p>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {l.id === 'persyaratan-dasar' && (
+              <div class="space-y-8">
+                <p class="text-tinta-2">Sama untuk semua KBLI: kesesuaian lokasi, persetujuan lingkungan, lalu bangunan gedung bila membangun.</p>
+                {[
+                  { kode: 'a', judul: 'Kesesuaian lokasi usaha (KKPR, KKPRL, kawasan hutan)', butir: d.lokasi },
+                  { kode: 'b', judul: 'Persetujuan lingkungan (SPPL, UKL-UPL, Amdal)', butir: d.lingkungan },
+                  { kode: 'c', judul: 'Bangunan gedung (PBG dan SLF)', butir: d.bangunan },
+                ].map((g) => (
+                  <div class="border-l-4 border-utama pl-4">
+                    <h3 class="font-semibold"><span class="text-utama">{nomor('persyaratan-dasar')}{g.kode}.</span> {g.judul}</h3>
+                    {g.kode !== 'a' && (
+                      <p data-jika="lokasi=bersama" class="mt-2 text-sm text-tinta-2">Tidak perlu diurus sendiri bila pengelola gedung atau kompleks sudah memilikinya (lihat bagian lokasi di atas).</p>
+                    )}
+                    <ul class="mt-1 divide-y divide-garis">
+                      {g.butir.map((b) => (
+                        <li data-jika={b.jika} class="py-3">
+                          <p>{b.teks}</p>
+                          <p class="mt-1 text-sm text-tinta-3">
+                            {b.dasar.map((x) => <Pasal peraturan={x.peraturan} pasal={x.pasal} />)}
+                          </p>
+                          {b.rinci && <p class="mt-1 text-sm print:hidden"><a class="tautan" href={b.rinci}>Rincian {namaTopik.get(b.rinci) ?? 'persyaratan dasar'}</a></p>}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {l.id === 'persyaratan-kbli' && (
+              <>
+                <p class="text-tinta-2">
+                  Dari data OSS untuk KBLI {k.kode}. Teks asli OSS selalu bisa dibuka di bawah ringkasannya, dan yang berlaku
+                  adalah teks aslinya. Arti tingkat risiko: <Pasal peraturan={d.risiko.dasar[0].peraturan} pasal={d.risiko.dasar[0].pasal} />.
+                </p>
+                {rl.map((r, i) => (
+                  <div data-jika={rl.length > 1 ? `rl=${i}` : undefined} class="mt-6">
+                    {rl.length > 1 && <h3 class="border-l-4 border-utama pl-4 font-semibold">{r.nama}</h3>}
+                    {(() => {
+                      const ada = new Set(r.baris.map((b) => b.skala));
+                      const tidak = SKALA.filter((s) => !ada.has(s));
+                      return tidak.length > 0 && (
+                        <p data-jika={`skala=${tidak.join('|')}`} class="mt-3 rounded-lg bg-kertas px-4 py-3 text-sm text-tinta-2">
+                          OSS tidak mencantumkan {daftarSkala(tidak).toLowerCase()} untuk {r.nama.toLowerCase()}.
+                        </p>
+                      );
+                    })()}
+                    <div class="mt-3 space-y-5">
+                      {grupkan(r.baris).map((g) => {
+                        const b = g.baris;
+                        return (
+                          <article data-jika={`skala=${g.skala.join('|')}`} class="overflow-hidden rounded-xl ring-1 ring-garis">
+                            <header class="flex flex-wrap items-center justify-between gap-3 bg-kertas px-4 py-3">
+                              <div>
+                                <h4 class="font-semibold">{daftarSkala(g.skala)}</h4>
+                                <p class="text-sm text-tinta-2">Perizinan: <strong class="font-semibold text-tinta">{b.perizinan}</strong>. {d.risiko[b.risiko]}</p>
+                              </div>
+                              <RisikoChip risiko={b.risiko} />
+                            </header>
+                            <div class="space-y-5 px-4 py-4">
+                              {b.persyaratan.length > 0 && (
+                                <div>
+                                  <h5 class="text-sm font-semibold text-tinta-3">Persyaratan yang disiapkan</h5>
+                                  <ul class="divide-y divide-garis">{b.persyaratan.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktu={p.jangkaWaktu} />)}</ul>
+                                </div>
+                              )}
+                              {b.persyaratan.length === 0 && <p class="text-tinta-2">OSS tidak mencantumkan persyaratan tambahan.</p>}
+                              {b.kewajiban.length > 0 && (
+                                <div>
+                                  <h5 class="text-sm font-semibold text-tinta-3">Kewajiban setelah izin terbit</h5>
+                                  <ul class="divide-y divide-garis">{b.kewajiban.map((p) => <TeksOss teks={teks.get(p.teks)!} jangkaWaktu={p.jangkaWaktu} />)}</ul>
+                                </div>
+                              )}
+                              <p class="text-sm text-tinta-2">
+                                <span class="font-semibold text-tinta-3">Kewenangan:</span>{' '}
+                                {g.kewenangan.map((x) => `${g.kewenangan.length > 1 ? `usaha ${LABEL_SKALA[x.skala].toLowerCase()}: ` : ''}${x.daftar.map(kewenangan).join('; ')}`).join('. ')}
+                              </p>
+                            </div>
+                          </article>
+                        );
+                      })}
+                    </div>
+                  </div>
+                ))}
+                <p class="mt-5 text-sm print:hidden"><a class="tautan" href={`/kbli/${k.kode}/`}>Data perizinan lengkap KBLI {k.kode} {k.judul}</a></p>
+              </>
+            )}
+
+            {l.id === 'pb-umku' && (
+              <>
+                <p class="text-tinta-2">Hanya diperlukan bila usaha menjalankan kegiatan yang memerlukannya.</p>
+                <ul class="mt-3 grid gap-x-8 sm:grid-cols-2">
+                  {daftarUmku.map((u) => <li class="border-b border-garis py-2.5 text-[0.95rem]">{u!.nama}</li>)}
+                </ul>
+              </>
+            )}
+          </div>
+        </section>
+      ))}
+
+      <section id="dasar-hukum" aria-labelledby="h-hukum" class="scroll-mt-24 pt-4">
+        <h2 id="h-hukum" class="text-xl font-bold">Dasar hukum izin usaha KBLI {k.kode}</h2>
+        <p class="mt-1 text-tinta-2">Peraturan yang dirujuk panduan ini dan peraturan sektornya. Baca dan unduh dari sumber resminya.</p>
+        <ul class="divide-y divide-garis">{[...hukum.values()].map((p) => <PeraturanItem p={p} />)}</ul>
+        <p class="mt-6 rounded-lg bg-utama-muda px-4 py-3 text-sm text-tinta-2">
+          Panduan ini menyederhanakan peraturan dan data OSS, bukan nasihat hukum. Yang berlaku adalah peraturan dan
+          <a class="tautan" href={k.sumber.url} rel="noopener">ketentuan KBLI {k.kode} di OSS</a>. Pasal dibaca pada {new Date(d.dibaca).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}.
+        </p>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import '../../scripts/panduan';
+</script>

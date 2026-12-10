@@ -1,4 +1,4 @@
-// Panduan bertahap per KBLI (/panduan/<kode>/): data/panduan.json dan pencocokan jawaban pengguna.
+// Panduan bertahap per KBLI (/panduan/<kode>-<judul>/): data/panduan.json dan pencocokan jawaban pengguna.
 // "jika" berbentuk "kunci=nilai|nilai;kunci=nilai". Kunci yang belum dijawab dianggap cocok,
 // sehingga tanpa jawaban (atau tanpa JavaScript) semua butir tampil.
 import type { Dasar } from './dasar';
@@ -31,4 +31,25 @@ export interface BerkasPanduan {
   lingkungan: ButirPanduan[];
   bangunan: ButirPanduan[];
   risiko: Record<'rendah' | 'menengah-rendah' | 'menengah-tinggi' | 'tinggi', string> & { dasar: Dasar[] };
+}
+
+/** Potongan URL dari judul: huruf kecil, tanpa tanda baca, dipotong di batas kata. */
+export function slug(teks: string, maks = 60): string {
+  const s = teks
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+  if (s.length <= maks) return s;
+  const potong = s.slice(0, maks + 1);
+  return potong.slice(0, potong.lastIndexOf('-')).replace(/-$/, '');
+}
+
+/** Alamat panduan: kode KBLI diikuti judulnya, mis. /panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap/ */
+export const urlPanduan = (k: { kode: string; judul: string }) => `/panduan/${k.kode}-${slug(k.judul)}/`;
+
+/** "a, b, dan c" */
+export function daftarKata(l: string[]): string {
+  return l.length < 2 ? (l[0] ?? '') : l.length === 2 ? `${l[0]} dan ${l[1]}` : `${l.slice(0, -1).join(', ')}, dan ${l.at(-1)}`;
 }

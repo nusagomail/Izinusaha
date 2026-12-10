@@ -27,5 +27,5 @@ const tercabut = dicabut(p);
     </p>
   ))}
   {p.statusSumber && <p class="mt-1 text-sm">Status di {p.sumber}: {p.statusSumber.toLowerCase()}</p>}
-  <p class="mt-1 text-sm"><a class="tautan" href={p.url} rel="noopener">Baca dan unduh di {p.sumber.replace('Kementerian Sekretariat Negara', 'Setneg')}</a></p>
+  <p class="mt-1 text-sm"><a class="tautan" href={p.url} rel="noopener">Baca dan unduh {p.singkat} di {p.sumber.replace('Kementerian Sekretariat Negara', 'Setneg')}</a></p>
 </li>

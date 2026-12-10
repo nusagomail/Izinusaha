@@ -175,3 +175,10 @@ export function grupkan(baris: Baris[]): Grup[] {
 export function anchor(rl: number, skala: Skala[]): string {
   return `rl${rl + 1}-${skala.join('-')}`;
 }
+
+let _sinonim: { istilah: string; kode: string[] }[] | undefined;
+/** Istilah sehari-hari (data/sinonim.json) yang KBLI utamanya kode ini, urut seperti di berkas. */
+export function istilahSehari(kode: string): string[] {
+  _sinonim ??= (JSON.parse(readFileSync(join(process.cwd(), 'data', 'sinonim.json'), 'utf8')) as { sinonim: { istilah: string; kode: string[] }[] }).sinonim;
+  return _sinonim.filter((r) => r.kode[0] === kode).flatMap((r) => r.istilah.split(',').map((x) => x.trim()).filter(Boolean));
+}

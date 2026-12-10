@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { urlPanduan } from '../../lib/panduan';
 import Remah from '../../components/Remah.astro';
 import Matriks from '../../components/Matriks.astro';
 import RisikoChip from '../../components/RisikoChip.astro';
@@ -77,7 +78,7 @@ const bagian = [
         </div>
       )}
       {adaData && (
-        <a href={`/panduan/${k.kode}/`} class="mt-6 inline-block rounded-lg bg-utama px-4 py-2.5 font-semibold text-white hover:opacity-90">Buka panduan perizinan langkah demi langkah</a>
+        <a href={urlPanduan(k)} class="mt-6 inline-block rounded-lg bg-utama px-4 py-2.5 font-semibold text-white hover:opacity-90">Panduan izin usaha KBLI {k.kode} langkah demi langkah</a>
       )}
     </div>
   </div>
