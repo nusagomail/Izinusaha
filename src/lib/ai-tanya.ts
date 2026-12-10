@@ -1,7 +1,7 @@
 // Asisten AI untuk bubble chat (/api/tanya, worker/index.ts). AI hanya membahasakan data situs: KBLI dipilih dengan
 // pencarian biasa (tanpa AI), lalu data KBLI, butir panduan (dengan pasal), dan data badan usaha dikirim sebagai
 // konteks. Jawaban AI diperiksa (periksaJawaban) sebelum tampil; bila ditolak, bubble memakai jawaban tanpa AI.
-import { cariRinci, skor, type Entri } from './cari-skor';
+import { cariRinci, normal, skor, type Entri } from './cari-skor';
 import { baca } from './tanya';
 import type { Jawaban } from './panduan';
 import { berlaku, type Butir, type Dasar, type DataKbli } from './tanya-klien';
@@ -24,6 +24,9 @@ const BUKAN_USAHA = new Set(('saya aku kami kita mau ingin pengen pingin buka me
   'dong sih nih tuh kalau kalo gimana bagaimana berapa untuk yang kecil kecilan pt cv firma koperasi perorangan perseorangan amdal ' +
   'slhs nib sppl ukl upl pbg slf kkpr pkkpr kkprl oss lama biaya urus mengurus ngurus caranya cara gitu atau').split(' '));
 
+/** Kata sambung pertanyaan lanjutan ("terus SLHS itu apa?"): tidak menandakan jenis usaha baru. */
+const LANJUTAN = new Set('terus lalu trus itu ini nya bedanya beda dan dengan di ke dari jadi apakah kapan siapa mana sama juga lagi kok'.split(' '));
+
 /** KBLI dari kalimat percakapan: frasa terpanjang (sampai 3 kata) yang cocok penuh; satu kata harus cocok istilah sehari-hari. */
 export function cariFrasa(indeks: Entri[], kueri: string): Entri[] {
   const kata = kueri.split(' ').filter((k) => k && !BUKAN_USAHA.has(k));
@@ -32,6 +35,9 @@ export function cariFrasa(indeks: Entri[], kueri: string): Entri[] {
       const frasa = kata.slice(i, i + n).join(' ');
       const { hasil, longgar } = cariRinci(indeks, frasa, 5);
       if (!hasil.length || longgar) continue;
+      // semua kata harus utuh di judul, kegiatan, atau istilah sehari-hari KBLI itu: "ban" bukan awalan "bangun"
+      const token = ` ${normal([hasil[0][1], hasil[0][2], hasil[0][3]].join(' '))} `;
+      if (!frasa.split(' ').every((x) => token.includes(` ${x} `))) continue;
       // satu kata saja ("makan") terlalu umum, kecuali persis istilah sehari-hari ("laundry")
       if (n === 1 && skor(hasil[0], frasa) < 60) continue;
       return hasil;
@@ -49,8 +55,10 @@ export function putuskan(p: Permintaan, indeks: Entri[]): Keputusan {
   const { hasil, longgar } = frasa.length ? { hasil: frasa, longgar: false } : utuh;
   const lain = hasil.map((e) => [e[0], e[1]] as [string, string]);
   if (hasil.length && !longgar) return { kode: hasil[0][0], j: baru, rupiah: b.rupiah, kueri: b.kueri, lain };
-  // pertanyaan lanjutan tentang usaha yang sedang dibahas
-  if (p.kode) return { kode: p.kode, j: { ...p.j, ...baru }, rupiah: b.rupiah ?? p.rupiah, kueri: b.kueri, lain };
+  // pertanyaan lanjutan tentang usaha yang sedang dibahas: menyebut kondisi baru, atau tidak menyebut jenis usaha lain.
+  // "usaha bantal guling" setelah membahas restoran adalah topik baru, jadi KBLI lama tidak dipakai.
+  const sisa = b.kueri.split(' ').filter((x) => x && !BUKAN_USAHA.has(x) && !LANJUTAN.has(x));
+  if (p.kode && (Object.keys(baru).length || !sisa.length)) return { kode: p.kode, j: { ...p.j, ...baru }, rupiah: b.rupiah ?? p.rupiah, kueri: b.kueri, lain };
   return { j: baru, rupiah: b.rupiah, kueri: b.kueri, lain };
 }
 
@@ -67,6 +75,12 @@ export function buatKonteks(p: Permintaan, k: Keputusan, d: Dasar, data: DataKbl
   b.push(`- Batas skala usaha: ${d.skala.teks} [${d.skala.dasar.map((r) => r.label).join('; ')}]`);
 
   const risikoDibahas = new Set<string>();
+  if (!data) {
+    b.push('', '## KBLI belum dipastikan',
+      '- Jenis usaha penanya belum dikenali dengan pasti dari pertanyaannya. Situs ini memuat semua KBLI 2025, jadi jangan katakan datanya tidak ada. ' +
+      'Minta penanya memilih KBLI yang sesuai dari pilihan di bawah jawaban ini, atau menulis kegiatan usahanya dengan kata lain ' +
+      '(misalnya membuat, menjual eceran, atau menjual grosir barang apa). Jangan menebak KBLI.');
+  }
   if (data) {
     b.push('', `## KBLI yang dibahas: ${data.kode} ${data.judul} [OSS KBLI ${data.kode}]`);
     const rlI = Number(k.j.rl ?? 0);
@@ -111,7 +125,8 @@ export function buatKonteks(p: Permintaan, k: Keputusan, d: Dasar, data: DataKbl
     umum.pelaku.forEach((x) => b.push(`- ${x.nama}: ${x.teks} [${x.sumber}]`));
     umum.badan.forEach((x) => { b.push(`### ${x.nama}`); x.butir.forEach((y) => b.push(`- ${y.teks} [${y.sumber}]`)); });
   }
-  if (k.lain.length > 1) b.push('', '## KBLI lain yang mungkin sesuai', ...k.lain.filter(([kode]) => kode !== data?.kode).map(([kode, j]) => `- ${kode} ${j}`));
+  const lain = k.lain.filter(([kode]) => kode !== data?.kode);
+  if (lain.length) b.push('', data ? '## KBLI lain yang mungkin sesuai' : '## Pilihan KBLI yang ditampilkan di bawah jawaban', ...lain.map(([kode, j]) => `- ${kode} ${j}`));
   return b.join('\n');
 }
 

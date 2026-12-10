@@ -50,3 +50,13 @@ describe('rapikanRiwayat', () => {
     expect(r.every((g) => g.teks.length <= 600 && (g.peran === 'saya' || g.peran === 'asisten'))).toBe(true);
   });
 });
+
+describe('putuskan: topik baru setelah percakapan sebelumnya', () => {
+  const tadi = { kode: '41011', j: { skala: 'mikro' as const } };
+  it.each(['Usaha cover ban serep', 'Usaha bantal guling'])('"%s" tidak memakai KBLI yang tadi dibahas', (pesan) => {
+    expect(putuskan({ pesan, ...tadi }, indeks).kode).not.toBe('41011');
+  });
+  it('pertanyaan lanjutan tanpa jenis usaha tetap memakai KBLI yang dibahas', () => {
+    expect(putuskan({ pesan: 'terus SLHS itu perlu gak?', ...tadi }, indeks).kode).toBe('41011');
+  });
+});

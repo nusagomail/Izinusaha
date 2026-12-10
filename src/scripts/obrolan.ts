@@ -208,8 +208,15 @@ async function tanyaAi(t: string): Promise<HTMLElement | null> {
       el('p', 'text-xs text-tinta-3', 'Dijawab AI hanya dari data situs ini. AI bisa keliru: cocokkan dengan sumber dan panduan lengkapnya.'));
     riwayat = [...riwayat, { peran: 'saya' as const, teks: t }, { peran: 'asisten' as const, teks: x.teks }].slice(-4);
     if (x.kode) await jawab({ kode: x.kode, j: x.j ?? {}, rupiah: x.rupiah, kueri: x.kueri ?? t, lain: x.lain ?? [] }, true);
-    else bubble('asisten', el('p', 'flex flex-wrap gap-x-4 gap-y-1 text-sm',
-      tautan('/panduan/', 'Daftar panduan izin usaha'), tautan('/alur-perizinan/', 'Alur perizinan'), tautan('/badan-usaha/', 'Jenis badan usaha')));
+    else {
+      // jenis usaha belum dikenali: topik baru, jadi KBLI yang tadi dibahas tidak dipakai lagi
+      keadaan = null;
+      const lain = (x.lain ?? []).slice(0, 5);
+      if (lain.length) bubble('asisten', el('p', 'text-sm text-tinta-3', 'Mungkin salah satu KBLI ini:'),
+        deretChip(...lain.map(([kode, judul]) => chip(`${kode} ${judul}`, { kode, label: `${kode} ${judul}`, kondisi: JSON.stringify(x.j ?? {}), kueri: x.kueri ?? t }))));
+      bubble('asisten', el('p', 'flex flex-wrap gap-x-4 gap-y-1 text-sm',
+      tautan('/panduan/', 'Cari di daftar panduan izin usaha'), tautan('/alur-perizinan/', 'Alur perizinan'), tautan('/badan-usaha/', 'Jenis badan usaha')));
+    }
     return b;
   } catch {
     return null;
