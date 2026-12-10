@@ -1,0 +1,74 @@
+---
+// Daftar panduan izin usaha: pencarian, contoh usaha yang sering dicari, dan semua KBLI per kategori.
+import Base from '../../layouts/Base.astro';
+import Cari from '../../components/Cari.astro';
+import { semuaKbli, semuaKategori, kbli } from '../../lib/data';
+import { bacaSinonim } from '../../lib/indeks-cari';
+import { urlPanduan } from '../../lib/panduan';
+
+const ada = semuaKbli().filter((k) => k.dataOss === 'ada');
+const kategori = semuaKategori()
+  .map((kat) => ({ ...kat, kbli: ada.filter((k) => kat.golonganPokok.includes(k.kode.slice(0, 2))) }))
+  .filter((kat) => kat.kbli.length > 0);
+
+// Contoh: istilah pertama tiap baris sinonim, untuk KBLI utamanya yang punya panduan.
+const besar = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const contoh = bacaSinonim()
+  .map((s) => ({ istilah: besar(s.istilah.split(',')[0].trim()), k: kbli(s.kode[0]) }))
+  .filter((x) => x.k?.dataOss === 'ada')
+  .slice(0, 24);
+---
+<Base
+  title="Panduan Izin Usaha per KBLI 2025: Syarat dan Dasar Hukum"
+  description={`Panduan izin usaha untuk ${ada.length.toLocaleString('id-ID')} KBLI 2025: bentuk usaha, NIB, persyaratan dasar, persyaratan per skala usaha, dan dasar hukumnya, disusun dari OSS dan JDIH.`}
+>
+  <div class="border-b border-garis bg-putih">
+    <div class="wadah py-12 sm:py-16">
+      <h1 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Panduan izin usaha</h1>
+      <p class="mt-3 max-w-2xl text-lg text-tinta-2">
+        Syarat izin usaha untuk {ada.length.toLocaleString('id-ID')} KBLI 2025, dari bentuk usaha sampai kewajiban
+        setelah izin terbit. Cari jenis usaha Anda, lalu jawab beberapa pertanyaan agar yang tampil hanya yang berlaku.
+      </p>
+      <div class="mt-8 max-w-2xl"><Cari tujuan="panduan" /></div>
+    </div>
+  </div>
+
+  <div class="wadah space-y-14 py-12">
+    <section aria-labelledby="h-contoh">
+      <h2 id="h-contoh" class="text-xl font-bold">Usaha yang sering dicari</h2>
+      <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {contoh.map(({ istilah, k }) => (
+          <li>
+            <a href={urlPanduan(k!)} class="block h-full rounded-xl bg-putih px-4 py-3 ring-1 ring-garis hover:ring-utama">
+              <span class="block font-semibold">Izin usaha {istilah.toLowerCase()}</span>
+              <span class="block text-sm text-tinta-2">KBLI <span class="kode">{k!.kode}</span> {k!.judul}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-semua">
+      <h2 id="h-semua" class="text-xl font-bold">Semua panduan per kategori KBLI</h2>
+      <p class="mt-1 text-tinta-2">Hanya KBLI yang punya data perizinan di OSS. KBLI lain tetap bisa dilihat di <a class="tautan" href="/kbli/">daftar KBLI 2025</a>.</p>
+      <div class="mt-4 divide-y divide-garis rounded-xl bg-putih ring-1 ring-garis">
+        {kategori.map((kat) => (
+          <details class="group">
+            <summary class="flex cursor-pointer items-baseline gap-3 px-5 py-3.5 hover:bg-kertas">
+              <span class="kode w-5 shrink-0 font-bold text-utama">{kat.kode}</span>
+              <span class="font-semibold">{kat.judul}</span>
+              <span class="ml-auto shrink-0 text-sm text-tinta-3">{kat.kbli.length} KBLI</span>
+            </summary>
+            <ul class="grid gap-x-8 px-5 pb-4 sm:grid-cols-2">
+              {kat.kbli.map((k) => (
+                <li class="border-b border-garis py-2">
+                  <a href={urlPanduan(k)} class="group/a flex gap-3"><span class="kode w-12 shrink-0 font-semibold text-utama">{k.kode}</span><span class="group-hover/a:underline">{k.judul}</span></a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+</Base>

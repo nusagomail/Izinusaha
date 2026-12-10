@@ -1,8 +1,9 @@
 ---
-interface Props { besar?: boolean }
-const { besar } = Astro.props;
+// tujuan 'panduan': hasil hanya KBLI yang punya panduan, dan tautannya ke panduan.
+interface Props { besar?: boolean; tujuan?: 'kbli' | 'panduan' }
+const { besar, tujuan = 'kbli' } = Astro.props;
 ---
-<div data-cari class="relative">
+<div data-cari data-tujuan={tujuan} class="relative">
   <label for="cari-kbli" class="sr-only">Cari KBLI</label>
   <div class:list={['flex items-center gap-3 rounded-2xl bg-putih ring-1 ring-garis focus-within:ring-2 focus-within:ring-utama', besar ? 'px-5 py-4 shadow-[0_12px_40px_-12px_rgba(19,35,58,0.25)]' : 'px-4 py-2.5']}>
     <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" class="shrink-0 text-tinta-3"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2" /><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>

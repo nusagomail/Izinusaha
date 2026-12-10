@@ -16,4 +16,4 @@ Memiliki dokumen berupa: d. Spesifikasi mesin dan/atau daftar peralatan e. Foto 
 
 - spesifikasi mesin dan/atau daftar peralatan;
 - foto mesin/peralatan;
-- perjanjian jual beli/sewa yang membuktikan Anda menguasai (memiliki/menyewa) mesin untuk menghasilkan produk industri alat kesehatan, beserta peralatan uji kualitas produk,, dan bahwa kapasitas produksi terpasang sesuai data usaha.
+- perjanjian jual beli/sewa yang membuktikan Anda menguasai (memiliki/menyewa) mesin untuk menghasilkan produk industri alat kesehatan, beserta peralatan uji kualitas produk, dan bahwa kapasitas produksi terpasang sesuai data usaha.

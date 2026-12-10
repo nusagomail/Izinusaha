@@ -14,9 +14,9 @@ Memiliki dokumen bagan alur: a) bisnis proses penjualan jasa b) proses layanan p
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
 **Dokumen usaha jasa:**
 
-- a) bagan alur proses bisnis penjualan jasa;
-- b) bagan alur layanan purna jual;
-- c) dokumen sarana penunjang:
-  - 1) spesifikasi mesin dan/atau daftar peralatan;
-  - 2) foto mesin/peralatan;
-  - 3) perjanjian jual beli atau sewa yang membuktikan Anda menguasai (memiliki atau menyewa) mesin/peralatan untuk menghasilkan jasa.
+- bagan alur proses bisnis penjualan jasa;
+- bagan alur layanan purna jual;
+- dokumen sarana penunjang:
+  - spesifikasi mesin dan/atau daftar peralatan;
+  - foto mesin/peralatan;
+  - perjanjian jual beli atau sewa yang membuktikan Anda menguasai (memiliki atau menyewa) mesin/peralatan untuk menghasilkan jasa.

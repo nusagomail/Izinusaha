@@ -12,4 +12,4 @@ Menyampaikan data spasial dan/atau non spasial terkait kegiatan Pemanfaatan Jasa
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-**Serahkan data spasial dan/atau non-spasial** kegiatan pemanfaatan jasa lingkungan energi air.
+**Serahkan data spasial dan/atau nonspasial** kegiatan pemanfaatan jasa lingkungan energi air.

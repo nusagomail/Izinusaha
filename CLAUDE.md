@@ -72,6 +72,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Ingin mengubah | File |
 |---|---|
 | Halaman KBLI `/kbli/<kode>/` | `src/pages/kbli/[kode].astro` |
+| Panduan per KBLI dan daftarnya `/panduan/` | `src/pages/panduan/[slug].astro`, `src/pages/panduan/index.astro`, `data/panduan.json` |
 | Tabel ringkasan risiko | `src/components/Matriks.astro` |
 | Alur persyaratan dasar (semua KBLI) | `src/components/AlurDasar.astro`, `src/pages/alur-perizinan/` |
 | Rincian persyaratan dasar dan badan usaha | `data/persyaratan-dasar.json`, `data/badan-usaha.json`, `src/lib/dasar.ts`, `src/pages/badan-usaha.astro` |

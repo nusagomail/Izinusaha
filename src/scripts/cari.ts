@@ -8,10 +8,16 @@ function pasang(wadah: HTMLElement) {
   const kosong = wadah.querySelector<HTMLElement>('[data-kosong]')!;
   let indeks: Entri[] | null = null;
   let aktif = -1;
+  const panduan = wadah.dataset.tujuan === 'panduan';
+  let tujuan: Record<string, string> | null = null;
 
   const muat = async () => {
     if (indeks) return indeks;
-    indeks = (await (await fetch('/cari.json')).json()) as Entri[];
+    const semua = (await (await fetch('/cari.json')).json()) as Entri[];
+    if (panduan) {
+      tujuan = (await (await fetch('/panduan/daftar.json')).json()) as Record<string, string>;
+      indeks = semua.filter((e) => e[0] in tujuan!);
+    } else indeks = semua;
     return indeks;
   };
 
@@ -41,7 +47,7 @@ function pasang(wadah: HTMLElement) {
         li.setAttribute('role', 'option');
         li.setAttribute('aria-selected', 'false');
         const a = document.createElement('a');
-        a.href = `/kbli/${kode}/`;
+        a.href = tujuan?.[kode] ?? `/kbli/${kode}/`;
         a.tabIndex = -1;
         a.className = 'flex gap-4 px-4 py-3';
         const k = document.createElement('span');
@@ -67,7 +73,9 @@ function pasang(wadah: HTMLElement) {
     );
     daftar.hidden = hasil.length === 0;
     input.setAttribute('aria-expanded', String(hasil.length > 0));
-    const pesan = 'Tidak ada KBLI yang cocok. Coba kata lain atau ketik kode KBLI.';
+    const pesan = panduan
+      ? 'Tidak ada panduan yang cocok. Coba kata lain, atau cari di daftar KBLI: tidak semua KBLI punya data perizinan di OSS.'
+      : 'Tidak ada KBLI yang cocok. Coba kata lain atau ketik kode KBLI.';
     status.textContent = hasil.length ? `${hasil.length} hasil teratas` : pesan;
     kosong.textContent = pesan;
     kosong.hidden = hasil.length > 0;

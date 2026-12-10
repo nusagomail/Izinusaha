@@ -9,8 +9,8 @@ const jumlahKelompok = semuaKbli().filter((k) => k.tingkat === 'kelompok').lengt
 const contoh = ['56101', '10761', '47243'].map((k) => kbli(k)).filter((k) => k !== undefined);
 const arti: Record<string, string> = {
   rendah: 'Cukup NIB.',
-  'menengah-rendah': 'NIB dan Sertifikat Standar. Umumnya tanpa persyaratan tambahan sebelum terbit.',
-  'menengah-tinggi': 'NIB dan Sertifikat Standar, setelah persyaratan KBLI dipenuhi.',
+  'menengah-rendah': 'NIB dan pernyataan pemenuhan Sertifikat Standar.',
+  'menengah-tinggi': 'NIB dan Sertifikat Standar yang sudah diverifikasi, setelah persyaratan KBLI dipenuhi.',
   tinggi: 'NIB dan Izin, setelah persyaratan KBLI dipenuhi.',
 };
 ---
@@ -77,6 +77,15 @@ const arti: Record<string, string> = {
       </div>
       <AlurDasar />
     </div>
+  </section>
+
+  <section class="wadah pt-20" aria-labelledby="h-panduan">
+    <h2 id="h-panduan" class="text-2xl font-bold sm:text-3xl">Panduan izin usaha langkah demi langkah</h2>
+    <p class="mt-3 max-w-2xl text-tinta-2">
+      Jawab beberapa pertanyaan tentang usaha Anda, lalu lihat yang perlu disiapkan: bentuk usaha, NIB, persyaratan
+      dasar, persyaratan KBLI, dan dasar hukumnya.
+    </p>
+    <a href="/panduan/" class="mt-6 inline-flex rounded-xl bg-utama px-5 py-3 font-semibold text-white hover:bg-utama-gelap">Buka panduan izin usaha</a>
   </section>
 
   <section class="wadah py-20" aria-labelledby="h-daftar">

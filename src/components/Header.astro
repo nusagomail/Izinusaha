@@ -2,6 +2,7 @@
 import Logo from './Logo.astro';
 const path = Astro.url.pathname;
 const menu: { href: string; label: string; pendek?: string; lebar?: boolean }[] = [
+  { href: '/panduan/', label: 'Panduan izin', pendek: 'Panduan' },
   { href: '/kbli/', label: 'Daftar KBLI', pendek: 'KBLI' },
   { href: '/alur-perizinan/', label: 'Alur perizinan', pendek: 'Alur' },
   { href: '/peraturan/', label: 'Peraturan' },
