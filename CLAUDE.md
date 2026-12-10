@@ -229,6 +229,26 @@ npm run test:dist  # periksa hasil build di dist/
 - `npm run dev` tidak menjalankan `/api/tanya`; di lokal bubble memakai jawaban tanpa AI. Workers AI tidak punya
   simulasi lokal, jadi perilaku AI diuji di situs pratinjau (workers.dev) setelah push ke `main`.
 
+## Permintaan pemilik yang belum dikerjakan (2026-12-10)
+
+Kerjakan dari sini bila sesi baru. Hapus butir dari daftar ini setelah selesai, lalu catat keputusannya di bagian yang sesuai.
+
+1. **Logo baru.** Logo sekarang (`src/components/Logo.astro`: empat batang naik berwarna risiko) menurut pemilik terlihat
+   seperti situs analitik. Buat tanda baru yang mencerminkan izin usaha (mis. petak lahan, penanda lokasi, dokumen bercap),
+   tidak memakai warna risiko. Ganti juga `public/favicon.svg`, `public/icon-192.png`, `public/icon-512.png`,
+   `public/apple-touch-icon.png`, dan `public/og-default.png` (belum ada skrip pembuatnya; buat skrip agar bisa diulang).
+   Periksa ukuran kecil (favicon 16–32 px) dan header ponsel.
+2. **Ilustrasi bergerak.** Ilustrasi di `src/components/ilustrasi/` sudah disukai isinya, tetapi terlalu datar. Pemilik
+   ingin seperti motion graphic yang hidup langsung di halaman (bukan video MP4 yang diputar manual). Arah: tambah
+   kedalaman (bayangan, gradasi halus, lapisan depan/belakang) dan gerak SVG yang berjalan sendiri: pin memantul, bendera
+   berkibar, air dan awan bergeser, cap centang muncul, jalan tahap terisi bertahap. Batasan:
+   - CSP: tanpa atribut `style` dan blok `<style>`; animasi lewat kelas di `global.css` (`@keyframes`, `transform-box: fill-box`)
+     atau `<animate>`/`<animateTransform>` SMIL di dalam SVG.
+   - Hormati `prefers-reduced-motion` (gerak berhenti), jalankan hanya saat terlihat bila memakai JavaScript
+     (`IntersectionObserver`), dan JavaScript tetap < 15 KB gzip per halaman. Tanpa Lottie atau pustaka berat; tanpa berkas
+     video atau GIF.
+   - Ponsel dulu: cek di 390 px, tanpa geser horizontal, gerak tidak mengganggu teks dan kotak pencarian.
+
 ## Deploy
 
 - Workers Builds di Cloudflare terhubung ke repo ini: setiap push ke `main` menjalankan `npm run build` lalu
