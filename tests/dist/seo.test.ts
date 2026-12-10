@@ -47,6 +47,12 @@ describe.skipIf(!existsSync(DIST))('hasil build', () => {
     expect(salah).toEqual([]);
   });
 
+  it('CSS tanpa data: URI (CSP font-src hanya mengizinkan berkas sendiri)', () => {
+    const css = readdirSync(join(DIST, '_astro')).filter((f) => f.endsWith('.css'));
+    expect(css.length).toBeGreaterThan(0);
+    for (const f of css) expect(readFileSync(join(DIST, '_astro', f), 'utf8'), f).not.toMatch(/url\(\s*["']?data:/);
+  });
+
   it('robots.txt, llms.txt, sitemap, dan manifest tersedia', () => {
     for (const f of ['robots.txt', 'llms.txt', 'llms-full.txt', 'sitemap-index.xml', 'manifest.webmanifest', 'og-default.png'])
       expect(existsSync(join(DIST, f)), f).toBe(true);
