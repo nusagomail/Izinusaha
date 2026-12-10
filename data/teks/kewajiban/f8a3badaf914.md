@@ -1,7 +1,7 @@
 ---
 id: f8a3badaf914
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,13 @@ Dalam hal barang yang dilakukan reparasi merupakan objek Keselamatan dan Kesehat
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Bila barang yang direparasi termasuk objek K3** (pesawat uap, bejana tekanan, tangki timbun; pesawat angkat dan angkut; pesawat tenaga dan produksi; listrik, elevator, eskalator; penyalur petir dan peralatan elektronik; proteksi kebakaran; angkur):
 
+- pas foto penanggung jawab perusahaan;
+- sertifikat ahli K3 dan tenaga teknis K3 sesuai bidang;
+- dokumen tenaga ahli/teknis K3: surat pernyataan bekerja penuh waktu, scan KTP dan CV, sertifikat kepesertaan BPJS Ketenagakerjaan dan BPJS Kesehatan;
+- bukti Wajib Lapor Ketenagakerjaan (WLKP) online;
+- NPWP dan SPT pajak 2 tahun terakhir berstatus valid;
+- SOP reparasi teknik K3;
+- SOP kegiatan usaha jasa reparasi teknik K3;
+- pelihara dokumen kegiatan jasa reparasi teknik K3.

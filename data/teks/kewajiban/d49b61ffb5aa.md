@@ -1,7 +1,7 @@
 ---
 id: d49b61ffb5aa
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -18,4 +18,13 @@ f. Sistem tanggap darurat krisis, yang secara rinci ditetapkan oleh menteri yang
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dokumen penilaian mandiri kesiapan standar usaha fasilitas stadion:**
 
+- a. kelaikan prasarana;
+- b. kelaikan sarana;
+- c. struktur dan kompetensi SDM sesuai tugas dan fungsinya;
+- d. ketentuan produksi;
+- e. sistem manajemen kegiatan usaha;
+- f. sistem tanggap darurat krisis.
+
+Rinciannya ditetapkan menteri bidang olahraga.

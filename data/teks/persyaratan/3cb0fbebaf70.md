@@ -1,7 +1,7 @@
 ---
 id: 3cb0fbebaf70
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,11 @@ Persyaratan Teknis (Izin Usaha Sementara) a. Studi Kelayakan b. Kesepakatan awal
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Persyaratan teknis izin usaha sementara penyimpanan:**
 
+- a. studi kelayakan;
+- b. kesepakatan awal (MoU/HoA) dengan calon pengguna fasilitas penyimpanan;
+- c. persetujuan KKPR, atau persetujuan pemerintah/instansi/pengelola kawasan tentang lokasi fasilitas;
+- d. untuk penyimpanan di perairan: persetujuan penggunaan permukaan perairan (penetapan titik koordinat);
+- e. SK izin usaha sementara dan/atau izin usaha sebelumnya (bila ada);
+- f. jaminan kecukupan pendanaan, salah satu: laporan keuangan 3 tahun terakhir yang diaudit, kesepakatan pendanaan dengan pihak lain (nominal tertentu), atau surat keterangan bank umum di Indonesia tentang kemampuan pendanaan (nominal tertentu).

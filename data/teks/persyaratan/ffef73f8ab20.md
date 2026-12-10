@@ -1,7 +1,7 @@
 ---
 id: ffef73f8ab20
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Memiliki dokumen perjanjian kerja antara perusahaan dengan tenaga kerja kompeten
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dokumen tenaga kerja dan bisnis:**
 
+- perjanjian kerja dengan tenaga kerja kompeten (pegawai tetap, atau kontrak minimal 1 tahun), paling sedikit: industri kecil 1 tenaga teknis/operasional/staf; industri menengah 1 manajer, 1 profesional/supervisor, dan 1 tenaga teknis/operasional/staf;
+- bagan alur bisnis proses penjualan jasa.

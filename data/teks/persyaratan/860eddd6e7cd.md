@@ -1,7 +1,7 @@
 ---
 id: 860eddd6e7cd
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -15,4 +15,7 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**OSS hanya menerbitkan NIB.** Izin diajukan dengan persyaratan dari Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi, dan diterbitkan oleh:
 
+- bupati/wali kota (Kepala DPMPTSP kabupaten/kota), untuk SD;
+- gubernur (Kepala DPMPTSP provinsi), untuk SDLB.

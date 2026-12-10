@@ -1,7 +1,7 @@
 ---
 id: d2a75cea33ca
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,10 @@ Adanya perjanjian kerja sama antara penyelenggara jasa telekomunikasi dengan pel
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Perjanjian kerja sama antara penyelenggara jasa telekomunikasi dan pelaksana jual kembali:**
 
+- a. pelaksana jual kembali memakai merek dagang penyelenggara, dan boleh menambahkan mereknya sendiri ke pelanggan;
+- b. pelaksana jual kembali memenuhi standar kualitas layanan yang dikomitmenkan penyelenggara;
+- c. seluruh pendapatan jual kembali menjadi pendapatan dan dibukukan oleh penyelenggara;
+- d. tagihan (billing) mencantumkan merek dagang penyelenggara;
+- e. untuk layanan berbasis internet: pelaksana jual kembali wajib memakai IP address publik dan Autonomous System Number milik penyelenggara.

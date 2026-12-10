@@ -1,7 +1,7 @@
 ---
 id: da5da4ce76fc
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,19 @@ Badan Usaha Niaga dapat melaksanakan penunjukan penyalur dengan ketentuan sebaga
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Ketentuan penunjukan penyalur oleh Badan Usaha Niaga Migas:**
 
+- a. penyalur berbentuk koperasi, usaha kecil, dan/atau badan usaha swasta nasional;
+- b. penyalur harus badan usaha berbadan hukum (bukan perseorangan) dan hanya PMDN;
+- c. penyalur hanya boleh ditunjuk oleh 1 badan usaha niaga untuk setiap jenis komoditas (BBM, BBG, LPG, LNG);
+- d. penyalur memakai logo dan merek dagang badan usaha niaga;
+- e. penyalur melaporkan kegiatan penyaluran ke badan usaha niaga;
+- f. kewajiban lain sesuai peraturan;
+- g. ada kontrak kerja sama penunjukan penyalur;
+- h. penyalur punya NIB, persetujuan lingkungan, persetujuan KKPR, dan dokumen keselamatan;
+- i. sarana: SPBU, SPBN, SPBG, dan sejenisnya wajib punya fasilitas pengisian; agen BBM/LPG/LNG wajib punya sarana pengangkutan darat; untuk penyaluran laut/sungai, sarana pengangkutan boleh dikuasai (sewa);
+- j. penyalur selain LPG PSO dan minyak tanah hanya menjual ke konsumen pengguna langsung, tidak untuk dijual kembali;
+- k. penyalur dilarang menjual ke badan usaha niaga migas;
+- l. penyalur LPG bersubsidi (PSO) dan minyak tanah PSO wajib menunjuk sub penyalur;
+- m. BBM umum, LPG umum, dan LNG dijual dengan harga yang ditentukan badan usaha niaga;
+- n. stok di fasilitas penyalur milik dan dicatat sebagai stok badan usaha niaga.

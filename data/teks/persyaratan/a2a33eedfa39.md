@@ -1,7 +1,7 @@
 ---
 id: a2a33eedfa39
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 3
@@ -44,4 +44,11 @@ dipakai: 3
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Penuhi komitmen dan SLA perizinan perdagangan** (Peraturan Menteri Perdagangan tentang pelayanan perizinan terintegrasi secara elektronik). Untuk koperasi, PT, maupun BUMD:
 
+- neraca paling lama 90 hari sebelum pengajuan, atau laporan keuangan yang diaudit;
+- rencana usaha 3 tahun;
+- peraturan dan tata tertib yang disetujui Bappebti;
+- rancangan perjanjian antara penyelenggara pasar lelang forward dan lembaga kliring dan penjaminannya;
+- jawaban daftar pertanyaan integritas pemohon (koperasi: pengurus; PT: direksi, komisaris, dan pemegang saham; BUMD: pengurus dan pengawas);
+- berita acara pemeriksaan sarana dan prasarana fisik.

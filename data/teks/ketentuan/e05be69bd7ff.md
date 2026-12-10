@@ -1,7 +1,7 @@
 ---
 id: e05be69bd7ff
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,8 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Investasi baru industri semen hanya untuk pabrik terintegrasi (integrated plant) dan penggilingan semen (grinding plant)** berkapasitas minimal 1,7 juta ton semen per tahun atau 1,5 juta ton klinker per tahun, dan hanya di Papua, Papua Barat, Maluku, dan Maluku Utara.
 
+Tidak berlaku bagi pabrik terintegrasi yang sudah berdiri dan ingin menambah unit grinding plant dan/atau packing plant.
+
+Dasar yang disebut OSS: Surat Menteri Perindustrian Nomor B/446/M-IND/IND/VI/2020 tanggal 8 Juni 2020.

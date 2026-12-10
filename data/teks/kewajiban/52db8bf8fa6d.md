@@ -1,7 +1,7 @@
 ---
 id: 52db8bf8fa6d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -17,4 +17,10 @@ e. Jumlah tenaga kerja seluruh gerai/tenant.
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Laporan kegiatan usaha tahunan ke Menteri Perdagangan**, paling lambat 30 Juni tahun berikutnya:
 
+- a. jumlah gerai/tenant;
+- b. jumlah dan luas ruang usaha untuk UMK;
+- c. jumlah dan luas ruang promosi/usaha untuk produk dalam negeri bermerek dalam negeri;
+- d. jumlah tenaga kerja pengelola pusat perbelanjaan;
+- e. jumlah tenaga kerja seluruh gerai/tenant.

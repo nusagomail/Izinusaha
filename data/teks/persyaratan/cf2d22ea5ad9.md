@@ -1,7 +1,7 @@
 ---
 id: cf2d22ea5ad9
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,9 @@ Data dukung (jika diperlukan): a. Surat pernyataan pendirian Klinik Pratama deng
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Data dukung (bila diperlukan):**
 
+- a. surat pernyataan pendirian Klinik Pratama dengan PMA;
+- b. PKS internasional, nota kesepahaman, atau surat keterangan pemda kabupaten/kota tentang kebutuhan akses layanan bagi masyarakat sekitar klinik PMA;
+- c. untuk perpanjangan: izin sebelumnya, peraturan internal/kebijakan klinik, bukti registrasi, dan kewajiban klinik lainnya;
+- d. untuk perubahan: izin sebelumnya, surat keterangan alasan perubahan dari pemilik, dan kewajiban klinik lainnya.

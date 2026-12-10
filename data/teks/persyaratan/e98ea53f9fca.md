@@ -1,7 +1,7 @@
 ---
 id: e98ea53f9fca
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -19,4 +19,10 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Rencana penyelenggaraan penyiaran:**
 
+- latar belakang, maksud, tujuan, nama, visi, misi, dan format siaran;
+- Perda pembentukan badan hukum (untuk Lembaga Penyiaran Publik Lokal);
+- susunan pengurus, untuk membuktikan direksi/pengurus/badan hukum tidak masuk Daftar Hitam Penyelenggara;
+- stasiun pemancar dan peta lokasinya, serta peta wilayah jangkauan dan layanan siaran;
+- spesifikasi teknik dan sistem peralatan, beserta diagram blok konfigurasinya.

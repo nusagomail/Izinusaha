@@ -1,7 +1,7 @@
 ---
 id: fc3bb9bd3cb0
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,10 @@ Persyaratan Teknis (Izin Usaha Sementara) a. Studi Kelayakan b. Kesepakatan awal
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Persyaratan teknis izin usaha sementara pengangkutan minyak bumi/BBM/hasil olahan:**
 
+- a. studi kelayakan;
+- b. kesepakatan awal (MoU/HoA) pengangkutan;
+- c. rencana sarana dan fasilitas pengangkutan (dimensi, kapasitas, jenis komoditas) beserta titik koordinat (WGS84);
+- d. SK izin usaha sementara dan/atau izin usaha sebelumnya (bila ada);
+- e. jaminan kecukupan pendanaan, salah satu: laporan keuangan 3 tahun terakhir yang diaudit, kesepakatan pendanaan dengan pihak lain (nominal tertentu), atau surat keterangan bank umum di Indonesia tentang kemampuan pendanaan (nominal tertentu).

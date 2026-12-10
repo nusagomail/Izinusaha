@@ -1,7 +1,7 @@
 ---
 id: fbe9a4b4e12c
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Mencantumkan maksud dan tujuan di dalam akta pendirian yang menyatakan antara la
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Maksud dan tujuan di akta pendirian:**
 
+- bergerak di bidang jasa pertambangan (KBLI 09900); boleh digabung dengan konstruksi, penyewaan alat/mesin, dan lain-lain;
+- tidak boleh digabung dengan pertambangan mineral/batubara (KBLI 05xxx, 07xxx, 08xxx) atau perdagangan mineral/batubara (KBLI 46610, 46620, 46634, 46641).

@@ -1,7 +1,7 @@
 ---
 id: ffe07d5b53bf
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,10 @@ Memiliki dokumen berupa: a. Spesifikasi mesin dan/atau daftar peralatan b. Foto 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dokumen mesin dan peralatan:**
 
+- a. spesifikasi mesin dan/atau daftar peralatan;
+- b. foto mesin/peralatan;
+- c. perjanjian jual beli/sewa yang membuktikan Anda menguasai (memiliki/menyewa) mesin untuk produk semen, termasuk unit produksi terintegrasi.
+
+Rincian mesin minimal untuk unit produksi terintegrasi terpotong di teks OSS; cek ke sumber.

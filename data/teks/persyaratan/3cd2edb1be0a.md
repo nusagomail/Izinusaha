@@ -1,7 +1,7 @@
 ---
 id: 3cd2edb1be0a
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,11 @@ Rencana Kerja Penempatan (RKP) dan perlindungan Pekerja Migran Indonesia dalam b
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Rencana Kerja Penempatan (RKP) dan perlindungan Pekerja Migran Indonesia**, berupa proposal dengan data P3MI (nama, alamat, email, telepon/faksimili), untuk paling singkat 3 tahun, berdasarkan:
 
+- a. kesempatan kerja di luar negeri;
+- b. target penempatan per tahun per negara tujuan;
+- c. pemantauan dan pembinaan pekerja migran;
+- d. upaya penyelesaian masalah pekerja migran;
+- e. perlindungan pekerja migran;
+- f. lampiran uraian RKP: tahun, negara tujuan, peluang, dan target penempatan dari pengguna perseorangan dan berbadan hukum.

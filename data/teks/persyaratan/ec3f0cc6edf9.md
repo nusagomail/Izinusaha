@@ -1,7 +1,7 @@
 ---
 id: ec3f0cc6edf9
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -21,4 +21,12 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Pernyataan sanggup:**
 
+- membayar biaya izin penyelenggaraan penyiaran;
+- memenuhi dokumen kerja sama dengan penyelenggara multipleksing;
+- memenuhi persyaratan hak labuh dan/atau izin penggunaan spektrum frekuensi radio;
+- memenuhi ketentuan penyelenggaraan penyiaran;
+- memenuhi ketentuan isi siaran;
+- membangun/menyediakan sarana dan prasarana penyiaran sebelum mengajukan uji laik operasi;
+- menyampaikan dokumen yang valid dan benar.

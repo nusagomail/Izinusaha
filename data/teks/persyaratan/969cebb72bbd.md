@@ -1,7 +1,7 @@
 ---
 id: 969cebb72bbd
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,13 @@ Administrasi a. Surat Permohonan b. Copy Akta Pendirian Badan Dan/Atau Lembaga D
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dokumen administrasi:**
 
+- a. surat permohonan;
+- b. salinan akta pendirian dari notaris;
+- c. salinan pengesahan Kementerian Hukum dan HAM;
+- d. salinan NPWP;
+- e. salinan surat keterangan domisili;
+- f. surat keterangan memiliki/menguasai bangunan dan tanah minimal 10 tahun;
+- g. salinan KTP penanggung jawab;
+- h. struktur organisasi.

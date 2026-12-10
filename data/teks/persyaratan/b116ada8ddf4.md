@@ -1,7 +1,7 @@
 ---
 id: b116ada8ddf4
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -17,4 +17,8 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Sarana dan prasarana perbenihan:**
 
+- pengunduhan benih: foto dan rincian spesifikasi alat;
+- penanganan benih: foto proses dan metodenya (tata cara, alat, bahan);
+- penyimpanan benih: foto dan desain penyimpanan untuk perlindungan benih (seed protection).

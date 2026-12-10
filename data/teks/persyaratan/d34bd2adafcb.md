@@ -1,7 +1,7 @@
 ---
 id: d34bd2adafcb
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Dalam hal industri memproduksi napkin, napkin untuk bayi, sanitary napkin (pemba
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Bila memproduksi napkin, popok bayi, pembalut wanita, tampon, popok dewasa, atau tisu yang dipakai pada kulit:**
 
+- a. perjanjian kerja dengan karyawan yang menjadi Penanggung Jawab Teknis (PJT) alat kesehatan/PKRT;
+- b. surat pernyataan komitmen memenuhi CPB (Cara Pembuatan yang Baik) alat kesehatan/PKRT.

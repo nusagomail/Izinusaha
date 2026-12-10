@@ -1,7 +1,7 @@
 ---
 id: c8eabebc7135
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -32,4 +32,6 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Wajib bermitra dengan koperasi dan UMKM:** industri suku cadang dan aksesori kendaraan bermotor roda empat atau lebih, yaitu: leaf spring, radiator, fuel tank, muffler, rem, gearbox/persneling, as roda, road wheel, shock absorber, silencer, pipa pembuangan, catalytic converter, kopling, roda kemudi, sistem kolom dan kotak kemudi; suku cadang dan aksesori bodi karoseri (sabuk pengaman, pintu, bemper, airbag, tempat duduk mobil); serta peralatan listrik kendaraan (generator, alternator, busi, ignition wiring harness/starter, sistem buka-tutup pintu dan jendela otomatis, pemasangan argometer ke panel instrumen, pengatur voltase).
 
+Dasar yang disebut OSS: Perpres 49/2021 tentang Perubahan atas Perpres 10/2021 tentang Bidang Usaha Penanaman Modal.
