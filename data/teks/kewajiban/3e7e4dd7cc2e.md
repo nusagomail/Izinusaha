@@ -1,7 +1,7 @@
 ---
 id: 3e7e4dd7cc2e
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memiliki Label Higiene Sanitasi Pangan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Label Higiene Sanitasi Pangan (HSP).**

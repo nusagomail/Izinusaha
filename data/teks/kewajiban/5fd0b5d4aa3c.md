@@ -1,7 +1,7 @@
 ---
 id: 5fd0b5d4aa3c
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan laporan kegiatan bulanan kunjungan kapal kepada penyelenggara pelab
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan bulanan kunjungan kapal** kepada penyelenggara pelabuhan, sebagai realisasi rencana kedatangan dan keberangkatan kapal.

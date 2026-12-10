@@ -1,7 +1,7 @@
 ---
 id: 480e1eaccea5
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan dan/atau menyampaikan permohonan penyesuaian terhadap Izin usaha apab
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Lapor dan/atau ajukan penyesuaian izin usaha** bila data administratif atau teknis berubah.

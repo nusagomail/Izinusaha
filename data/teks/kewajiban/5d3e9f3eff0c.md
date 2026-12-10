@@ -1,7 +1,7 @@
 ---
 id: 5d3e9f3eff0c
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyelenggarakan kegiatan pendidikan dan pelatihan keamanan penerbangan paling s
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Diklat keamanan penerbangan** paling sedikit 2 kali setahun.

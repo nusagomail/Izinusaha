@@ -1,7 +1,7 @@
 ---
 id: 58aa8cff0b4a
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Mencantumkan NPT pada kemasan produk pelumas
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Cantumkan NPT** pada kemasan pelumas.

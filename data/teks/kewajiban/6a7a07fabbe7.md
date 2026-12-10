@@ -1,7 +1,7 @@
 ---
 id: 6a7a07fabbe7
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan laporan penyelenggaraan penyiaran kepada Menteri yang menyelenggara
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan penyelenggaraan penyiaran** kepada Menteri Kominfo.

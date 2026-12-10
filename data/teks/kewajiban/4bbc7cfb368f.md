@@ -1,7 +1,7 @@
 ---
 id: 4bbc7cfb368f
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaksanakan program pengembangan dan pemberdayaan masyarakat setempat
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Program pengembangan dan pemberdayaan masyarakat setempat.**

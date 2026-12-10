@@ -1,7 +1,7 @@
 ---
 id: 4dffe9f2f0af
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Pelaporan pelayanan kepada penanggung jawab wilayah kerja setempat (dinas keseha
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan pelayanan** kepada penanggung jawab wilayah kerja setempat (dinas kesehatan kabupaten/kota, atau instansi kekarantinaan kesehatan di pintu masuk negara).
