@@ -6,6 +6,7 @@ import Cari from './Cari.astro';
 const path = Astro.url.pathname;
 const menu: { href: string; label: string; ket: string }[] = [
   { href: '/panduan/', label: 'Panduan izin', ket: 'Syarat izin usaha langkah demi langkah' },
+  { href: '/tanya/', label: 'Tanya izin', ket: 'Tulis usaha Anda, dapatkan KBLI dan langkahnya' },
   { href: '/kbli/', label: 'Daftar KBLI', ket: 'Semua KBLI 2025 per kategori' },
   { href: '/alur-perizinan/', label: 'Alur perizinan', ket: 'KKPR, lingkungan, PBG dan SLF' },
   { href: '/badan-usaha/', label: 'Badan usaha', ket: 'PT, PT perorangan, CV, koperasi' },
@@ -20,7 +21,7 @@ const ikon = 'size-5 shrink-0';
   <div class="wadah relative flex h-16 items-center justify-between gap-3">
     <a href="/" aria-label="izinusaha, beranda" class="-m-1 p-1"><Logo /></a>
 
-    <nav aria-label="Menu utama" class="hidden lg:block">
+    <nav aria-label="Menu utama" class="hidden xl:block">
       <ul class="flex items-center gap-1 text-[0.95rem]">
         {menu.map((m) => (
           <li>
@@ -48,7 +49,7 @@ const ikon = 'size-5 shrink-0';
         </div>
       </details>
 
-      <details name="header" class="group lg:hidden">
+      <details name="header" class="group xl:hidden">
         <summary class="inline-flex h-10 cursor-pointer list-none items-center gap-2 rounded-lg px-3 text-sm font-medium ring-1 ring-garis hover:bg-putih group-open:bg-putih [&::-webkit-details-marker]:hidden">
           <svg class:list={[ikon, 'group-open:hidden']} viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
           <svg class:list={[ikon, 'hidden group-open:block']} viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>

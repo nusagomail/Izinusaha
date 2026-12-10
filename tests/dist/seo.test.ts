@@ -16,7 +16,7 @@ function semuaHtml(dir = DIST, out: string[] = []): string[] {
 }
 
 const CONTOH = ['', 'kbli', 'kbli/56101', 'kbli/56', 'panduan', 'panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap',
-  'alur-perizinan', 'alur-perizinan/kkpr', 'badan-usaha', 'peraturan', 'tentang', 'kontak'];
+  'alur-perizinan', 'alur-perizinan/kkpr', 'badan-usaha', 'peraturan', 'tentang', 'kontak', 'tanya'];
 
 describe.skipIf(!existsSync(DIST))('hasil build', () => {
   it.each(CONTOH)('halaman /%s memenuhi aturan SEO dasar', (p) => {

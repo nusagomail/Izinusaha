@@ -36,6 +36,13 @@ const arti: Record<string, string> = {
             Contoh:{' '}
             {contoh.map((k, i) => <>{i > 0 && ', '}<a class="tautan" href={`/kbli/${k!.kode}/`}>{k!.kode} {k!.judul.toLowerCase()}</a></>)}
           </p>
+          <a href="/tanya/" class="mt-5 flex items-center gap-3 rounded-xl bg-utama-muda px-4 py-3 ring-1 ring-utama/20 hover:ring-utama">
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold">Belum tahu KBLI-nya? Tanya langsung</span>
+              <span class="block text-sm text-tinta-2">Tulis usaha Anda, mis. "restoran di mal, modal 500 juta", lalu dapatkan KBLI dan langkah izinnya.</span>
+            </span>
+            <svg aria-hidden="true" viewBox="0 0 20 20" class="size-5 shrink-0 text-utama"><path fill="currentColor" d="M7.3 4.3a1 1 0 0 1 1.4 0l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 1 1-1.4-1.4L11.6 10 7.3 5.7a1 1 0 0 1 0-1.4Z"/></svg>
+          </a>
         </div>
       </div>
       <figure class="hidden lg:block" aria-hidden="true">

@@ -1,0 +1,49 @@
+---
+// Asisten "Tanya izin usaha": pertanyaan bebas -> KBLI, kondisi usaha, dan langkah perizinan dari data panduan.
+// Tanpa AI: kalimat dibaca dengan pencocokan kata (src/lib/tanya.ts), jawaban disusun dari data panduan dan OSS.
+import Base from '../layouts/Base.astro';
+import { getSiteUrl } from '../lib/site';
+import { breadcrumbJsonLd } from '../lib/jsonld';
+const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, { name: 'Tanya izin usaha', path: '/tanya/' }])];
+const contoh = [
+  'Mau buka restoran di mal, modal 500 juta, tempatnya sewa',
+  'Usaha laundry di ruko sendiri',
+  'Pabrik roti di kawasan industri, ada investor asing',
+  'Kos-kosan, modal 2 miliar, bangun gedung baru',
+];
+---
+<Base jsonld={jsonld} title="Tanya izin usaha: KBLI, alur, dan syaratnya" description="Tulis usaha yang ingin Anda buka, misalnya restoran di mal dengan modal 500 juta. izinusaha menyusun KBLI, alur perizinan, persyaratan, dan dasar hukumnya dari data OSS dan peraturan.">
+  <div class="border-b border-garis bg-putih">
+    <div class="wadah max-w-3xl py-10 sm:py-14">
+      <h1 class="text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Tanya izin usaha</h1>
+      <p class="mt-3 text-tinta-2">
+        Tulis usaha yang ingin Anda buka. Sebutkan juga modal, lokasi, dan tempat usahanya bila sudah tahu. Jawaban
+        disusun dari data OSS dan teks peraturan, bukan dikarang AI, dan setiap butir menyebut sumbernya.
+      </p>
+      <form data-tanya class="mt-6" novalidate>
+        <label for="tanya-q" class="sr-only">Pertanyaan Anda</label>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <input id="tanya-q" name="q" type="text" autocomplete="off" enterkeyhint="search"
+            placeholder="Contoh: mau buka restoran di mal, modal 500 juta"
+            class="min-h-12 w-full rounded-xl border border-garis bg-putih px-4 text-base shadow-sm focus:border-utama focus:outline-none focus:ring-2 focus:ring-utama/30" />
+          <button type="submit" class="min-h-12 shrink-0 rounded-xl bg-utama px-5 font-semibold text-white hover:bg-utama-gelap">Susun jawaban</button>
+        </div>
+      </form>
+      <div class="mt-4 flex flex-wrap gap-2" data-contoh>
+        {contoh.map((c) => <button type="button" data-isi={c} class="rounded-full bg-kertas px-3 py-1.5 text-left text-sm ring-1 ring-garis hover:ring-utama">{c}</button>)}
+      </div>
+      <noscript><p class="mt-4 rounded-lg bg-utama-muda px-4 py-3 text-sm">Fitur ini butuh JavaScript. Tanpa JavaScript, cari jenis usaha Anda di <a class="tautan" href="/panduan/">panduan izin usaha per KBLI</a>.</p></noscript>
+    </div>
+  </div>
+  <div class="wadah max-w-3xl py-8 sm:py-10">
+    <div data-hasil aria-live="polite"></div>
+    <p class="mt-8 text-sm text-tinta-3">
+      Jawaban ini menyederhanakan data OSS dan peraturan, bukan nasihat hukum. Ketentuan yang berlaku adalah yang
+      tercantum di OSS dan teks peraturannya. Ada yang keliru? <a class="tautan" href="/kontak/">Kirim koreksi lewat email</a>.
+    </p>
+  </div>
+</Base>
+
+<script>
+  import '../scripts/tanya';
+</script>

@@ -26,6 +26,7 @@ export function isiLlms(lengkap: boolean): string {
     '## Halaman utama',
     '',
     `- [Panduan izin usaha per KBLI](${u('/panduan/')}): langkah bertahap dari bentuk usaha, NIB, persyaratan dasar, sampai persyaratan KBLI.`,
+    `- [Tanya izin usaha](${u('/tanya/')}): tulis usaha yang ingin dibuka; jawaban disusun dari data panduan dan OSS, tanpa AI.`,
     `- [Daftar KBLI 2025](${u('/kbli/')}): semua kode per kategori, dengan tingkat risiko dan persyaratan.`,
     `- [Alur perizinan berbasis risiko](${u('/alur-perizinan/')}): persyaratan dasar yang berlaku untuk semua KBLI.`,
     `- [Jenis pelaku usaha dan badan usaha](${u('/badan-usaha/')})`,

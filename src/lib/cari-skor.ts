@@ -47,10 +47,15 @@ export function skor(e: Entri, kueri: string, longgar = false): number {
 }
 
 export function cari(indeks: Entri[], kueriAsli: string, batas = 8): Entri[] {
+  return cariRinci(indeks, kueriAsli, batas).hasil;
+}
+
+/** Seperti cari(), ditambah penanda bila hasilnya dari pencocokan longgar (hanya sebagian kata yang cocok). */
+export function cariRinci(indeks: Entri[], kueriAsli: string, batas = 8): { hasil: Entri[]; longgar: boolean } {
   const kueri = bersihkan(kueriAsli);
   const ketat = urutkan(indeks, kueri, false, batas);
   // tidak ada yang memuat semua kata: coba yang memuat sebagian besar katanya
-  return ketat.length ? ketat : urutkan(indeks, kueri, true, batas);
+  return ketat.length ? { hasil: ketat, longgar: false } : { hasil: urutkan(indeks, kueri, true, batas), longgar: true };
 }
 
 function urutkan(indeks: Entri[], kueri: string, longgar: boolean, batas: number): Entri[] {

@@ -84,11 +84,12 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | SEO dan GEO: meta, og/twitter, JSON-LD | `src/layouts/Base.astro` (prop `jsonld`), `src/lib/jsonld.ts` |
 | robots.txt, llms.txt, llms-full.txt, manifest, sitemap | `src/lib/robots.ts`, `src/lib/llms.ts`, `src/pages/*.ts`, `astro.config.mjs` (lastmod) |
 | Kontak saran, kritik, dan koreksi (email) | `src/lib/kontak.ts` (alamat email hanya di sini), `src/components/Koreksi.astro`, `src/pages/kontak.astro` |
+| Asisten Tanya izin usaha `/tanya/` | `src/pages/tanya.astro`, `src/scripts/tanya.ts`, pembaca kalimat `src/lib/tanya.ts`, data `src/pages/tanya/` |
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
 
 Tata letak dan SEO:
-- Mayoritas pengguna membuka dari ponsel. Header ponsel selalu menampilkan tombol Cari dan Menu; semua menu ada di
+- Mayoritas pengguna membuka dari ponsel. Header di bawah lebar xl (1280 px) menampilkan tombol Cari dan Menu; semua menu ada di
   panel Menu. Periksa setiap perubahan tampilan di lebar 390 px: tanpa geser horizontal.
 - Halaman KBLI mendahulukan isi KBLI itu (risiko, cakupan, persyaratan dan kewajiban, penanaman modal, PB UMKU); alur
   umum dan dasar hukum di bawahnya. Setiap bagian halaman memakai kartu `Bagian` agar batasnya jelas.
@@ -96,6 +97,11 @@ Tata letak dan SEO:
   Halaman KBLI, panduan, alur, dan badan usaha mengirim JSON-LD BreadcrumbList; beranda WebSite dan Organization.
 - Masukan dan tinjauan ahli lewat email (keputusan pemilik), tanpa formulir: tautan `mailto` dengan subjek dan isi awal.
   Halaman KBLI, panduan, alur, dan badan usaha diakhiri kotak `Koreksi`.
+- Asisten `/tanya/` tanpa AI: kalimat dibaca dengan pola kata (`src/lib/tanya.ts`: modal, skala dari nilai rupiah
+  menurut PP 7/2021 Pasal 35, lokasi, bangunan), sisanya dicari dengan `cariRinci()`. Bila hanya cocok sebagian kata,
+  asisten tidak menebak dan menawarkan pilihan. Jawaban hanya memakai butir `data/panduan.json` (dengan pasal) dan
+  ringkasan OSS; butir yang bergantung pada kondisi yang belum diketahui tidak ditampilkan. Tambahkan kasus ke
+  `tests/unit/tanya.test.ts` untuk pola kalimat baru.
 - Bot AI (GPTBot, ClaudeBot, PerplexityBot, dll.) diizinkan di situs produksi; situs pratinjau `Disallow: /`.
 - Ikon dan gambar share (`public/og-default.png`, `icon-*.png`, `apple-touch-icon.png`) dibuat sekali dan disimpan di repo.
 - `npm run test:dist` memeriksa hasil build (SEO dasar, JSON-LD valid, tanpa `style` inline); jalankan setelah build.
