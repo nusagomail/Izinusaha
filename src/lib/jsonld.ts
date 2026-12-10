@@ -57,3 +57,24 @@ export function halamanJsonLd(
     ...(p.tentang ? { about: { '@type': 'Thing', name: p.tentang } } : {}),
   };
 }
+
+export function artikelJsonLd(
+  site: URL,
+  a: { judul: string; deskripsi: string; path: string; terbit: string; diperbarui: string; sumber: string[] },
+): object {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: a.judul,
+    description: a.deskripsi,
+    url: abs(site, a.path),
+    mainEntityOfPage: abs(site, a.path),
+    inLanguage: 'id',
+    datePublished: a.terbit,
+    dateModified: a.diperbarui,
+    image: abs(site, '/og-default.png'),
+    author: { '@id': orgId(site) },
+    publisher: { '@id': orgId(site) },
+    ...(a.sumber.length ? { citation: a.sumber } : {}),
+  };
+}

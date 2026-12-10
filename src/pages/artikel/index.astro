@@ -1,0 +1,32 @@
+---
+// Daftar artikel penjelasan perizinan berusaha.
+import Ilustrasi from '../../components/ilustrasi/Ilustrasi.astro';
+import Base from '../../layouts/Base.astro';
+import { semuaArtikel, tanggal } from '../../lib/artikel';
+import { getSiteUrl } from '../../lib/site';
+import { breadcrumbJsonLd } from '../../lib/jsonld';
+const daftar = semuaArtikel();
+const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, { name: 'Artikel', path: '/artikel/' }])];
+---
+<Base jsonld={jsonld} title="Artikel perizinan berusaha" description="Penjelasan topik perizinan berusaha: tingkat risiko dan NIB, KKPR dan PKKPR, Amdal, UKL-UPL, SPPL, serta PBG dan SLF, disusun dari pasal peraturannya.">
+  <div class="border-b border-garis bg-putih">
+    <div class="wadah py-12 sm:py-16 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:grid-cols-[minmax(0,1fr)_21rem]">
+      <div>
+        <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Artikel perizinan berusaha</h1>
+        <p class="mt-3 max-w-2xl text-tinta-2">Penjelasan topik yang sering ditanyakan pelaku usaha. Setiap butir menyebut pasal peraturannya dan menautkan ke sumber resmi.</p>
+      </div>
+      <Ilustrasi nama="panduan" class="max-w-[15rem] md:max-w-none" />
+    </div>
+  </div>
+  <div class="wadah max-w-4xl py-10 sm:py-14">
+    <ul class="grid gap-4" data-tanpa-istilah>
+      {daftar.map((a) => (
+        <li class="relative rounded-2xl bg-putih p-5 ring-1 ring-garis hover:ring-utama sm:p-6">
+          <h2 class="text-lg font-bold leading-snug sm:text-xl"><a class="after:absolute after:inset-0 hover:text-utama-gelap" href={`/artikel/${a.slug}/`}>{a.judul}</a></h2>
+          <p class="mt-2 text-tinta-2">{a.deskripsi}</p>
+          <p class="mt-2 text-sm text-tinta-3"><time datetime={a.diperbarui}>{tanggal(a.diperbarui)}</time></p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

@@ -1,0 +1,165 @@
+{
+  "_catatan": "Artikel /artikel/<slug>/. Ditulis dari teks resmi peraturan, bukan dari ingatan. Jenis blok: 'teks' (wajib punya dasar: id peraturan di data/peraturan.json + pasal), 'istilah' (diambil dari data/istilah.json), 'butir' (diambil dari data/persyaratan-dasar.json per topik dan judul bagian). Blok 'istilah' dan 'butir' ikut berubah bila datanya diperbarui. 'pengantar' hanya kalimat pembuka tanpa syarat atau angka. Tidak memuat langkah teknis aplikasi OSS.",
+  "artikel": [
+    {
+      "slug": "tingkat-risiko-nib-sertifikat-standar-izin",
+      "judul": "Tingkat risiko usaha: kapan cukup NIB, kapan perlu Izin",
+      "deskripsi": "Cara PP 28/2025 menentukan tingkat risiko usaha (rendah, menengah rendah, menengah tinggi, tinggi) dan bentuk perizinannya: NIB, Sertifikat Standar, atau Izin, dengan pasalnya.",
+      "terbit": "2026-12-10",
+      "diperbarui": "2026-12-10",
+      "pengantar": "Izin yang harus dimiliki sebuah usaha bergantung pada tingkat risikonya. Artikel ini menjelaskan bagaimana tingkat risiko ditentukan, apa bentuk perizinan untuk setiap tingkat, dan kapan usaha boleh mulai beroperasi.",
+      "bagian": [
+        {
+          "judul": "Bagaimana tingkat risiko ditentukan",
+          "blok": [
+            { "jenis": "teks", "teks": "Analisis risiko dilakukan pemerintah pusat lewat empat tahap: mengidentifikasi kegiatan usaha, mengidentifikasi skala usaha, menilai tingkat bahaya, dan menilai potensi terjadinya bahaya. Hasilnya berupa penetapan tingkat risiko.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 126" }] },
+            { "jenis": "teks", "teks": "Kegiatan usaha diidentifikasi menurut ruang lingkup kegiatan pada KBLI. Tingkat bahaya dinilai dari aspek kesehatan, keselamatan, lingkungan, dan/atau pemanfaatan dan pengelolaan sumber daya.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 127 ayat (1) dan (3)" }] },
+            { "jenis": "teks", "teks": "Tingkat risiko ditetapkan menjadi rendah, menengah, atau tinggi. Risiko menengah dibagi lagi menjadi menengah rendah dan menengah tinggi.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 128" }] },
+            { "jenis": "teks", "teks": "Pengaturan setiap KBLI di Lampiran I PP 28/2025 memuat ruang lingkup kegiatan, skala usaha, dan tingkat risiko. Karena itu satu KBLI bisa punya tingkat risiko berbeda untuk ruang lingkup atau skala usaha yang berbeda.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 5 ayat (3) huruf a dan ayat (4)" }] }
+          ]
+        },
+        {
+          "judul": "Bentuk perizinan untuk setiap tingkat risiko",
+          "blok": [
+            { "jenis": "teks", "teks": "Risiko rendah: perizinan berusahanya berupa NIB, yang menjadi identitas pelaku usaha sekaligus legalitas untuk menjalankan kegiatan usaha.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 130" }] },
+            { "jenis": "teks", "teks": "Risiko menengah rendah: NIB dan Sertifikat Standar. Sertifikat Standar di sini berupa pernyataan pelaku usaha untuk memenuhi standar usaha. Standar itu harus dipenuhi saat menjalankan usaha dan diperiksa saat pengawasan.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 131" }] },
+            { "jenis": "teks", "teks": "Risiko menengah tinggi: NIB dan Sertifikat Standar yang diterbitkan berdasarkan hasil verifikasi. Setelah NIB terbit, pelaku usaha menyatakan akan memenuhi standar dan bersedia diverifikasi; Sertifikat Standar yang belum terverifikasi hanya menjadi dasar untuk persiapan usaha.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 132 ayat (1)–(5)" }] },
+            { "jenis": "teks", "teks": "Risiko tinggi: NIB dan Izin, yaitu persetujuan pemerintah yang wajib dipenuhi sebelum kegiatan usaha dijalankan. Sebelum Izin terbit, NIB bisa dipakai untuk persiapan usaha.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 133" }] },
+            { "jenis": "istilah", "id": ["nib", "sertifikat-standar", "izin"] }
+          ]
+        },
+        {
+          "judul": "Kapan usaha boleh mulai beroperasi",
+          "blok": [
+            { "jenis": "teks", "teks": "Usaha berisiko rendah atau menengah rendah menjalankan kegiatan operasional dan/atau komersial setelah memperoleh perizinan berusaha.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 10 ayat (4)" }] },
+            { "jenis": "teks", "teks": "Usaha berisiko menengah tinggi baru boleh beroperasi atau berjualan setelah Sertifikat Standarnya terverifikasi; usaha berisiko tinggi setelah Izinnya terbit.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 132 ayat (6) dan Pasal 133 ayat (4)" }] },
+            { "jenis": "teks", "teks": "Bila kegiatan operasional atau komersialnya memerlukan perizinan penunjang, pelaku usaha juga wajib memiliki PB UMKU.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 4 ayat (3) dan Pasal 10 ayat (6)" }] },
+            { "jenis": "istilah", "id": ["pb-umku"] }
+          ]
+        }
+      ],
+      "tautan": [
+        { "href": "/kbli/", "label": "Cari tingkat risiko KBLI usaha Anda" },
+        { "href": "/panduan/", "label": "Panduan izin usaha per KBLI" }
+      ]
+    },
+    {
+      "slug": "beda-kkpr-konfirmasi-persetujuan-kkpr",
+      "judul": "Bedanya KKPR, konfirmasi KKPR, dan persetujuan KKPR",
+      "deskripsi": "KKPR memastikan lokasi usaha sesuai tata ruang. Kapan cukup konfirmasi KKPR, kapan perlu persetujuan KKPR (PKKPR), apa dokumennya, dan berapa lama prosesnya menurut PP 28/2025.",
+      "terbit": "2026-12-10",
+      "diperbarui": "2026-12-10",
+      "pengantar": "KKPR, konfirmasi KKPR, dan persetujuan KKPR (sering disingkat PKKPR) sering tertukar. Ketiganya berkaitan dengan satu hal: apakah lokasi usaha sesuai dengan rencana tata ruang.",
+      "bagian": [
+        {
+          "judul": "KKPR adalah persyaratan dasar",
+          "blok": [
+            { "jenis": "teks", "teks": "Persyaratan dasar perizinan berusaha meliputi KKPR, persetujuan lingkungan, serta PBG dan SLF. Perizinan berusaha diperoleh setelah persyaratan dasar dipenuhi, kecuali diatur lain.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 4 ayat (2) dan Pasal 12 ayat (1)" }] },
+            { "jenis": "teks", "teks": "KKPR dipenuhi pada tahap memulai usaha: KKPR di darat, atau KKPRL bila lokasi usaha berada di laut.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 8 ayat (1) huruf b dan ayat (3) huruf a" }] },
+            { "jenis": "teks", "teks": "Usaha perdagangan atau jasa di gedung atau kompleks yang dipakai bersama, yang pengelolanya sudah memiliki KKPR, persetujuan lingkungan, PBG, dan/atau SLF, tidak perlu memenuhi persyaratan dasar dan dapat langsung mengajukan perizinan berusaha.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 13" }] },
+            { "jenis": "istilah", "id": ["kkpr", "rtr", "rdtr"] }
+          ]
+        },
+        {
+          "judul": "Konfirmasi atau persetujuan: tergantung RDTR",
+          "blok": [
+            { "jenis": "butir", "topik": "kkpr", "bagian": "Jenis KKPR" },
+            { "jenis": "istilah", "id": ["konfirmasi-kkpr", "pkkpr"] }
+          ]
+        },
+        {
+          "judul": "Dokumen, biaya, dan lama proses persetujuan KKPR",
+          "blok": [
+            { "jenis": "butir", "topik": "kkpr", "bagian": "Dokumen untuk persetujuan KKPR" },
+            { "jenis": "butir", "topik": "kkpr", "bagian": "Pembayaran dan jangka waktu persetujuan KKPR" }
+          ]
+        },
+        {
+          "judul": "Persetujuan KKPR tanpa penilaian dokumen",
+          "blok": [
+            { "jenis": "butir", "topik": "kkpr", "bagian": "Persetujuan KKPR tanpa penilaian dokumen" }
+          ]
+        },
+        {
+          "judul": "Lokasi di laut: KKPRL",
+          "blok": [
+            { "jenis": "istilah", "id": ["kkprl"] },
+            { "jenis": "butir", "topik": "kkprl", "bagian": "Kapan diperlukan" }
+          ]
+        }
+      ],
+      "tautan": [
+        { "href": "/alur-perizinan/kkpr/", "label": "Rincian KKPR darat" },
+        { "href": "/alur-perizinan/kkprl/", "label": "Rincian KKPRL (laut)" }
+      ]
+    },
+    {
+      "slug": "amdal-ukl-upl-atau-sppl",
+      "judul": "Amdal, UKL-UPL, atau SPPL: dokumen lingkungan untuk usaha",
+      "deskripsi": "Setiap usaha perlu persetujuan lingkungan. Bedanya Amdal, UKL-UPL, dan SPPL, kapan masing-masing dipakai, dan di tahap mana dipenuhi menurut PP 28/2025 dan PP 22/2021.",
+      "terbit": "2026-12-10",
+      "diperbarui": "2026-12-10",
+      "pengantar": "Persetujuan lingkungan adalah salah satu persyaratan dasar perizinan berusaha. Dokumennya ada tiga jenis, dan jenis mana yang dibutuhkan ditentukan lewat penapisan.",
+      "bagian": [
+        {
+          "judul": "Tiga jenis dokumen lingkungan",
+          "blok": [
+            { "jenis": "istilah", "id": ["persetujuan-lingkungan"] },
+            { "jenis": "butir", "topik": "lingkungan", "bagian": "Tiga jenis dokumen" },
+            { "jenis": "istilah", "id": ["amdal", "ukl-upl", "sppl"] }
+          ]
+        },
+        {
+          "judul": "Dipenuhi di tahap mana",
+          "blok": [
+            { "jenis": "teks", "teks": "Usaha yang tidak wajib Amdal atau UKL-UPL memenuhi persetujuan lingkungannya berupa SPPL pada tahap memulai usaha, bersama KKPR.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 8 ayat (1) huruf b dan ayat (3) huruf b" }] },
+            { "jenis": "teks", "teks": "Usaha yang wajib Amdal atau UKL-UPL memenuhi persetujuan lingkungannya pada subtahap persiapan, yaitu setelah tahap memulai usaha. Pengadaan tanah, termasuk pembersihan lahan, boleh dilakukan bersamaan dengan pemenuhan persetujuan lingkungan itu.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 10 ayat (1) huruf a dan b, Pasal 11 ayat (1) dan (2)" }] }
+          ]
+        },
+        {
+          "judul": "Tahapan dan persetujuan teknis",
+          "blok": [
+            { "jenis": "butir", "topik": "lingkungan", "bagian": "Tahapan" }
+          ]
+        }
+      ],
+      "tautan": [
+        { "href": "/alur-perizinan/lingkungan/", "label": "Rincian persetujuan lingkungan" }
+      ]
+    },
+    {
+      "slug": "pbg-dan-slf-kapan-wajib",
+      "judul": "PBG dan SLF: kapan wajib untuk tempat usaha",
+      "deskripsi": "PBG diurus sebelum membangun, SLF sebelum gedung dipakai. Kapan keduanya wajib untuk usaha, bagaimana prosesnya, dan aturan untuk gedung yang sudah berdiri menurut PP 28/2025.",
+      "terbit": "2026-12-10",
+      "diperbarui": "2026-12-10",
+      "pengantar": "PBG dan SLF termasuk persyaratan dasar, tetapi tidak semua usaha memerlukannya. Keduanya berkaitan dengan bangunan gedung yang dipakai sebagai tempat usaha.",
+      "bagian": [
+        {
+          "judul": "Kapan PBG dan SLF wajib",
+          "blok": [
+            { "jenis": "istilah", "id": ["pbg", "slf"] },
+            { "jenis": "butir", "topik": "pbg-slf", "bagian": "Kapan diperlukan" },
+            { "jenis": "teks", "teks": "PBG dipenuhi pada subtahap persiapan, setelah tahap memulai usaha. Pelaku usaha yang akan membangun gedung wajib memiliki persetujuan lingkungan dan PBG.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 10 ayat (1) huruf b dan c, Pasal 11 ayat (3)" }] }
+          ]
+        },
+        {
+          "judul": "Proses PBG",
+          "blok": [
+            { "jenis": "butir", "topik": "pbg-slf", "bagian": "Proses PBG" }
+          ]
+        },
+        {
+          "judul": "SLF dan gedung yang sudah berdiri",
+          "blok": [
+            { "jenis": "butir", "topik": "pbg-slf", "bagian": "SLF dan gedung yang sudah berdiri" },
+            { "jenis": "teks", "teks": "Usaha perdagangan atau jasa di gedung atau kompleks yang dipakai bersama, yang pengelolanya sudah memiliki KKPR, persetujuan lingkungan, PBG, dan/atau SLF, tidak perlu memenuhi persyaratan dasar dan dapat langsung mengajukan perizinan berusaha.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 13" }] }
+          ]
+        }
+      ],
+      "tautan": [
+        { "href": "/alur-perizinan/pbg-slf/", "label": "Rincian PBG dan SLF" }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { getSiteUrl } from './site';
 import { DESKRIPSI_SITUS } from './jsonld';
 import { semuaKbli, semuaKategori, istilahSehari } from './data';
 import { persyaratanDasar } from './dasar';
+import { semuaArtikel } from './artikel';
 import { urlPanduan } from './panduan';
 import { bacaSinonim } from './indeks-cari';
 
@@ -32,12 +33,17 @@ export function isiLlms(lengkap: boolean): string {
     `- [Alur perizinan berbasis risiko](${u('/alur-perizinan/')}): persyaratan dasar yang berlaku untuk semua KBLI.`,
     `- [Jenis pelaku usaha dan badan usaha](${u('/badan-usaha/')})`,
     `- [Istilah perizinan berusaha (KKPR, PKKPR, NIB, PBG, SLF, dan lainnya) dengan pasalnya](${u('/istilah/')})`,
+    `- [Artikel penjelasan perizinan berusaha](${u('/artikel/')})`,
     `- [Peraturan dan sumber resminya](${u('/peraturan/')})`,
     `- [Tentang situs dan sumber data](${u('/tentang/')})`,
     '',
     '## Persyaratan dasar',
     '',
     ...persyaratanDasar().topik.map((t) => `- [${t.judul}](${u(`/alur-perizinan/${t.slug}/`)}): ${t.pengantar}`),
+    '',
+    '## Artikel',
+    '',
+    ...semuaArtikel().map((a) => `- [${a.judul}](${u(`/artikel/${a.slug}/`)}): ${a.deskripsi}`),
   ];
   if (!lengkap) {
     const kode = new Set(ada.map((k) => k.kode));

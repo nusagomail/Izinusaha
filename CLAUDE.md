@@ -39,6 +39,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 | `data/badan-usaha.json` | Jenis pelaku usaha dan badan usaha, per butir dengan pasal dan id peraturannya | manusia, dari teks peraturan |
 | `data/panduan.json` | Isi panduan bertahap (bentuk usaha, NIB, persyaratan dasar per kondisi), per butir dengan pasal | manusia, dari teks peraturan |
 | `data/istilah.json` | Kamus istilah perizinan (KKPR, PKKPR, NIB, PBG, ...): arti singkat per istilah dengan pasalnya | manusia, dari teks peraturan |
+| `data/artikel.json` | Artikel penjelasan topik (`/artikel/<slug>/`): blok teks berpasal, rujukan istilah dan butir persyaratan dasar | manusia, dari teks peraturan |
 | `data/sinonim.json` | Istilah sehari-hari → kode KBLI untuk pencarian | manusia |
 | `data/kbli-2020-2025.json` | Padanan kode kelompok KBLI 2020 → KBLI 2025 (Tabel Konversi BPS, Lampiran 5 dan 10) | `scripts/olah_konversi.py` |
 
@@ -78,6 +79,11 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
   dukungan popover, tautannya membuka `/istilah/#<id>`. Teks di tautan, tombol, judul, dan `[data-tanpa-istilah]` tidak
   ditandai. Singkatan (semua huruf kapital) hanya cocok bila ditulis kapital; `tandai: false` untuk istilah yang terlalu
   umum (KBLI, OSS, risiko) agar hanya ada di `/istilah/`.
+- Artikel (permintaan pemilik, 2026-12-10; disebut "Artikel", bukan blog): `data/artikel.json`, ditulis dari teks resmi
+  peraturan dengan aturan yang sama. Blok `teks` wajib punya `dasar`; blok `istilah` dan `butir` mengambil isi
+  `data/istilah.json` dan `data/persyaratan-dasar.json` saat build, jadi artikel ikut berubah bila data itu diperbarui
+  (build berhenti bila rujukannya hilang). `pengantar` tanpa angka. Ubah `diperbarui` bila isi artikel diubah. Tes
+  `tests/unit/artikel.test.ts`. Artikel baru cocok untuk topik yang sering ditanyakan; jangan menulis langkah teknis OSS.
 - Halaman: `/alur-perizinan/<slug>/` (`src/pages/alur-perizinan/[topik].astro`) dan `/badan-usaha/`.
 
 ## Situs
@@ -107,6 +113,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
 | Kamus istilah `/istilah/` dan kotak penjelasan saat istilah diketuk | `data/istilah.json`, `src/lib/istilah.ts`, `src/scripts/istilah.ts`, `src/pages/istilah.astro` |
+| Artikel `/artikel/` | `data/artikel.json`, `src/lib/artikel.ts`, `src/pages/artikel/` |
 | Ilustrasi halaman dan ikon kategori/tahap | `src/components/ilustrasi/` (`Ilustrasi.astro` adegan SVG per halaman, `Ikon.astro` kategori A–V dan tahap panduan, `Pin.astro`) |
 
 Tata letak dan SEO:
