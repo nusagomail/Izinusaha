@@ -42,3 +42,6 @@ export function wajibPeraturan(id: string): Peraturan {
   if (!p) throw new Error(`Peraturan ${id} tidak ada di data/peraturan.json`);
   return p;
 }
+
+let _p: import('./panduan').BerkasPanduan | undefined;
+export const panduan = () => (_p ??= baca<import('./panduan').BerkasPanduan>('panduan.json'));

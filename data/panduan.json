@@ -1,0 +1,87 @@
+{
+  "_catatan": "Isi panduan bertahap (/panduan/<kode>/). Setiap butir berisi teks dan dasar (id peraturan di data/peraturan.json + pasal), ditulis dari teks resmi peraturannya. 'jika' membatasi kapan butir tampil, berdasarkan jawaban pengguna: modal (pmdn|pma), skala (mikro|kecil|menengah|besar), lokasi (biasa|bersama|kawasan|laut|hutan), bangun (baru|ada|sewa); beberapa nilai dipisah '|'. Tidak memuat langkah teknis aplikasi OSS (keputusan pemilik).",
+  "dibaca": "2026-12-10",
+  "pertanyaan": [
+    {
+      "kunci": "modal",
+      "label": "Dari mana modal usahanya?",
+      "pilihan": [
+        { "nilai": "pmdn", "label": "Seluruhnya modal dalam negeri" },
+        { "nilai": "pma", "label": "Ada modal asing" }
+      ]
+    },
+    {
+      "kunci": "skala",
+      "label": "Berapa modal usahanya, di luar tanah dan bangunan tempat usaha?",
+      "dasar": [{ "peraturan": "pp-7-2021", "pasal": "Pasal 35 ayat (3)" }],
+      "pilihan": [
+        { "nilai": "mikro", "label": "Sampai Rp1 miliar (usaha mikro)" },
+        { "nilai": "kecil", "label": "Lebih dari Rp1 miliar sampai Rp5 miliar (usaha kecil)" },
+        { "nilai": "menengah", "label": "Lebih dari Rp5 miliar sampai Rp10 miliar (usaha menengah)" },
+        { "nilai": "besar", "label": "Lebih dari Rp10 miliar (di atas batas usaha menengah)" }
+      ]
+    },
+    {
+      "kunci": "lokasi",
+      "label": "Di mana lokasi usahanya?",
+      "pilihan": [
+        { "nilai": "biasa", "label": "Di darat, lokasi sendiri (ruko, rumah, lahan)" },
+        { "nilai": "bersama", "label": "Di gedung atau kompleks bersama (mal, pertokoan, perkantoran, pasar, rest area)" },
+        { "nilai": "kawasan", "label": "Di kawasan industri atau KEK" },
+        { "nilai": "laut", "label": "Di laut (menetap di permukaan, kolom air, atau dasar laut)" },
+        { "nilai": "hutan", "label": "Di kawasan hutan" }
+      ]
+    },
+    {
+      "kunci": "bangun",
+      "label": "Bagaimana bangunan tempat usahanya?",
+      "pilihan": [
+        { "nilai": "baru", "label": "Akan membangun gedung baru" },
+        { "nilai": "ada", "label": "Gedung milik sendiri yang sudah berdiri" },
+        { "nilai": "sewa", "label": "Menyewa atau memakai tempat pihak lain" }
+      ]
+    }
+  ],
+  "skalaRupiah": {
+    "teks": "Modal usaha adalah modal sendiri dan modal pinjaman untuk menjalankan usaha, tidak termasuk tanah dan bangunan tempat usaha.",
+    "dasar": [{ "peraturan": "pp-7-2021", "pasal": "Pasal 35 ayat (3) dan penjelasannya" }]
+  },
+  "bentuk": [
+    { "jika": "modal=pma", "teks": "Penanaman modal asing wajib berbentuk perseroan terbatas (PT) berdasarkan hukum Indonesia dan berkedudukan di Indonesia, kecuali ditentukan lain oleh undang-undang.", "dasar": [{ "peraturan": "uu-25-2007", "pasal": "Pasal 5 ayat (2)" }] },
+    { "jika": "modal=pmdn", "teks": "Penanaman modal dalam negeri dapat berbentuk badan hukum, tidak berbadan hukum, atau usaha perseorangan.", "dasar": [{ "peraturan": "uu-25-2007", "pasal": "Pasal 5 ayat (1)" }] },
+    { "jika": "modal=pmdn", "teks": "Orang perseorangan: warga negara Indonesia yang cakap melakukan perbuatan hukum. Mendaftar dengan nomor induk kependudukan (NIK).", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 189 ayat (2) dan Pasal 204 huruf a" }] },
+    { "jika": "modal=pmdn;skala=mikro|kecil", "teks": "PT perorangan: bentuk PT untuk usaha mikro dan kecil yang didirikan 1 orang WNI berusia paling rendah 17 tahun dan cakap hukum, dengan mengisi Pernyataan Pendirian. Menjadi badan hukum setelah didaftarkan ke Menteri dan mendapat sertifikat pendaftaran elektronik.", "dasar": [{ "peraturan": "pp-8-2021", "pasal": "Pasal 2 dan Pasal 6" }] },
+    { "teks": "PT: didirikan 2 orang atau lebih dengan akta notaris berbahasa Indonesia, menjadi badan hukum setelah disahkan Menteri. Modal dasar ditentukan pendiri.", "dasar": [{ "peraturan": "uu-40-2007", "pasal": "Pasal 7" }, { "peraturan": "pp-8-2021", "pasal": "Pasal 3" }] },
+    { "jika": "modal=pmdn", "teks": "CV, firma, atau persekutuan perdata: harus sudah didaftarkan (akta pendirian) di kementerian bidang hukum. Koperasi: harus sudah disahkan kementerian bidang hukum.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 191–194" }] },
+    { "teks": "Badan usaha mendaftar ke OSS dengan nomor pengesahan atau nomor pendaftaran badan usahanya.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 204 huruf b" }] }
+  ],
+  "nib": [
+    { "teks": "Setiap pelaku usaha wajib memiliki NIB, dan hanya boleh memiliki satu NIB. NIB diterbitkan Lembaga OSS.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 206 ayat (1)–(3)" }] },
+    { "teks": "NIB juga berlaku sebagai angka pengenal importir, hak akses kepabeanan, pendaftaran BPJS Kesehatan dan BPJS Ketenagakerjaan, serta wajib lapor ketenagakerjaan periode pertama.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 206 ayat (5)" }] }
+  ],
+  "lokasi": [
+    { "jika": "lokasi=bersama", "teks": "Usaha perdagangan/jasa di gedung atau kompleks bersama yang pengelolanya sudah memiliki KKPR, persetujuan lingkungan, PBG, dan/atau SLF tidak perlu memenuhi persyaratan dasar, dan bisa langsung mengajukan perizinan berusaha. Tanyakan ke pengelola gedung apakah dokumennya sudah lengkap.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 13 dan penjelasannya" }] },
+    { "jika": "lokasi=biasa", "teks": "Ajukan KKPR. Bila lokasinya sudah punya RDTR yang terintegrasi dengan OSS: konfirmasi KKPR, diperiksa otomatis. Bila belum: persetujuan KKPR, dengan pemeriksaan dokumen (paling lama 5 hari kerja) dan penilaian (paling lama 20 hari kerja).", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 15–21" }], "rinci": "/alur-perizinan/kkpr/" },
+    { "jika": "lokasi=biasa|kawasan", "teks": "Dokumen usulan untuk persetujuan KKPR: koordinat lokasi, kebutuhan luas lahan, informasi penguasaan tanah, informasi jenis kegiatan, rencana jumlah dan luas lantai bangunan, serta rencana teknis bangunan dan/atau rencana induk kawasan. Setelah lengkap, bayar PNBP paling lama 7 hari kalender sejak surat perintah setor terbit.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 19" }] },
+    { "jika": "lokasi=kawasan", "teks": "Di KEK atau kawasan industri yang poligonnya terdaftar di OSS, persetujuan KKPR terbit tanpa penilaian dokumen, asalkan ada bukti boleh berusaha di kawasan itu (misalnya rekomendasi, surat keterangan, atau perjanjian dengan pengelola kawasan).", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 27 ayat (2) huruf a dan penjelasannya" }] },
+    { "jika": "lokasi=biasa;skala=mikro", "teks": "Khusus usaha mikro dengan risiko rendah: KKPR terbit lewat OSS berupa pernyataan mandiri. Lihat tingkat risiko KBLI Anda di bagian perizinan di bawah.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 32" }] },
+    { "jika": "lokasi=laut", "teks": "Ajukan persetujuan KKPRL. Dokumennya: koordinat lokasi; rencana kegiatan, bangunan, atau instalasi di laut; kebutuhan luas; informasi pemanfaatan ruang di sekitarnya; dan kedalaman lokasi. Persetujuan terbit paling lama 6 hari kerja sejak bukti bayar PNBP diterima.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 65–67 dan Pasal 73" }], "rinci": "/alur-perizinan/kkprl/" },
+    { "jika": "lokasi=hutan", "teks": "Pemeriksaan lokasi di kawasan hutan lewat persetujuan kehutanan dari menteri bidang kehutanan. Untuk usaha di luar sektor kehutanan di hutan produksi atau hutan lindung: persetujuan penggunaan kawasan hutan (PPKH), ditelaah dan diterbitkan paling lama 47 hari kerja sejak dokumen dinyatakan sesuai.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 37, 38, dan 41" }], "rinci": "/alur-perizinan/kawasan-hutan/" }
+  ],
+  "lingkungan": [
+    { "jika": "lokasi=biasa|kawasan|laut|hutan", "teks": "Jenis dokumen lingkungan ditentukan lewat penapisan di OSS: SPPL, UKL-UPL, atau Amdal. SPPL berupa pernyataan mandiri dan terbit otomatis bersama NIB; UKL-UPL dan Amdal dinilai lebih dulu dan bisa memerlukan persetujuan teknis (misalnya air limbah, emisi, limbah B3, atau lalu lintas).", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 78–85 dan Pasal 101" }], "rinci": "/alur-perizinan/lingkungan/" },
+    { "jika": "lokasi=kawasan", "teks": "Di kawasan industri atau KEK yang sudah punya Amdal kawasan: susun RKL-RPL rinci dan mintakan pengesahan pengelola kawasan.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 102" }] }
+  ],
+  "bangunan": [
+    { "jika": "bangun=baru;lokasi=biasa|kawasan|laut|hutan", "teks": "Urus PBG sebelum konstruksi dimulai: konsultasi perencanaan (tanpa biaya) dengan data pemohon, data bangunan, dan dokumen rencana teknis, lalu bayar retribusi daerah. Setelah selesai dibangun, urus SLF sebelum gedung dipakai.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 106–122" }], "rinci": "/alur-perizinan/pbg-slf/" },
+    { "jika": "bangun=ada;lokasi=biasa|kawasan|laut|hutan", "teks": "Gedung yang sudah berdiri, dengan atau tanpa IMB/PBG: tidak perlu PBG lagi, langsung ajukan SLF saat mengajukan perizinan berusaha.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 123 ayat (1) dan (2)" }], "rinci": "/alur-perizinan/pbg-slf/" },
+    { "jika": "bangun=sewa;lokasi=biasa|kawasan|laut|hutan", "teks": "PBG dan SLF dipersyaratkan bagi pelaku usaha yang perlu membangun gedung sebagai tempat usaha. Bila Anda menyewa tempat yang sudah ada, tanyakan ke pemilik bangunan soal PBG/IMB dan SLF-nya.", "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Pasal 106" }] }
+  ],
+  "risiko": {
+    "rendah": "Cukup NIB.",
+    "menengah-rendah": "NIB dan pernyataan pemenuhan Sertifikat Standar.",
+    "menengah-tinggi": "NIB dan Sertifikat Standar yang sudah diverifikasi: persyaratan di bawah harus dipenuhi dulu.",
+    "tinggi": "NIB dan Izin: persyaratan di bawah harus dipenuhi dulu.",
+    "dasar": [{ "peraturan": "pp-28-2025", "pasal": "Penjelasan Umum" }]
+  }
+}

@@ -35,6 +35,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 | `data/peraturan.json` | Data resmi peraturan dari JDIH Setneg: judul, tanggal, tautan, relasi dicabut/diubah | `scripts/ambil_peraturan.py` |
 | `data/persyaratan-dasar.json` | Rincian persyaratan dasar (KKPR, KKPRL, kawasan hutan, persetujuan lingkungan, PBG/SLF) per butir dengan pasal PP 28/2025 | manusia, dari teks PP |
 | `data/badan-usaha.json` | Jenis pelaku usaha dan badan usaha, per butir dengan pasal dan id peraturannya | manusia, dari teks peraturan |
+| `data/panduan.json` | Isi panduan bertahap (bentuk usaha, NIB, persyaratan dasar per kondisi), per butir dengan pasal | manusia, dari teks peraturan |
 | `data/sinonim.json` | Istilah sehari-hari → kode KBLI untuk pencarian | manusia |
 
 - Data mentah OSS jangan diedit tangan. Ambil ulang dengan skripnya. Kode dengan data kosong di OSS (misalnya 64110)
@@ -53,6 +54,11 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 - "Hari" di PP 28/2025 berarti hari kerja (Pasal 1 angka 26); tulis "hari kerja" atau "hari kalender" sesuai pasal.
 - Jangan menambah syarat, angka, atau jangka waktu yang tidak ada di pasal yang disebut. Bila PP 28/2025 diubah,
   baca ulang pasalnya dan perbarui `dibaca`.
+- Panduan `/panduan/<kode>/` (`src/pages/panduan/[kode].astro`, `src/lib/panduan.ts`, `src/scripts/panduan.ts`): pengguna
+  menjawab kondisi usahanya (ruang lingkup, modal, skala, lokasi, bangunan) lalu hanya butir yang sesuai yang tampil;
+  tanpa JavaScript semua tampil. Panduan **tidak memuat langkah teknis aplikasi OSS** (akun, menu, klik): keputusan
+  pemilik. Batas skala dari PP 7/2021 Pasal 35 (modal usaha di luar tanah dan bangunan); "usaha besar" tidak punya
+  kriteria tersendiri, jadi ditulis "di atas batas usaha menengah".
 - Halaman: `/alur-perizinan/<slug>/` (`src/pages/alur-perizinan/[topik].astro`) dan `/badan-usaha/`.
 
 ## Situs

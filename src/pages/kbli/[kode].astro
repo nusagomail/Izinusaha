@@ -76,6 +76,9 @@ const bagian = [
           {risikoAda.map((r) => <RisikoChip risiko={r} />)}
         </div>
       )}
+      {adaData && (
+        <a href={`/panduan/${k.kode}/`} class="mt-6 inline-block rounded-lg bg-utama px-4 py-2.5 font-semibold text-white hover:opacity-90">Buka panduan perizinan langkah demi langkah</a>
+      )}
     </div>
   </div>
 
