@@ -76,3 +76,88 @@
   .sederhana p { @apply my-2; }
   .sederhana strong { @apply font-semibold; }
 }
+
+/*
+ * Ilustrasi bergerak (src/components/ilustrasi/Ilustrasi.astro). Hanya transform, opacity, dan garis (stroke-dashoffset),
+ * tanpa atribut style (CSP). Keadaan dasar setiap elemen adalah gambar utuh, jadi saat prefers-reduced-motion (semua
+ * animasi dimatikan di @layer base) ilustrasi tampil diam dan lengkap. [data-diam]: di luar layar, gerak dijeda.
+ */
+@layer components {
+  .ilus :is(.g-pin, .g-bayang, .g-apung, .g-awan, .g-goyang, .g-daun, .g-ayun, .g-bendera, .g-cap, .g-ombak, .g-perahu,
+    .g-asap, .g-tetes, .g-batang, .g-kartu, .g-lompat, .g-denyut, .g-roda, .g-gerobak, .g-lup, .g-burung, .g-papan-kanan,
+    .g-papan-kiri) { transform-box: fill-box; }
+  .ilus[data-diam] * { animation-play-state: paused; }
+
+  .g-pin { transform-origin: 50% 100%; animation: il-pin 2.8s ease-in-out infinite; }
+  .g-bayang { transform-origin: 50% 50%; animation: il-bayang 2.8s ease-in-out infinite; }
+  .g-apung { animation: il-apung 5s ease-in-out infinite alternate; }
+  .g-awan { animation: il-awan 16s ease-in-out infinite alternate; }
+  .g-goyang { transform-origin: 50% 100%; animation: il-goyang 4s ease-in-out infinite alternate; }
+  .g-daun { transform-origin: 0 100%; animation: il-goyang 3.5s ease-in-out infinite alternate; }
+  .g-ayun { transform-origin: 50% 0; animation: il-ayun 3s ease-in-out infinite alternate; }
+  .g-bendera { transform-origin: 0 50%; animation: il-kibar 1.6s ease-in-out infinite alternate; }
+  .g-papan-kanan { transform-origin: 0 50%; animation: il-papan 2.6s ease-in-out infinite alternate; }
+  .g-papan-kiri { transform-origin: 100% 50%; animation: il-papan 2.6s ease-in-out -1.3s infinite alternate-reverse; }
+  .g-cap { transform-origin: 50% 50%; animation: il-cap 6s ease-out infinite; }
+  .g-centang { stroke-dasharray: 1; animation: il-centang 6s ease-out infinite; }
+  .g-jalan { stroke-dasharray: 1; animation: il-jalan 7s ease-in-out infinite; }
+  .g-semut { animation: il-semut 1.4s linear infinite; }
+  .g-ombak { animation: il-ombak 3.5s ease-in-out infinite alternate; }
+  .g-perahu { transform-origin: 50% 100%; animation: il-perahu 3s ease-in-out infinite alternate; }
+  .g-kedip { animation: il-kedip 1.8s steps(1) infinite; }
+  .g-asap { transform-origin: 50% 50%; animation: il-asap 4.5s ease-out infinite; }
+  .g-tetes { transform-origin: 50% 100%; animation: il-tetes 2.4s ease-in-out infinite; }
+  .g-batang { transform-origin: 0 50%; animation: il-batang 6s ease-out infinite both; }
+  .g-tulis { stroke-dasharray: 1; animation: il-tulis 6s ease-out infinite both; }
+  .g-kartu { animation: il-kartu 3.2s ease-in-out infinite alternate; }
+  .g-lompat { animation: il-lompat 2.2s ease-in-out infinite; }
+  .g-denyut { transform-origin: 50% 50%; animation: il-denyut 2.4s ease-in-out infinite alternate; }
+  .g-gerobak { animation: il-gerobak 3s ease-in-out infinite alternate; }
+  .g-roda { transform-origin: 50% 50%; animation: il-roda 3s ease-in-out infinite alternate; }
+  .g-lup { animation: il-lup 7s ease-in-out infinite; }
+  .g-burung { animation: il-burung 14s linear infinite; }
+
+  /* gerak berulang dimulai di titik berbeda agar tidak serempak; urut-* menunda gerak berurutan */
+  .ilus .tunda-1 { animation-delay: -0.9s; }
+  .ilus .tunda-2 { animation-delay: -1.8s; }
+  .ilus .tunda-3 { animation-delay: -2.7s; }
+  .ilus .urut-1 { animation-delay: 0.5s; }
+  .ilus .urut-2 { animation-delay: 1s; }
+  .ilus .urut-3 { animation-delay: 1.5s; }
+}
+
+@keyframes il-pin { 0%, 55%, 100% { transform: translateY(0) scale(1); } 22% { transform: translateY(-12px) scale(1); } 42% { transform: translateY(0) scale(1.08, 0.92); } }
+@keyframes il-bayang { 0%, 55%, 100% { transform: scale(1); opacity: 1; } 22% { transform: scale(0.55); opacity: 0.5; } }
+@keyframes il-apung { from { transform: translateY(-4px); } to { transform: translateY(4px); } }
+@keyframes il-awan { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+@keyframes il-goyang { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
+@keyframes il-ayun { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+@keyframes il-kibar { from { transform: skewY(-6deg) scaleX(0.92); } to { transform: skewY(4deg) scaleX(1); } }
+@keyframes il-papan { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+@keyframes il-cap {
+  0%, 6% { transform: scale(1.8); opacity: 0; }
+  14% { transform: scale(0.9); opacity: 1; }
+  18%, 88% { transform: scale(1); opacity: 1; }
+  96%, 100% { transform: scale(1); opacity: 0; }
+}
+@keyframes il-centang { 0%, 18% { stroke-dashoffset: 1; } 30%, 100% { stroke-dashoffset: 0; } }
+@keyframes il-jalan { 0% { stroke-dashoffset: 1; opacity: 1; } 70%, 90% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes il-semut { to { stroke-dashoffset: -26; } }
+@keyframes il-ombak { from { transform: translateX(-10px); } to { transform: translateX(10px); } }
+@keyframes il-perahu { from { transform: translateY(-2px) rotate(-3deg); } to { transform: translateY(3px) rotate(3deg); } }
+@keyframes il-kedip { 0% { opacity: 1; } 50% { opacity: 0.25; } }
+@keyframes il-asap {
+  0% { transform: translate(0, 10px) scale(0.4); opacity: 0; }
+  20% { opacity: 0.95; }
+  100% { transform: translate(12px, -38px) scale(1.4); opacity: 0; }
+}
+@keyframes il-tetes { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05, 0.95); } }
+@keyframes il-batang { 0% { transform: scaleX(0); } 15%, 100% { transform: scaleX(1); } }
+@keyframes il-tulis { 0% { stroke-dashoffset: 1; } 18%, 100% { stroke-dashoffset: 0; } }
+@keyframes il-kartu { from { transform: translateY(4px); } to { transform: translateY(-8px); } }
+@keyframes il-lompat { 0%, 60%, 100% { transform: translateY(0); } 25% { transform: translateY(-8px); } 45% { transform: translateY(0); } }
+@keyframes il-denyut { from { transform: scale(1); } to { transform: scale(1.08); } }
+@keyframes il-gerobak { from { transform: translateX(-6px); } to { transform: translateX(6px); } }
+@keyframes il-roda { from { transform: rotate(0); } to { transform: rotate(98deg); } }
+@keyframes il-lup { 0%, 100% { transform: translate(0, 0); } 33% { transform: translate(-16px, -8px); } 66% { transform: translate(-6px, -18px); } }
+@keyframes il-burung { 0% { transform: translateX(-60px); opacity: 0; } 15%, 80% { opacity: 1; } 100% { transform: translateX(80px); opacity: 0; } }

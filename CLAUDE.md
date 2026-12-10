@@ -122,6 +122,12 @@ Tata letak dan SEO:
 - Gambar: ilustrasi SVG inline buatan sendiri (tanpa berkas gambar, tanpa foto stok), satu gaya: garis tinta, isian lembut,
   dan petak lahan bergaris putus-putus sebagai motif bersama. Warna token `pasir`, `langit`, `air`, `daun`, `atap` hanya
   untuk ilustrasi; warna risiko tidak dipakai sebagai hiasan. Ilustrasi selalu `aria-hidden`.
+- Ilustrasi bergerak (permintaan pemilik, 2026-12-10): gambar dan gerak digabung. Kedalaman lewat lapisan belakang
+  (gradasi langit, cahaya, bukit, awan), petak lahan bertebal dengan bayangan, bayangan tanah, dan rumput di depan. Gerak
+  lewat kelas `g-*` di `global.css` (hanya transform, opacity, `stroke-dashoffset`): pin memantul, dokumen melayang, cap
+  centang muncul, jalan tahap terisi, bendera berkibar, ombak, asap, derek berayun. Elemen bergerak tidak boleh punya
+  atribut `transform` (bungkus dengan `<g>`). Keadaan dasar selalu gambar utuh, jadi `prefers-reduced-motion` menampilkan
+  ilustrasi diam dan lengkap; skrip kecil di `Ilustrasi.astro` menjeda gerak di luar layar (`data-diam`). Ikon tetap diam.
 - Bot AI (GPTBot, ClaudeBot, PerplexityBot, dll.) diizinkan di situs produksi; situs pratinjau `Disallow: /`.
 - Logo (keputusan pemilik, 2026-12-10): lencana teal berisi dokumen izin dengan cap resmi bergerigi bercentang, warna token
   situs saja (`utama`, `utama-gelap`, `pasir`, `pasir-tua`), tanpa warna risiko. Ditolak pemilik: batang naik (seperti situs
@@ -238,54 +244,43 @@ npm run test:dist  # periksa hasil build di dist/
 
 Kerjakan dari sini bila sesi baru. Hapus butir dari daftar ini setelah selesai, lalu catat keputusannya di bagian yang sesuai.
 
-1. **Ilustrasi bergerak.** Ilustrasi di `src/components/ilustrasi/` sudah disukai isinya, tetapi terlalu datar. Pemilik
-   ingin seperti motion graphic yang hidup langsung di halaman (bukan video MP4 yang diputar manual). Arah: tambah
-   kedalaman (bayangan, gradasi halus, lapisan depan/belakang) dan gerak SVG yang berjalan sendiri: pin memantul, bendera
-   berkibar, air dan awan bergeser, cap centang muncul, jalan tahap terisi bertahap. Batasan:
-   - CSP: tanpa atribut `style` dan blok `<style>`; animasi lewat kelas di `global.css` (`@keyframes`, `transform-box: fill-box`)
-     atau `<animate>`/`<animateTransform>` SMIL di dalam SVG.
-   - Hormati `prefers-reduced-motion` (gerak berhenti), jalankan hanya saat terlihat bila memakai JavaScript
-     (`IntersectionObserver`), dan JavaScript tetap < 15 KB gzip per halaman. Tanpa Lottie atau pustaka berat; tanpa berkas
-     video atau GIF.
-   - Ponsel dulu: cek di 390 px, tanpa geser horizontal, gerak tidak mengganggu teks dan kotak pencarian.
-
 Perlu pemilik (tidak bisa dikerjakan Claude sendiri):
 
-2. **Domain sendiri** (mis. izinusaha.id): hubungkan ke Worker `izinusaha`, ganti `SITE_URL` di pengaturan build, lalu
+1. **Domain sendiri** (mis. izinusaha.id): hubungkan ke Worker `izinusaha`, ganti `SITE_URL` di pengaturan build, lalu
    daftarkan di Google Search Console. Selama masih `*.workers.dev`, situs tidak diindeks (lihat "Deploy").
-3. **Catatan pertanyaan pengguna** dibaca berkala (D1 `izinusaha-tanya`, lihat "Asisten AI"). Pemilik cukup meminta
+2. **Catatan pertanyaan pengguna** dibaca berkala (D1 `izinusaha-tanya`, lihat "Asisten AI"). Pemilik cukup meminta
    "cek pertanyaan pengguna": kelompokkan pertanyaan yang tidak menemukan KBLI atau jawabannya ditolak, perbaiki, dan
    jadikan kasus tes.
 
 Kekurangan data:
 
-4. **Permen sektor** baru untuk perdagangan, ESDM, dan KKP. Pertanian, perindustrian, PU, pariwisata, LHK, dan lainnya
+3. **Permen sektor** baru untuk perdagangan, ESDM, dan KKP. Pertanian, perindustrian, PU, pariwisata, LHK, dan lainnya
    belum karena JDIH-nya tidak bisa diakses otomatis (lihat "Peraturan"). Pemilik bisa mengunduh dan mengirim tautan
    atau teksnya; jangan menambah Permen tanpa verifikasi di sumbernya.
-5. **UU sektor** belum ada untuk Kepolisian, BIG, koperasi, dan sebagian KBLI sektor BKPM (alasannya di "Peraturan").
-6. **Aturan turunan persyaratan dasar** belum dirinci: PP 22/2021 (persetujuan lingkungan) dan PP 16/2021 (PBG/SLF).
+4. **UU sektor** belum ada untuk Kepolisian, BIG, koperasi, dan sebagian KBLI sektor BKPM (alasannya di "Peraturan").
+5. **Aturan turunan persyaratan dasar** belum dirinci: PP 22/2021 (persetujuan lingkungan) dan PP 16/2021 (PBG/SLF).
    Isi sekarang hanya dari PP 28/2025. Tulis dari teks resmi, setiap butir dengan pasal.
-7. **Peraturan BPS 6/2026** (perubahan uraian KBLI 2025) belum masuk: berkasnya kosong di JDIH BPS.
-8. **63 teks OSS** di `data/teks/` tetap berstatus `asli` karena terpotong, judul bagian, atau templat kosong di OSS.
+6. **Peraturan BPS 6/2026** (perubahan uraian KBLI 2025) belum masuk: berkasnya kosong di JDIH BPS.
+7. **63 teks OSS** di `data/teks/` tetap berstatus `asli` karena terpotong, judul bagian, atau templat kosong di OSS.
 
 Asisten:
 
-9. **Pertanyaan yang belum tercatat** di D1: yang diketik di `/tanya/` dan yang dijawab tanpa AI saat AI gagal atau kuota
+8. **Pertanyaan yang belum tercatat** di D1: yang diketik di `/tanya/` dan yang dijawab tanpa AI saat AI gagal atau kuota
    habis (keduanya dijawab di peramban tanpa lewat worker). Bila ditambah, aturan privasinya sama dan halaman Tentang
    tetap sesuai.
-10. **Sinonim pencarian** (`data/sinonim.json`) ditambah dari pertanyaan pengguna yang sungguhan, mengikuti aturan
+9. **Sinonim pencarian** (`data/sinonim.json`) ditambah dari pertanyaan pengguna yang sungguhan, mengikuti aturan
     "Sinonim pencarian".
 
 Teknis:
 
-11. **Halaman berat**: KBLI 61101 dan beberapa KBLI pertambangan sekitar 1,2 MB, `/padanan-kbli-2020/` sekitar 1,1 MB
+10. **Halaman berat**: KBLI 61101 dan beberapa KBLI pertambangan sekitar 1,2 MB, `/padanan-kbli-2020/` sekitar 1,1 MB
     (sebelum kompresi). Ringankan, mis. teks asli OSS dimuat saat dibuka atau daftar padanan dipecah per awalan kode.
-12. **Tes tampilan otomatis**: e2e dan aksesibilitas (Playwright + axe) serta Lighthouse, seperti di repo Samatva dan
+11. **Tes tampilan otomatis**: e2e dan aksesibilitas (Playwright + axe) serta Lighthouse, seperti di repo Samatva dan
     Coverbanserep. Playwright pakai `--trace off`.
-13. **Statistik pengunjung**: Cloudflare Web Analytics (gratis, tanpa cookie). `integrations/headers.ts` sudah punya opsi `analytics` untuk CSP; aktifkan di
+12. **Statistik pengunjung**: Cloudflare Web Analytics (gratis, tanpa cookie). `integrations/headers.ts` sudah punya opsi `analytics` untuk CSP; aktifkan di
     dasbor Cloudflare dan pasang skripnya.
-14. **`npm audit`**: 5 kerentanan tingkat sedang di dependensi, periksa dan perbarui bila aman.
-15. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Bila dibuat, ikuti pola dwibahasa repo Samatva.
+13. **`npm audit`**: 5 kerentanan tingkat sedang di dependensi, periksa dan perbarui bila aman.
+14. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Bila dibuat, ikuti pola dwibahasa repo Samatva.
 
 ## Deploy
 
