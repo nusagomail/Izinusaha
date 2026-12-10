@@ -1,7 +1,7 @@
 ---
 id: e880f4b8caab
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Laporan hasil komisioning
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan hasil komisioning.**

@@ -1,7 +1,7 @@
 ---
 id: 03ab260fabab
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -17,4 +17,6 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dialokasikan untuk koperasi dan UMKM:** pemeriksaan dan pengujian instalasi tenaga listrik tegangan rendah/menengah, serta jasa inspeksi teknik instalasi yang memakai teknologi sederhana dan madya.
 
+Dasar yang disebut OSS: Perpres 49/2021 tentang Perubahan atas Perpres 10/2021 tentang Bidang Usaha Penanaman Modal.

@@ -1,7 +1,7 @@
 ---
 id: 3e6ebbf1b8db
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -18,4 +18,11 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Toko swalayan:**
 
+- pendirian sesuai peraturan tentang toko swalayan;
+- bermitra dengan usaha mikro atau usaha kecil;
+- PMA harus terintegrasi dengan pusat perbelanjaan yang sudah berizin;
+- patuhi batas kepemilikan gerai/outlet sesuai peraturan toko swalayan.
+
+Dasar yang disebut OSS: PP 5/2021, Lampiran II Sektor Perdagangan.

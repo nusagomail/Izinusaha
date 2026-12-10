@@ -1,7 +1,7 @@
 ---
 id: f3a2c606daeb
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 2
@@ -12,4 +12,4 @@ Sertifikat kompetensi sebagai produsen atau pengedar benih dari Institusi Pengaw
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat kompetensi** sebagai produsen atau pengedar benih, dari institusi pengawasan dan sertifikasi.

@@ -1,7 +1,7 @@
 ---
 id: cec242c5bb6a
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Bidang Usaha Angkutan Laut Luar Negeri Liner dan Tramper Untuk Barang (kecuali u
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Modal asing paling banyak 60% untuk investor dari ASEAN** pada bidang usaha angkutan laut luar negeri liner dan tramper untuk barang (bukan persewaan angkutan penyeberangan berikut operatornya) (kecuali cabotage), berdasarkan perjanjian internasional.

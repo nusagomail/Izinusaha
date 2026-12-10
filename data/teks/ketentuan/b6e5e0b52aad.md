@@ -1,7 +1,7 @@
 ---
 id: b6e5e0b52aad
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -15,4 +15,6 @@ dipakai: 1
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Wajib terintegrasi dengan KBLI 01270** (Pertanian Tanaman untuk Bahan Minuman), yaitu budi daya teh.
 
+Dasar yang disebut OSS: PP 5/2021, Lampiran II Sektor Pertanian.

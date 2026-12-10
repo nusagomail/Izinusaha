@@ -1,7 +1,7 @@
 ---
 id: bb69bc1dee60
 jenis: ketentuan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,6 @@ Bidang Usaha Konstruksi Sentral Telekomunikasi yang Menggunakan Teknologi Sederh
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Dialokasikan untuk koperasi dan UMKM:** konstruksi sentral telekomunikasi yang memakai teknologi sederhana dan madya.
 
+Dasar yang disebut OSS: Perpres 49/2021 tentang Perubahan atas Perpres 10/2021 tentang Bidang Usaha Penanaman Modal.

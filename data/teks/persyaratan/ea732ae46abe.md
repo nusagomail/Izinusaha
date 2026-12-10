@@ -1,7 +1,7 @@
 ---
 id: ea732ae46abe
 jenis: persyaratan
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melampirkan sertifikat TOT sesuai bidangnya
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Sertifikat TOT (Training of Trainers)** sesuai bidangnya.
