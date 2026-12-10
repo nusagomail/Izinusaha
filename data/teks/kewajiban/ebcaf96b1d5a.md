@@ -1,7 +1,7 @@
 ---
 id: ebcaf96b1d5a
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Membuat daftar Identitas Digital yang aktif dan yang dicabut dengan mengelola si
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Buat daftar Identitas Digital aktif dan yang dicabut**, dengan sistem verifikasinya.

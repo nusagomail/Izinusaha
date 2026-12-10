@@ -1,7 +1,7 @@
 ---
 id: e4ecb1e447dc
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Mencantumkan label pada barang dan/atau kemasan yang memuat paling sedikit nama 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Label pada barang/kemasan**, paling sedikit nama perusahaan dan keterangan bahwa barang dijual dengan sistem penjualan langsung (direct selling).

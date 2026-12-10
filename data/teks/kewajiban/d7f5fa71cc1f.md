@@ -1,7 +1,7 @@
 ---
 id: d7f5fa71cc1f
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyusun dan menyampaikan Rencana Kegiatan Tahunan yang merupakan penjabaran per
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Rencana Kegiatan Tahunan** (penjabaran per tahun dari Rencana Pengusahaan jasa lingkungan panas matahari).

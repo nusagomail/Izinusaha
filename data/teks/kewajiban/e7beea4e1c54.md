@@ -1,7 +1,7 @@
 ---
 id: e7beea4e1c54
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyelenggarakan Kegiatan Pemanfaatan Jasa Lingkungan Angin tahap Pemanfaatan de
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Jalankan pemanfaatan jasa lingkungan angin dengan kaidah konservasi**, sesuai Persetujuan Lingkungan dan peraturan konservasi.

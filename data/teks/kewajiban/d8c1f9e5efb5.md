@@ -1,7 +1,7 @@
 ---
 id: d8c1f9e5efb5
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ menjamin dan bertanggung jawab atas keakuratan, kalibrasi, dan keandalan alat uk
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Jamin alat ukur dan peralatan** akurat, terkalibrasi, dan andal sesuai ketentuan teknis.

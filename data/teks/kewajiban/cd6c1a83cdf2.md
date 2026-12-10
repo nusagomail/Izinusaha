@@ -1,7 +1,7 @@
 ---
 id: cd6c1a83cdf2
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menerbitkan sertifikat kelulusan/sertifikat kompetensi bagi peserta pendidikan d
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Terbitkan sertifikat kelulusan/kompetensi** untuk peserta yang lulus.

@@ -1,7 +1,7 @@
 ---
 id: ddd3d487b8aa
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan kepada pejabat pemberi perizinan berusaha setiap pembukaan kantor cab
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Lapor ke pemberi izin** setiap membuka kantor cabang.

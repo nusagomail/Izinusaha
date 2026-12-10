@@ -1,7 +1,7 @@
 ---
 id: d9c4aedeebc0
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyerahkan dokumen kesehatan benih (certificate of phytosanitary) dari instansi
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Serahkan sertifikat kesehatan benih (phytosanitary)** dari negara asal kepada Kementerian LHK.

@@ -1,7 +1,7 @@
 ---
 id: f45ad2cf28ed
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan laporan penempatan tenaga kerja secara berkala setiap 3 bulan kepad
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan penempatan tenaga kerja setiap 3 bulan** ke Menteri.

@@ -1,7 +1,7 @@
 ---
 id: d0d5a3facb1a
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan dan/atau menyampaikan permohonan penyesuaian Izin apabila terdapat pe
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan dan/atau ajukan penyesuaian izin** ke Direktur Jenderal Migas bila data administratif dan teknis berubah.

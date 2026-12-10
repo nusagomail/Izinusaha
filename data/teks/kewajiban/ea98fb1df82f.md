@@ -1,7 +1,7 @@
 ---
 id: ea98fb1df82f
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Memiliki: a. Buku panduan penggunaan barang hasil produksi (meliputi perawatan, 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Layanan untuk pembeli produk:**
 
+- buku panduan penggunaan produk, termasuk perawatan dan cara mengatasi masalah (troubleshooting);
+- kartu, surat, atau kode elektronik garansi produk.

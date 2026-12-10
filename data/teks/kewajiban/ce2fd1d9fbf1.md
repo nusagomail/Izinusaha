@@ -1,7 +1,7 @@
 ---
 id: ce2fd1d9fbf1
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan secara tertulis kepada direktur jenderal setiap kali terjadi perubaha
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Lapor tertulis ke direktur jenderal** setiap kali tenaga ahli berganti atau membuka cabang.

@@ -1,7 +1,7 @@
 ---
 id: ecb44bcd2d5d
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Dalam hal PB Konstruksi Reaktor Daya Mikro telah berakhir, pemegang PB wajib ber
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Setelah izin konstruksi Reaktor Daya Mikro berakhir:** Anda tetap bertanggung jawab atas pengelolaan reaktor nuklir, bahan nuklir, limbah radioaktif, dan dekomisioning.

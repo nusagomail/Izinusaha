@@ -1,7 +1,7 @@
 ---
 id: ea3fed8be6ec
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Terhadap bahan bakar nabati (biofuel) yang dicampur dengan bahan bakar minyak ha
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Biofuel yang dicampur BBM** hanya boleh dijual oleh pemegang izin usaha niaga BBM.

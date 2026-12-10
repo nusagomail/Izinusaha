@@ -1,7 +1,7 @@
 ---
 id: dcd47da5be89
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melengkapi semua kapal yang dimiliki dengan spesifikasi kapal sebagai bagian yan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Lengkapi semua kapal dengan spesifikasi kapal** sebagai bagian dari sertifikat standar usaha pelayaran rakyat.

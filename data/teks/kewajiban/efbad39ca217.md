@@ -1,7 +1,7 @@
 ---
 id: efbad39ca217
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memenuhi persyaratan SIP3MI termasuk menyetorkan kembali deposito uang jaminan y
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Penuhi persyaratan SIP3MI**, termasuk mengisi kembali deposito jaminan yang dicairkan untuk menyelesaikan kasus Pekerja Migran, paling lama 1 bulan.

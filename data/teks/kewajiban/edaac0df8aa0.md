@@ -1,7 +1,7 @@
 ---
 id: edaac0df8aa0
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaksanakan pemberdayaan masyarakat
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Lakukan pemberdayaan masyarakat.**

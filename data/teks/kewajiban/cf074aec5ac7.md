@@ -1,7 +1,7 @@
 ---
 id: cf074aec5ac7
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Tidak melakukan penebangan pohon, dan apabila terpaksa melakukan penebangan poho
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Jangan menebang pohon.** Bila terpaksa, ganti setiap pohon dengan anakan pohon lokal/endemik berbanding 1:100, ditanam di lokasi yang ditentukan Kepala UPT/UPTD, dan dipelihara sampai umur 5 tahun dan/atau selama izin berlaku.

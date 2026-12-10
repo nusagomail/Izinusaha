@@ -1,7 +1,7 @@
 ---
 id: f7d48c2f3ceb
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melakukan permohonan perpanjangan izin interkoneksi jaringan tenaga listrik lint
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Ajukan perpanjangan izin interkoneksi listrik lintas negara** bila sudah berakhir: paling lama 30 tahun, dengan evaluasi setiap 5 tahun.

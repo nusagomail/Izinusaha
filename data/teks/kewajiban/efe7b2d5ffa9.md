@@ -1,7 +1,7 @@
 ---
 id: efe7b2d5ffa9
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melaporkan kegiatan usaha setiap tahun kepada pemberi izin penyelenggaraan angku
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan kegiatan usaha setiap tahun** ke pemberi izin penyelenggaraan angkutan.

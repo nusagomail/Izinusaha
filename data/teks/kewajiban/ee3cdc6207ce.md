@@ -1,7 +1,7 @@
 ---
 id: ee3cdc6207ce
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Membuat laporan Pengusahaan Sarana Jasa Lingkungan Wisata Alam secara periodik k
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporan berkala ke Dirjen KSDAE, gubernur, atau bupati/wali kota:** triwulan, tahunan, dan laporan keuangan yang diaudit akuntan publik.

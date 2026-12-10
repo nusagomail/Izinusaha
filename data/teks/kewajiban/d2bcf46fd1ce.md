@@ -1,7 +1,7 @@
 ---
 id: d2bcf46fd1ce
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,7 @@ Menyampaikan laporan kepada Menteri Perdagangan setiap triwulan, mengenai: ï¿½ï¿
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Laporan triwulan ke Menteri Perdagangan:**
 
+- penunjukan sub-distributor, pengecer, dan/atau penjual langsung;
+- pengadaan dan realisasi peredaran minuman beralkohol.

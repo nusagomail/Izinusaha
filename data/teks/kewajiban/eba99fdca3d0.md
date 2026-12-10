@@ -1,7 +1,7 @@
 ---
 id: eba99fdca3d0
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,8 @@ Izin Usaha Sementara: a. Memenuhi Peraturan perundang undangan yang berlaku dan 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Izin Usaha Sementara:**
 
+- a. patuhi peraturan dan kewajiban dari instansi berwenang;
+- b. penuhi keselamatan dan kesehatan kerja, pengelolaan lingkungan, dan pengembangan masyarakat setempat;
+- c. bersedia diinspeksi Direktorat Jenderal Migas.

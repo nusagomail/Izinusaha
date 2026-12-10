@@ -1,7 +1,7 @@
 ---
 id: df26d3aed8bf
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Menyampaikan laporan penggunaan persetujuan terbang (flight approval) setiap 1 (
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Laporkan penggunaan flight approval setiap 1 bulan**, paling lambat tanggal 10 bulan berikutnya, ke Direktur Jenderal Perhubungan Udara.

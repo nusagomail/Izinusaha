@@ -1,7 +1,7 @@
 ---
 id: da606dc13efa
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memenuhi standar pelayanan penumpang angkutan udara niaga berjadwal dalam negeri
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Penuhi standar pelayanan penumpang angkutan udara niaga berjadwal dalam negeri.**

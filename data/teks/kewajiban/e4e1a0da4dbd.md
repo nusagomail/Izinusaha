@@ -1,7 +1,7 @@
 ---
 id: e4e1a0da4dbd
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Ketentuan peraturan perundangundangan dibidang pelayaran dan ketentuan peraturan
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Patuhi peraturan pelayaran** dan peraturan lain yang terkait.

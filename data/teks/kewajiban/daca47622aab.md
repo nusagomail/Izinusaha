@@ -1,7 +1,7 @@
 ---
 id: daca47622aab
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Dalam hal kegiatan produksi peralatan pendukung menggunakan sumber radiasi pengi
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Bila produksi memakai sumber radiasi pengion:** jalankan ketentuan proteksi dan keselamatan radiasi dan/atau keamanan zat radioaktif.

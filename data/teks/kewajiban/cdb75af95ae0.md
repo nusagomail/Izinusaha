@@ -1,7 +1,7 @@
 ---
 id: cdb75af95ae0
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,9 @@ Menyampaikan laporan kepada Menteri Perdagangan setiap tahun mengenai a. Jumlah 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
+**Laporan tahunan ke Menteri Perdagangan:**
 
+- a. jumlah gerai;
+- b. jumlah UMKM mitra;
+- c. jumlah tenaga kerja;
+- d. omzet penjualan seluruh gerai.

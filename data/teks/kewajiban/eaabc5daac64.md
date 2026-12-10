@@ -1,7 +1,7 @@
 ---
 id: eaabc5daac64
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memulai operasional Penyelenggaraan Pos paling lambat 6 (enam) bulan sejak diter
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Mulai operasi pos** paling lambat 6 bulan sejak izin terbit.

@@ -1,7 +1,7 @@
 ---
 id: eb07aeb615ee
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Memelihara aset kegiatan pemanfaatan sampai dengan berakhirnya perizinan ;
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Pelihara aset kegiatan** sampai izin berakhir.

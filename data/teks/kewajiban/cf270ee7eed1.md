@@ -1,7 +1,7 @@
 ---
 id: cf270ee7eed1
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melakukan kegiatan operasional secara terus menerus sesuai standar usaha angkuta
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Beroperasi terus-menerus** sesuai standar usaha angkutan pelayaran rakyat, paling lama 6 bulan setelah izin terbit.

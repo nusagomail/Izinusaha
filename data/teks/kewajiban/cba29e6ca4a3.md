@@ -1,7 +1,7 @@
 ---
 id: cba29e6ca4a3
 jenis: kewajiban
-status: asli
+status: draf
 ditinjau_oleh: 
 ditinjau_tanggal: 
 dipakai: 1
@@ -12,4 +12,4 @@ Melakukan kegiatan pemeriksaan kargo dan pos yang diangkut dengan pesawat udara 
 <!-- /ASLI -->
 
 <!-- SEDERHANA: tulis versi sederhana di bawah baris ini (markdown) -->
-
+**Mulai pemeriksaan kargo dan pos udara secara nyata** paling lambat 12 bulan sejak sertifikat terbit.
