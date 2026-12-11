@@ -6,8 +6,8 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 
 ## Keputusan pemilik
 
-- Nama situs **urusizin** (rebranding dari izinusaha, permintaan pemilik 2026-12-11), domain tujuan `urusizin.id`. Nama
-  internal tetap: repo, Worker `izinusaha`, D1 `izinusaha-tanya`, kunci `sessionStorage` `izinusaha-obrolan` (mengganti
+- Nama situs **urusizin** (rebranding dari izinusaha, permintaan pemilik 2026-12-11), domain tujuan `urusizin.id`, repo GitHub
+  `nusagomail/urusizin` (diganti nama 2026-12-11; Workers Builds tetap tersambung lewat ID repo). Nama internal tetap: Worker `izinusaha`, D1 `izinusaha-tanya`, kunci `sessionStorage` `izinusaha-obrolan` (mengganti
   Worker memutus Workers Builds; D1 tidak bisa diganti nama). Bila logo atau nama berubah, buat ulang ikon dan gambar share.
 - Gratis dulu, tanpa akun dan pembayaran. Struktur data disiapkan agar bisa dikembangkan nanti.
 - Tanpa token AI berbayar. AI hanya Cloudflare Workers AI dalam kuota gratis harian (paket Workers Free), dan hanya
