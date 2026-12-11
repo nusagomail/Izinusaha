@@ -2,7 +2,7 @@
 # Uji asisten AI yang sudah tayang (POST /api/tanya). Satu pertanyaan per 9 detik (batas 8 per menit per IP).
 # Pakai: scripts/uji_tanya_live.sh "jasa service sofa" "usaha bantal guling"
 # Tanpa argumen: menjalankan daftar contoh di bawah. Alamat bisa diganti dengan URL_TANYA.
-URL="${URL_TANYA:-https://izinusaha.nusagomail.workers.dev/api/tanya}"
+URL="${URL_TANYA:-https://urusizin.id/api/tanya}"
 if [ $# -eq 0 ]; then
   set -- 'Jasa service sofa' 'Usaha cover ban serep' 'Usaha bantal guling' 'saya mau jual bantal guling di toko' \
     'saya mau buka warung makan kecil-kecilan modal 50 juta di rumah sendiri, izinnya apa aja?' 'bikin kafe kekinian' \

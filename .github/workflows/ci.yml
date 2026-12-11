@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Dist tests (preview + production builds)
+        run: npm run test:dist
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - name: E2E tests
+        run: npm run test:e2e -- --trace off
+      - name: Upload test results
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: test-results/
+          if-no-files-found: ignore
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=high
+
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Optional: performance budgets are noisy on shared runners, so this never fails the workflow.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Build production
+        run: npm run build
+        env:
+          SITE_URL: https://urusizin.id
+      - name: Start local server
+        run: |
+          nohup npx wrangler dev --port 8787 --config tests/e2e/wrangler.e2e.jsonc > wrangler.log 2>&1 &
+          for i in $(seq 1 60); do
+            curl -sf http://localhost:8787/ > /dev/null && exit 0
+            sleep 2
+          done
+          cat wrangler.log
+          exit 1
+      - name: Lighthouse CI
+        run: |
+          export CHROME_PATH="$(node -e "console.log(require('@playwright/test').chromium.executablePath())")"
+          npx lhci autorun
+      - name: Upload Lighthouse results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse
+          path: test-results/lhci/
+          if-no-files-found: ignore

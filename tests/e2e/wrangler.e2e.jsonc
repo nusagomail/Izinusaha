@@ -1,0 +1,11 @@
+// Konfigurasi khusus tes e2e: hanya aset statis dari dist/, tanpa Worker dan tanpa binding jarak jauh (Workers AI dan D1
+// butuh login Cloudflare). /api/tanya menjawab 404, jadi bubble chat memakai jawaban tanpa AI seperti di `npm run dev`.
+{
+  "name": "izinusaha-e2e",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "../../dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

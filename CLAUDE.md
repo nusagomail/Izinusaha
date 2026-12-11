@@ -6,7 +6,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 
 ## Keputusan pemilik
 
-- Nama situs **urusizin** (rebranding dari izinusaha, permintaan pemilik 2026-12-11), domain tujuan `urusizin.id`, repo GitHub
+- Nama situs **urusizin** (rebranding dari izinusaha, permintaan pemilik 2026-12-11), domain `urusizin.id`, repo GitHub
   `nusagomail/urusizin` (diganti nama 2026-12-11; Workers Builds tetap tersambung lewat ID repo). Nama internal tetap: Worker `izinusaha`, D1 `izinusaha-tanya`, kunci `sessionStorage` `izinusaha-obrolan` (mengganti
   Worker memutus Workers Builds; D1 tidak bisa diganti nama). Bila logo atau nama berubah, buat ulang ikon dan gambar share.
 - Gratis dulu, tanpa akun dan pembayaran. Struktur data disiapkan agar bisa dikembangkan nanti.
@@ -166,7 +166,7 @@ Tata letak dan SEO:
   `public/favicon.svg`; ubah keduanya bersamaan.
 - Ikon dan gambar share (`public/og-default.png`, `icon-*.png`, `icon-maskable-512.png`, `apple-touch-icon.png`) dibuat dari
   `public/favicon.svg` dengan `node scripts/buat_ikon.cjs` setelah `npm run build`, lalu disimpan di repo.
-- `npm run test:dist` memeriksa hasil build (SEO dasar, JSON-LD valid, tanpa `style` inline); jalankan setelah build.
+- `npm run test:dist` membangun versi pratinjau dan produksi lalu memeriksa hasilnya (SEO dasar, JSON-LD valid, tanpa `style` inline).
 
 ```bash
 npm run data     # olah data mentah OSS -> data/olahan dan data/teks
@@ -174,8 +174,12 @@ npm run peraturan  # ambil ulang data peraturan dari JDIH Setneg
 npm run dev      # http://localhost:4321
 npm test         # tes unit
 npm run build    # astro check + tes unit + build
-npm run test:dist  # periksa hasil build di dist/
+npm run test:dist  # build pratinjau + produksi, lalu periksa hasilnya (SEO, CSP, robots, /tinjauan/)
+npx playwright test --trace off  # e2e: axe, CSP, tata letak 390 px, bubble chat tanpa AI
 ```
+
+Sebelum menyatakan pekerjaan selesai, jalankan skill `cek-situs` (`.claude/skills/cek-situs/`). CI GitHub Actions
+(`.github/workflows/ci.yml`) menjalankan semuanya di setiap push; Lighthouse hanya saran.
 
 - HTML dari OSS selalu lewat `saringHtml()` sebelum ditampilkan.
 - Teks templat OSS yang nilainya kosong (mis. `{luas_minimum}`) tidak ditampilkan apa adanya.
@@ -269,7 +273,8 @@ npm run test:dist  # periksa hasil build di dist/
   dengan `scripts/uji_tanya_live.sh` (tanpa argumen: 12 contoh; atau tulis pertanyaannya sebagai argumen). Kalimat
   keliru dari pemilik dijadikan kasus tes dan contoh di skrip itu.
 - `npm run dev` tidak menjalankan `/api/tanya`; di lokal bubble memakai jawaban tanpa AI. Workers AI tidak punya
-  simulasi lokal, jadi perilaku AI diuji di situs pratinjau (workers.dev) setelah push ke `main`.
+  simulasi lokal, jadi perilaku AI diuji di URL pratinjau branch (`*.workers.dev`) atau di `urusizin.id` setelah merge
+  ke `main`.
 
 ## Permintaan pemilik yang belum dikerjakan (2026-12-10)
 
@@ -277,8 +282,8 @@ Kerjakan dari sini bila sesi baru. Hapus butir dari daftar ini setelah selesai, 
 
 Perlu pemilik (tidak bisa dikerjakan Claude sendiri):
 
-1. **Domain sendiri** `urusizin.id`: daftarkan/pindahkan ke Cloudflare, hubungkan sebagai Custom Domain ke Worker `izinusaha`, ganti `SITE_URL` di pengaturan build, lalu
-   daftarkan di Google Search Console. Selama masih `*.workers.dev`, situs tidak diindeks (lihat "Deploy").
+1. **Search Console**: daftarkan `urusizin.id` dan sitemap `https://urusizin.id/sitemap-index.xml` di Google Search
+   Console dan Bing Webmaster Tools (domain sudah tersambung sebagai Custom Domain, 2026-12-11).
 2. **Catatan pertanyaan pengguna** dibaca berkala (D1 `izinusaha-tanya`, lihat "Asisten AI"). Pemilik cukup meminta
    "cek pertanyaan pengguna": kelompokkan pertanyaan yang tidak menemukan KBLI atau jawabannya ditolak, perbaiki, dan
    jadikan kasus tes.
@@ -306,21 +311,23 @@ Teknis:
 
 10. **Halaman berat**: KBLI 61101 dan beberapa KBLI pertambangan sekitar 1,2 MB, `/padanan-kbli-2020/` sekitar 1,1 MB
     (sebelum kompresi). Ringankan, mis. teks asli OSS dimuat saat dibuka atau daftar padanan dipecah per awalan kode.
-11. **Tes tampilan otomatis**: e2e dan aksesibilitas (Playwright + axe) serta Lighthouse, seperti di repo Samatva dan
-    Coverbanserep. Playwright pakai `--trace off`.
-12. **Statistik pengunjung**: Cloudflare Web Analytics (gratis, tanpa cookie). `integrations/headers.ts` sudah punya opsi `analytics` untuk CSP; aktifkan di
+11. **Statistik pengunjung**: Cloudflare Web Analytics (gratis, tanpa cookie). `integrations/headers.ts` sudah punya opsi `analytics` untuk CSP; aktifkan di
     dasbor Cloudflare dan pasang skripnya.
-13. **`npm audit`**: 5 kerentanan tingkat sedang di dependensi, periksa dan perbarui bila aman.
-14. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Bila dibuat, ikuti pola dwibahasa repo Samatva.
+12. **`npm audit`**: 4 kerentanan tingkat sedang di dependensi, periksa dan perbarui bila aman.
+13. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Bila dibuat, ikuti pola dwibahasa repo Samatva.
 
-## Deploy
+## Deploy dan infrastruktur
 
-- Workers Builds di Cloudflare terhubung ke repo ini: setiap push ke `main` menjalankan `npm run build` lalu
-  `npx wrangler deploy` (Worker `izinusaha`: `worker/index.ts` + static assets `dist/`, binding `AI` dan
-  `BATAS_TANYA`; worker hanya jalan lebih dulu untuk `/api/*`).
-- Variabel build `SITE_URL` wajib diisi (build gagal tanpa itu). Sekarang `https://izinusaha.nusagomail.workers.dev`:
-  alamat `*.workers.dev` diperlakukan sebagai pratinjau (tidak diindeks, ada `/tinjauan/`). Saat pindah ke domain
-  sendiri, ganti `SITE_URL` di pengaturan build.
+- Cloudflare, domain, variabel build, deploy, rollback, dan pemantauan ada di `docs/infrastruktur.md` (strukturnya sama
+  di semua repo situs pemilik).
+- Workers Builds: setiap push ke `main` menjalankan `npm run build` lalu `npx wrangler deploy` (Worker `izinusaha`:
+  `worker/index.ts` + static assets `dist/`, binding `AI`, `BATAS_TANYA`, dan `DB`; worker hanya jalan lebih dulu untuk
+  `/api/*`). Branch lain mendapat pratinjau (`npx wrangler preview`).
+- Domain produksi `urusizin.id` didefinisikan di `wrangler.jsonc` (`routes`, Custom Domain); `workers_dev` mati agar tidak
+  ada konten ganda. Variabel build `SITE_URL` wajib diisi (build gagal tanpa itu): produksi `https://urusizin.id`,
+  pratinjau `https://izinusaha.nusagomail.workers.dev` (tidak diindeks, ada `/tinjauan/`).
+- Bila domain atau Worker berubah, perbarui `wrangler.jsonc`, `SITE_URL` di `.github/workflows/ci.yml`, dan
+  `docs/infrastruktur.md` bersamaan (dijaga `tests/unit/infrastruktur.test.ts`).
 
 ## Git
 
