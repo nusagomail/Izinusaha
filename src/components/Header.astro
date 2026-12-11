@@ -3,6 +3,7 @@
 // Panel memakai <details name="header"> sehingga hanya satu yang terbuka dan tetap berfungsi tanpa JavaScript.
 import Logo from './Logo.astro';
 import Cari from './Cari.astro';
+import TombolTema from './TombolTema.astro';
 const path = Astro.url.pathname;
 const menu: { href: string; label: string; ket: string }[] = [
   { href: '/panduan/', label: 'Panduan izin', ket: 'Syarat izin usaha langkah demi langkah' },
@@ -37,6 +38,7 @@ const ikon = 'size-5 shrink-0';
     </nav>
 
     <div class="flex items-center gap-1.5" data-header>
+      <TombolTema />
       <details name="header" class="group">
         <summary class="inline-flex h-10 cursor-pointer list-none items-center gap-2 rounded-lg px-3 text-sm font-medium ring-1 ring-garis hover:bg-putih group-open:bg-putih [&::-webkit-details-marker]:hidden">
           <svg class={ikon} viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2" /><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>

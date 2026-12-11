@@ -12,7 +12,7 @@ const url = new URL(Astro.url.pathname, getSiteUrl()).href;
     Kirim koreksi atau saran lewat email. Masukan dari pelaku usaha, konsultan, dan ahli hukum dipakai untuk memperbaiki
     ringkasan di situs ini.
   </p>
-  <a href={mailto(subjek, isiKoreksi(url))} class="mt-4 inline-flex min-h-11 items-center gap-2 rounded-xl bg-utama px-4 py-2.5 font-semibold text-white hover:bg-utama-gelap">
+  <a href={mailto(subjek, isiKoreksi(url))} class="mt-4 inline-flex min-h-11 items-center gap-2 rounded-xl bg-utama px-4 py-2.5 font-semibold text-di-utama hover:bg-utama-gelap">
     <svg aria-hidden="true" viewBox="0 0 20 20" class="size-5"><path fill="currentColor" d="M3 4h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm1.4 2L10 10.2 15.6 6H4.4ZM16 7.3l-5.4 4a1 1 0 0 1-1.2 0L4 7.3V14h12V7.3Z"/></svg>
     Kirim koreksi lewat email
   </a>

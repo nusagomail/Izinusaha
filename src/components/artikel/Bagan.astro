@@ -13,7 +13,7 @@ const n = b.pilihan?.length ?? 0;
       <ol class="grid gap-2 sm:grid-cols-4 sm:gap-3">
         {b.langkah.map((x, i) => (
           <li class="relative flex gap-3 rounded-xl bg-putih p-3.5 ring-1 ring-garis sm:flex-col sm:gap-2">
-            <span class="grid size-8 shrink-0 place-items-center rounded-full bg-utama text-sm font-bold text-white" aria-hidden="true">{i + 1}</span>
+            <span class="grid size-8 shrink-0 place-items-center rounded-full bg-utama text-sm font-bold text-di-utama" aria-hidden="true">{i + 1}</span>
             <div>
               <p class="font-bold leading-snug">{x.judul}</p>
               <p class="mt-1 text-sm leading-6 text-tinta-2">{x.teks}</p>
@@ -31,7 +31,7 @@ const n = b.pilihan?.length ?? 0;
     {b.bentuk === 'pilihan' && b.pilihan && (
       <>
         {b.tanya && (
-          <div class="mx-auto mb-3 max-w-md rounded-xl bg-utama px-4 py-3 text-center text-[0.95rem] font-semibold leading-6 text-white">
+          <div class="mx-auto mb-3 max-w-md rounded-xl bg-utama px-4 py-3 text-center text-[0.95rem] font-semibold leading-6 text-di-utama">
             {b.tanya}
           </div>
         )}

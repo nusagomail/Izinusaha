@@ -110,7 +110,7 @@ const nomor = (id: string) => langkah.findIndex((l) => l.id === id) + 1;
         {langkah.map((l, i) => (
           <li>
             <a href={`#${l.id}`} class="flex h-full items-start gap-3 rounded-xl px-3 py-2.5 ring-1 ring-garis hover:bg-kertas">
-              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-utama text-sm font-bold text-white">{i + 1}</span>
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-utama text-sm font-bold text-di-utama">{i + 1}</span>
               <span class="text-sm font-medium leading-snug">{l.judul}</span>
             </a>
           </li>
@@ -146,7 +146,7 @@ const nomor = (id: string) => langkah.findIndex((l) => l.id === id) + 1;
         ))}
         <div class="flex flex-wrap gap-2">
           <button type="reset" class="rounded-lg px-3 py-1.5 text-sm font-medium ring-1 ring-garis hover:bg-kertas">Hapus jawaban</button>
-          <button type="button" data-cetak hidden class="rounded-lg bg-utama px-3 py-1.5 text-sm font-medium text-white hover:opacity-90">Cetak atau simpan PDF</button>
+          <button type="button" data-cetak hidden class="rounded-lg bg-utama px-3 py-1.5 text-sm font-medium text-di-utama hover:opacity-90">Cetak atau simpan PDF</button>
         </div>
         <p class="text-xs text-tinta-3">Alamat halaman ikut berubah sesuai jawaban, jadi bisa disalin dan dibagikan.</p>
       </form>
@@ -156,7 +156,7 @@ const nomor = (id: string) => langkah.findIndex((l) => l.id === id) + 1;
       {langkah.map((l, i) => (
         <section id={l.id} aria-labelledby={`h-${l.id}`} class="scroll-mt-24 overflow-hidden rounded-2xl bg-putih ring-1 ring-garis print:break-inside-auto">
           <header class="flex gap-4 border-b border-garis bg-utama-muda px-5 py-5 sm:px-6">
-            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-utama text-lg font-extrabold text-white" aria-hidden="true">{i + 1}</span>
+            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-utama text-lg font-extrabold text-di-utama" aria-hidden="true">{i + 1}</span>
             <div>
               <p class="text-sm font-medium text-tinta-2">Tahap {i + 1} dari {langkah.length}</p>
               <h2 id={`h-${l.id}`} class="text-xl font-bold leading-snug">{l.judul}</h2>
