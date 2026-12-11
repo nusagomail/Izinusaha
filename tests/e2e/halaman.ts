@@ -1,0 +1,20 @@
+/** Contoh halaman untuk e2e: satu dari setiap jenis halaman (situs punya ribuan halaman KBLI dengan templat yang sama). */
+export const CONTOH = [
+  '/',
+  '/kbli/',
+  '/kbli/56101/',
+  '/kbli/56/',
+  '/panduan/',
+  '/panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap/',
+  '/alur-perizinan/',
+  '/alur-perizinan/kkpr/',
+  '/artikel/',
+  '/badan-usaha/',
+  '/peraturan/',
+  '/istilah/',
+  '/padanan-kbli-2020/',
+  '/tentang/',
+  '/kontak/',
+  '/tanya/',
+  '/404/',
+];

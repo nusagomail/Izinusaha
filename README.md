@@ -18,6 +18,8 @@ npm install
 npm run dev        # http://localhost:4321 (mode pratinjau: draf dan /tinjauan/ ikut tampil)
 npm test           # tes unit
 npm run build      # astro check + tes unit + build ke dist/
+npm run test:dist  # build pratinjau + produksi, lalu periksa hasilnya
+npx playwright test --trace off   # e2e: axe, CSP, tata letak 390 px, bubble chat
 ```
 
 ## Alur data
@@ -45,13 +47,26 @@ per kode dengan jeda.
 | `src/lib/` | Pembaca data, penyaring HTML OSS, pencarian, peraturan, persyaratan dasar |
 | `scripts/` | Pengambil dan pengolah data (Python) |
 | `tests/unit/` | Tes data dan logika (vitest); ikut dijalankan saat build |
+| `tests/dist/` | Tes hasil build (SEO, robots, pratinjau vs produksi) |
+| `tests/e2e/` | Playwright + axe; `wrangler.e2e.jsonc` menyajikan aset tanpa Workers AI |
 | `integrations/headers.ts` | Header keamanan (CSP) untuk Cloudflare |
 
-## Deploy
+## Infrastruktur dan deploy
 
-Cloudflare Workers Builds terhubung ke repo: push ke `main` otomatis build dan deploy (Worker `izinusaha`, static
-assets dari `dist/`). Variabel build `SITE_URL` wajib diisi; alamat `*.workers.dev` dan localhost dianggap pratinjau
-(tidak diindeks mesin pencari).
+Situs berjalan di Cloudflare Workers (static assets) dengan domain `https://urusizin.id`. Merge ke `main` otomatis
+di-build dan di-deploy oleh Workers Builds; branch lain mendapat URL pratinjau `*.workers.dev` yang tidak diindeks.
+Variabel build, domain dan DNS, rollback, dan pemantauan: [docs/infrastruktur.md](docs/infrastruktur.md).
+
+## Dokumentasi
+
+| Dokumen | Untuk | Isi |
+|---|---|---|
+| `README.md` | Developer | Menjalankan, menguji, struktur |
+| `docs/infrastruktur.md` | Engineer | Cloudflare, domain, variabel build, deploy, rollback, pemantauan |
+| `CLAUDE.md` | Claude Code | Aturan kerja, larangan, peta kode |
+| `.claude/skills/` | Claude Code | `cek-situs` |
+
+## Worker dan asisten AI
 
 Worker `worker/index.ts` hanya melayani `POST /api/tanya` (asisten AI bubble chat, Cloudflare Workers AI dalam
 kuota gratis); semua alamat lain dilayani static assets. `npm run dev` tidak menjalankan endpoint itu, jadi bubble

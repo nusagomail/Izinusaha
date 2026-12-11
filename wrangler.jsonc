@@ -18,5 +18,12 @@
   // Catatan pertanyaan bubble chat untuk perbaikan asisten (tanpa IP, data pribadi disamarkan, dihapus setelah 365 hari).
   "d1_databases": [{ "binding": "DB", "database_name": "izinusaha-tanya", "database_id": "485a827c-4b3e-48d4-8715-17f7411d6686" }],
   "observability": { "enabled": true },
-  "workers_dev": true
+  // Domain produksi (Custom Domain): Cloudflare membuat DNS dan sertifikatnya saat deploy. www dialihkan ke sini
+  // lewat Redirect Rule zona. Lihat docs/infrastruktur.md.
+  "routes": [{ "pattern": "urusizin.id", "custom_domain": true }],
+  // workers.dev produksi dimatikan agar tidak ada konten ganda; URL versi dan pratinjau tetap aktif (noindex otomatis).
+  "workers_dev": false,
+  "preview_urls": true,
+  // Pratinjau per branch (Workers Builds menjalankan `wrangler preview` untuk branch selain main).
+  "previews": {}
 }

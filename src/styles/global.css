@@ -6,7 +6,7 @@
 
   --color-tinta: #13233a;
   --color-tinta-2: #475569;
-  --color-tinta-3: #6b7789;
+  --color-tinta-3: #5f6b7c;
   --color-kertas: #f5f7f9;
   --color-putih: #ffffff;
   --color-garis: #dde3ea;
@@ -57,6 +57,8 @@
   .wadah { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
   .kode { font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
   .tautan { @apply text-utama underline decoration-utama/30 underline-offset-4 hover:decoration-utama; }
+  /* Di latar utama-muda warna utama kurang kontras (4,35:1), jadi tautan memakai utama-gelap. */
+  .bg-utama-muda .tautan { @apply text-utama-gelap; }
 
   /* Teks asli OSS (HTML yang sudah disaring) */
   .teks-oss { @apply text-[0.95rem] leading-7 text-tinta-2; }
