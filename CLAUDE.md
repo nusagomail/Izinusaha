@@ -119,7 +119,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Kartu bagian halaman (kepala berwarna + isi) | `src/components/Bagian.astro` |
 | SEO dan GEO: meta, og/twitter, JSON-LD | `src/layouts/Base.astro` (prop `jsonld`), `src/lib/jsonld.ts` |
 | robots.txt, llms.txt, llms-full.txt, manifest, sitemap | `src/lib/robots.ts`, `src/lib/llms.ts`, `src/pages/*.ts`, `astro.config.mjs` (lastmod) |
-| Kontak saran, kritik, dan koreksi (email) | `src/lib/kontak.ts` (alamat email hanya di sini), `src/components/Koreksi.astro`, `src/pages/kontak.astro` |
+| Kontak saran, kritik, dan koreksi (WhatsApp) | `src/lib/kontak.ts` (nomor WhatsApp hanya di sini), `src/components/Koreksi.astro`, `src/pages/kontak.astro` |
 | Asisten Tanya izin usaha `/tanya/` | `src/pages/tanya.astro`, `src/scripts/tanya.ts`, pembaca kalimat `src/lib/tanya.ts`, data `src/pages/tanya/` |
 | Bubble chat Tanya izin (semua halaman kecuali `/tanya/`) | `src/components/Obrolan.astro`, `src/scripts/obrolan.ts` (dimuat saat dibuka), data bersama `src/lib/tanya-klien.ts` |
 | Asisten AI (`POST /api/tanya`) | `worker/index.ts`, `src/lib/ai-tanya.ts` (pilih KBLI, konteks, prompt, pemeriksa), data `src/pages/tanya/kbli/[kode].json.ts` dan `src/pages/tanya/umum.json.ts`, `wrangler.jsonc` |
@@ -139,7 +139,9 @@ Tata letak dan SEO:
   umum dan dasar hukum di bawahnya. Setiap bagian halaman memakai kartu `Bagian` agar batasnya jelas.
 - Setiap halaman: satu `h1`, judul maksimal 75 karakter, deskripsi, canonical, og:image (`public/og-default.png`).
   Halaman KBLI, panduan, alur, dan badan usaha mengirim JSON-LD BreadcrumbList; beranda WebSite dan Organization.
-- Masukan dan tinjauan ahli lewat email (keputusan pemilik), tanpa formulir: tautan `mailto` dengan subjek dan isi awal.
+- Masukan dan tinjauan ahli lewat WhatsApp (keputusan pemilik, 2026-12-11; sebelumnya email), tanpa formulir: tautan
+  `wa.me` dengan pesan awal (topik dan alamat halaman). Nomornya sama dengan Multitangki dan Coverbanserep. Situs tidak
+  memakai email; domain urusizin.id tidak menerima email.
   Halaman KBLI, panduan, alur, dan badan usaha diakhiri kotak `Koreksi`.
 - Asisten `/tanya/` tanpa AI: kalimat dibaca dengan pola kata (`src/lib/tanya.ts`: modal, skala dari nilai rupiah
   menurut PP 7/2021 Pasal 35, lokasi, bangunan), sisanya dicari dengan `cariRinci()`. Bila hanya cocok sebagian kata,
