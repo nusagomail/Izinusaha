@@ -84,7 +84,7 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
   pertama yang berupa daftar butir dan judul kaku terasa tidak natural). Judul berupa pertanyaan atau kalimat yang biasa
   diucapkan ("Kapan usaha wajib punya PBG dan SLF?"), sapaan "Anda", paragraf pendek. Blok `paragraf` (opsional `poin`) dan
   `daftar`, masing-masing wajib punya `dasar`; pasal tampil kecil dalam kurung di akhir paragraf. Angka di artikel harus
-  sama dengan butir berpasal di `persyaratan-dasar.json`, `panduan.json`, atau `istilah.json`: bila datanya berubah, tes
+  sama dengan butir berpasal di `persyaratan-dasar.json`, `panduan.json`, `istilah.json`, atau `badan-usaha.json`: bila datanya berubah, tes
   `tests/unit/artikel.test.ts` gagal sampai artikel disesuaikan. `pengantar` tanpa angka. Ubah `diperbarui` bila isi
   diubah. Jangan menulis langkah teknis OSS atau contoh yang tidak ada di pasal.
 - Artikel harus SEO friendly dan bergambar (pemilik, 2026-12-11). Setiap artikel punya: `deskripsi` maksimal 160 karakter,

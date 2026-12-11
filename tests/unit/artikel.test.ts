@@ -11,7 +11,7 @@ const angka = (s: string) =>
 
 // Angka di artikel harus ada di data berpasal yang sudah dicocokkan dengan teks peraturan.
 const sumberAngka = new Set(
-  ['persyaratan-dasar.json', 'panduan.json', 'istilah.json']
+  ['persyaratan-dasar.json', 'panduan.json', 'istilah.json', 'badan-usaha.json']
     .map((f) => readFileSync(join(process.cwd(), 'data', f), 'utf8'))
     .flatMap((t) => [...t.matchAll(/"teks":\s*"((?:[^"\\]|\\.)*)"/g)].flatMap((m) => angka(m[1]))),
 );
