@@ -50,7 +50,7 @@ function gulir(dari?: HTMLElement | null) {
 }
 function bubble(dari: 'saya' | 'asisten', ...isi: Isi[]) {
   const b = dari === 'saya'
-    ? el('div', 'ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-md bg-utama px-3.5 py-2.5 text-white', ...isi)
+    ? el('div', 'ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-md bg-utama px-3.5 py-2.5 text-di-utama', ...isi)
     : el('div', 'w-full max-w-[94%] space-y-3 rounded-2xl rounded-bl-md bg-putih px-4 py-3 ring-1 ring-garis', ...isi);
   log.append(b);
   gulir();
@@ -80,7 +80,7 @@ function daftarButir(l: Butir[]) {
 function langkah(no: number, judul: string, buka: boolean, ...isi: Isi[]) {
   const d = el('details', 'group rounded-xl bg-kertas',
     el('summary', 'flex cursor-pointer list-none items-center gap-2.5 px-3 py-2.5 font-semibold [&::-webkit-details-marker]:hidden',
-      el('span', 'grid size-6 shrink-0 place-items-center rounded-full bg-utama text-xs text-white', String(no)),
+      el('span', 'grid size-6 shrink-0 place-items-center rounded-full bg-utama text-xs text-di-utama', String(no)),
       el('span', 'min-w-0 flex-1', judul),
       el('span', 'text-tinta-3 transition-transform group-open:rotate-180', '▾')),
     el('div', 'space-y-3 px-3 pb-3 text-[0.9375rem]', ...isi));

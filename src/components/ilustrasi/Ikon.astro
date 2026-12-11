@@ -4,7 +4,7 @@ interface Props { nama: string; class?: string }
 const { nama, class: kelas = 'size-12' } = Astro.props;
 const g = { stroke: 'currentColor', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' } as const;
 ---
-<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" class={`shrink-0 text-tinta ${kelas}`}>
+<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" class={`palet-terang shrink-0 text-tinta ${kelas}`}>
   <circle class="fill-utama-muda" cx="24" cy="24" r="22" />
   <g {...g}>
     {/* kategori KBLI */}

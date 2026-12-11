@@ -29,7 +29,7 @@ function daftarButir(l: Butir[]) {
 function langkah(no: number, judul: string, ...isi: (Node | string | null | false)[]) {
   return el('section', 'overflow-hidden rounded-2xl bg-putih ring-1 ring-garis',
     el('h3', 'flex items-center gap-3 border-b border-garis bg-utama-muda/60 px-5 py-3.5 font-bold',
-      el('span', 'grid size-7 shrink-0 place-items-center rounded-full bg-utama text-sm text-white', String(no)), judul),
+      el('span', 'grid size-7 shrink-0 place-items-center rounded-full bg-utama text-sm text-di-utama', String(no)), judul),
     el('div', 'space-y-4 px-5 py-4', ...isi));
 }
 

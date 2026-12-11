@@ -1,4 +1,5 @@
 ---
+import { skripTemaAwal } from '../scripts/tema-awal';
 import '../styles/global.css';
 import fontUrl from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url';
 import Header from '../components/Header.astro';
@@ -30,8 +31,10 @@ const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
 <html lang="id">
   <head>
     <meta charset="utf-8" />
+    <script is:inline set:html={skripTemaAwal} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f5f7f9" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7f9" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e151d" />
     <title>{judul}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -59,7 +62,7 @@ const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
     <slot name="head" />
   </head>
   <body class="flex min-h-screen flex-col">
-    <a href="#isi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-utama focus:px-4 focus:py-2 focus:text-white">Lewati ke isi</a>
+    <a href="#isi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-utama focus:px-4 focus:py-2 focus:text-di-utama">Lewati ke isi</a>
     <Header />
     <main id="isi" tabindex="-1" class="flex-1 outline-none">
       <slot />

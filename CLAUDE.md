@@ -125,6 +125,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Asisten AI (`POST /api/tanya`) | `worker/index.ts`, `src/lib/ai-tanya.ts` (pilih KBLI, konteks, prompt, pemeriksa), data `src/pages/tanya/kbli/[kode].json.ts` dan `src/pages/tanya/umum.json.ts`, `wrangler.jsonc` |
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
+| Mode gelap/terang | token gelap di `[data-theme='dark']` di `global.css`, `src/scripts/tema-awal.ts` (skrip awal), `src/components/TombolTema.astro` |
 | Kamus istilah `/istilah/` dan kotak penjelasan saat istilah diketuk | `data/istilah.json`, `src/lib/istilah.ts`, `src/scripts/istilah.ts`, `src/pages/istilah.astro` |
 | Artikel `/artikel/` | `data/artikel.json`, `src/lib/artikel.ts`, `src/pages/artikel/`, `src/components/Rujukan.astro`, `src/components/artikel/Bagan.astro`, gambar share `scripts/buat_og_artikel.cjs` |
 | Ilustrasi halaman dan ikon kategori/tahap | `src/components/ilustrasi/` (`Ilustrasi.astro` adegan SVG per halaman, `Ikon.astro` kategori A–V dan tahap panduan, `Pin.astro`) |
@@ -150,6 +151,11 @@ Tata letak dan SEO:
   menyebut kondisi ("kalau modalnya 3 miliar?") memperbarui KBLI yang sedang dibahas. Kondisi yang belum diketahui
   ditanyakan satu per satu lewat tombol pilihan. Percakapan disimpan di `sessionStorage` agar tetap ada saat pindah
   halaman.
+- Mode gelap/terang (permintaan pemilik, 2026-12-11), polanya sama dengan Coverbanserep dan Multitangki: skrip kecil di
+  awal `<head>` memasang `data-theme` dari pilihan tersimpan (`localStorage` `theme`) atau setelan perangkat; tanpa
+  JavaScript situs mengikuti setelan perangkat. Pakai token warna, bukan `text-white`/`bg-white`: teks di atas `bg-utama`
+  memakai `text-di-utama`, kebalikan `bg-tinta` adalah `text-kertas`. Logo, ilustrasi, dan ikon diberi kelas
+  `palet-terang` sehingga tetap memakai palet terang di mode gelap. Tes axe berjalan di kedua mode.
 - Gambar: ilustrasi SVG inline buatan sendiri (tanpa berkas gambar, tanpa foto stok), satu gaya: garis tinta, isian lembut,
   dan petak lahan bergaris putus-putus sebagai motif bersama. Warna token `pasir`, `langit`, `air`, `daun`, `atap` hanya
   untuk ilustrasi; warna risiko tidak dipakai sebagai hiasan. Ilustrasi selalu `aria-hidden`.
@@ -314,7 +320,8 @@ Teknis:
 11. **Statistik pengunjung**: Cloudflare Web Analytics (gratis, tanpa cookie). `integrations/headers.ts` sudah punya opsi `analytics` untuk CSP; aktifkan di
     dasbor Cloudflare dan pasang skripnya.
 12. **`npm audit`**: 4 kerentanan tingkat sedang di dependensi, periksa dan perbarui bila aman.
-13. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Bila dibuat, ikuti pola dwibahasa repo Samatva.
+13. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Ditunda pemilik (2026-12-11). Bila dibuat, ikuti
+    pola dwibahasa repo Samatva; asisten Tanya izin tetap berbahasa Indonesia (keputusan pemilik).
 
 ## Deploy dan infrastruktur
 
