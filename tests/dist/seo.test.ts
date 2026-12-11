@@ -32,6 +32,16 @@ describe.skipIf(!existsSync(DIST))('hasil build', () => {
     for (const m of h.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)) expect(() => JSON.parse(m[1])).not.toThrow();
   });
 
+  it('kontak lewat WhatsApp: tanpa mailto atau alamat email di halaman contoh', () => {
+    for (const p of CONTOH) {
+      const h = halaman(p);
+      expect(h, p).not.toContain('mailto:');
+      expect(h, p).not.toMatch(/@gmail\.com|@urusizin\.id/);
+    }
+    expect(halaman('kontak')).toContain('https://wa.me/6285186800193');
+    expect(halaman('kbli/56101')).toMatch(/href="https:\/\/wa\.me\/6285186800193\?text=[^"]*Koreksi%20KBLI%2056101/);
+  });
+
   it('artikel: og:type article, gambar share sendiri yang ada di dist, JSON-LD Article', () => {
     const dir = join(DIST, 'artikel');
     const slug = readdirSync(dir).filter((f) => statSync(join(dir, f)).isDirectory());
