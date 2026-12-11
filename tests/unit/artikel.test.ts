@@ -23,7 +23,7 @@ describe('artikel', () => {
     expect(new Set(slug).size).toBe(slug.length);
     for (const a of data) {
       expect(a.slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
-      expect(`${a.judul} | izinusaha`.length, a.slug).toBeLessThanOrEqual(75);
+      expect(`${a.judul} | urusizin`.length, a.slug).toBeLessThanOrEqual(75);
       expect(a.deskripsi.length, a.slug).toBeGreaterThan(50);
       expect(a.deskripsi.length, a.slug).toBeLessThanOrEqual(160);
       expect(a.terbit).toMatch(/^\d{4}-\d{2}-\d{2}$/);

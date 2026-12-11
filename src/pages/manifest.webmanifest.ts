@@ -1,7 +1,7 @@
 export function GET() {
   const m = {
-    name: 'izinusaha: syarat izin usaha per KBLI 2025',
-    short_name: 'izinusaha',
+    name: 'urusizin: syarat izin usaha per KBLI 2025',
+    short_name: 'urusizin',
     start_url: '/',
     display: 'browser',
     background_color: '#f5f7f9',

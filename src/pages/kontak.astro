@@ -7,19 +7,19 @@ import { getSiteUrl } from '../lib/site';
 import { breadcrumbJsonLd } from '../lib/jsonld';
 const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, { name: 'Kontak: saran, kritik, dan koreksi', path: '/kontak/' }])];
 const jenis = [
-  { subjek: 'Koreksi isi izinusaha', judul: 'Koreksi isi', teks: 'Ringkasan, persyaratan, atau rujukan pasal yang keliru atau sudah tidak berlaku.' },
-  { subjek: 'Tinjauan ahli izinusaha', judul: 'Tinjauan ahli', teks: 'Anda konsultan perizinan, notaris, atau ahli hukum dan bersedia meninjau isi untuk bidang tertentu.' },
-  { subjek: 'Saran dan kritik izinusaha', judul: 'Saran dan kritik', teks: 'Jenis usaha yang sulit dicari, bagian yang membingungkan, atau fitur yang Anda butuhkan.' },
+  { subjek: 'Koreksi isi urusizin', judul: 'Koreksi isi', teks: 'Ringkasan, persyaratan, atau rujukan pasal yang keliru atau sudah tidak berlaku.' },
+  { subjek: 'Tinjauan ahli urusizin', judul: 'Tinjauan ahli', teks: 'Anda konsultan perizinan, notaris, atau ahli hukum dan bersedia meninjau isi untuk bidang tertentu.' },
+  { subjek: 'Saran dan kritik urusizin', judul: 'Saran dan kritik', teks: 'Jenis usaha yang sulit dicari, bagian yang membingungkan, atau fitur yang Anda butuhkan.' },
 ];
 ---
-<Base jsonld={jsonld} title="Kontak: saran, kritik, dan koreksi" description="Kirim saran, kritik, atau koreksi isi izinusaha lewat email. Masukan pelaku usaha, konsultan perizinan, dan ahli hukum dipakai untuk memperbaiki ringkasan perizinan per KBLI.">
+<Base jsonld={jsonld} title="Kontak: saran, kritik, dan koreksi" description="Kirim saran, kritik, atau koreksi isi urusizin lewat email. Masukan pelaku usaha, konsultan perizinan, dan ahli hukum dipakai untuk memperbaiki ringkasan perizinan per KBLI.">
   <div class="border-b border-garis bg-putih">
     <div class="wadah py-12 sm:py-16 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:grid-cols-[minmax(0,1fr)_21rem]">
       <div>
         <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Saran, kritik, dan koreksi</h1>
         <p class="mt-3 max-w-2xl text-tinta-2">
           Ringkasan di situs ini disusun dari OSS dan teks peraturan, lalu diperiksa dengan bantuan AI, belum oleh ahli
-          hukum. Masukan Anda membantu memperbaikinya. Kirim lewat email ke <a class="tautan" href={mailto('Masukan untuk izinusaha')}>{EMAIL}</a>.
+          hukum. Masukan Anda membantu memperbaikinya. Kirim lewat email ke <a class="tautan" href={mailto('Masukan untuk urusizin')}>{EMAIL}</a>.
         </p>
       </div>
       <Ilustrasi nama="kontak" class="max-w-[15rem] md:max-w-none" />

@@ -20,9 +20,9 @@ interface Props {
 const { title, description, noindex, jsonld = [], gambar: gb, jenis = 'website' } = Astro.props;
 const site = getSiteUrl();
 const canonical = new URL(Astro.url.pathname, site).href;
-const judul = Astro.url.pathname === '/' ? title : `${title} | izinusaha`;
+const judul = Astro.url.pathname === '/' ? title : `${title} | urusizin`;
 const gambar = new URL(gb?.src ?? '/og-default.png', site).href;
-const altGambar = gb?.alt ?? 'izinusaha: syarat izin usaha per KBLI 2025, mudah dipahami';
+const altGambar = gb?.alt ?? 'urusizin: syarat izin usaha per KBLI 2025, mudah dipahami';
 // `<` di-escape agar teks data tidak bisa menutup tag script.
 const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
 ---
@@ -41,7 +41,7 @@ const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="id_ID" />
-    <meta property="og:site_name" content="izinusaha" />
+    <meta property="og:site_name" content="urusizin" />
     <meta property="og:image" content={gambar} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />

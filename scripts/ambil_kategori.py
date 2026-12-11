@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KELUAR = ROOT / "data" / "kbli-kategori.json"
 CARI = "https://jdih.bps.go.id/public/dokumen-hukum?search=klasifikasi+baku+lapangan+usaha&docType=peraturan&subType=perban"
-UA = {"User-Agent": "izinusaha-pengambil-data/1.0"}
+UA = {"User-Agent": "urusizin-pengambil-data/1.0"}
 
 
 def unduh(url: str) -> bytes:

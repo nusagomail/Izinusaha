@@ -14,7 +14,7 @@ export function isiLlms(lengkap: boolean): string {
   const u = (p: string) => new URL(p, site).href;
   const ada = semuaKbli().filter((k) => k.dataOss === 'ada');
   const baris: string[] = [
-    '# izinusaha',
+    '# urusizin',
     '',
     `> ${DESKRIPSI_SITUS}`,
     '',

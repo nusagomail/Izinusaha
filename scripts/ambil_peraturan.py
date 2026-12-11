@@ -48,7 +48,7 @@ def post(path: str, body: dict) -> dict:
 
 def _post(path: str, body: dict) -> dict:
     req = urllib.request.Request(API + path, data=json.dumps(body).encode(),
-                                 headers={"Content-Type": "application/json", "User-Agent": "izinusaha (pengambil data)"})
+                                 headers={"Content-Type": "application/json", "User-Agent": "urusizin (pengambil data)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
@@ -137,7 +137,7 @@ def teks_halaman(url: str) -> str:
 
 
 def _teks_halaman(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (izinusaha; pengambil data)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (urusizin; pengambil data)"})
     with urllib.request.urlopen(req, timeout=90) as r:
         isi = r.read().decode("utf-8", "ignore")
     isi = re.sub(r"(?s)<(script|style).*?</\1>", " ", isi)
