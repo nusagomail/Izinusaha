@@ -2,6 +2,7 @@
 // Daftar artikel penjelasan perizinan berusaha.
 import Ilustrasi from '../../components/ilustrasi/Ilustrasi.astro';
 import Base from '../../layouts/Base.astro';
+import type { NamaIlustrasi } from '../../components/ilustrasi/nama';
 import { semuaArtikel, tanggal } from '../../lib/artikel';
 import { getSiteUrl } from '../../lib/site';
 import { breadcrumbJsonLd } from '../../lib/jsonld';
@@ -13,7 +14,7 @@ const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, 
     <div class="wadah py-12 sm:py-16 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:grid-cols-[minmax(0,1fr)_21rem]">
       <div>
         <h1 class="max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">Artikel perizinan berusaha</h1>
-        <p class="mt-3 max-w-2xl text-tinta-2">Penjelasan topik yang sering ditanyakan pelaku usaha. Setiap butir menyebut pasal peraturannya dan menautkan ke sumber resmi.</p>
+        <p class="mt-3 max-w-2xl text-tinta-2">Penjelasan topik yang sering ditanyakan pelaku usaha. Ditulis dari teks peraturannya, dengan pasal di setiap paragraf dan tautan ke sumber resmi.</p>
       </div>
       <Ilustrasi nama="panduan" class="max-w-[15rem] md:max-w-none" />
     </div>
@@ -21,10 +22,13 @@ const jsonld = [breadcrumbJsonLd(getSiteUrl(), [{ name: 'Beranda', path: '/' }, 
   <div class="wadah max-w-4xl py-10 sm:py-14">
     <ul class="grid gap-4" data-tanpa-istilah>
       {daftar.map((a) => (
-        <li class="relative rounded-2xl bg-putih p-5 ring-1 ring-garis hover:ring-utama sm:p-6">
-          <h2 class="text-lg font-bold leading-snug sm:text-xl"><a class="after:absolute after:inset-0 hover:text-utama-gelap" href={`/artikel/${a.slug}/`}>{a.judul}</a></h2>
-          <p class="mt-2 text-tinta-2">{a.deskripsi}</p>
-          <p class="mt-2 text-sm text-tinta-3"><time datetime={a.diperbarui}>{tanggal(a.diperbarui)}</time></p>
+        <li class="relative grid grid-cols-[minmax(0,1fr)_6rem] items-center gap-4 rounded-2xl bg-putih p-5 ring-1 ring-garis hover:ring-utama sm:grid-cols-[minmax(0,1fr)_10rem] sm:p-6">
+          <div>
+            <h2 class="text-lg font-bold leading-snug sm:text-xl"><a class="after:absolute after:inset-0 hover:text-utama-gelap" href={`/artikel/${a.slug}/`}>{a.judul}</a></h2>
+            <p class="mt-2 text-tinta-2">{a.deskripsi}</p>
+            <p class="mt-2 text-sm text-tinta-3"><time datetime={a.diperbarui}>{tanggal(a.diperbarui)}</time> · {a.menit} menit baca</p>
+          </div>
+          <Ilustrasi nama={a.ilustrasi as NamaIlustrasi} />
         </li>
       ))}
     </ul>

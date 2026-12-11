@@ -1,10 +1,14 @@
 ---
-// Satu artikel penjelasan (data/artikel.json). Setiap butir menyebut pasalnya; butir dan istilah diambil dari data situs.
+// Satu artikel (data/artikel.json): bacaan mengalir, pasal kecil dalam kurung di akhir paragraf, ilustrasi di kepala,
+// gambar ringkas (Bagan) di dalam isi, dan gambar share per artikel (public/og/artikel/<slug>.png).
 import Base from '../../layouts/Base.astro';
 import Bagian from '../../components/Bagian.astro';
 import Rujukan from '../../components/Rujukan.astro';
+import Bagan from '../../components/artikel/Bagan.astro';
 import Koreksi from '../../components/Koreksi.astro';
 import PeraturanItem from '../../components/PeraturanItem.astro';
+import Ilustrasi from '../../components/ilustrasi/Ilustrasi.astro';
+import type { NamaIlustrasi } from '../../components/ilustrasi/nama';
 import { semuaArtikel, tanggal, type Artikel } from '../../lib/artikel';
 import { wajibPeraturan } from '../../lib/dasar';
 import { getSiteUrl } from '../../lib/site';
@@ -20,63 +24,97 @@ const peraturan = a.peraturan.map(wajibPeraturan);
 const site = getSiteUrl();
 const jsonld = [
   breadcrumbJsonLd(site, [{ name: 'Beranda', path: '/' }, { name: 'Artikel', path: '/artikel/' }, { name: a.judul, path }]),
-  artikelJsonLd(site, { judul: a.judul, deskripsi: a.deskripsi, path, terbit: a.terbit, diperbarui: a.diperbarui, sumber: peraturan.map((p) => p.url) }),
+  artikelJsonLd(site, {
+    judul: a.judul,
+    deskripsi: a.deskripsi,
+    path,
+    terbit: a.terbit,
+    diperbarui: a.diperbarui,
+    gambar: a.gambar,
+    kataKunci: a.kataKunci,
+    bagian: a.bagian.map((b) => b.judul),
+    sumber: peraturan.map((p) => p.url),
+  }),
 ];
+const iso = (d: string) => `${d}T00:00:00+07:00`;
 ---
-<Base jsonld={jsonld} title={a.judul} description={a.deskripsi}>
+<Base jsonld={jsonld} title={a.judul} description={a.deskripsi} gambar={{ src: a.gambar, alt: a.judul }} jenis="article">
+  <Fragment slot="head">
+    <meta property="article:published_time" content={iso(a.terbit)} />
+    <meta property="article:modified_time" content={iso(a.diperbarui)} />
+    {a.kataKunci.map((k) => <meta property="article:tag" content={k} />)}
+  </Fragment>
   <div class="border-b border-garis bg-putih">
-    <div class="wadah py-12 sm:py-16"><div class="max-w-3xl">
-      <p class="text-sm text-tinta-3"><a class="tautan" href="/artikel/">Artikel</a></p>
-      <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">{a.judul}</h1>
-      <p class="mt-4 text-lg text-tinta-2">{a.pengantar}</p>
-      <p class="mt-4 text-sm text-tinta-3">
-        Terbit <time datetime={a.terbit}>{tanggal(a.terbit)}</time>{a.diperbarui !== a.terbit && <> · diperbarui <time datetime={a.diperbarui}>{tanggal(a.diperbarui)}</time></>}
-      </p>
-    </div></div>
+    <div class="wadah grid items-center gap-8 py-12 sm:py-16 md:grid-cols-[minmax(0,1fr)_16rem] lg:grid-cols-[minmax(0,1fr)_21rem]">
+      <div>
+        <nav aria-label="Lokasi halaman" class="text-sm text-tinta-3"><a class="tautan" href="/">Beranda</a> / <a class="tautan" href="/artikel/">Artikel</a></nav>
+        <h1 class="mt-2 max-w-3xl text-3xl font-extrabold tracking-tight text-balance sm:text-5xl">{a.judul}</h1>
+        <p class="mt-4 max-w-2xl text-lg text-tinta-2">{a.pengantar}</p>
+        <p class="mt-4 text-sm text-tinta-3">
+          <time datetime={a.terbit}>{tanggal(a.terbit)}</time>{a.diperbarui !== a.terbit && <> · diperbarui <time datetime={a.diperbarui}>{tanggal(a.diperbarui)}</time></>} · {a.menit} menit baca
+        </p>
+      </div>
+      <Ilustrasi nama={a.ilustrasi as NamaIlustrasi} class="max-w-[15rem] md:max-w-none" />
+    </div>
   </div>
   <div class="wadah grid gap-10 py-10 sm:py-14 lg:grid-cols-[1.3fr_0.7fr]">
     <article class="min-w-0">
       <div class="rounded-2xl bg-putih px-5 py-8 text-[1.0625rem] leading-8 text-tinta ring-1 ring-garis sm:px-10 sm:py-10">
-      {a.bagian.map((b) => (
-        <section id={b.id} aria-labelledby={`h-${b.id}`} class="mt-10 max-w-[68ch] scroll-mt-32 first:mt-0 lg:scroll-mt-24">
-          <h2 id={`h-${b.id}`} class="mb-3 text-xl font-bold leading-snug tracking-tight sm:text-2xl">{b.judul}</h2>
-          {b.blok.map((x) => x.jenis === 'paragraf' ? (
-            <>
-              <p class="my-4">{x.teks}{!x.poin && <> <Rujukan dasar={x.dasar} /></>}</p>
-              {x.poin && (
-                <>
-                  <ul class="my-4 list-disc space-y-1.5 pl-6 marker:text-utama">{x.poin.map((y) => <li>{y}</li>)}</ul>
-                  <p class="-mt-2 mb-4"><Rujukan dasar={x.dasar} /></p>
-                </>
-              )}
-            </>
-          ) : (
-            <ul class="my-4 list-disc space-y-3 pl-6 marker:text-utama">
-              {x.butir.map((y) => <li>{y.teks} <Rujukan dasar={y.dasar} /></li>)}
-            </ul>
-          ))}
-        </section>
-      ))}
+        <nav aria-labelledby="h-daftar-isi" class="mb-8 max-w-[68ch] rounded-xl bg-kertas px-5 py-4 ring-1 ring-garis">
+          <p id="h-daftar-isi" class="text-sm font-semibold text-tinta-2">Daftar isi</p>
+          <ol class="mt-2 list-decimal space-y-1 pl-5 text-[0.95rem] leading-7 marker:text-tinta-3">
+            {a.bagian.map((b) => <li><a class="tautan" href={`#${b.id}`}>{b.judul}</a></li>)}
+          </ol>
+        </nav>
+        {a.bagian.map((b) => (
+          <section id={b.id} aria-labelledby={`h-${b.id}`} class="mt-10 max-w-[68ch] scroll-mt-32 first-of-type:mt-0 lg:scroll-mt-24">
+            <h2 id={`h-${b.id}`} class="mb-3 text-xl font-bold leading-snug tracking-tight sm:text-2xl">{b.judul}</h2>
+            {b.blok.map((x) => x.jenis === 'paragraf' ? (
+              <>
+                <p class="my-4">{x.teks}{!x.poin && <> <Rujukan dasar={x.dasar} /></>}</p>
+                {x.poin && (
+                  <>
+                    <ul class="my-4 list-disc space-y-1.5 pl-6 marker:text-utama">{x.poin.map((y) => <li>{y}</li>)}</ul>
+                    <p class="-mt-2 mb-4"><Rujukan dasar={x.dasar} /></p>
+                  </>
+                )}
+              </>
+            ) : x.jenis === 'daftar' ? (
+              <ul class="my-4 list-disc space-y-3 pl-6 marker:text-utama">
+                {x.butir.map((y) => <li>{y.teks} <Rujukan dasar={y.dasar} /></li>)}
+              </ul>
+            ) : (
+              <Bagan b={x} />
+            ))}
+          </section>
+        ))}
       </div>
       <div class="mt-8 space-y-6">
-      {a.tautan.length > 0 && (
-        <ul class="flex flex-wrap gap-x-6 gap-y-2 font-medium">
-          {a.tautan.map((t) => <li><a class="tautan" href={t.href}>{t.label} →</a></li>)}
-        </ul>
-      )}
-      <p class="text-sm text-tinta-3">Artikel ini disusun dari teks peraturannya; pasal yang menjadi dasar setiap paragraf disebut dalam kurung. Yang berlaku adalah teks peraturan; baca dan unduh di sumber resminya. Hari dalam PP 28/2025 berarti hari kerja (Pasal 1 angka 26).</p>
-      <Koreksi subjek={`Koreksi artikel: ${a.judul}`} />
+        {a.tautan.length > 0 && (
+          <ul class="flex flex-wrap gap-x-6 gap-y-2 font-medium">
+            {a.tautan.map((t) => <li><a class="tautan" href={t.href}>{t.label} →</a></li>)}
+          </ul>
+        )}
+        <p class="text-sm text-tinta-3">Artikel ini disusun dari teks peraturannya; pasal yang menjadi dasar setiap paragraf disebut dalam kurung. Yang berlaku adalah teks peraturan; baca dan unduh di sumber resminya. Hari dalam PP 28/2025 berarti hari kerja (Pasal 1 angka 26).</p>
+        <Koreksi subjek={`Koreksi artikel: ${a.judul}`} />
       </div>
     </article>
     <aside class="space-y-6">
+      {lain.length > 0 && (
+        <Bagian id="lainnya" judul="Artikel lainnya">
+          <ul class="space-y-4">
+            {lain.map((x) => (
+              <li class="flex items-center gap-3">
+                <div class="w-20 shrink-0"><Ilustrasi nama={x.ilustrasi as NamaIlustrasi} /></div>
+                <a class="tautan leading-snug" href={`/artikel/${x.slug}/`}>{x.judul}</a>
+              </li>
+            ))}
+          </ul>
+        </Bagian>
+      )}
       <Bagian id="peraturan" judul="Peraturan" polos>
         <ul class="divide-y divide-garis px-5 sm:px-6">{peraturan.map((p) => <PeraturanItem p={p} />)}</ul>
       </Bagian>
-      {lain.length > 0 && (
-        <Bagian id="lainnya" judul="Artikel lainnya">
-          <ul class="space-y-3">{lain.map((x) => <li><a class="tautan" href={`/artikel/${x.slug}/`}>{x.judul}</a></li>)}</ul>
-        </Bagian>
-      )}
     </aside>
   </div>
 </Base>
