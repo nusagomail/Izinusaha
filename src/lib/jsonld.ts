@@ -60,7 +60,10 @@ export function halamanJsonLd(
 
 export function artikelJsonLd(
   site: URL,
-  a: { judul: string; deskripsi: string; path: string; terbit: string; diperbarui: string; sumber: string[] },
+  a: {
+    judul: string; deskripsi: string; path: string; terbit: string; diperbarui: string;
+    gambar: string; kataKunci: string[]; bagian: string[]; sumber: string[];
+  },
 ): object {
   return {
     '@context': 'https://schema.org',
@@ -68,11 +71,14 @@ export function artikelJsonLd(
     headline: a.judul,
     description: a.deskripsi,
     url: abs(site, a.path),
-    mainEntityOfPage: abs(site, a.path),
+    mainEntityOfPage: { '@type': 'WebPage', '@id': abs(site, a.path) },
     inLanguage: 'id',
     datePublished: a.terbit,
     dateModified: a.diperbarui,
-    image: abs(site, '/og-default.png'),
+    image: { '@type': 'ImageObject', url: abs(site, a.gambar), width: 1200, height: 630 },
+    keywords: a.kataKunci.join(', '),
+    articleSection: a.bagian,
+    isAccessibleForFree: true,
     author: { '@id': orgId(site) },
     publisher: { '@id': orgId(site) },
     ...(a.sumber.length ? { citation: a.sumber } : {}),

@@ -9,6 +9,7 @@ import PeraturanItem from '../../components/PeraturanItem.astro';
 import { getSiteUrl } from '../../lib/site';
 import { breadcrumbJsonLd, halamanJsonLd } from '../../lib/jsonld';
 import { persyaratanDasar, sumberDasar, wajibPeraturan, type Topik } from '../../lib/dasar';
+import { artikelTopik } from '../../lib/artikel';
 
 export function getStaticPaths() {
   return persyaratanDasar().topik.map((t) => ({ params: { topik: t.slug }, props: { t } }));
@@ -17,6 +18,7 @@ const { t } = Astro.props as { t: Topik };
 const d = persyaratanDasar();
 const pp = sumberDasar();
 const lain = d.topik.filter((x) => x.slug !== t.slug);
+const artikel = artikelTopik(t.slug);
 const terkait = [pp, ...t.terkait.map(wajibPeraturan)];
 const site = getSiteUrl();
 const jsonld = [
@@ -54,6 +56,11 @@ const jsonld = [
       <Koreksi subjek={`Koreksi ${t.singkat}`} />
     </div>
     <aside class="space-y-6">
+      {artikel.length > 0 && (
+        <Bagian id="artikel" judul="Baca juga">
+          <ul class="space-y-2">{artikel.map((x) => <li><a class="tautan" href={`/artikel/${x.slug}/`}>{x.judul}</a></li>)}</ul>
+        </Bagian>
+      )}
       <Bagian id="peraturan" judul="Peraturan" polos>
         <ul class="divide-y divide-garis px-5 sm:px-6">{terkait.map((p) => <PeraturanItem p={p} />)}</ul>
       </Bagian>

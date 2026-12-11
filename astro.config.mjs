@@ -11,8 +11,15 @@ const diambil = new Map(
     .filter((k) => k.sumber?.diambil)
     .map((k) => [k.kode, k.sumber.diambil]),
 );
+// lastmod artikel: tanggal `diperbarui` di data/artikel.json.
+const artikel = new Map(
+  JSON.parse(readFileSync(new URL('./data/artikel.json', import.meta.url), 'utf8')).artikel.map((a) => [a.slug, a.diperbarui]),
+);
 const lastmod = (url) => {
-  const m = /\/(?:kbli|panduan)\/(\d{2,5})(?:-[^/]*)?\/$/.exec(new URL(url).pathname);
+  const path = new URL(url).pathname;
+  const a = /^\/artikel\/([^/]+)\/$/.exec(path);
+  if (a) return artikel.get(a[1]);
+  const m = /\/(?:kbli|panduan)\/(\d{2,5})(?:-[^/]*)?\/$/.exec(path);
   return m && diambil.get(m[1]);
 };
 

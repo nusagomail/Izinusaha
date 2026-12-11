@@ -1,0 +1,58 @@
+---
+// Gambar ringkas di dalam artikel: langkah berurutan ('alur') atau cabang menurut keadaan ('pilihan').
+// Teksnya teks HTML biasa (bisa dibaca mesin pencari dan pembaca layar), bukan gambar berisi tulisan.
+import Rujukan from '../Rujukan.astro';
+import type { Bagan } from '../../lib/artikel';
+interface Props { b: Bagan }
+const { b } = Astro.props;
+const n = b.pilihan?.length ?? 0;
+---
+<figure class="my-8 overflow-hidden rounded-2xl bg-utama-muda/50 ring-1 ring-utama/15" data-tanpa-istilah>
+  <div class="px-4 py-5 sm:px-6 sm:py-6">
+    {b.bentuk === 'alur' && b.langkah && (
+      <ol class="grid gap-2 sm:grid-cols-4 sm:gap-3">
+        {b.langkah.map((x, i) => (
+          <li class="relative flex gap-3 rounded-xl bg-putih p-3.5 ring-1 ring-garis sm:flex-col sm:gap-2">
+            <span class="grid size-8 shrink-0 place-items-center rounded-full bg-utama text-sm font-bold text-white" aria-hidden="true">{i + 1}</span>
+            <div>
+              <p class="font-bold leading-snug">{x.judul}</p>
+              <p class="mt-1 text-sm leading-6 text-tinta-2">{x.teks}</p>
+            </div>
+            {i < b.langkah!.length - 1 && (
+              <svg class="absolute -bottom-3.5 left-7 z-10 size-5 text-utama sm:top-1/2 sm:-right-3.5 sm:bottom-auto sm:left-auto sm:-translate-y-1/2 sm:-rotate-90" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="9" class="fill-putih stroke-utama/30" />
+                <path d="M6 8.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            )}
+          </li>
+        ))}
+      </ol>
+    )}
+    {b.bentuk === 'pilihan' && b.pilihan && (
+      <>
+        {b.tanya && (
+          <div class="mx-auto mb-3 max-w-md rounded-xl bg-utama px-4 py-3 text-center text-[0.95rem] font-semibold leading-6 text-white">
+            {b.tanya}
+          </div>
+        )}
+        {b.tanya && (
+          <svg class="mx-auto mb-2 hidden h-5 w-full text-utama/50 sm:block" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M50 0V4M12 4H88M12 4V10M88 4V10" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke" />
+          </svg>
+        )}
+        <ul class:list={['grid gap-2 sm:gap-3', n === 2 && 'sm:grid-cols-2', n === 3 && 'sm:grid-cols-3', n >= 4 && 'sm:grid-cols-2']}>
+          {b.pilihan.map((x) => (
+            <li class="rounded-xl bg-putih p-3.5 ring-1 ring-garis">
+              <p class="text-xs font-semibold tracking-wide text-utama-gelap uppercase">{x.label}</p>
+              <p class="mt-1 font-bold leading-snug">{x.judul}</p>
+              <p class="mt-1 text-sm leading-6 text-tinta-2">{x.teks}</p>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+  </div>
+  <figcaption class="border-t border-utama/15 bg-putih/60 px-4 py-2.5 text-sm leading-6 text-tinta-2 sm:px-6">
+    <span class="font-semibold text-tinta">Gambar:</span> {b.judul} <Rujukan dasar={b.dasar} />
+  </figcaption>
+</figure>

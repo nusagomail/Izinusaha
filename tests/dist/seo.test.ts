@@ -32,6 +32,21 @@ describe.skipIf(!existsSync(DIST))('hasil build', () => {
     for (const m of h.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)) expect(() => JSON.parse(m[1])).not.toThrow();
   });
 
+  it('artikel: og:type article, gambar share sendiri yang ada di dist, JSON-LD Article', () => {
+    const dir = join(DIST, 'artikel');
+    const slug = readdirSync(dir).filter((f) => statSync(join(dir, f)).isDirectory());
+    expect(slug.length).toBeGreaterThan(0);
+    for (const s of slug) {
+      const h = halaman(`artikel/${s}`);
+      expect(h, s).toContain('<meta property="og:type" content="article"');
+      const img = /<meta property="og:image" content="([^"]+)"/.exec(h)?.[1] ?? '';
+      expect(img, s).toContain(`/og/artikel/${s}.png`);
+      expect(existsSync(join(DIST, new URL(img).pathname)), img).toBe(true);
+      expect(h, s).toContain('"@type":"Article"');
+      expect(h, s).toContain('<figure');
+    }
+  });
+
   it('halaman KBLI dan panduan punya JSON-LD breadcrumb', () => {
     for (const p of ['kbli/56101', 'panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap', 'alur-perizinan/kkpr'])
       expect(halaman(p)).toContain('"BreadcrumbList"');

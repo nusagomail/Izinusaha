@@ -87,6 +87,13 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
   sama dengan butir berpasal di `persyaratan-dasar.json`, `panduan.json`, atau `istilah.json`: bila datanya berubah, tes
   `tests/unit/artikel.test.ts` gagal sampai artikel disesuaikan. `pengantar` tanpa angka. Ubah `diperbarui` bila isi
   diubah. Jangan menulis langkah teknis OSS atau contoh yang tidak ada di pasal.
+- Artikel harus SEO friendly dan bergambar (pemilik, 2026-12-11). Setiap artikel punya: `deskripsi` maksimal 160 karakter,
+  `kataKunci` (meta `article:tag` dan JSON-LD `keywords`), `ilustrasi` (adegan SVG di kepala artikel dan di daftar),
+  minimal satu blok `bagan` (gambar ringkas berupa langkah `alur` atau cabang `pilihan`, teks HTML dengan `figcaption` dan
+  pasal, bukan gambar berisi tulisan), daftar isi, perkiraan waktu baca, og:type `article`, JSON-LD Article dengan gambar,
+  dan gambar share sendiri `public/og/artikel/<slug>.png` (buat ulang dengan `node scripts/buat_og_artikel.cjs` setelah
+  `npm run build` bila judul atau ilustrasi berubah, lalu simpan di repo). `topik` menautkan artikel dari halaman
+  `/alur-perizinan/<slug>/` ("Baca juga"); sitemap memakai `diperbarui` sebagai lastmod.
 - Halaman: `/alur-perizinan/<slug>/` (`src/pages/alur-perizinan/[topik].astro`) dan `/badan-usaha/`.
 
 ## Situs
@@ -116,7 +123,7 @@ CSP dihasilkan `integrations/headers.ts`: tanpa atribut `style` inline dan tanpa
 | Membaca data untuk halaman | `src/lib/data.ts`; penyaring HTML OSS `src/lib/sanitasi.ts` |
 | Warna dan gaya | `src/styles/global.css` (token `--color-*`; warna `risiko-*` hanya untuk data risiko) |
 | Kamus istilah `/istilah/` dan kotak penjelasan saat istilah diketuk | `data/istilah.json`, `src/lib/istilah.ts`, `src/scripts/istilah.ts`, `src/pages/istilah.astro` |
-| Artikel `/artikel/` | `data/artikel.json`, `src/lib/artikel.ts`, `src/pages/artikel/`, `src/components/Rujukan.astro` |
+| Artikel `/artikel/` | `data/artikel.json`, `src/lib/artikel.ts`, `src/pages/artikel/`, `src/components/Rujukan.astro`, `src/components/artikel/Bagan.astro`, gambar share `scripts/buat_og_artikel.cjs` |
 | Ilustrasi halaman dan ikon kategori/tahap | `src/components/ilustrasi/` (`Ilustrasi.astro` adegan SVG per halaman, `Ikon.astro` kategori A–V dan tahap panduan, `Pin.astro`) |
 
 Tata letak dan SEO:
