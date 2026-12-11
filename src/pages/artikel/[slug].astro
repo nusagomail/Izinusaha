@@ -2,7 +2,7 @@
 // Satu artikel penjelasan (data/artikel.json). Setiap butir menyebut pasalnya; butir dan istilah diambil dari data situs.
 import Base from '../../layouts/Base.astro';
 import Bagian from '../../components/Bagian.astro';
-import Pasal from '../../components/Pasal.astro';
+import Rujukan from '../../components/Rujukan.astro';
 import Koreksi from '../../components/Koreksi.astro';
 import PeraturanItem from '../../components/PeraturanItem.astro';
 import { semuaArtikel, tanggal, type Artikel } from '../../lib/artikel';
@@ -32,45 +32,41 @@ const jsonld = [
       <p class="mt-4 text-sm text-tinta-3">
         Terbit <time datetime={a.terbit}>{tanggal(a.terbit)}</time>{a.diperbarui !== a.terbit && <> · diperbarui <time datetime={a.diperbarui}>{tanggal(a.diperbarui)}</time></>}
       </p>
-      <nav aria-label="Isi artikel" class="mt-6 flex flex-wrap gap-2">
-        {a.bagian.map((b) => <a href={`#${b.id}`} class="rounded-full bg-kertas px-3.5 py-1.5 text-sm ring-1 ring-garis hover:ring-utama">{b.judul}</a>)}
-      </nav>
     </div></div>
   </div>
   <div class="wadah grid gap-10 py-10 sm:py-14 lg:grid-cols-[1.3fr_0.7fr]">
-    <article class="space-y-6">
+    <article class="min-w-0">
+      <div class="rounded-2xl bg-putih px-5 py-8 text-[1.0625rem] leading-8 text-tinta ring-1 ring-garis sm:px-10 sm:py-10">
       {a.bagian.map((b) => (
-        <Bagian id={b.id} judul={b.judul}>
-          <div class="space-y-4">
-            {b.blok.map((x) => x.jenis === 'teks' ? (
-              <ul class="divide-y divide-garis">
-                {x.butir.map((y) => (
-                  <li class="py-3 first:pt-0 last:pb-0">
-                    <p>{y.teks}</p>
-                    <p class="mt-1 text-sm text-tinta-3">{y.dasar.map((d, i) => <>{i > 0 && '; '}<Pasal peraturan={d.peraturan} pasal={d.pasal} /></>)}</p>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <dl class="space-y-3 rounded-xl bg-utama-muda/40 p-4 ring-1 ring-utama/15" data-tanpa-istilah>
-                {x.istilah.map((i) => (
-                  <div>
-                    <dt class="font-semibold"><a class="tautan" href={`/istilah/#${i.id}`}>{i.istilah}</a>{i.kepanjangan && <span class="font-normal text-tinta-2"> · {i.kepanjangan}</span>}</dt>
-                    <dd class="mt-0.5 text-[0.95rem] text-tinta-2">{i.teks} <span class="text-sm text-tinta-3">({i.dasar.map((d, j) => <>{j > 0 && '; '}<Pasal peraturan={d.peraturan} pasal={d.pasal} /></>)})</span></dd>
-                  </div>
-                ))}
-              </dl>
-            ))}
-          </div>
-        </Bagian>
+        <section id={b.id} aria-labelledby={`h-${b.id}`} class="mt-10 max-w-[68ch] scroll-mt-32 first:mt-0 lg:scroll-mt-24">
+          <h2 id={`h-${b.id}`} class="mb-3 text-xl font-bold leading-snug tracking-tight sm:text-2xl">{b.judul}</h2>
+          {b.blok.map((x) => x.jenis === 'paragraf' ? (
+            <>
+              <p class="my-4">{x.teks}{!x.poin && <> <Rujukan dasar={x.dasar} /></>}</p>
+              {x.poin && (
+                <>
+                  <ul class="my-4 list-disc space-y-1.5 pl-6 marker:text-utama">{x.poin.map((y) => <li>{y}</li>)}</ul>
+                  <p class="-mt-2 mb-4"><Rujukan dasar={x.dasar} /></p>
+                </>
+              )}
+            </>
+          ) : (
+            <ul class="my-4 list-disc space-y-3 pl-6 marker:text-utama">
+              {x.butir.map((y) => <li>{y.teks} <Rujukan dasar={y.dasar} /></li>)}
+            </ul>
+          ))}
+        </section>
       ))}
+      </div>
+      <div class="mt-8 space-y-6">
       {a.tautan.length > 0 && (
         <ul class="flex flex-wrap gap-x-6 gap-y-2 font-medium">
           {a.tautan.map((t) => <li><a class="tautan" href={t.href}>{t.label} →</a></li>)}
         </ul>
       )}
-      <p class="text-sm text-tinta-3">Artikel ini disusun dari teks peraturannya dan menyebut pasalnya di setiap butir. Yang berlaku adalah teks peraturan; baca dan unduh di sumber resminya. Hari dalam PP 28/2025 berarti hari kerja (Pasal 1 angka 26).</p>
+      <p class="text-sm text-tinta-3">Artikel ini disusun dari teks peraturannya; pasal yang menjadi dasar setiap paragraf disebut dalam kurung. Yang berlaku adalah teks peraturan; baca dan unduh di sumber resminya. Hari dalam PP 28/2025 berarti hari kerja (Pasal 1 angka 26).</p>
       <Koreksi subjek={`Koreksi artikel: ${a.judul}`} />
+      </div>
     </article>
     <aside class="space-y-6">
       <Bagian id="peraturan" judul="Peraturan" polos>

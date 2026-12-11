@@ -1,14 +1,11 @@
-// Artikel /artikel/<slug>/ (data/artikel.json). Blok 'butir' dan 'istilah' diambil dari data persyaratan dasar dan kamus
-// istilah saat build, jadi artikel ikut berubah bila data itu diperbarui. Berhenti bila rujukan tidak ditemukan.
+// Artikel /artikel/<slug>/ (data/artikel.json): bacaan mengalir dengan rujukan pasal di akhir setiap paragraf.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { persyaratanDasar, type Dasar } from './dasar';
-import { daftarIstilah, type Istilah } from './istilah';
+import type { Dasar } from './dasar';
 
-type BlokData =
-  | { jenis: 'teks'; teks: string; dasar: Dasar[] }
-  | { jenis: 'istilah'; id: string[] }
-  | { jenis: 'butir'; topik: string; bagian: string };
+export type Blok =
+  | { jenis: 'paragraf'; teks: string; dasar: Dasar[]; poin?: string[] }
+  | { jenis: 'daftar'; butir: { teks: string; dasar: Dasar[] }[] };
 
 export interface ArtikelData {
   slug: string;
@@ -17,13 +14,9 @@ export interface ArtikelData {
   terbit: string;
   diperbarui: string;
   pengantar: string;
-  bagian: { judul: string; blok: BlokData[] }[];
+  bagian: { judul: string; blok: Blok[] }[];
   tautan: { href: string; label: string }[];
 }
-
-export type Blok =
-  | { jenis: 'teks'; butir: { teks: string; dasar: Dasar[] }[] }
-  | { jenis: 'istilah'; istilah: Istilah[] };
 
 export interface Artikel extends Omit<ArtikelData, 'bagian'> {
   bagian: { judul: string; id: string; blok: Blok[] }[];
@@ -36,34 +29,12 @@ export const dataArtikel = () =>
 
 const potong = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+/** Semua rujukan (peraturan + pasal) di satu blok. */
+export const dasarBlok = (b: Blok): Dasar[] => (b.jenis === 'paragraf' ? b.dasar : b.butir.flatMap((x) => x.dasar));
+
 function olah(a: ArtikelData): Artikel {
-  const d = persyaratanDasar();
-  const peraturan = new Set<string>();
-  const bagian = a.bagian.map((b) => ({
-    judul: b.judul,
-    id: potong(b.judul),
-    blok: b.blok.map((x): Blok => {
-      if (x.jenis === 'teks') {
-        x.dasar.forEach((y) => peraturan.add(y.peraturan));
-        return { jenis: 'teks', butir: [{ teks: x.teks, dasar: x.dasar }] };
-      }
-      if (x.jenis === 'istilah') {
-        const istilah = x.id.map((id) => {
-          const i = daftarIstilah.find((y) => y.id === id);
-          if (!i) throw new Error(`Artikel ${a.slug}: istilah ${id} tidak ada di data/istilah.json`);
-          i.dasar.forEach((y) => peraturan.add(y.peraturan));
-          return i;
-        });
-        return { jenis: 'istilah', istilah };
-      }
-      const t = d.topik.find((y) => y.slug === x.topik);
-      const bg = t?.bagian.find((y) => y.judul === x.bagian);
-      if (!bg) throw new Error(`Artikel ${a.slug}: bagian "${x.bagian}" di topik ${x.topik} tidak ada di data/persyaratan-dasar.json`);
-      peraturan.add(d.peraturan);
-      return { jenis: 'teks', butir: bg.butir.map((y) => ({ teks: y.teks, dasar: [{ peraturan: d.peraturan, pasal: y.pasal }] })) };
-    }),
-  }));
-  return { ...a, bagian, peraturan: [...peraturan] };
+  const peraturan = new Set(a.bagian.flatMap((b) => b.blok.flatMap(dasarBlok)).map((d) => d.peraturan));
+  return { ...a, bagian: a.bagian.map((b) => ({ ...b, id: potong(b.judul) })), peraturan: [...peraturan] };
 }
 
 /** Semua artikel, terbaru lebih dulu. */
