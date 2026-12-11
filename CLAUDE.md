@@ -1,4 +1,4 @@
-# izinusaha: aturan kerja untuk Claude Code
+# urusizin: aturan kerja untuk Claude Code
 
 Situs gratis yang **menyederhanakan** informasi perizinan berusaha per KBLI 2025 agar mudah dipahami pelaku usaha.
 Situs ini tidak menggantikan sumber resmi: setiap informasi selalu ditautkan ke sumbernya (OSS, JDIH, dan lainnya).
@@ -6,6 +6,9 @@ Dokumen peraturan (PDF) tidak di-hosting di situs; pengguna diarahkan ke sumber 
 
 ## Keputusan pemilik
 
+- Nama situs **urusizin** (rebranding dari izinusaha, permintaan pemilik 2026-12-11), domain tujuan `urusizin.id`. Nama
+  internal tetap: repo, Worker `izinusaha`, D1 `izinusaha-tanya`, kunci `sessionStorage` `izinusaha-obrolan` (mengganti
+  Worker memutus Workers Builds; D1 tidak bisa diganti nama). Bila logo atau nama berubah, buat ulang ikon dan gambar share.
 - Gratis dulu, tanpa akun dan pembayaran. Struktur data disiapkan agar bisa dikembangkan nanti.
 - Tanpa token AI berbayar. AI hanya Cloudflare Workers AI dalam kuota gratis harian (paket Workers Free), dan hanya
   untuk bubble chat; kalau kuota habis atau AI gagal, asisten kembali ke jawaban tanpa AI. Jawaban AI hanya dari data
@@ -274,7 +277,7 @@ Kerjakan dari sini bila sesi baru. Hapus butir dari daftar ini setelah selesai, 
 
 Perlu pemilik (tidak bisa dikerjakan Claude sendiri):
 
-1. **Domain sendiri** (mis. izinusaha.id): hubungkan ke Worker `izinusaha`, ganti `SITE_URL` di pengaturan build, lalu
+1. **Domain sendiri** `urusizin.id`: daftarkan/pindahkan ke Cloudflare, hubungkan sebagai Custom Domain ke Worker `izinusaha`, ganti `SITE_URL` di pengaturan build, lalu
    daftarkan di Google Search Console. Selama masih `*.workers.dev`, situs tidak diindeks (lihat "Deploy").
 2. **Catatan pertanyaan pengguna** dibaca berkala (D1 `izinusaha-tanya`, lihat "Asisten AI"). Pemilik cukup meminta
    "cek pertanyaan pengguna": kelompokkan pertanyaan yang tidak menemukan KBLI atau jawabannya ditolak, perbaiki, dan

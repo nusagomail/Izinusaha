@@ -3,7 +3,7 @@ const abs = (site: URL, p: string): string => new URL(p, site).href;
 const orgId = (site: URL): string => abs(site, '/#organization');
 
 export const DESKRIPSI_SITUS =
-  'izinusaha menyederhanakan informasi perizinan berusaha per KBLI 2025: tingkat risiko, persyaratan, kewajiban, ' +
+  'urusizin menyederhanakan informasi perizinan berusaha per KBLI 2025: tingkat risiko, persyaratan, kewajiban, ' +
   'dan dasar hukumnya, disusun dari OSS dan JDIH dengan tautan ke sumber resminya. Bukan situs pemerintah.';
 
 export function orgJsonLd(site: URL): object {
@@ -11,7 +11,7 @@ export function orgJsonLd(site: URL): object {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': orgId(site),
-    name: 'izinusaha',
+    name: 'urusizin',
     url: abs(site, '/'),
     logo: abs(site, '/icon-512.png'),
     description: DESKRIPSI_SITUS,
@@ -22,7 +22,7 @@ export function websiteJsonLd(site: URL): object {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'izinusaha',
+    name: 'urusizin',
     url: abs(site, '/'),
     inLanguage: 'id',
     description: DESKRIPSI_SITUS,

@@ -1,4 +1,4 @@
-# izinusaha
+# urusizin
 
 Situs gratis yang meringkas informasi perizinan berusaha per KBLI 2025 agar mudah dipahami pelaku usaha.
 Setiap informasi ditautkan ke sumber resminya (OSS, JDIH); dokumen peraturan tidak di-hosting di sini.

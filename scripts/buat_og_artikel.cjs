@@ -31,7 +31,7 @@ body{margin:0;width:1200px;height:630px;background:#f5f7f9;font-family:'Plus Jak
 .k{display:inline-block;margin-top:44px;padding:6px 16px;border-radius:999px;background:#e3f2f1;color:#0a5f5e;font-weight:700;font-size:22px}
 h1{margin:18px 0 0;font-size:${a.judul.length > 48 ? 54 : 62}px;line-height:1.08;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
 p{margin:22px 0 0;font-size:24px;line-height:1.4;color:#475569}</style></head>
-<body><div class="w"><div><div class="l">${tanda}izinusaha</div>
+<body><div class="w"><div><div class="l">${tanda}urusizin</div>
 <span class="k">Artikel</span><h1>${esc(a.judul)}</h1>
 <p>Penjelasan singkat dengan pasal peraturannya</p></div>
 <div>${ilustrasi}</div></div></body></html>`;

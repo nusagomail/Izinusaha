@@ -33,7 +33,7 @@ body{margin:0;width:1200px;height:630px;background:#f5f7f9;font-family:'Plus Jak
 .l{display:flex;align-items:center;gap:16px;font-weight:800;font-size:40px;letter-spacing:-.02em}
 h1{margin:64px 0 0;font-size:62px;line-height:1.06;font-weight:800;letter-spacing:-.03em}
 p{margin:22px 0 0;font-size:27px;line-height:1.4;color:#475569}</style></head>
-<body><div class="w"><div><div class="l">${logo}izinusaha</div>
+<body><div class="w"><div><div class="l">${logo}urusizin</div>
 <h1>Syarat izin usaha per KBLI 2025, mudah dipahami</h1>
 <p>Persyaratan, kewajiban, dan dasar hukum dari OSS dan JDIH, lengkap dengan sumber resminya.</p></div>
 <div>${ilustrasi}</div></div></body></html>`;
