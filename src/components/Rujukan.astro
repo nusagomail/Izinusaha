@@ -1,0 +1,8 @@
+---
+// Rujukan pasal kecil di akhir paragraf artikel: "(PP 28/2025 Pasal 17)".
+import Pasal from './Pasal.astro';
+import type { Dasar } from '../lib/dasar';
+interface Props { dasar: Dasar[] }
+const { dasar } = Astro.props;
+---
+<span class="text-sm whitespace-normal text-tinta-3">({dasar.map((d, i) => <>{i > 0 && '; '}<Pasal peraturan={d.peraturan} pasal={d.pasal} /></>)})</span>
