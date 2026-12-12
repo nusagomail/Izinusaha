@@ -1,4 +1,5 @@
 ---
+import { batasJudulMaks, potongKata } from '../../lib/seo-teks';
 import Ikon from '../../components/ilustrasi/Ikon.astro';
 import Ilustrasi from '../../components/ilustrasi/Ilustrasi.astro';
 // Panduan bertahap per KBLI: apa yang perlu disiapkan dan dipenuhi, beserta dasar hukumnya.
@@ -37,7 +38,7 @@ const istilah = istilahSehari(k.kode);
 const besar = (s: string) => s.replace(/(^|\s)(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase());
 const namaUsaha = istilah.length ? daftarKata(istilah.slice(0, 3).map(besar)) : k.judul;
 // Judul dijaga pendek (mesin pencari memotong judul panjang); ": Syarat Lengkap" hanya bila muat.
-const judulInti = `Izin Usaha ${namaUsaha} (KBLI ${k.kode})`;
+const judulInti = `Izin Usaha ${potongKata(namaUsaha, batasJudulMaks - `Izin Usaha  (KBLI ${k.kode})`.length)} (KBLI ${k.kode})`;
 const judulHalaman = judulInti.length <= 50 ? `${judulInti}: Syarat Lengkap` : judulInti;
 const deskripsi = `Syarat izin usaha ${istilah.length ? daftarKata(istilah.slice(0, 3)) : k.judul} (KBLI ${k.kode}): bentuk usaha, NIB, KKPR, persetujuan lingkungan, PBG/SLF, persyaratan per skala usaha, dan dasar hukumnya.`;
 

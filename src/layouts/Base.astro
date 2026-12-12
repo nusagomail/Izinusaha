@@ -1,4 +1,5 @@
 ---
+import { judulSitus, potongDeskripsi } from '../lib/seo-teks';
 import { skripTemaAwal } from '../scripts/tema-awal';
 import '../styles/global.css';
 import fontUrl from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url';
@@ -21,7 +22,8 @@ interface Props {
 const { title, description, noindex, jsonld = [], gambar: gb, jenis = 'website' } = Astro.props;
 const site = getSiteUrl();
 const canonical = new URL(Astro.url.pathname, site).href;
-const judul = Astro.url.pathname === '/' ? title : `${title} | urusizin`;
+const judul = judulSitus(title, Astro.url.pathname === '/');
+const deskripsi = potongDeskripsi(description);
 const gambar = new URL(gb?.src ?? '/og-default.png', site).href;
 const altGambar = gb?.alt ?? 'urusizin: syarat izin usaha per KBLI 2025, mudah dipahami';
 // `<` di-escape agar teks data tidak bisa menutup tag script.
@@ -36,12 +38,12 @@ const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7f9" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e151d" />
     <title>{judul}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={deskripsi} />
     <link rel="canonical" href={canonical} />
     {(noindex || !isIndexable(site)) && <meta name="robots" content="noindex" />}
     <meta property="og:type" content={jenis} />
     <meta property="og:title" content={judul} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={deskripsi} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="id_ID" />
     <meta property="og:site_name" content="urusizin" />
@@ -52,7 +54,7 @@ const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
     <meta name="twitter:image:alt" content={altGambar} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={judul} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={deskripsi} />
     <meta name="twitter:image" content={gambar} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

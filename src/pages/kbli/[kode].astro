@@ -1,4 +1,5 @@
 ---
+import { batasJudulMaks, potongKata } from '../../lib/seo-teks';
 import Base from '../../layouts/Base.astro';
 import { urlPanduan } from '../../lib/panduan';
 import Remah from '../../components/Remah.astro';
@@ -56,7 +57,8 @@ const daftarSkala = (s: string[]) => {
 const tanggal = (iso: string | null) =>
   iso ? new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : null;
 
-const judulHalaman = `KBLI ${k.kode} ${k.judul}`;
+// Judul KBLI resmi bisa sangat panjang; dipotong di batas kata agar judul halaman maksimal 75 karakter.
+const judulHalaman = `KBLI ${k.kode} ${potongKata(k.judul, batasJudulMaks - `KBLI ${k.kode} `.length)}`;
 const deskripsi = adaData
   ? `KBLI ${k.kode} ${k.judul}: tingkat risiko, perizinan, persyaratan, dan kewajiban per skala usaha, diringkas dari OSS.`
   : `KBLI ${k.kode} ${k.judul}: uraian dan cakupan kegiatan usaha dalam KBLI 2025.`;
