@@ -15,7 +15,7 @@ function semuaHtml(dir = DIST, out: string[] = []): string[] {
   return out;
 }
 
-const CONTOH = ['', 'kbli', 'kbli/56101', 'kbli/56', 'panduan', 'panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap',
+const CONTOH = ['', 'kbli', 'kbli/56101', 'kbli/56', 'kbli/47779', 'alur-perizinan/kawasan-hutan', 'istilah', 'panduan', 'panduan/56101-aktivitas-penyediaan-makanan-di-bangunan-tetap',
   'alur-perizinan', 'alur-perizinan/kkpr', 'badan-usaha', 'peraturan', 'tentang', 'kontak', 'tanya'];
 
 describe.skipIf(!existsSync(DIST))('hasil build', () => {
@@ -27,9 +27,25 @@ describe.skipIf(!existsSync(DIST))('hasil build', () => {
     expect(judul.length, judul).toBeLessThanOrEqual(75);
     const desk = /<meta name="description" content="([^"]+)"/.exec(h)?.[1] ?? '';
     expect(desk.length).toBeGreaterThan(50);
+    expect(desk.length, desk).toBeLessThanOrEqual(160);
+    if (judul.includes(' | ')) expect(judul.length, judul).toBeLessThanOrEqual(65);
     expect(h).toMatch(/<link rel="canonical" href="[^"]+\/"/);
     expect(h).toContain('property="og:image"');
     for (const m of h.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)) expect(() => JSON.parse(m[1])).not.toThrow();
+  });
+
+  it('semua halaman: judul maksimal 75 karakter (65 bila berakhiran " | urusizin") dan deskripsi maksimal 160', () => {
+    const decode = (t: string) =>
+      t.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+    const salah: string[] = [];
+    for (const p of semuaHtml()) {
+      const h = readFileSync(p, 'utf8');
+      const judul = decode(/<title>([^<]+)<\/title>/.exec(h)?.[1] ?? '');
+      const desk = decode(/<meta name="description" content="([^"]+)"/.exec(h)?.[1] ?? '');
+      if (judul.length > (judul.endsWith(' | urusizin') ? 65 : 75)) salah.push(`${p}: ${judul}`);
+      if (desk.length > 160) salah.push(`${p}: deskripsi ${desk.length}`);
+    }
+    expect(salah.slice(0, 10), `${salah.length} halaman`).toEqual([]);
   });
 
   it('kontak lewat WhatsApp: tanpa mailto atau alamat email di halaman contoh', () => {

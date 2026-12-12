@@ -137,7 +137,8 @@ Tata letak dan SEO:
   halaman. Halaman `/tanya/` tetap ada dan ditautkan dari beranda dan footer.
 - Halaman KBLI mendahulukan isi KBLI itu (risiko, cakupan, persyaratan dan kewajiban, penanaman modal, PB UMKU); alur
   umum dan dasar hukum di bawahnya. Setiap bagian halaman memakai kartu `Bagian` agar batasnya jelas.
-- Setiap halaman: satu `h1`, judul maksimal 75 karakter, deskripsi, canonical, og:image (`public/og-default.png`).
+- Setiap halaman: satu `h1`, judul maksimal 75 karakter (akhiran ` | urusizin` hanya bila total maksimal 65 karakter;
+  deskripsi dipotong di 160 karakter; `src/lib/seo-teks.ts`), deskripsi, canonical, og:image (`public/og-default.png`).
   Halaman KBLI, panduan, alur, dan badan usaha mengirim JSON-LD BreadcrumbList; beranda WebSite dan Organization.
 - Masukan dan tinjauan ahli lewat WhatsApp (keputusan pemilik, 2026-12-11; sebelumnya email), tanpa formulir: tautan
   `wa.me` dengan pesan awal (topik dan alamat halaman). Nomornya sama dengan Multitangki dan Coverbanserep. Situs tidak
@@ -290,39 +291,37 @@ Kerjakan dari sini bila sesi baru. Hapus butir dari daftar ini setelah selesai, 
 
 Perlu pemilik (tidak bisa dikerjakan Claude sendiri):
 
-1. **Search Console**: daftarkan `urusizin.id` dan sitemap `https://urusizin.id/sitemap-index.xml` di Google Search
-   Console dan Bing Webmaster Tools (domain sudah tersambung sebagai Custom Domain, 2026-12-11).
-2. **Catatan pertanyaan pengguna** dibaca berkala (D1 `izinusaha-tanya`, lihat "Asisten AI"). Pemilik cukup meminta
+1. **Catatan pertanyaan pengguna** dibaca berkala (D1 `izinusaha-tanya`, lihat "Asisten AI"). Pemilik cukup meminta
    "cek pertanyaan pengguna": kelompokkan pertanyaan yang tidak menemukan KBLI atau jawabannya ditolak, perbaiki, dan
    jadikan kasus tes.
 
 Kekurangan data:
 
-3. **Permen sektor** baru untuk perdagangan, ESDM, dan KKP. Pertanian, perindustrian, PU, pariwisata, LHK, dan lainnya
+2. **Permen sektor** baru untuk perdagangan, ESDM, dan KKP. Pertanian, perindustrian, PU, pariwisata, LHK, dan lainnya
    belum karena JDIH-nya tidak bisa diakses otomatis (lihat "Peraturan"). Pemilik bisa mengunduh dan mengirim tautan
    atau teksnya; jangan menambah Permen tanpa verifikasi di sumbernya.
-4. **UU sektor** belum ada untuk Kepolisian, BIG, koperasi, dan sebagian KBLI sektor BKPM (alasannya di "Peraturan").
-5. **Aturan turunan persyaratan dasar** belum dirinci: PP 22/2021 (persetujuan lingkungan) dan PP 16/2021 (PBG/SLF).
+3. **UU sektor** belum ada untuk Kepolisian, BIG, koperasi, dan sebagian KBLI sektor BKPM (alasannya di "Peraturan").
+4. **Aturan turunan persyaratan dasar** belum dirinci: PP 22/2021 (persetujuan lingkungan) dan PP 16/2021 (PBG/SLF).
    Isi sekarang hanya dari PP 28/2025. Tulis dari teks resmi, setiap butir dengan pasal.
-6. **Peraturan BPS 6/2026** (perubahan uraian KBLI 2025) belum masuk: berkasnya kosong di JDIH BPS.
-7. **63 teks OSS** di `data/teks/` tetap berstatus `asli` karena terpotong, judul bagian, atau templat kosong di OSS.
+5. **Peraturan BPS 6/2026** (perubahan uraian KBLI 2025) belum masuk: berkasnya kosong di JDIH BPS.
+6. **63 teks OSS** di `data/teks/` tetap berstatus `asli` karena terpotong, judul bagian, atau templat kosong di OSS.
 
 Asisten:
 
-8. **Pertanyaan yang belum tercatat** di D1: yang diketik di `/tanya/` dan yang dijawab tanpa AI saat AI gagal atau kuota
+7. **Pertanyaan yang belum tercatat** di D1: yang diketik di `/tanya/` dan yang dijawab tanpa AI saat AI gagal atau kuota
    habis (keduanya dijawab di peramban tanpa lewat worker). Bila ditambah, aturan privasinya sama dan halaman Tentang
    tetap sesuai.
-9. **Sinonim pencarian** (`data/sinonim.json`) ditambah dari pertanyaan pengguna yang sungguhan, mengikuti aturan
-    "Sinonim pencarian".
+8. **Sinonim pencarian** (`data/sinonim.json`) ditambah dari pertanyaan pengguna yang sungguhan, mengikuti aturan
+   "Sinonim pencarian".
 
 Teknis:
 
-10. **Halaman berat**: KBLI 61101 dan beberapa KBLI pertambangan sekitar 1,2 MB, `/padanan-kbli-2020/` sekitar 1,1 MB
+9. **Halaman berat**: KBLI 61101 dan beberapa KBLI pertambangan sekitar 1,2 MB, `/padanan-kbli-2020/` sekitar 1,1 MB
     (sebelum kompresi). Ringankan, mis. teks asli OSS dimuat saat dibuka atau daftar padanan dipecah per awalan kode.
-11. **Statistik pengunjung**: Cloudflare Web Analytics (gratis, tanpa cookie). `integrations/headers.ts` sudah punya opsi `analytics` untuk CSP; aktifkan di
+10. **Statistik pengunjung**: Cloudflare Web Analytics (gratis, tanpa cookie). `integrations/headers.ts` sudah punya opsi `analytics` untuk CSP; aktifkan di
     dasbor Cloudflare dan pasang skripnya.
-12. **`npm audit`**: 4 kerentanan tingkat sedang di dependensi, periksa dan perbarui bila aman.
-13. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Ditunda pemilik (2026-12-11). Bila dibuat, ikuti
+11. **`npm audit`**: 4 kerentanan tingkat sedang di dependensi, periksa dan perbarui bila aman.
+12. **Versi bahasa Inggris** belum ada (situs hanya bahasa Indonesia). Ditunda pemilik (2026-12-11). Bila dibuat, ikuti
     pola dwibahasa repo Samatva; asisten Tanya izin tetap berbahasa Indonesia (keputusan pemilik).
 
 ## Deploy dan infrastruktur
