@@ -69,7 +69,14 @@ pratinjau terpisah). Setelah diubah, jalankan ulang build terakhir (Retry deploy
 - Log Worker (`observability`): Dasbor > Workers > izinusaha > Logs; hanya mencatat kode KBLI, hasil pemeriksaan, dan Neurons. Kuota Workers AI: Dasbor > AI > Workers AI. Catatan pertanyaan: D1 `izinusaha-tanya` > Console.
 - Mesin pencari: Google Search Console, properti `urusizin.id` (terverifikasi lewat DNS Cloudflare, sitemap
   `https://urusizin.id/sitemap-index.xml` dikirim 12 Desember 2026).
-  Bing Webmaster Tools bisa mengimpor properti dari Search Console.
+  Bing Webmaster Tools bisa mengimpor properti dari Search Console; laporan AI Performance di sana menunjukkan sitasi
+  di Copilot dan Bing.
+- IndexNow: setelah push ke `main`, workflow GitHub Actions `IndexNow` (`.github/workflows/indexnow.yml`) menunggu deploy
+  lalu mengirim halaman yang berubah ke Bing dan mesin IndexNow lain (`scripts/indexnow.mjs`, kunci di
+  `public/<kunci>.txt`, bukan rahasia). Kirim semua halaman: tab Actions > IndexNow > Run workflow > "Kirim semua
+  halaman". Google tidak memakai IndexNow.
+- Bot AI: di dasbor Cloudflare (Security > Bots / AI Crawl Control), pemblokiran bot AI, Bot Fight Mode, dan managed
+  robots.txt tetap mati (dicek 12 Desember 2026); bila menyala, robots.txt yang tayang berbeda dengan hasil build.
 - Judul halaman yang lebih dari 65 karakter tidak diberi akhiran nama situs, dan deskripsi maksimal 160 karakter, agar
   tidak terpotong di hasil pencarian (dijaga tes hasil build).
 

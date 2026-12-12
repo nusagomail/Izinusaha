@@ -1,0 +1,37 @@
+name: IndexNow
+
+# After a push to main, Workers Builds deploys the site; this job then tells Bing and the other
+# IndexNow engines which pages changed (scripts/indexnow.mjs). Google ignores IndexNow.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      semua:
+        description: Kirim semua halaman di sitemap
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+jobs:
+  kirim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tunggu deploy Workers Builds selesai
+        run: sleep 480
+      - name: Kirim halaman yang berubah ke IndexNow
+        run: node scripts/indexnow.mjs
+        env:
+          SITE_URL: https://urusizin.id
+          INDEXNOW_SEMUA: ${{ inputs.semua && '1' || '' }}
