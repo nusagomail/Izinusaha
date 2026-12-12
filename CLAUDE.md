@@ -187,7 +187,8 @@ npm run test:dist  # build pratinjau + produksi, lalu periksa hasilnya (SEO, CSP
 npx playwright test --trace off  # e2e: axe, CSP, tata letak 390 px, bubble chat tanpa AI
 ```
 
-Sebelum menyatakan pekerjaan selesai, jalankan skill `cek-situs` (`.claude/skills/cek-situs/`). CI GitHub Actions
+Untuk judul, deskripsi, JSON-LD, robots, sitemap, IndexNow, atau pertanyaan "kenapa tidak muncul di Google/AI", ikuti
+skill `seo-geo`. Sebelum menyatakan pekerjaan selesai, jalankan skill `cek-situs` (`.claude/skills/cek-situs/`). CI GitHub Actions
 (`.github/workflows/ci.yml`) menjalankan semuanya di setiap push; Lighthouse hanya saran.
 
 - HTML dari OSS selalu lewat `saringHtml()` sebelum ditampilkan.
